@@ -12,7 +12,7 @@ export const sablonDosya = (x: Sablon, lang: Lang) => {
   const id = x.file.slice(0, -5), tr = lang === 'tr', ad = tr ? id : SABLON_EN[id];
   return { ornek: `/sablonlar/${ad}.xlsx`, bos: `/sablonlar/${ad}${tr ? '-bos' : '-blank'}.xlsx`, gorsel: `/sablonlar/onizleme/${ad}` };
 };
-export const SURUM = '4.0', SURUM_TARIH = '2026-12-28';
+export const SURUM = '4.1', SURUM_TARIH = '2026-12-30';
 export const SABLONLAR: Sablon[] = [
   { file: 'hakedis-icmal-sablonu.xlsx', post: 'hakedis-nedir', tr: ['Hakediş icmal şablonu', 'Ön kapak, arka kapak, icmal, yeşil defter ve kesintiler tek dosyada bağlı. Hakediş numarasını seçince toplam, önceki ve bu hakediş yan yana çıkar.'], en: ['Progress payment file', 'Cover, payment certificate, summary, measurement book and deductions linked in one file. Choose the payment number to see the total, the previous and the current payment side by side.'] },
   { file: 'gunluk-santiye-raporu-sablonu.xlsx', post: 'gunluk-santiye-raporu-nasil-yazilir', tr: ['Günlük şantiye raporu şablonu', 'Personel, makine, imalat, malzeme ve bekleme kayıtlarını tutar. Tarihi seçince o günün imzalık raporu, ay sonunda da adam-saat özeti çıkar.'], en: ['Daily site report', 'Keeps labour, plant, work, deliveries and stoppages. Choose a date for that day’s report to sign, and read person-hours by month.'] },

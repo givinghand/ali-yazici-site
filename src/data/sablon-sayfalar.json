@@ -305,18 +305,18 @@
  ],
  "beton-dokum-onay-formu": [
   {
-   "ad": "Döküm raporu",
-   "ad_en": "Pour report",
-   "tur": "C",
-   "tr": "Diğer sayfalardan dolan tek sayfalık rapor. Yazdırıp imzalatın.",
-   "en": "One-page report filled from the other sheets, ready to print and sign."
-  },
-  {
    "ad": "Döküm bilgisi",
    "ad_en": "Pour data",
    "tur": "G",
    "tr": "Eleman, beton sınıfı, kabul sınırları, teorik hacim ve sipariş miktarı.",
    "en": "Element, grade, acceptance limits, theoretical volume and order quantity."
+  },
+  {
+   "ad": "Döküm raporu",
+   "ad_en": "Pour report",
+   "tur": "C",
+   "tr": "Diğer sayfalardan dolan tek sayfalık rapor. Yazdırıp imzalatın.",
+   "en": "One-page report filled from the other sheets, ready to print and sign."
   },
   {
    "ad": "Kontrol listesi",
@@ -447,7 +447,7 @@
    "ad": "Özet",
    "ad_en": "Summary",
    "tur": "C",
-   "tr": "Rapor ayının göstergeleri, iş sonu maliyet öngörüsü ve grafikler.",
+   "tr": "Rapor ayının göstergeleri, iş sonu tahmini ve grafikler.",
    "en": "Indices for the report month, forecast at completion and charts."
   },
   {

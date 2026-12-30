@@ -41,7 +41,8 @@ def kur(ornek):
     for s in (dk, hk, sr):
         for dv in s.ws.data_validations.dataValidation:
             if dv.formula1 == '=@NO': dv.formula1 = Kt('no')
-    k.antet_girdi = [('Proje|Project', 'Örnek konut projesi / Example housing project', None), ('Tarih|Date', f'={A["rap"]}', TARIH), ('Hazırlayan|Prepared by', 'Teknik ofis / Technical office', None)]
+    oz.tasi = {1: 'E10'}; oz.yok = [10]
+    k.antet_girdi = [('Proje|Project', 'Örnek konut projesi / Example housing project', None), ('Tarih|Date', T(2026, 12, 22) if ornek else '=TODAY()', TARIH), ('Hazırlayan|Prepared by', 'Teknik ofis / Technical office', None)]
     # Özet
     oz.bolum(5, 'Sözleşme|Contract')
     for r, m, v, f in ((6, 'Sözleşme bedeli (KDV hariç, TL)|Contract price (excl. VAT)', 32671000, PARA), (7, 'İş artışı sınırı (birim fiyat %20, götürü %10)|Limit on additions (unit price 20%, lump sum 10%)', .20, YUZ), (8, 'Sözleşmeye göre bitiş|Contract completion', T(2027, 5, 15), TARIH), (9, 'Bildirim süresi (gün)|Notice period (days)', 15, '0'), (10, 'Rapor tarihi|Report date', T(2026, 12, 22) if ornek else '=TODAY()', TARIH), (11, 'Yeni fiyatta genel gider ve kâr|Overheads and profit on new rates', .25, YUZ)):
@@ -63,8 +64,10 @@ def kur(ornek):
     oz.yaz('G28:H28', '=IF(E28="","",IF(E28>E7,"Sınır aşıldı / Limit exceeded",IF(E29>E7,"Bekleyenlerle aşılıyor / Exceeded with pending","Sınır içinde / Within the limit")))', boy=9, kutu=True, al='center', sar=True); oz.yuk(28, 26); oz.renk('G28', 'AND(G28<>"",G28<>"Sınır içinde / Within the limit")', KOTU); oz.renk('G28', 'G28="Sınır içinde / Within the limit"', IYI)
     oz.grafik('A33', 'cubuk', 'Duruma göre net tutar (TL) / Net amount by status', [(oz, 'E17:E22')], (oz, 'B18:B22'), w=25, h=7, fmt=TAM)
 
+    oz.yaz('A12:D12', 'Teklif formunda basılacak ek iş no|Variation number to print on the form', kutu=True, zemin=ACIK); oz.yaz('E12', 'EI-001', inp=True, sabit=True, b=True, al='center'); oz.liste('E12', '=' + Kt('no')); oz.yuk(12, 18); FNO = oz.ref('E12')
+
     # Teklif formu
-    fr.yaz('A5:B5', 'Ek iş no|Variation no', b=True, kutu=True, zemin=ACIK); fr.yaz('C5', 'EI-001', inp=True, sabit=True, b=True, al='center'); fr.liste('C5', '=' + Kt('no'))
+    fr.yaz('A5:B5', 'Ek iş no|Variation no', b=True, kutu=True, zemin=ACIK); fr.yaz('C5', f'={FNO}', kutu=True, b=True, al='center')
     b = lambda c: f'=IFERROR(IF(INDEX({Kt(c)},MATCH($C$5,{Kt("no")},0))="","",INDEX({Kt(c)},MATCH($C$5,{Kt("no")},0))),"")'
     fr.yaz('D5:F5', 'Durum|Status', b=True, kutu=True, zemin=ACIK, al='right'); fr.yaz('G5', b('du'), kutu=True, boy=8.5, sar=True, al='center'); fr.yuk(5, 26)
     for r, m, c, f in ((6, 'Tanım|Description', 'ad', None), (7, 'Talimat yazısı|Instruction ref.', 'ta', None), (8, 'Olay tarihi|Event date', 'ol', TARIH), (9, 'Bildirim tarihi|Notice date', 'bi', TARIH), (10, 'Kaynak|Source', 'ka', None), (11, 'Fiyat yöntemi|Pricing method', 'yo', None)):
@@ -82,5 +85,5 @@ def kur(ornek):
     fr.yaz('A34:G34', f'=IF(COUNTIF({DN("ei")},C5)>15,"Döküm 15 satırı aşıyor, eki yazdırın / More than 15 lines, attach the build-up","")', boy=8.5, renk='B3261E')
     fr.imza(35, [(('A', 'B'), 'Yüklenici|Contractor'), (('C', 'D'), 'Yapı denetim / kontrol|Supervision'), (('E', 'G'), 'İdare / işveren|Employer')])
     for m, t in (('Kayıt listesindeki uyarılar|Warnings in the register', Kt), ('Süre etkisi uyarıları|Time impact warnings', SR), ('Tahsilat uyarıları|Receipt warnings', HT)): k.uyari(m, f'=SUMPRODUCT(--(LEN({t("uy")})>0))')
-    k.adim = ['Özet sayfasına sözleşme bedelini, iş artışı sınırını ve bildirim süresini yazın.|Enter contract price, limit and notice period on the summary.', 'Talimat ya da olay günü kayıt satırını açın; yazılı bildirimi süresi dolmadan gönderin.|Open a row on the day of the event and send written notice in time.', 'Fiyat dökümünü kalem kalem girin; genel gider ve kâr yalnız yeni fiyatlara eklenir.|Enter the build-up line by line; overheads and profit apply only to new rates.', 'Etkilenen faaliyeti ve bolluğunu “Süre etkisi” sayfasına yazın.|Enter the affected activity and its float.', 'Teklif formunda numarayı seçip yazdırın, imzalatın.|Pick the number on the quotation form, print and sign.', 'Onay gelince durumu, tutarı ve tarihi girin.|On approval enter status, amount and date.', 'Hakediş yapıldıkça ek işin o güne kadarki toplamını yazın; bu hakedişin tutarı öncekiler düşülerek bulunur.|At each payment enter the total of the variation to date; this payment is that total less the previous ones.']
+    k.adim = ['Özet sayfasına sözleşme bedelini, iş artışı sınırını ve bildirim süresini yazın.|Enter contract price, limit and notice period on the summary.', 'Talimat ya da olay günü kayıt satırını açın; yazılı bildirimi süresi dolmadan gönderin.|Open a row on the day of the event and send written notice in time.', 'Fiyat dökümünü kalem kalem girin; genel gider ve kâr yalnız yeni fiyatlara eklenir.|Enter the build-up line by line; overheads and profit apply only to new rates.', 'Etkilenen faaliyeti ve bolluğunu “Süre etkisi” sayfasına yazın.|Enter the affected activity and its float.', 'Özet sayfasında ek iş numarasını seçin, dolan teklif formunu yazdırıp imzalatın.|Pick the variation number on the summary, then print the filled quotation form and have it signed.', 'Onay gelince durumu, tutarı ve tarihi girin.|On approval enter status, amount and date.', 'Hakediş yapıldıkça ek işin o güne kadarki toplamını yazın; bu hakedişin tutarı öncekiler düşülerek bulunur.|At each payment enter the total of the variation to date; this payment is that total less the previous ones.']
     return k

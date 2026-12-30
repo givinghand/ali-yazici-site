@@ -34,7 +34,7 @@ YAKIN = {
     'hakedis-icmal-sablonu': (4, 206, 262), 'gunluk-santiye-raporu-sablonu': (1, 397, 260), 'nakit-akisi-s-egrisi-sablonu': (2, 164, 236),
     'birim-fiyat-analizi-sablonu': (1, 424, 250), 'metraj-cetveli-sablonu': (2, 222, 260), 'beton-dokum-onay-formu': (2, 156, 250),
     'uc-haftalik-detay-plan-sablonu': (2, 231, 268), 'kazanilmis-deger-evm-sablonu': (2, 214, 250), 'ek-is-takip-tablosu': (2, 644, 300),
-    'rfi-ve-dokuman-kayit-listesi': (3, 333, 290), 'eksik-kusur-listesi': (1, 385, 300),
+    'rfi-ve-dokuman-kayit-listesi': (3, 333, 290), 'eksik-kusur-listesi': (1, 420, 300),
 }
 
 # Sayılar ve tarihler Türkçe Excel'deki gibi görünsün

@@ -91,6 +91,32 @@ vaka('Eksik-kusur: doğrulaması eksik onay', X, {'Eksik listesi!K7': 'Onayland�
 vaka('Eksik-kusur: durum seçilmemiş', X, {'Eksik listesi!K7': None}, {'Eksik listesi!X7': 'Durum seçilmedi / No status'})
 
 DOSYA = [H, GR, N, B, M, D, L, E, K, R, X]
+
+# Üst bilgi yalnız ilk sekmede yazılır: oradaki proje, tarih ve numara değişince öteki bütün sekmelerin başlığı değişmeli
+UST = []; YP, YT, YA = 'Deneme projesi', G(2030, 3, 15), 'Deneme kişisi'
+rol = lambda m: YP if m in ('Proje', 'Project') else YT if m in ('Tarih', 'Date', 'Rapor tarihi', 'Report date') else YA
+FORM = {'RFI formu': 'RFI-003', 'RFI form': 'RFI-003', 'Dağıtım formu': 'TR-021', 'Transmittal form': 'TR-021', 'Taşeron formu': 'Boya', 'Subcontractor sheet': 'Paint'}
+girdi_mi = lambda c: c.fill.fgColor.rgb[-6:] in ('FFF3E8', 'FCEADB')
+for ad in DOSYA:
+    for en in (0, 1):
+        dy = AD_EN[ad] if en else ad; wb = openpyxl.load_workbook(os.path.join(SAB, dy + '.xlsx')); ilk = wb.worksheets[0]; bek = [YP, YT]
+        if ad == H: yeni = {'D6': 4, 'D10': YP, 'D15': 'S-99', 'B32': YT}; bek += [4, 'S-99']
+        elif ad == D: yeni = {'C6': YP, 'C7': 'D-99', 'C8': 'Yer 99', 'C11': YT}; bek += ['D-99', 'Yer 99']
+        else:
+            yeni = {}
+            for c in (c for row in ilk['A1:AD3'] for c in row if c.value is not None and girdi_mi(c)):
+                yeni[c.coordinate] = rol(next(ilk.cell(c.row, j).value for j in range(c.column - 1, 0, -1) if ilk.cell(c.row, j).value))
+            if ad != GR: bek.append(YA)
+            yeni |= {R: {'B7': 'RFI-003', 'F7': 'TR-021'}, K: {'E12': ('EI-002', 'VO-002')[en]}, X: {'D7': ('Boya taşeronu', 'Painter')[en]}}.get(ad, {})
+        if not set(map(str, bek)) <= set(map(str, yeni.values())): hatali(dy, 'ilk sekmede girdi eksik', yeni)
+        for ref, v in yeni.items():
+            if not girdi_mi(ilk[ref]): hatali(dy, ref, 'girdi değil')
+            ilk[ref].value = v
+        for ws in wb.worksheets[1:]:
+            for row in ws['A1:AD3']:
+                for c in row:
+                    if girdi_mi(c): hatali(dy, ws.title, c.coordinate, 'başlıkta girdi var')
+        n = f'u{len(UST)}.xlsx'; wb.save(os.path.join(T, n)); UST.append((dy, n, bek))
 BOS = [a + '-bos' for a in DOSYA] + [AD_EN[a] + '-blank' for a in DOSYA]
 for ad in BOS: VAKA.append((ad, ad + '.xlsx', []))
 girdi = sorted(glob.glob(os.path.join(T, '*.xlsx'))) + [os.path.join(SAB, a + '.xlsx') for a in BOS]
@@ -106,6 +132,15 @@ for ad, n, bekle in VAKA:
         for row in ws.iter_rows():
             for c in row:
                 if isinstance(c.value, str) and re.match(r'#(REF|VALUE|NAME|DIV|NUM|NULL)', c.value): hatali(ad, ws.title, c.coordinate, c.value)
+
+for dy, n, bek in UST:
+    wb = openpyxl.load_workbook(os.path.join(C, n), data_only=True)
+    for ws in wb.worksheets[1:-1]:
+        bas = [c.value.date() if isinstance(c.value, datetime.datetime) else c.value for row in ws['A1:AD3'] for c in row if c.value is not None]
+        ozel = [YP, FORM[ws.title]] if ws.title in FORM else [YP, G(2030, 3, 1)] if ws.title in ('Aylık özet', 'Monthly summary') else bek
+        for b in ozel:
+            if not any(x == b or isinstance(b, str) and isinstance(x, str) and x.startswith(b) for x in bas): hatali(dy, ws.title, 'başlığa geçmedi', b, bas)
+        if ws.title in ('Teklif formu', 'Quotation') and not str(ws['C5'].value).endswith('-002'): hatali(dy, 'teklif formu numarası', ws['C5'].value)
 
 # Her sekmede logo; sitedeki sayfa listesi dosyayla aynı
 for ad in DOSYA:
@@ -133,4 +168,4 @@ for ad, v, hucre in METIN:
         s, r = yer(ref); d = SONUC[v][s][r].value
         for x in yaz(d, h) if isinstance(d, (int, float)) else ('?' + str(d),):
             if not re.search(rf'(?<![\d.,]){re.escape(x)}(?!\d)', parca): hatali('sayfa metni', ad, ref, x, 'sayfada yok')
-print(f'{len(VAKA)} vaka, {sum(len(x[2]) for x in METIN)} sayfa sayısı, {hata} hata'); sys.exit(bool(hata))
+print(f'{len(VAKA)} vaka, {len(UST)} üst bilgi dosyası, {sum(len(x[2]) for x in METIN)} sayfa sayısı, {hata} hata'); sys.exit(bool(hata))

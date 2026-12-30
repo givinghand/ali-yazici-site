@@ -26,7 +26,7 @@ def kur(ornek):
     mk = k.sayfa('Makine maliyeti', 'Makine maliyeti|Plant cost', 'Amortisman, faiz, bakım, yakıt ve operatörden günlük makine bedeli.|Daily plant cost from depreciation, interest, maintenance, fuel and operator.', [30, 15, 13, 13, 12, 12, 12, 13, 13, 13, 14, 14, 14, 15])
 
     # Rayiç
-    ry.yaz('A5:C5', 'Fiyatların geçerli olduğu tarih|Prices valid at', b=True, kutu=True, zemin=ACIK); ry.yaz('D5', T(2026, 12, 1) if ornek else '=TODAY()', inp=True, sabit=True, fmt=TARIH, al='center'); ry.yaz('E5:F5', 'Kaç günden eski fiyat işaretlensin?|Flag prices older than (days)', b=True, kutu=True, zemin=ACIK); ry.yaz('G5', 90, inp=True, sabit=True, al='center'); ry.yuk(5, 20)
+    ry.yaz('A5:C5', 'Fiyatların geçerli olduğu tarih|Prices valid at', b=True, kutu=True, zemin=ACIK); ry.yaz('D5', '=IF(N(@TARIH)=0,TODAY(),@TARIH)', kutu=True, fmt=TARIH, al='center'); ry.yaz('E5:F5', 'Kaç günden eski fiyat işaretlensin?|Flag prices older than (days)', b=True, kutu=True, zemin=ACIK); ry.yaz('G5', 90, inp=True, sabit=True, al='center'); ry.yuk(5, 20)
     IS, MS = "'İşçilik maliyeti'!", "'Makine maliyeti'!"
     bag = {'@usta': f'={IS}$J$14', '@yrd': f'={IS}$J$15', '@vinc': f'={MS}$N$7', '@vib': f'={MS}$N$8'}
     RY = ry.tablo(7, [('kod', 'Kod|Code', 'g', 'c'), ('tur', 'Tür|Type', ('l', TUR), None), ('ad', 'Tanım|Description', 'g', None), ('br', 'Birim|Unit', 'g', 'c'), ('fi', 'Fiyat (TL, KDV hariç)|Price excl. VAT', 'g', PARA), ('kay', 'Kaynak|Source', 'g', None), ('tar', 'Fiyat tarihi|Dated', 'g', TARIH), ('yas', 'Yaşı (gün)|Age (days)', '=IF([tar]="","",$D$5-[tar])', '0'),

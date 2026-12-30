@@ -31,6 +31,8 @@ ODENEK = [(1, 'Fiyat farkı / Price adjustment', 'Eylül 2026 dönemi / Septembe
           (3, 'Fiyat farkı / Price adjustment', 'Kasım 2026 dönemi / November 2026', 280600), (3, 'İhzarat / Materials on site', 'Gazbeton imalata girdi / AAC blocks built in', -220800), (3, 'İhzarat / Materials on site', 'Seramik karo, 850 m² / Tiles, 850 m²', 353600)]
 KESINTI = [(1, 'Elektrik ve su gideri / Electricity and water', 'Eylül 2026 / September 2026', 14200), (2, 'Elektrik ve su gideri / Electricity and water', 'Ekim 2026 / October 2026', 16800), (3, 'Elektrik ve su gideri / Electricity and water', 'Kasım 2026 / November 2026', 17500), (3, 'Vinç kullanım bedeli / Crane hire', '12 saat / 12 hours', 21600)]
 
+HTAR = [T(2026, 9, 30), T(2026, 10, 31), T(2026, 11, 30)]
+
 def kur(ornek):
     k = Kitap('hakedis-icmal-sablonu', 'C-301', 'Hakediş dosyası', 'Interim payment file', '', ornek)
     N, NP, NG, NM, GP, NU, NL = 24, 40, 10, 300, 22, 8, 40   # hakediş, poz, grup, metraj satırı; açık duran poz; pursantaj kalemi; kesinti ve ödenek satırı
@@ -73,10 +75,14 @@ def kur(ornek):
     s1 = lambda a: a.split('!')[1].replace('$', '')
     kp.ws[s1(A['son'])] = f'=IF(OR({s1(A["ytt"])}="",{s1(A["sur"])}=""),"",{s1(A["ytt"])}+{s1(A["sur"])}+N({s1(A["uza"])})-1)'
     kp.bolum(r, 'Sonuç|Result'); r = al(r + 1, [('e', 'Bu hakedişin tutarı (KDV hariç, TL)|This payment (excl. VAT, TL)', '=0', dict(fmt=PARA)), ('net', 'ÖDENECEK TUTAR (TL)|NET PAYABLE (TL)', '=0', dict(fmt=PARA, b=True, boy=14, renk=CAM))])
+    kp.bolum(r, 'Hakediş tarihleri (her yeni hakedişte tarihini ekleyin)|Payment dates (add the date of each new payment)'); TR = {}
+    for i in range(N):   # 3 sütun çifti, 8 satır
+        x, c = r + 1 + i % 8, 'ACE'[i // 8]; d = L(I(c) + 1); kp.yaz(f'{c}{x}', i + 1, kutu=True, zemin=ACIK, al='center', boy=9); kp.yaz(f'{d}{x}', HTAR[i] if i < len(HTAR) else None, inp=True, fmt=TARIH, al='center', boy=9); TR[i] = kp.ref(f'{d}{x}'); kp.yuk(x, 14.5)
+        kp.renk(f'{c}{x}:{d}{x}', f'{s1(A["no"])}={i + 1}', 'CFE5E3')
+    r += 9
     IMZA = ('Yüklenici|Contractor', 'Kontrol|Supervision', 'İşveren|Employer')
     kp.imza(r + 1, list(zip((('A', 'B'), ('C', 'D'), ('E', 'F')), IMZA)))
     HNO = A['no']; k.proje = A['isi']; k.bilgi = [('Hakediş no|Payment no', f'={HNO}', '0'), ('Tarih|Date', f'={A["bit"]}', TARIH), ('Sözleşme no|Contract no', f'={A["sno"]}&""', None)]
-    sz.bilgi = [('Sözleşme no|Contract no', f'={A["sno"]}&""', None), ('Tarih|Date', f'=IF({A["sta"]}="","",{A["sta"]})', TARIH), ('Süre (gün)|Duration', f'=IF({A["sur"]}="","",{A["sur"]})', '0')]
     kp.liste(s1(HNO), [str(i) for i in range(1, N + 1)])
 
     # Metraj
@@ -188,9 +194,10 @@ def kur(ornek):
     H_ = r + 2; od_ = lambda op: f'SUMIFS({OL("t")},{OL("h")},"{op}"&[no])'; o = lambda i: ks.ref(f'D{7+i}'); c9 = lambda t, op: f'({t}+{od_(op)})'; kv = f'N({A["kdv"]})'
     kes = lambda t, op: f'ROUND({c9(t, op)}*{o(0)},2)+ROUND({c9(t, op)}*{o(1)},2)+ROUND(ROUND({c9(t, op)}*{kv},2)*{o(2)},2)+ROUND({c9(t, op)}*{o(3)},2)+MIN(N({A["ava"]}),ROUND({t}*{o(4)},2))+SUMIFS({KL("t")},{KL("h")},"{op}"&[no])'
     var = lambda f: f'=IF([tar]="","",{f})'
-    R = ic.tablo(r + 1, [('no', 'Hakediş|Payment', 'n:0', 'c'), ('tar', 'Hakediş tarihi|Payment date', 'g', TARIH), ('t', 'Yapılan iş: toplam|Work: total', var(f'SUMPRODUCT(ROUND(SUMIFS({M("m")},{M("p")},{P("poz")},{M("h")},"<="&[no])*{P("bf")},2))+IFERROR(LOOKUP(9E+307,INDEX({PT},1):INDEX({PT},[no])),0)'), PARA), ('o', 'Yapılan iş: önceki|Work: previous', var('N(@T)'), PARA), ('b', 'Yapılan iş: bu hakediş|Work: this payment', var('[t]-[o]'), PARA),
-                         ('od', 'Ödenekler|Additions', var(f'SUMIFS({OL("t")},{OL("h")},[no])'), PARA), ('kdv', 'KDV|VAT', var(f'ROUND({c9("[t]", "<=")}*{kv},2)-ROUND({c9("[o]", "<")}*{kv},2)'), PARA), ('kes', 'Kesintiler|Deductions', var(f'({kes("[t]", "<=")})-({kes("[o]", "<")})'), PARA), ('net', 'Ödenecek|Net payable', var('[b]+[od]+[kdv]-[kes]'), PARA)], N, [(T(2026, 9, 30),), (T(2026, 10, 31),), (T(2026, 11, 30),)], toplam=('b', 'od', 'kdv', 'kes', 'net'), gor=8)
+    R = ic.tablo(r + 1, [('no', 'Hakediş|Payment', 'n:0', 'c'), ('tar', 'Hakediş tarihi|Payment date', '=@TAR', TARIH), ('t', 'Yapılan iş: toplam|Work: total', var(f'SUMPRODUCT(ROUND(SUMIFS({M("m")},{M("p")},{P("poz")},{M("h")},"<="&[no])*{P("bf")},2))+IFERROR(LOOKUP(9E+307,INDEX({PT},1):INDEX({PT},[no])),0)'), PARA), ('o', 'Yapılan iş: önceki|Work: previous', var('N(@T)'), PARA), ('b', 'Yapılan iş: bu hakediş|Work: this payment', var('[t]-[o]'), PARA),
+                         ('od', 'Ödenekler|Additions', var(f'SUMIFS({OL("t")},{OL("h")},[no])'), PARA), ('kdv', 'KDV|VAT', var(f'ROUND({c9("[t]", "<=")}*{kv},2)-ROUND({c9("[o]", "<")}*{kv},2)'), PARA), ('kes', 'Kesintiler|Deductions', var(f'({kes("[t]", "<=")})-({kes("[o]", "<")})'), PARA), ('net', 'Ödenecek|Net payable', var('[b]+[od]+[kdv]-[kes]'), PARA)], N, toplam=('b', 'od', 'kdv', 'kes', 'net'), gor=8)
     for i in range(N): x = ic.ws[f'D{R.r1+i}']; x.value = x.value.replace('@T', f'C{R.r1+i-1}') if i else '=IF(B%d="","",0)' % R.r1
+    for i in range(N): ic.ws[f'B{R.r1+i}'].value = f'=IF({TR[i]}="","",{TR[i]})'
     ic.renk(f'A{R.r1}:I{R.r2}', f'$A{R.r1}={HNO}', 'CFE5E3')
     ta = lambda n: f'INDEX({R("tar")},{n})'
     kp.ws[s1(A['bit'])] = f'=IF(N({HNO})=0,"",IF({ta(HNO)}="","",{ta(HNO)}))'
@@ -202,7 +209,7 @@ def kur(ornek):
     k.uyari('Arka kapak ile icmal farkı (TL)|Certificate against summary (TL)', f'=IF({A["bit"]}="",0,ROUND(ABS({rp.ref("E13")}-N(INDEX({R("net")},N({HNO})))),2))')
     k.adim = ['“Sözleşme” sayfasına iş gruplarını, pozları, miktar ve birim fiyatları 1 kez girin; ön kapaktaki bilgileri yazın.|Enter the groups, items, quantities and rates once on the Contract sheet and fill in the cover.',
               '“Kesintiler” sayfasındaki oranları sözleşmenize göre düzeltin; uygulanmayanı 0 yapın.|Set the rates on the Deductions sheet to your contract; enter 0 for any that do not apply.',
-              'Her hakedişte “İcmal” sayfasına hakediş tarihini yazın, ön kapakta hakediş numarasını seçin.|For each payment enter its date on the Summary sheet and choose the payment number on the cover.',
+              'Her hakedişte yalnız ön kapakta hakediş numarasını seçin ve tarihini ekleyin; bütün sayfaların başlığı oradan dolar.|For each payment choose the number and add its date on the cover only; the headers of all sheets fill from there.',
               'Birim fiyatlı işin yeni ölçülerini “Metraj” sayfasında eski satırların altına ekleyin; eski satırları silmeyin.|Add the new dimensions of measured work below the earlier rows of the Take-off sheet; do not delete old rows.',
               'Yüzdeyle ödenen işte “Pursantaj” sayfasına o güne kadar ulaşılan toplam yüzdeyi yazın.|For lump-sum items enter the total percentage reached to date on the Percent complete sheet.',
               'Oranlı olmayan kesintileri ve ödenekleri kendi sayfasına, hakediş numarasıyla sırayla yazın.|List other deductions and additions in order on their own sheets with the payment number.',

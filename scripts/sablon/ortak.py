@@ -344,9 +344,22 @@ class Sayfa:
             for x, y, d, z, renk, buyuk in ((o, v - 1, m, ACIK, GRI, 10), (v, b, f, GIRDI if girdi and (not str(f).startswith('=') or f == '=TODAY()') else 'FFFFFF', LACI, 12)):
                 s.yaz(f'{L(x)}{i+1}' + (f':{L(y)}{i+1}' if y > x else ''), d, b=True, boy=p(buyuk), renk=renk, fmt=fmt if x == v else None, zemin=z, kutu=True, al='left', inp=z == GIRDI).alignment = Alignment(horizontal='left', vertical='center', shrink_to_fit=True, indent=1)
                 for j in range(x, y + 1): s.ws.cell(i + 1, j).border = Border(left=CERCEVE if j == x else None, right=CERCEVE if j == y else None, top=CERCEVE, bottom=CERCEVE)
+        s.antet_not([f'{L(v)}{i+1}' for i in range(min(3, len(bilgi or [])))] + ([f'{L(a)}3'] if proje else []))
         for c in range(a, b + 1): s.ws.cell(4, c).border = Border(top=CERCEVE, bottom=CERCEVE)
         for i, x in ((1, h), (2, h), (3, h), (4, 6)): s.yuk(i, x)
         return [s.ref(f'{L(v)}{i}') for i in (1, 2, 3)]
+
+    def antet_not(s, hucreler):
+        """Üst bilgi yalnız ilk sayfada yazılır: oradaki girdiye tıklayınca not çıkar, öteki sayfalardaki kutulara elle yazılamaz."""
+        ilk = s is s.k.yapraklar[0]; ad = iki(s.k.yapraklar[0].ad)
+        yer = [h for h in hucreler if not ilk or s.ws[h].fill.fgColor.rgb[-6:] == GIRDI]
+        if not yer: return
+        if ilk: dv = DataValidation(allow_blank=True, showInputMessage=True, prompt=iki('Buraya yazın, bütün sayfaların başlığına geçer.|Enter it here; it fills the header of every sheet.'))
+        else:
+            m = iki(f'“{ad}” sayfasından gelir. Değiştirmek için bilgiyi orada düzeltin.|Comes from the “{ad}” sheet. Change it there.')
+            dv = DataValidation(type='custom', formula1='FALSE', allow_blank=False, showInputMessage=True, showErrorMessage=True, prompt=m, error=m, errorTitle=iki('Bu kutu kendiliğinden dolar|Filled automatically'))
+        s.ws.add_data_validation(dv)
+        for h in yer: dv.add(h)
 
     def bagla(s, ref):
         """tasi {antet satırı: gövde hücresi}: girdi antete yazılır, formüllerin okuduğu gövde hücresi ona bağlanır ve satırı görünmez."""
@@ -501,9 +514,12 @@ class Kitap:
             for (a, b), bas in zip(sy.yaprak, sy.basliklar):
                 ref = sy.antet(a, b, bas, bilgi, ilk)
                 if a == sy.yaprak[0][0]: sy.bagla(ref)
+                if sy is s.yapraklar[0] and a == 1: s.tarih = ref[1]   # '@TARIH' yazan formüller ilk sayfanın başlığındaki tarihi okur
                 if ilk: s.bilgi = bilgi = [(m, f'=IF({x}="","",{x})', f) for (m, _, f), x in zip(bilgi, ref)]; ilk = False
             sy.bol()
-        if s.antet_girdi: s.bilgi = s.antet_girdi
+        if s.antet_girdi:
+            s.bilgi = s.antet_girdi; m = iki(s.yapraklar[0].ad)
+            s.adim.insert(0, iki(f'Proje adını, tarihi ve hazırlayanı yalnız “{m}” sayfasının başlığına yazın; öteki sayfaların başlığı oradan dolar.|Enter project, date and author only in the header of the “{m}” sheet; the headers of the other sheets fill from there.'))
         sekme = lambda f: f if DIL == 'tr' else re.sub(r"'([^'!]+)'!", lambda m: f"'{ad_en.get(m[1], m[1])}'!", f)
         ad_en = dict(sy.ad.split('|') for sy in s.yapraklar)
         for n, sy in enumerate(s.yapraklar): hazirla(sy, bool(s.antet_girdi) and not n)
@@ -525,12 +541,12 @@ class Kitap:
         hazirla(k)
         for sy in s.yapraklar:
             sy.oturt()
-            for dv in sy.ws.data_validations.dataValidation: dv.formula1 = sekme(dv.formula1)
+            for dv in sy.ws.data_validations.dataValidation: dv.formula1 = dv.formula1 and sekme(dv.formula1)
             for rng in sy.ws.conditional_formatting:
                 for kr in rng.rules: kr.formula = [sekme(iki('=' + f)[1:]) for f in kr.formula]
             for row in sy.ws.iter_rows():
                 for c in row:
-                    if isinstance(c.value, str) and c.value.startswith('='): c.value = sekme(iki(c.value))
+                    if isinstance(c.value, str) and c.value.startswith('='): c.value = sekme(iki(c.value)).replace('@TARIH', s.tarih)
         s.wb.active = 0
         s.wb.calculation.fullCalcOnLoad = True
         yol = os.path.join(OUT, dosya_adi(s.dosya, s.ornek) + '.xlsx'); s.wb.save(yol); return yol

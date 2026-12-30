@@ -1,0 +1,780 @@
+@kolon-basligi
+tr
+U Kolon başlığı, kirişsiz döşemede kolonun döşemeyle birleştiği bölgeyi genişletir. Böylece yükü aktaran çevre büyür ve zımbalama riski azalır. Tablalı ya da konik biçimde yapılabilir. Boyutu statik hesapla belirlenir.
+N Projede başlık boyutunu ve alt kotunu okuyun.
+N Başlık donatısını döşeme donatısından önce yerleştirin.
+N Asma tavan ve tesisat kotlarını başlığa göre kontrol edin.
+H Tesisat geçsin diye başlığı küçültmek ya da delmek.
+O Mimari ve tesisat çakışmasını başlık bölgesi için ayrıca kontrol edin.
+T Başlık ölçülerini katlarda aynı tutmak kalıbın tekrar kullanılmasını sağlar.
+Q Her kirişsiz döşemede olur mu? | Hayır; yük küçükse zımbalama donatısı yeterli olabilir.
+Q Başlık ile tabla farkı ne? | Tabla düz kalınlaşma, başlık çoğunlukla eğimli genişlemedir.
+S İnce bir çubuğun ucuna pul takmak gibi: kuvvet daha geniş alana yayılır.
+en
+U A column capital widens the column where it meets a flat slab, so the perimeter that transfers load grows and punching risk falls. It can be a flat drop or a flared shape, sized by structural design.
+N Read size and soffit level of the capital.
+N Place capital steel before slab steel.
+N Check ceiling and service levels against it.
+H Shrinking or drilling it to pass services.
+O Check architecture and services clashes at capitals separately.
+T Same sizes on every floor increase formwork reuse.
+Q On every flat slab? | No; small loads may need only punching reinforcement.
+Q Capital versus drop panel? | The panel is a flat thickening, the capital often flared.
+S Like a washer on a thin rod: force spreads wider.
+de
+U Der Stützenkopf verbreitert die Stütze an der Flachdecke. Der Umfang zur Lastübertragung wächst, die Durchstanzgefahr sinkt. Eben als Platte oder pilzförmig, bemessen nach Statik.
+N Maße und Unterkante ablesen.
+N Kopfbewehrung vor der Deckenbewehrung.
+N Abhangdecken und Leitungen prüfen.
+H Für Leitungen verkleinern oder durchbohren.
+O Kollisionen am Kopf gesondert prüfen.
+T Gleiche Maße je Geschoss erhöhen den Umschlag.
+Q Bei jeder Flachdecke? | Nein, oft genügt Durchstanzbewehrung.
+Q Kopf und Verstärkungsplatte? | Platte eben, Kopf oft schräg.
+S Wie eine Unterlegscheibe.
+fr
+U Le chapiteau élargit le poteau sous un plancher-dalle : le périmètre de transfert augmente et le poinçonnement diminue. Plat (retombée) ou évasé, il est dimensionné par le calcul.
+N Lisez dimensions et sous-face.
+N Aciers du chapiteau avant ceux de la dalle.
+N Contrôlez faux plafonds et réseaux.
+H Le réduire ou le percer pour des réseaux.
+O Vérifiez les conflits à part.
+T Mêmes dimensions à chaque niveau : coffrage réemployé.
+Q Toujours nécessaire ? | Non, des aciers de poinçonnement peuvent suffire.
+Q Et la retombée ? | Plate, le chapiteau est souvent évasé.
+S Comme une rondelle sous une tige.
+es
+U El capitel ensancha el pilar bajo una losa plana: crece el perímetro que transmite carga y baja el riesgo de punzonamiento. Puede ser ábaco plano o troncocónico, según cálculo.
+N Lea medidas y cota inferior.
+N Arme el capitel antes que la losa.
+N Revise falsos techos e instalaciones.
+H Reducirlo o perforarlo por tuberías.
+O Revise choques en capiteles aparte.
+T Medidas iguales por planta reutilizan encofrado.
+Q ¿Siempre? | No, a veces basta armadura de punzonamiento.
+Q ¿Ábaco y capitel? | El ábaco es plano.
+S Como una arandela bajo una varilla.
+ar
+U تاج العمود يوسّع العمود عند التقائه ببلاطة مسطحة فيكبر محيط نقل الحمل ويقل خطر الثقب، ويكون لوحًا مستويًا أو مخروطيًا ويحدد الحساب أبعاده.
+N اقرأ الأبعاد ومنسوب أسفله.
+N ضع حديد التاج قبل حديد البلاطة.
+N تحقق من الأسقف المستعارة والتمديدات.
+H تصغيره أو ثقبه لمرور التمديدات.
+O افحص تعارضات منطقة التاج على حدة.
+T توحيد الأبعاد بين الأدوار يعيد استخدام القوالب.
+Q هل يلزم دائمًا؟ | لا، قد يكفي تسليح الثقب.
+Q ما الفرق عن لوح السقوط؟ | اللوح مستوٍ والتاج غالبًا مائل.
+S مثل وردة معدنية تحت قضيب رفيع.
+ru
+U Капитель расширяет колонну под безбалочным перекрытием: периметр передачи растёт, риск продавливания падает. Бывает плоской или конической, по расчёту.
+N Прочитайте размеры и отметку низа.
+N Арматуру капители ставьте раньше плиты.
+N Проверьте потолки и сети.
+H Уменьшать или сверлить ради труб.
+O Проверяйте коллизии у капителей отдельно.
+T Одинаковые размеры по этажам — оборачиваемость опалубки.
+Q Нужна всегда? | Нет, иногда хватает поперечной арматуры.
+Q Отличие от капительной плиты? | Та плоская, капитель часто скошена.
+S Как шайба под стержнем.
+@zimbalama
+tr
+U Zımbalama, kolon çevresinde döşemenin eğik bir koni boyunca aniden kesilmesidir. Haber vermeden gelişir ve ilerleyici göçmeye yol açabilir. Döşeme kalınlığı, kolon boyutu, başlık, tabla ve zımbalama donatısı riski azaltır.
+N Projedeki zımbalama donatısı detayını inceleyin.
+N Bulon ya da etriyeleri verilen sıra ve aralıkta koyun.
+N Kolon çevresinde delik bırakmadan önce onay alın.
+H Zımbalama donatısını yer sıkışık diye azaltmak.
+O Tesisat deliklerini kolon yüzünden uzaklaştıracak şekilde koordine edin.
+T Delik yerini projede çözmek, sonradan karbon lif ya da çelik yaka masrafını önler.
+Q Belirtisi olur mu? | Kolon çevresinde dairesel çatlaklar uyarı olabilir; çoğunlukla aniden olur.
+Q Zemindeki radyede de olur mu? | Evet, kolon altında da kontrol edilir.
+S Bir parmakla gergin kâğıda bastırıp delmek gibi.
+en
+U Punching is a sudden shear failure of a slab around a column along an inclined cone. It comes with little warning and may trigger progressive collapse. Thickness, column size, capitals, drop panels and punching reinforcement reduce it.
+N Study the punching reinforcement detail.
+N Place studs or links in the given rows and spacing.
+N Get approval before openings near columns.
+H Reducing punching steel because of congestion.
+O Coordinate service holes away from column faces.
+T Solving openings in design avoids carbon or steel collar repairs.
+Q Any warning? | Ring cracks may appear; it is often sudden.
+Q Also in rafts? | Yes, under columns it is checked too.
+S Like pushing a finger through taut paper.
+de
+U Durchstanzen ist ein plötzliches Schubversagen der Decke rund um die Stütze entlang eines Kegels. Es kommt kaum mit Vorwarnung. Dicke, Stützenmaß, Kopf und Durchstanzbewehrung mindern es.
+N Bewehrungsdetail studieren.
+N Dübel oder Bügel in Reihen und Abständen setzen.
+N Öffnungen an Stützen nur mit Freigabe.
+H Bewehrung aus Platzmangel reduzieren.
+O Durchbrüche von Stützen wegplanen.
+T Frühe Planung spart Verstärkungen.
+Q Vorwarnung? | Ringrisse möglich, oft plötzlich.
+Q Auch in Bodenplatten? | Ja.
+S Wie ein Finger durch gespanntes Papier.
+fr
+U Le poinçonnement est une rupture brusque de la dalle autour du poteau selon un cône. Peu d’avertissement et risque d’effondrement en chaîne. Épaisseur, poteau, chapiteau et aciers le limitent.
+N Étudiez le détail d’aciers.
+N Posez goujons ou épingles selon le plan.
+N Accord avant toute réservation près des poteaux.
+H Réduire les aciers faute de place.
+O Éloignez les réseaux des faces de poteaux.
+T Bien prévoir évite des renforts coûteux.
+Q Signes ? | Fissures en anneau, souvent soudain.
+Q Aussi en radier ? | Oui.
+S Comme un doigt qui perce un papier tendu.
+es
+U El punzonamiento es la rotura brusca de la losa alrededor del pilar según un cono. Avisa poco y puede provocar colapso progresivo. Canto, pilar, capitel y armadura específica lo reducen.
+N Estudie el detalle.
+N Coloque pernos o cercos según filas y separación.
+N Pida permiso para huecos junto a pilares.
+H Reducir armadura por falta de sitio.
+O Aleje instalaciones de las caras del pilar.
+T Resolver huecos en proyecto evita refuerzos.
+Q ¿Avisa? | Pueden aparecer fisuras en anillo.
+Q ¿En losas de cimentación? | Sí.
+S Como un dedo atravesando papel tenso.
+ar
+U الثقب انهيار قصي مفاجئ للبلاطة حول العمود على شكل مخروط، يحدث بإنذار ضئيل وقد يسبب انهيارًا متتابعًا. السماكة وحجم العمود والتاج وتسليح الثقب تقلله.
+N ادرس تفصيلة التسليح.
+N ضع المسامير أو الكانات بالصفوف والتباعد.
+N خذ موافقة قبل فتحات قرب الأعمدة.
+H تقليل تسليح الثقب لضيق المكان.
+O أبعد فتحات التمديدات عن أوجه العمود.
+T حل الفتحات في التصميم يمنع أطواق التقوية.
+Q هل له علامات؟ | قد تظهر شقوق حلقية وغالبًا مفاجئ.
+Q هل في اللبشة؟ | نعم تُفحص أيضًا.
+S مثل إصبع يخرق ورقة مشدودة.
+ru
+U Продавливание — внезапное разрушение плиты вокруг колонны по конусу. Почти без предупреждения, возможно прогрессирующее обрушение. Толщина, колонна, капитель и поперечная арматура снижают риск.
+N Изучите узел.
+N Ставьте шпильки или хомуты по рядам и шагу.
+N Отверстия у колонн только по согласованию.
+H Уменьшать арматуру из-за тесноты.
+O Уводите отверстия от граней колонн.
+T Решение в проекте избавит от усиления.
+Q Есть признаки? | Кольцевые трещины возможны.
+Q В фундаментной плите? | Да.
+S Как палец сквозь натянутую бумагу.
+@dolgu-duvar
+tr
+U Dolgu duvar, kolon ve kirişlerin arasını kapatan tuğla, gazbeton ya da bims duvardır. Yük taşımaz ama ağırlığı hesapta yer alır. Depremde çerçeveyle etkileşirse hasar görebilir ya da kısa kolon etkisi yaratabilir.
+N Duvarı projede gösterilen yere ve malzemeyle örün.
+N Uzun ve yüksek duvarda hatıl ve dikme kullanın.
+N Üstte kiriş altı derzini esnek dolguyla bırakın.
+H Duvarı kiriş altına sıkıca kamalamak. Kiriş sehim yapınca duvar çatlar.
+O Duvar kalınlığı ve cinsi değişikliklerinin yük ve ısı hesabına etkisini kontrol edin.
+T Doğru derz ve hatıl sonradan çatlak onarımı ve boya yenilemeyi azaltır.
+Q Yıkılabilir mi? | Taşıyıcı olmasa da onay alınmalı; yapıda katkısı olabilir.
+Q Hangi malzeme hafif? | Gazbeton ve bims, delikli tuğladan genellikle hafiftir.
+S Kapının çerçevesine asılan cam gibi: çerçeveyi taşımaz, içini doldurur.
+en
+U Infill walls close the space between columns and beams with brick, aerated or pumice block. They carry no load but their weight counts. In earthquakes their interaction with the frame can damage them or create short columns.
+N Build where and with what the design shows.
+N Use ties and posts in long or high walls.
+N Leave a flexible joint under the beam.
+H Wedging the wall tight under the beam. Deflection cracks it.
+O Check load and thermal effects of wall changes.
+T Proper joints and ties cut crack repairs and repainting.
+Q Can it be removed? | Get approval; it may still contribute.
+Q Which is lighter? | Aerated and pumice blocks are usually lighter than hollow brick.
+S Like glass in a door frame: it fills, it does not hold.
+de
+U Ausfachungswände schließen den Raum zwischen Stützen und Riegeln mit Ziegel, Porenbeton oder Bims. Sie tragen nicht, ihr Gewicht zählt aber. Beim Beben können sie leiden oder kurze Stützen erzeugen.
+N Lage und Material laut Plan.
+N Lange oder hohe Wände mit Ringbalken aussteifen.
+N Fuge unter dem Riegel elastisch.
+H Wand fest unter den Riegel keilen.
+O Last und Wärme bei Änderungen prüfen.
+T Gute Fugen sparen Rissreparatur.
+Q Abbrechbar? | Nur mit Freigabe.
+Q Was ist leichter? | Porenbeton und Bims.
+S Wie Glas im Türrahmen.
+fr
+U Le remplissage ferme le vide entre poteaux et poutres en brique, béton cellulaire ou ponce. Il ne porte pas mais pèse dans le calcul et peut souffrir au séisme ou créer des poteaux courts.
+N Montez selon le plan et le matériau.
+N Chaînages sur les grands murs.
+N Joint souple sous poutre.
+H Coincer le mur sous la poutre.
+O Vérifiez charges et thermique des modifications.
+T De bons joints limitent les fissures.
+Q Peut-on le démolir ? | Avec accord seulement.
+Q Plus léger ? | Cellulaire et ponce.
+S Comme la vitre d’une porte.
+es
+U El cerramiento de relleno cierra el hueco entre pilares y vigas con ladrillo, hormigón celular o pómez. No porta, pero pesa; en sismo puede dañarse o crear pilar corto.
+N Levante según proyecto.
+N Zunchos y montantes en muros grandes.
+N Junta flexible bajo la viga.
+H Acuñar fuerte bajo la viga. La flecha agrieta.
+O Revise carga y térmica de cambios.
+T Buenas juntas evitan reparar.
+Q ¿Se puede quitar? | Con permiso.
+Q ¿Más ligero? | Celular y pómez.
+S Como el vidrio de una puerta.
+ar
+U جدار الحشو يملأ ما بين الأعمدة والجسور بالطوب أو الخرسانة الخلوية أو البومس. لا يحمل لكن وزنه يُحسب، وفي الزلزال قد يتضرر أو يسبب عمودًا قصيرًا.
+N ابنِ حسب المشروع ومادته.
+N استخدم أربطة وأعمدة في الجدران الطويلة.
+N اترك فاصلًا مرنًا تحت الجسر.
+H حشر الجدار تحت الجسر بإحكام فيتشقق.
+O تحقق من أثر التغيير على الحمل والحرارة.
+T الفواصل الصحيحة تقلل إصلاح الشقوق.
+Q هل يُهدم؟ | بموافقة فقط.
+Q ما الأخف؟ | الخلوي والبومس.
+S مثل زجاج داخل إطار الباب.
+ru
+U Заполнение закрывает проём между колоннами и ригелями кирпичом, газобетоном или пемзоблоком. Не несёт, но его вес учитывают; при землетрясении может повредиться или создать короткую колонну.
+N Кладите по проекту.
+N Пояса и стойки в больших стенах.
+N Упругий шов под ригелем.
+H Плотно расклинить под ригелем.
+O Проверяйте нагрузку и теплотехнику изменений.
+T Правильные швы избавят от трещин.
+Q Можно снести? | Только по согласованию.
+Q Что легче? | Газобетон и пемзоблок.
+S Как стекло в дверной раме.
+@tasiyici-duvar
+tr
+U Taşıyıcı duvar, döşeme ve çatı yükünü temele indirir ve yatay kuvvetlere de direnir. Kargir yapılarda ana sistem budur. Açıklık boyutları, duvar kalınlığı ve hatıllar yönetmeliğe göre belirlenir.
+N Projede taşıyıcı duvarları işaretli olarak görün.
+N Kat aralarında aynı aksı ve kalınlığı koruyun.
+N Kapı ve pencere boşluklarında lento kullanın.
+H Mutfak genişletmek için taşıyıcı duvarı kırmak.
+O Tadilat öncesi duvarın taşıyıcılığını rölöve ve hesapla belirleyin.
+T Boşluk yerini projede çözmek sonradan çelik çerçeveyle takviye giderini önler.
+Q Nasıl anlarım? | Ruhsat projesine ve mühendise bakın; kalınlık tek başına yetmez.
+Q Delik açılır mı? | Küçük delikler bile onaysız açılmamalı.
+S Çadırın ana direği gibi: onu çekerseniz üstündeki her şey oturur.
+en
+U A load bearing wall takes floor and roof loads to the foundation and also resists lateral forces. It is the main system in masonry buildings. Openings, thickness and ties follow the code.
+N Find the bearing walls marked in the design.
+N Keep axis and thickness through floors.
+N Use lintels over openings.
+H Breaking a bearing wall to enlarge a kitchen.
+O Before alterations, establish its role by survey and calculation.
+T Planning openings early avoids later steel strengthening.
+Q How to tell? | Check the permit drawings and an engineer; thickness is not enough.
+Q Small holes? | Not without approval.
+S Like the main pole of a tent.
+de
+U Die tragende Wand leitet Decken- und Dachlasten ins Fundament und steift aus. Im Mauerwerksbau ist sie das Haupttragwerk. Öffnungen, Dicke und Ringanker folgen der Norm.
+N Tragende Wände im Plan erkennen.
+N Achse und Dicke durchgehend halten.
+N Stürze über Öffnungen.
+H Für die Küche eine tragende Wand durchbrechen.
+O Vor Umbau per Aufmaß und Nachweis klären.
+T Früh planen spart Stahlverstärkung.
+Q Woran erkennt man sie? | Bauplan und Ingenieur, nicht nur Dicke.
+Q Kleine Löcher? | Nur mit Freigabe.
+S Wie der Mittelmast eines Zelts.
+fr
+U Le mur porteur conduit les charges des planchers et du toit aux fondations et résiste aux efforts horizontaux. En maçonnerie c’est le système principal. Ouvertures, épaisseur et chaînages suivent la norme.
+N Repérez les porteurs au plan.
+N Gardez axe et épaisseur sur la hauteur.
+N Linteaux sur les baies.
+H Abattre un porteur pour agrandir la cuisine.
+O Avant travaux, établissez son rôle par relevé et calcul.
+T Prévoir tôt évite des renforts métalliques.
+Q Comment le savoir ? | Plans du permis et ingénieur.
+Q Petits percements ? | Avec accord seulement.
+S Comme le mât d’une tente.
+es
+U El muro de carga lleva el peso de forjados y cubierta a la cimentación y resiste empujes. En fábrica es el sistema principal. Huecos, espesor y zunchos siguen la norma.
+N Identifique los portantes en plano.
+N Mantenga eje y espesor en altura.
+N Dinteles en huecos.
+H Derribar un muro portante por la cocina.
+O Antes de reformar, determine su función.
+T Prever huecos evita refuerzos metálicos.
+Q ¿Cómo saberlo? | Planos de licencia y técnico.
+Q ¿Agujeros pequeños? | Solo con permiso.
+S Como el palo mayor de una tienda.
+ar
+U الجدار الحامل ينقل أحمال الأسقف للأساس ويقاوم القوى الأفقية، وهو النظام الرئيسي في البناء الحجري. الفتحات والسماكة والأربطة حسب الكود.
+N تعرف على الجدران الحاملة في المخطط.
+N حافظ على المحور والسماكة عبر الأدوار.
+N ضع عتبات فوق الفتحات.
+H هدم جدار حامل لتوسيع المطبخ.
+O حدد دوره بالرفع والحساب قبل التعديل.
+T تخطيط الفتحات مبكرًا يمنع تقوية فولاذية.
+Q كيف أعرفه؟ | من مخططات الترخيص والمهندس.
+Q ثقوب صغيرة؟ | بموافقة فقط.
+S مثل العمود الرئيسي للخيمة.
+ru
+U Несущая стена передаёт нагрузки перекрытий и крыши фундаменту и воспринимает горизонтальные силы. В каменных зданиях это основная система. Проёмы, толщина и пояса по нормам.
+N Найдите несущие стены в проекте.
+N Сохраняйте ось и толщину по этажам.
+N Перемычки над проёмами.
+H Снести несущую стену ради кухни.
+O До переделки определите роль обследованием и расчётом.
+T Заранее спланированные проёмы избавят от усиления.
+Q Как узнать? | По проекту и у инженера.
+Q Мелкие отверстия? | Только по согласованию.
+S Как центральный шест палатки.
+@celik-kolon
+tr
+U Çelik kolon basıncı ve bazen eğilmeyi taşır. H profil, kutu ya da boru kesitler kullanılır. Narin elemanda burkulma belirleyicidir. Tabanda plaka ve ankraj bulonlarıyla temele bağlanır.
+N Profil cinsini ve kalitesini sertifikadan kontrol edin.
+N Aks ve şakülü montaj sırasında ölçün.
+N Bulonları sıraya uygun sıkın ve plakayı groutlayın.
+H Geçici çapraz olmadan uzun kolonu yalnız bırakmak.
+O Montaj planında kaldırma ve geçici destek adımlarını yazın.
+T Aynı profil ve birleşim tipini tekrarlamak imalat maliyetini düşürür.
+Q Yangında ne olur? | Çelik ısınınca dayanım kaybeder; yangın boyası ya da kaplama gerekir.
+Q Paslanır mı? | Evet, boya ya da galvaniz ister.
+S İnce uzun bir cetvel gibi: bastırınca yana doğru kaçmak ister.
+en
+U A steel column carries compression and sometimes bending, using H, box or tube sections. For slender members buckling governs. A base plate and anchor bolts fix it to the foundation.
+N Check section and grade on certificates.
+N Measure axis and plumb during erection.
+N Tighten bolts in order and grout the plate.
+H Leaving a tall column without temporary bracing.
+O Write lifting and temporary support steps in the erection plan.
+T Repeating sections and connections lowers fabrication cost.
+Q In a fire? | Steel loses strength; it needs fire protection.
+Q Does it rust? | Yes, it needs paint or galvanising.
+S Like a thin ruler that wants to bow when pressed.
+de
+U Die Stahlstütze trägt Druck und teils Biegung, als H-, Kasten- oder Rohrprofil. Bei schlanken Bauteilen ist Knicken maßgebend. Fußplatte und Ankerschrauben verbinden sie mit dem Fundament.
+N Profil und Güte am Zeugnis prüfen.
+N Achse und Lot bei Montage messen.
+N Schrauben in Reihenfolge anziehen, Platte unterstopfen.
+H Hohe Stütze ohne Behelfsabsteifung lassen.
+O Heben und Absteifen im Montageplan beschreiben.
+T Gleiche Profile und Anschlüsse senken Kosten.
+Q Im Brand? | Festigkeit sinkt, Brandschutz nötig.
+Q Rost? | Anstrich oder Verzinkung.
+S Wie ein dünnes Lineal, das ausbiegt.
+fr
+U Le poteau acier reprend compression et parfois flexion : profil H, caisson ou tube. Le flambement gouverne les éléments élancés. Platine et tiges l’ancrent à la fondation.
+N Vérifiez profil et nuance.
+N Mesurez axe et aplomb au montage.
+N Serrez dans l’ordre puis coulez la platine.
+H Laisser un poteau haut sans contreventement provisoire.
+O Décrivez levage et étais au plan de montage.
+T Répéter profils et assemblages réduit le coût.
+Q En cas d’incendie ? | Il perd sa résistance, protégez-le.
+Q Rouille ? | Peinture ou galvanisation.
+S Comme une règle fine qui se courbe.
+es
+U El pilar de acero soporta compresión y a veces flexión, con perfiles H, tubo o cajón. En esbeltos manda el pandeo. Placa y pernos lo anclan.
+N Compruebe perfil y clase.
+N Mida eje y plomo al montar.
+N Apriete en orden y rellene la placa.
+H Dejar un pilar alto sin arriostrar.
+O Escriba izado y apeos en el plan.
+T Repetir perfiles y uniones abarata.
+Q ¿En un incendio? | Pierde resistencia; protéjalo.
+Q ¿Se oxida? | Pintura o galvanizado.
+S Como una regla fina que se arquea.
+ar
+U العمود الفولاذي يحمل الضغط وأحيانًا الانحناء، بمقاطع H أو صندوقية أو أنبوبية. في العناصر النحيفة يحكم الانبعاج، ويثبت بلوح وبراغٍ للأساس.
+N تحقق من المقطع والرتبة.
+N قِس المحور والشاقولية أثناء التركيب.
+N شدّ البراغي بترتيب واملأ تحت اللوح.
+H ترك عمود طويل دون تقويات مؤقتة.
+O اكتب خطوات الرفع والدعم في خطة التركيب.
+T توحيد المقاطع والوصلات يخفض الكلفة.
+Q وفي الحريق؟ | يفقد المقاومة ويلزم حماية.
+Q هل يصدأ؟ | يلزم دهان أو جلفنة.
+S مثل مسطرة رفيعة تنحني بالضغط.
+ru
+U Стальная колонна несёт сжатие и иногда изгиб: двутавр, коробка или труба. У гибких решает устойчивость. База с анкерами крепит к фундаменту.
+N Проверьте профиль и марку.
+N Измеряйте ось и вертикаль при монтаже.
+N Затягивайте по порядку и подливайте базу.
+H Оставить высокую колонну без временных связей.
+O Опишите подъём и раскрепление в ППР.
+T Повтор профилей и узлов снижает цену.
+Q При пожаре? | Теряет прочность, нужна защита.
+Q Ржавеет? | Краска или цинк.
+S Как тонкая линейка, выгибающаяся под нажимом.
+@celik-capraz
+tr
+U Çapraz, çerçeve içine eğik konan çubuktur. Rüzgâr ve deprem kuvvetini eksenel çekme ve basınç olarak temele iletir; böylece çerçeve yana yatmaz. X, V ya da K düzeninde olabilir.
+N Projede çapraz düzlemlerini ve katlarını okuyun.
+N Montaj sırasında geçici çaprazları önce takın.
+N Birleşim bulonlarını kontrol edip markalayın.
+H Kapı ya da pencere için çaprazı kesmek.
+O Açıklık değişikliklerini çapraz planı üzerinde onaylatın.
+T Çapraz sistemi, büyük rijit birleşimlere göre çoğunlukla daha az çelik ve işçilik ister.
+Q Çapraz mı perde mi? | İkisi de yatay kuvveti alır; seçim yapıya ve mimariye göre yapılır.
+Q Hepsi çalışır mı? | İnce X çaprazlarda basınçtaki kol çoğunlukla ihmal edilir.
+S Masanın sallanmasını önleyen çapraz tahta gibi.
+en
+U A brace is a diagonal member in a frame. It carries wind and quake forces to the foundation as tension and compression, so the frame does not sway sideways. It can be X, V or K shaped.
+N Read braced planes and storeys.
+N Fit temporary braces first during erection.
+N Check and mark connection bolts.
+H Cutting a brace for a door or window.
+O Get opening changes approved on the bracing plan.
+T Bracing often needs less steel and labour than rigid joints.
+Q Brace or shear wall? | Both take lateral force; choice depends on the building.
+Q Do all work? | In slender X braces the compressed leg is often ignored.
+S Like a diagonal board that stops a table wobbling.
+de
+U Der Verband ist ein schräger Stab im Rahmen. Er leitet Wind- und Erdbebenkräfte als Zug und Druck ins Fundament. X-, V- oder K-Form.
+N Verbandsebenen aus dem Plan lesen.
+N Zuerst Montageverbände setzen.
+N Schrauben prüfen und markieren.
+H Verband für eine Öffnung durchtrennen.
+O Öffnungsänderungen im Verbandsplan freigeben.
+T Verbände sparen oft Stahl und Arbeit.
+Q Verband oder Wand? | Je nach Gebäude.
+Q Tragen alle? | Bei schlanken X-Verbänden nur der Zugstab.
+S Wie die Diagonale eines Tisches.
+fr
+U La contreventure est une barre diagonale qui conduit vent et séisme à la fondation en traction et compression. Formes en X, V ou K.
+N Lisez les plans contreventés.
+N Posez d’abord les provisoires.
+N Contrôlez et marquez les boulons.
+H Couper une diagonale pour une porte.
+O Faites valider les ouvertures sur le plan.
+T Souvent moins d’acier que des nœuds rigides.
+Q Diagonale ou voile ? | Selon le bâtiment.
+Q Toutes travaillent ? | En X élancé, surtout la tendue.
+S Comme une planche oblique d’une table.
+es
+U El arriostramiento es una barra diagonal que lleva viento y sismo a la cimentación por tracción y compresión. En X, V o K.
+N Lea los planos arriostrados.
+N Monte antes los provisionales.
+N Revise y marque tornillos.
+H Cortar una diagonal por una puerta.
+O Apruebe huecos sobre el plano.
+T Suele ahorrar acero frente a nudos rígidos.
+Q ¿Diagonal o pantalla? | Según edificio.
+Q ¿Trabajan todas? | En X esbeltas, sobre todo la traccionada.
+S Como la tabla oblicua de una mesa.
+ar
+U التقوية القطرية قضيب مائل داخل الإطار ينقل قوى الرياح والزلزال إلى الأساس شدًا وضغطًا، وتكون بشكل X أو V أو K.
+N اقرأ مستويات التقوية وأدوارها.
+N ركّب التقويات المؤقتة أولًا.
+N افحص البراغي وعلّمها.
+H قطع القطر لأجل باب أو نافذة.
+O اعتمد تغيير الفتحات على مخطط التقوية.
+T كثيرًا ما توفر فولاذًا مقارنة بالوصلات الصلبة.
+Q قطري أم جدار؟ | حسب المبنى.
+Q هل تعمل كلها؟ | في X النحيف يُهمل المضغوط غالبًا.
+S مثل لوح مائل يمنع اهتزاز الطاولة.
+ru
+U Связь — диагональный стержень в раме, передающий ветер и сейсмику в фундамент растяжением и сжатием. Бывает Х, V или К.
+N Прочитайте плоскости связей.
+N Сначала ставьте монтажные.
+N Проверьте и отметьте болты.
+H Резать связь ради двери.
+O Согласуйте проёмы по схеме связей.
+T Часто экономит сталь против жёстких узлов.
+Q Связь или диафрагма? | По зданию.
+Q Все работают? | В гибких крестовых в основном растянутая.
+S Как раскос у стола.
+@taban-plakasi
+tr
+U Taban plakası, kolonun ya da iskele dikmesinin ucundaki düz çelik levhadır. Yükü geniş alana yayar ve temel ya da zemin ezilmesini önler. Kolon plakası bulonlarla bağlanır ve altı grout ile doldurulur.
+N Plaka boyutu ve kalınlığını projeden kontrol edin.
+N Plakayı somunlarla ayarlayıp şaküle getirin.
+N Altını boşluksuz groutlayın.
+H Plaka altına demir parçası sıkıştırıp bırakmak. Yük tek noktadan geçer.
+O Grout dökümünü kalite kaydına bağlayın ve fotoğraflayın.
+T Ölçüsünde hazırlanan plaka sahada delik büyütme ve kesme gideri yaratmaz.
+Q İskelede ne altına konur? | Sağlam ahşap ya da altlık, gerekiyorsa ayarlı taban.
+Q Grout şart mı? | Kolonlarda projedeki detaya göre; boşluk bırakılmaz.
+S Karda yürürken kar ayakkabısı gibi: ağırlık geniş alana dağılır.
+en
+U A base plate is the flat steel plate under a column or scaffold standard. It spreads load and prevents crushing. Column plates are bolted and grouted underneath.
+N Check plate size and thickness.
+N Level with nuts and plumb the column.
+N Grout the space without voids.
+H Leaving loose steel pieces under the plate. Load passes through one point.
+O Record grouting with photos in the quality file.
+T Plates made to size avoid drilling and cutting on site.
+Q Under scaffolds? | Sound timber or sole boards, adjustable bases if needed.
+Q Is grout required? | For columns follow the detail; no voids.
+S Like snowshoes spreading your weight.
+de
+U Die Fußplatte sitzt unter Stütze oder Gerüststiel, verteilt die Last und verhindert Pressungsschäden. Stützenplatten werden verschraubt und unterstopft.
+N Maße und Dicke prüfen.
+N Mit Muttern ausrichten.
+N Hohlraumfrei unterstopfen.
+H Lose Stahlstücke unterlegen.
+O Verguss mit Fotos dokumentieren.
+T Maßgenaue Platten ersparen Nacharbeit.
+Q Unterm Gerüst? | Bohlen und Fußspindeln.
+Q Verguss Pflicht? | Nach Detail, ohne Hohlräume.
+S Wie Schneeschuhe.
+fr
+U La platine est la plaque sous poteau ou montant d’échafaudage. Elle répartit la charge et évite l’écrasement ; boulonnée et matée pour les poteaux.
+N Vérifiez dimensions et épaisseur.
+N Réglez avec les écrous.
+N Matez sans vide.
+H Laisser des cales de ferraille.
+O Consignez le scellement avec photos.
+T Des platines à la cote évitent les retouches.
+Q Sous un échafaudage ? | Madriers et vérins.
+Q Mortier obligatoire ? | Selon le détail, sans vide.
+S Comme des raquettes à neige.
+es
+U La placa base va bajo pilar o pie de andamio; reparte la carga y evita aplastamiento. En pilares se atornilla y se rellena debajo.
+N Revise tamaño y espesor.
+N Nivele con tuercas.
+N Rellene sin huecos.
+H Dejar calzos sueltos de acero.
+O Registre el relleno con fotos.
+T Placas a medida evitan retoques.
+Q ¿En andamios? | Tablones y bases regulables.
+Q ¿Mortero obligatorio? | Según detalle, sin huecos.
+S Como raquetas de nieve.
+ar
+U لوح القاعدة صفيحة تحت العمود أو قائم السقالة توزع الحمل وتمنع السحق، ويثبت بالبراغي ويملأ تحته بالملاط في الأعمدة.
+N تحقق من المقاس والسماكة.
+N اضبط بالصواميل.
+N املأ دون فراغات.
+H ترك قطع حديد محشورة تحته.
+O وثّق الحقن بالصور.
+T اللوح المضبوط يغني عن تعديل الموقع.
+Q تحت السقالة؟ | ألواح خشب وقواعد قابلة للضبط.
+Q هل الملاط لازم؟ | حسب التفصيلة دون فراغ.
+S مثل حذاء الثلج يوزع الوزن.
+ru
+U Опорная плита ставится под колонной или стойкой лесов, распределяет нагрузку и защищает от смятия. У колонн крепится болтами и подливается.
+N Проверьте размеры и толщину.
+N Выставляйте гайками.
+N Подливайте без пустот.
+H Оставить обрезки под плитой.
+O Фиксируйте подливку фото.
+T Плиты в размер избавят от доделок.
+Q Под лесами? | Доски и регулируемые опоры.
+Q Подливка обязательна? | По узлу, без пустот.
+S Как снегоступы.
+@cati-makasi
+tr
+U Çatı makası, üçgen düzende birleşen çubuklardan oluşur; çubuklar çoğunlukla çekme ve basınç taşır. Böylece az malzemeyle geniş açıklık geçilir. Aşıklar ve kaplama makasın düğüm noktalarına oturur.
+N Makas aralığını ve aşık yerlerini projeden alın.
+N Montajda geçici bağlantı ve çapraz kullanın.
+N Düğüm levhalarının bulon ve kaynaklarını kontrol edin.
+H Çubuk ortasına ağır tesisat asmak. Çubuk eğilmeye zorlanır.
+O Asılacak yükleri makas hesabına önceden dahil ettirin.
+T Tipik makas kullanmak atölye süresini ve fireyi azaltır.
+Q Neden üçgen? | Üçgen, şekli bozulmadan yük taşıyan en basit kafestir.
+Q Ahşap makas olur mu? | Evet, küçük açıklıkta yaygındır.
+S Bisiklet kadrosundaki üçgen gibi: hafif ama sağlam.
+en
+U A roof truss is made of members joined in triangles that mostly work in tension and compression, so large spans are crossed with little material. Purlins and cladding bear at the nodes.
+N Take truss spacing and purlin positions from the design.
+N Use temporary ties and bracing in erection.
+N Check gusset bolts and welds.
+H Hanging heavy services mid member, which forces bending.
+O Include hung loads in the truss design early.
+T Standard trusses cut shop time and waste.
+Q Why triangles? | It is the simplest shape that holds its form.
+Q Timber trusses? | Yes, common for small spans.
+S Like the triangle of a bicycle frame.
+de
+U Der Dachbinder besteht aus dreieckig verbundenen Stäben, die meist Zug und Druck tragen; so entstehen große Spannweiten mit wenig Material. Pfetten lagern auf den Knoten.
+N Binderabstand und Pfetten aus dem Plan.
+N Montageverbände verwenden.
+N Knotenbleche prüfen.
+H Schwere Leitungen in Stabmitte hängen.
+O Anhängelasten früh einrechnen.
+T Typenbinder sparen Werkstattzeit.
+Q Warum Dreiecke? | Formstabil.
+Q Holzbinder? | Bei kleinen Weiten üblich.
+S Wie der Fahrradrahmen.
+fr
+U La ferme de toiture assemble des barres en triangles travaillant en traction et compression : grandes portées avec peu de matière. Les pannes s’appuient aux nœuds.
+N Relevez entraxe et pannes au plan.
+N Contreventez au montage.
+N Contrôlez goussets et soudures.
+H Suspendre des réseaux au milieu d’une barre.
+O Intégrez tôt les charges suspendues.
+T Des fermes types réduisent les chutes.
+Q Pourquoi des triangles ? | Forme indéformable.
+Q Ferme en bois ? | Courante sur petites portées.
+S Comme un cadre de vélo.
+es
+U La cercha une barras en triángulos que trabajan a tracción y compresión, salvando grandes luces con poco material. Las correas apoyan en nudos.
+N Separación y correas según plano.
+N Arriostre al montar.
+N Revise cartelas y soldaduras.
+H Colgar instalaciones en medio de una barra.
+O Incluya cargas colgadas pronto.
+T Cerchas tipo reducen recortes.
+Q ¿Por qué triángulos? | No se deforman.
+Q ¿De madera? | Común en luces pequeñas.
+S Como el cuadro de una bici.
+ar
+U الجمالون قضبان متصلة بشكل مثلثات تعمل غالبًا بالشد والضغط فتعبر بحورًا واسعة بمادة قليلة، وتستند المدادات على العقد.
+N خذ التباعد ومواضع المدادات من المشروع.
+N استخدم تقويات مؤقتة في التركيب.
+N افحص صفائح العقد وبراغيها.
+H تعليق تمديدات ثقيلة في وسط القضيب.
+O أدرج الأحمال المعلقة في التصميم مبكرًا.
+T الجمالونات النمطية تقلل زمن الورشة.
+Q لماذا المثلث؟ | شكل لا يتشوه.
+Q هل خشبي؟ | شائع للبحور الصغيرة.
+S مثل مثلث إطار الدراجة.
+ru
+U Стропильная ферма — стержни, соединённые в треугольники, работающие на растяжение и сжатие: большие пролёты при малом расходе. Прогоны опираются в узлы.
+N Шаг ферм и прогонов по проекту.
+N Временные связи при монтаже.
+N Проверьте фасонки и швы.
+H Вешать тяжёлые сети посередине стержня.
+O Учтите подвесные нагрузки заранее.
+T Типовые фермы сокращают отходы.
+Q Почему треугольники? | Не меняют форму.
+Q Деревянные? | Часто для малых пролётов.
+S Как рама велосипеда.
+@prefabrik-kiris
+tr
+U Prefabrik kiriş, kontrollü ortamda dökülür, küre alınır ve sahaya taşınır. Kalıp ve iskele ihtiyacı azalır, montaj hızlıdır. Birleşimler mesnet, filiz ve sonradan dökülen betonla yapılır. Taşıma ve kaldırma durumları tasarımda dikkate alınır.
+N Teslimde çatlak, ölçü ve işaretleri kontrol edin.
+N Kaldırma kancalarını projede gösterilen noktalardan kullanın.
+N Mesnet yastığını yerleştirip kotu ölçtükten sonra oturtun.
+H Kirişi ortasından tek noktadan kaldırmak. Ters eğilme çatlağı oluşur.
+O Üretim, nakliye ve montaj sırasını tek takvimde birleştirin.
+T Tekrarlı tipler kalıp maliyetini düşürür ve sahadaki bekleme süresini kısaltır.
+Q Sahada kesilebilir mi? | Hayır, proje değişikliği üretici ve mühendis onayı ister.
+Q Depolama nasıl? | Projedeki destek noktalarına takoz koyarak.
+S Hazır mutfak dolabı gibi: atölyede yapılır, yerinde takılır.
+en
+U A precast beam is cast and cured under control and taken to site. It reduces formwork and scaffolding and speeds erection. Joints use bearings, starter bars and in situ concrete. Handling and lifting are considered in design.
+N Check cracks, dimensions and marks on delivery.
+N Lift only at designed points.
+N Set bearing pads and level before placing.
+H Lifting at a single mid point, which causes reverse bending cracks.
+O Combine production, transport and erection in one schedule.
+T Repeating types lowers mould cost and waiting time.
+Q Can it be cut on site? | No, changes need maker and engineer approval.
+Q How to store? | On blocks at the designed points.
+S Like a ready kitchen unit: made in the shop, fitted on site.
+de
+U Fertigteilträger werden unter Kontrolle betoniert und angeliefert. Sie sparen Schalung und Gerüst und montieren schnell; Anschlüsse über Lager, Anschlussstäbe und Ortbeton.
+N Risse, Maße, Kennzeichen prüfen.
+N Nur an Sollpunkten anschlagen.
+N Lager setzen und Höhe messen.
+H Mittig an einem Punkt heben.
+O Fertigung, Transport und Montage in einem Terminplan.
+T Wiederholte Typen senken Formkosten.
+Q Zuschneiden möglich? | Nur mit Freigabe.
+Q Lagern? | Auf Hölzern an den Sollpunkten.
+S Wie ein fertiger Küchenschrank.
+fr
+U La poutre préfabriquée est coulée et curée en usine puis livrée. Moins de coffrage et d’étais, pose rapide ; liaisons par appuis, attentes et béton coulé en place.
+N Contrôlez fissures, cotes et repères.
+N Levez aux points prévus.
+N Posez l’appui et vérifiez le niveau.
+H Lever au milieu en un point.
+O Réunissez fabrication, transport et pose au planning.
+T Des types répétés baissent le coût des moules.
+Q Recoupe sur site ? | Non, sauf accord.
+Q Stockage ? | Sur cales aux points prévus.
+S Comme un meuble de cuisine monté.
+es
+U La viga prefabricada se hormigona y cura en taller y llega a obra. Reduce encofrado y apeos y monta rápido; unión con apoyos, esperas y hormigón in situ.
+N Revise fisuras, medidas y marcas.
+N Ice por los puntos previstos.
+N Coloque apoyo y nivel antes de posar.
+H Izar de un solo punto central.
+O Una programación para fabricación, transporte y montaje.
+T Tipos repetidos bajan moldes y esperas.
+Q ¿Cortar en obra? | No sin aprobación.
+Q ¿Acopio? | Sobre tacos en sus puntos.
+S Como un mueble hecho en taller.
+ar
+U الجسر الجاهز يُصب ويعالج في المصنع ثم يُنقل. يقلل القوالب والسقالات ويسرّع التركيب، وتتم الوصلات بالمساند والأسياخ البارزة والخرسانة المصبوبة موقعيًا.
+N افحص الشقوق والأبعاد والعلامات عند الاستلام.
+N ارفع من النقاط المصممة.
+N ضع وسادة الارتكاز وتحقق من المنسوب.
+H رفعه من نقطة واحدة في وسطه.
+O ادمج التصنيع والنقل والتركيب في جدول واحد.
+T تكرار الأنماط يخفض كلفة القوالب.
+Q هل يقص في الموقع؟ | لا دون موافقة.
+Q كيف يخزن؟ | على قطع في نقاط محددة.
+S مثل خزانة مطبخ جاهزة.
+ru
+U Сборную балку бетонируют и выдерживают на заводе и везут на объект. Меньше опалубки и лесов, быстрый монтаж; стыки — опоры, выпуски и монолит.
+N Проверьте трещины, размеры, маркировку.
+N Строповать в проектных точках.
+N Уложите опору и проверьте отметку.
+H Поднимать за одну точку посередине.
+O Совместите изготовление, доставку и монтаж в графике.
+T Повтор типов снижает стоимость форм.
+Q Резать на месте? | Только с согласованием.
+Q Как хранить? | На прокладках в проектных точках.
+S Как готовый кухонный шкаф.
+@prefabrik-kolon
+tr
+U Prefabrik kolon fabrikada dökülür ve temeldeki sokete ya da ankraj bulonlarına dikilir. Şakülünde durması geçici payandalar ve kamalarla sağlanır; sonra harç ya da grout ile sabitlenir. Kiriş konsolları kolonla birlikte dökülebilir.
+N Temel soketi kotunu ve aksını önceden ölçün.
+N Kolonu dikip iki yönden şakülü kontrol edin.
+N Payandaları grout dayanım alana kadar kaldırmayın.
+H Payandayı erken sökmek. Kolon yerinden oynar.
+O Montaj sırasını vinç kapasitesi ve erişime göre planlayın.
+T Günlük montaj sayısını önceden planlamak vinç kirasını azaltır.
+Q Soket ne demek? | Kolonun içine oturtulduğu temel yuvasıdır.
+Q Konsol neyi taşır? | Kirişin mesnet oturmasını.
+S Kalemliğe dikilen kalem gibi: yuvaya girer, dolgu sıkılınca durur.
+en
+U A precast column is cast in the plant and erected into a foundation socket or on anchor bolts. Temporary props and wedges hold it plumb until grout fixes it. Beam corbels may be cast with it.
+N Survey socket level and axis beforehand.
+N Check plumb in both directions.
+N Keep props until the grout has strength.
+H Removing props early, so the column moves.
+O Plan erection order to crane capacity and access.
+T Planning daily lifts reduces crane hire.
+Q What is a socket? | The cup in the footing that receives the column.
+Q What does a corbel carry? | The beam seating.
+S Like a pencil standing in a holder.
+de
+U Fertigteilstützen werden im Werk gegossen und im Köcher oder auf Ankern gestellt. Schrägstützen und Keile halten das Lot, bis der Verguss trägt. Konsolen können mitbetoniert sein.
+N Köcherhöhe und Achse vorab messen.
+N Lot in zwei Richtungen prüfen.
+N Stützen erst nach Vergussfestigkeit entfernen.
+H Abstützung zu früh lösen.
+O Reihenfolge nach Kran und Zufahrt planen.
+T Tagesleistung planen spart Kranmiete.
+Q Köcher? | Aufnahmeöffnung im Fundament.
+Q Konsole? | Trägt den Riegel.
+S Wie ein Stift im Halter.
+fr
+U Le poteau préfabriqué, coulé en usine, se dresse dans un fût de fondation ou sur tiges. Étais et cales le tiennent d’aplomb jusqu’au scellement. Des consoles peuvent être intégrées.
+N Contrôlez niveau et axe du fût.
+N Vérifiez l’aplomb dans les deux sens.
+N Gardez les étais jusqu’à la résistance.
+H Ôter les étais trop tôt.
+O Ordonnez la pose selon grue et accès.
+T Planifier les levages réduit la location.
+Q Fût ? | Logement du poteau dans la semelle.
+Q Console ? | Appui de la poutre.
+S Comme un crayon dans un porte-crayons.
+es
+U El pilar prefabricado se hormigona en taller y se coloca en cáliz o sobre pernos. Puntales y cuñas lo mantienen a plomo hasta que fragua el relleno.
+N Mida cota y eje del cáliz.
+N Compruebe el plomo en dos direcciones.
+N Mantenga puntales hasta resistir el mortero.
+H Retirar puntales pronto.
+O Ordene el montaje según grúa y acceso.
+T Planificar izados reduce alquiler de grúa.
+Q ¿Cáliz? | Hueco de la zapata para el pilar.
+Q ¿Ménsula? | Apoya la viga.
+S Como un lápiz en el portalápices.
+ar
+U العمود الجاهز يُصب في المصنع ويُنصب في جيب الأساس أو على البراغي، وتثبته دعامات وأوتاد إلى أن يتصلب الملاط.
+N قِس منسوب ومحور الجيب مسبقًا.
+N تحقق من الشاقولية باتجاهين.
+N أبقِ الدعامات حتى يقوى الملاط.
+H نزع الدعامات مبكرًا فيتحرك العمود.
+O رتّب التركيب حسب الرافعة والمدخل.
+T تخطيط الرفع اليومي يقلل إيجار الرافعة.
+Q ما الجيب؟ | تجويف في القاعدة يستقبل العمود.
+Q ما الكتف؟ | يحمل ارتكاز الجسر.
+S مثل قلم في حاملة.
+ru
+U Сборную колонну отливают на заводе и ставят в стакан фундамента или на анкеры. Подкосы и клинья держат вертикаль до набора подливки.
+N Заранее снимите отметку и ось стакана.
+N Проверьте вертикаль в двух направлениях.
+N Подкосы не снимайте до прочности раствора.
+H Снять подкосы рано.
+O Порядок монтажа по крану и доступу.
+T План подъёмов снижает аренду крана.
+Q Стакан? | Гнездо в фундаменте.
+Q Консоль? | Опора ригеля.
+S Как карандаш в стакане.

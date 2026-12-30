@@ -1,0 +1,780 @@
+@kesme-kuvveti
+tr
+U Kesme kuvveti, elemanın bir kesitini yanındakine göre kaydırmaya zorlar. Kirişlerde mesnete yakın en büyüktür ve çapraz çatlak yapar. Etriyeler bu çatlağı tutar. Beton da bir miktar kesme taşır.
+N Sıklaştırma bölgesini projeden ölçün.
+N Etriyeyi donatıya sıkıca bağlayın.
+N Kiriş ucunda delik açtırmayın.
+H Orta bölümdeki seyrek etriye aralığını kiriş boyunca uygulamak.
+O Mesnede yakın tesisat geçiş taleplerini reddedin ya da hesaplatın.
+T Doğru etriye, sonradan çelik ya da karbonla kesme güçlendirmesinden çok ucuzdur.
+Q Nasıl görünür? | Mesnet yakınında yaklaşık 45° eğik çatlak.
+Q Perde de kesme taşır mı? | Evet, depremde ana kesme taşıyıcısıdır.
+S Makasın iki ağzı gibi: parçaları birbirine göre kaydırır.
+en
+U Shear tries to slide one section of a member past the next. In beams it peaks near supports and causes diagonal cracks, which stirrups restrain. Concrete carries part of it too.
+N Measure the confinement zone from the design.
+N Tie stirrups firmly to the bars.
+N Do not allow holes at beam ends.
+H Using mid span stirrup spacing along the whole beam.
+O Refuse or recalculate service holes near supports.
+T Right stirrups cost far less than later shear strengthening.
+Q How does it look? | A diagonal crack near the support, about 45°.
+Q Do walls carry shear? | Yes, mainly in earthquakes.
+S Like the blades of scissors sliding past each other.
+de
+U Querkraft will benachbarte Querschnitte gegeneinander verschieben. Bei Balken am Auflager am größten, mit Schrägrissen, die Bügel halten; auch der Beton trägt mit.
+N Verdichtungsbereich messen.
+N Bügel fest binden.
+N Keine Löcher am Trägerende.
+H Feldabstand durchgehend verwenden.
+O Durchbrüche am Auflager prüfen.
+T Richtige Bügel billiger als Verstärkung.
+Q Aussehen? | Schrägriss um 45°.
+Q Wände? | Ja, bei Beben.
+S Wie Scherenblätter.
+fr
+U L’effort tranchant fait glisser une section sur la voisine. Maximal près des appuis, il crée des fissures inclinées que retiennent les cadres ; le béton participe.
+N Mesurez la zone resserrée.
+N Ligaturez bien les cadres.
+N Pas de trous aux about.
+H Garder l’espacement de travée partout.
+O Étudiez toute réservation près d’appui.
+T Bons cadres, moins chers que renfort.
+Q Aspect ? | Fissure à 45° environ.
+Q Voiles ? | Oui, au séisme.
+S Comme des ciseaux.
+es
+U El cortante intenta deslizar una sección sobre la contigua. Máximo junto a apoyos, produce fisuras inclinadas que frenan los cercos; el hormigón también resiste.
+N Mida la zona de cercos juntos.
+N Ate firmemente los cercos.
+N Sin huecos en extremos.
+H Usar la separación del vano en toda la viga.
+O Revise pasos cerca de apoyos.
+T Buenos cercos cuestan menos que reforzar.
+Q ¿Aspecto? | Fisura a unos 45°.
+Q ¿Pantallas? | Sí, en sismo.
+S Como las hojas de unas tijeras.
+ar
+U قوة القص تحاول إزاحة مقطع عن مجاوره، وهي أعظم قرب المساند وتسبب شقوقًا مائلة تقاومها الكانات، والخرسانة تساهم أيضًا.
+N قِس منطقة التكثيف.
+N اربط الكانات بإحكام.
+N لا ثقوب في أطراف الجسر.
+H استخدام تباعد الوسط على طول الجسر.
+O افحص فتحات قرب المساند.
+T الكانات الصحيحة أرخص من التقوية.
+Q كيف يظهر؟ | شق مائل نحو 45°.
+Q هل تحمل جدران القص؟ | نعم في الزلازل.
+S مثل شفرتي المقص.
+ru
+U Поперечная сила сдвигает одно сечение относительно соседнего. У опор максимальна, даёт наклонные трещины, их держат хомуты; бетон тоже работает.
+N Замерьте зону учащения.
+N Плотно вяжите хомуты.
+N Не сверлите у концов.
+H Шаг пролёта по всей балке.
+O Проверяйте отверстия у опор.
+T Правильные хомуты дешевле усиления.
+Q Как выглядит? | Трещина около 45°.
+Q Стены? | Да, при землетрясении.
+S Как лезвия ножниц.
+@gevrek-kirilma
+tr
+U Gevrek kırılmada eleman uyarı vermeden, ani olarak dayanımını kaybeder. Betonun tek başına davranışı gevrektir; donatı ve sargı süneklik kazandırır. Kesme ve zımbalama göçmeleri bu tiptedir. Depremde yapının istenen davranışı bunun tersi olan sünekliktir.
+N Sargı etriyesini projede olduğu gibi yapın.
+N Aşırı donatılı kesite kendi başınıza demir eklemeyin.
+N Malzeme sertifikalarında uzamayı kontrol edin.
+H Fazla demirin her zaman daha güvenli olduğunu sanmak.
+O Donatı değişiklik talebini hesap onayına bağlayın.
+T Projeye uygun donatı, hem fazla çeliği hem riskli davranışı önler.
+Q Sünek davranış nedir? | Kırılmadan önce şekil değiştirip haber veren davranıştır.
+Q Cam neden örnek? | Az uzar ve birden kırılır.
+S Kuru dalın çat diye kırılması ile yaş dalın eğilmesi gibi.
+en
+U In brittle failure a member loses strength suddenly without warning. Plain concrete is brittle; reinforcement and confinement give ductility. Shear and punching failures are of this type. Seismic design seeks the opposite.
+N Build confinement as designed.
+N Do not add bars to a section on your own.
+N Check elongation on certificates.
+H Thinking more steel is always safer.
+O Require design approval for rebar changes.
+T Design compliant steel avoids waste and risky behaviour.
+Q What is ductility? | Deforming and warning before failure.
+Q Why is glass an example? | It barely stretches and breaks at once.
+S Like a dry twig snapping versus a green one bending.
+de
+U Sprödes Versagen kommt plötzlich ohne Vorwarnung. Reiner Beton ist spröde; Bewehrung und Umschnürung bringen Duktilität. Schub und Durchstanzen gehören dazu.
+N Umschnürung nach Plan.
+N Keine eigenmächtigen Zulagen.
+N Dehnung prüfen.
+H Mehr Stahl sei immer sicherer.
+O Änderungen nur mit Nachweis.
+T Plangemäße Bewehrung spart und schützt.
+Q Duktil? | Verformt und warnt.
+Q Glas? | Kaum Dehnung.
+S Wie ein dürrer Zweig.
+fr
+U La rupture fragile survient sans avertissement. Le béton seul est fragile ; aciers et frettage apportent la ductilité. Tranchant et poinçonnement en relèvent.
+N Frettage conforme au plan.
+N N’ajoutez pas d’aciers seul.
+N Vérifiez l’allongement.
+H Croire que plus d’acier est plus sûr.
+O Modifications soumises au calcul.
+T Respecter le plan évite gaspillage et risque.
+Q Ductile ? | Se déforme avant de rompre.
+Q Le verre ? | Ne s’allonge pas.
+S Comme une brindille sèche.
+es
+U La rotura frágil ocurre sin aviso. El hormigón solo es frágil; armadura y confinamiento dan ductilidad. Cortante y punzonamiento son así.
+N Confine según proyecto.
+N No añada barras por su cuenta.
+N Revise el alargamiento.
+H Creer que más acero es siempre más seguro.
+O Cambios solo con cálculo.
+T Cumplir el proyecto ahorra y protege.
+Q ¿Dúctil? | Se deforma y avisa.
+Q ¿El vidrio? | Apenas se alarga.
+S Como una rama seca.
+ar
+U الانهيار الهش يحدث فجأة دون إنذار. الخرسانة وحدها هشة والتسليح والاحتواء يمنحانها المطيلية، والقص والثقب من هذا النوع.
+N نفّذ الاحتواء حسب المشروع.
+N لا تضف حديدًا من عندك.
+N تحقق من الاستطالة.
+H ظن أن زيادة الحديد أأمن دائمًا.
+O اربط التغييرات بموافقة حسابية.
+T الالتزام بالمشروع يمنع الهدر والخطر.
+Q ما المطيلية؟ | تشوه ينذر قبل الانهيار.
+Q ولماذا الزجاج مثال؟ | يكاد لا يستطيل.
+S مثل غصن يابس ينكسر فجأة.
+ru
+U Хрупкое разрушение наступает без предупреждения. Бетон сам хрупок; арматура и обжатие дают пластичность. Сдвиг и продавливание такого типа.
+N Обжатие по проекту.
+N Не добавляйте стержни самовольно.
+N Проверяйте удлинение.
+H Думать, что больше стали всегда надёжнее.
+O Изменения только с расчётом.
+T Следование проекту экономит и защищает.
+Q Пластичность? | Деформация с предупреждением.
+Q Стекло? | Почти не тянется.
+S Как сухая ветка.
+@titresim-modu
+tr
+U Her yapının birkaç doğal salınım biçimi vardır; her birinin kendi periyodu olur. İlk mod genellikle tek yöne salınım, sonraki modlar ters yönlü ya da burulmalı olabilir. Deprem hesabı bu modların katkısını birleştirir.
+N Proje raporunda periyot ve mod bilgisini okuyun.
+N Mimari değişikliklerin modları etkileyebileceğini bilin.
+N Kat ekleme talebini yeniden hesaba bağlayın.
+H Yalnız ilk modu düşünüp burulmayı yok saymak.
+O Analiz raporunda modal katkıları ve burulma düzensizliğini kontrol edin.
+T Dengeli yerleşim, sonradan perde ekleme ve güçlendirme ihtiyacını azaltır.
+Q Periyot ne? | Bir tam salınımın süresidir.
+Q Zemin etkiler mi? | Evet, zemin periyodu yapınınkine yakınsa etki büyür.
+S Salıncağın kendi ritmi gibi: doğru anda itilirse salınım büyür.
+en
+U Every structure has several natural vibration shapes, each with its period. The first mode usually sways one way; higher ones may reverse or twist. Seismic analysis combines their contributions.
+N Read periods and modes in the report.
+N Know that layout changes can affect them.
+N Recalculate for added floors.
+H Considering only the first mode and ignoring torsion.
+O Check modal participation and torsional irregularity.
+T Balanced layout avoids later added walls and strengthening.
+Q What is a period? | Time for one full swing.
+Q Does soil matter? | Yes, near soil period effects grow.
+S Like a swing with its own rhythm: push in time and it grows.
+de
+U Jedes Bauwerk hat mehrere Eigenformen mit eigener Periode. Die erste ist meist eine Seitschwingung, höhere gegenläufig oder verdrehend. Die Erdbebenberechnung kombiniert sie.
+N Perioden im Bericht lesen.
+N Grundrissänderungen wirken sich aus.
+N Aufstockung neu rechnen.
+H Torsion ignorieren.
+O Modale Anteile prüfen.
+T Ausgewogener Grundriss spart Verstärkung.
+Q Periode? | Dauer einer Schwingung.
+Q Boden? | Ähnliche Periode verstärkt.
+S Wie eine Schaukel.
+fr
+U Tout ouvrage possède des modes propres, chacun avec sa période. Le premier est souvent un balancement, les suivants inversent ou tordent. Le calcul sismique les combine.
+N Lisez périodes et modes au rapport.
+N Les modifications les affectent.
+N Recalculez si surélévation.
+H Oublier la torsion.
+O Contrôlez participations et torsion.
+T Plan équilibré évite des renforts.
+Q Période ? | Durée d’une oscillation.
+Q Le sol ? | Proche période, effet accru.
+S Comme une balançoire.
+es
+U Cada estructura tiene varios modos propios con su periodo. El primero suele ser un balanceo; los demás invierten o torsionan. El cálculo sísmico los combina.
+N Lea periodos y modos.
+N Los cambios los alteran.
+N Recalcule al añadir plantas.
+H Olvidar la torsión.
+O Revise participación modal.
+T Planta equilibrada evita refuerzos.
+Q ¿Periodo? | Tiempo de una oscilación.
+Q ¿El suelo? | Si coincide, amplifica.
+S Como un columpio.
+ar
+U لكل منشأ أنماط اهتزاز طبيعية لكل منها دورها؛ الأول غالبًا تمايل، وما بعده معكوس أو التوائي، والحساب الزلزالي يجمعها.
+N اقرأ الأدوار والأنماط في التقرير.
+N التغييرات المعمارية تؤثر عليها.
+N أعد الحساب عند إضافة أدوار.
+H إهمال الالتواء.
+O تحقق من المشاركة النمطية وعدم انتظام الالتواء.
+T التوزيع المتوازن يمنع تقوية لاحقة.
+Q ما الدور الاهتزازي؟ | زمن تأرجح كامل.
+Q هل تؤثر التربة؟ | نعم إن تقارب دورها يتضخم.
+S مثل أرجوحة لها إيقاعها.
+ru
+U У сооружения есть несколько собственных форм колебаний с периодами. Первая обычно раскачивание, следующие — обратные или крутильные. Расчёт их объединяет.
+N Читайте периоды в отчёте.
+N Изменения планировки влияют.
+N Надстройка требует пересчёта.
+H Забыть о кручении.
+O Проверяйте участие масс.
+T Сбалансированный план — без усилений.
+Q Период? | Время одного колебания.
+Q Грунт? | Близкий период усиливает.
+S Как качели.
+@taban-kesme-kuvveti
+tr
+U Taban kesme kuvveti, depremin yapıya uyguladığı toplam yatay yükün temel seviyesindeki karşılığıdır. Yapı ağırlığı, deprem tehlikesi, zemin ve sistem sünekliğine bağlıdır. Kolon, perde ve temel tasarımını yönlendirir.
+N Projedeki taban kesme değerini raporda bulun.
+N Perde-temel birleşimi donatısını dikkatle yapın.
+N Ağır kaplama ya da ek kat talebinde kuvveti yeniden hesaplatın.
+H Yapıyı ağırlaştıran değişiklikleri önemsiz saymak.
+O Ağırlık değişikliklerini proje değişiklik listesine yazın.
+T Gereksiz kalınlıktaki şap ve kaplamadan kaçınmak taşıyıcı maliyetini düşürür.
+Q Neden tabanda? | Üst katlardaki kuvvetler aşağıya toplanır.
+Q Büyük değer kötü mü? | Daha güçlü ve pahalı taşıyıcı gerektirir.
+S Ağaç devrilirken en çok kök dibinde zorlanır.
+en
+U Base shear is the total horizontal earthquake force at foundation level. It depends on weight, hazard, soil and system ductility, and drives column, wall and footing design.
+N Find it in the analysis report.
+N Build wall to foundation reinforcement carefully.
+N Recalculate for heavy finishes or added floors.
+H Treating heavier changes as minor.
+O List weight changes in design revisions.
+T Avoiding over thick screed and finishes cuts structural cost.
+Q Why at the base? | Storey forces add up downward.
+Q Is a large value bad? | It needs a stronger, costlier structure.
+S Like a tree straining most at the roots.
+de
+U Die Fußquerkraft ist die gesamte horizontale Erdbebenkraft an der Gründung. Sie hängt von Gewicht, Gefährdung, Boden und Duktilität ab.
+N Wert im Bericht finden.
+N Wandanschluss sorgfältig bewehren.
+N Bei Aufstockung neu rechnen.
+H Gewichtszunahme unterschätzen.
+O Gewichtsänderungen listen.
+T Kein überdicker Estrich.
+Q Warum unten? | Kräfte summieren sich.
+Q Groß schlecht? | Teurer.
+S Wie ein Baum an der Wurzel.
+fr
+U L’effort tranchant à la base est la force sismique horizontale totale aux fondations, selon poids, aléa, sol et ductilité.
+N Trouvez la valeur au rapport.
+N Soignez la liaison voile-fondation.
+N Recalculez en cas d’alourdissement.
+H Négliger les ajouts de poids.
+O Listez les changements de masse.
+T Éviter les chapes épaisses économise.
+Q Pourquoi en base ? | Les forces s’additionnent.
+Q Grand, mauvais ? | Structure plus chère.
+S Comme un arbre au pied.
+es
+U El cortante basal es la fuerza sísmica horizontal total en la base, según peso, peligrosidad, suelo y ductilidad.
+N Búsquelo en el informe.
+N Arme bien pantalla-cimiento.
+N Recalcule si aumenta el peso.
+H Restar importancia al peso añadido.
+O Liste cambios de masa.
+T Evitar soleras gruesas ahorra.
+Q ¿Por qué en la base? | Se suman las plantas.
+Q ¿Grande es malo? | Estructura más cara.
+S Como un árbol en la raíz.
+ar
+U قص القاعدة هو القوة الزلزالية الأفقية الكلية عند الأساس، ويتعلق بالوزن وخطر الزلزال والتربة والمطيلية.
+N ابحث عن القيمة في التقرير.
+N نفّذ وصلة الجدار بالأساس بعناية.
+N أعد الحساب عند زيادة الوزن.
+H استصغار الأوزان المضافة.
+O سجّل تغييرات الوزن.
+T تجنب اللياسة السميكة يقلل الكلفة.
+Q لماذا في القاعدة؟ | تتجمع قوى الأدوار.
+Q هل الكبير سيئ؟ | منشأ أغلى.
+S مثل شجرة تتعب عند جذرها.
+ru
+U Поперечная сила в основании — суммарная горизонтальная сейсмическая нагрузка на уровне фундамента; зависит от веса, сейсмичности, грунта и пластичности.
+N Найдите значение в отчёте.
+N Тщательно армируйте стык стен с фундаментом.
+N При утяжелении пересчитайте.
+H Не учитывать добавленный вес.
+O Ведите изменения масс.
+T Без толстых стяжек дешевле.
+Q Почему внизу? | Силы складываются.
+Q Большая — плохо? | Дороже каркас.
+S Как дерево у корня.
+@goreli-kat-otelemesi
+tr
+U Göreli ötelenme, iki kat arasındaki yatay hareket farkıdır. Deprem ve rüzgârda oluşur. Büyük olursa dolgu duvar, cam ve cephe hasar görür. Yönetmelik kat yüksekliğine oranla sınır koyar.
+N Cephe ve bölme detaylarında hareket derzi bırakın.
+N Camlı cephenin ötelenme payını üreticiden isteyin.
+N Perde düzenini değiştirmeyin.
+H Cephe ankrajını hareket payı olmadan rijit yapmak.
+O Analiz raporundaki öteleme değerini cephe ve tesisat tasarımcısıyla paylaşın.
+T Derzli detay, deprem sonrası cam ve duvar değişim giderini azaltır.
+Q Sınırı kim belirler? | Deprem yönetmeliği.
+Q Tesisat etkilenir mi? | Evet, geçişlerde esnek bağlantı gerekir.
+S Üst üste konan kitapların birbirine göre kayması gibi.
+en
+U Interstorey drift is the horizontal movement between two floors, caused by quake and wind. Large drift damages infills, glazing and façades. Codes limit it relative to storey height.
+N Leave movement joints in façades and partitions.
+N Ask the glazing maker for drift allowance.
+N Do not alter the wall layout.
+H Fixing façade anchors rigidly without movement.
+O Share drift values with façade and services designers.
+T Jointed details cut glass and wall replacement after quakes.
+Q Who sets limits? | The seismic code.
+Q Are services affected? | Yes, flexible connections are needed.
+S Like stacked books sliding against each other.
+de
+U Stockwerksverschiebung ist die Horizontalbewegung zwischen zwei Geschossen durch Beben und Wind. Zu groß schädigt sie Ausfachung, Glas, Fassade; Normen begrenzen sie.
+N Bewegungsfugen vorsehen.
+N Glasfassade mit Reserve.
+N Wandordnung nicht ändern.
+H Anker starr ausführen.
+O Werte an Fassaden- und Haustechnikplaner geben.
+T Fugen senken Folgeschäden.
+Q Grenzen? | Erdbebennorm.
+Q Leitungen? | Flexible Anschlüsse.
+S Wie verschobene Bücher.
+fr
+U Le déplacement inter-étage est le mouvement horizontal entre deux niveaux, au séisme ou au vent. Trop grand, il abîme remplissages et façades ; les normes le limitent.
+N Prévoyez des joints.
+N Demandez le jeu à la façade.
+N Ne changez pas les voiles.
+H Ancrer la façade sans jeu.
+O Transmettez les valeurs aux lots.
+T Des joints réduisent les remplacements.
+Q Limites ? | La norme sismique.
+Q Réseaux ? | Liaisons souples.
+S Comme des livres empilés qui glissent.
+es
+U La deriva entre plantas es el movimiento horizontal relativo por sismo y viento. Excesiva daña cerramientos y fachadas; la norma la limita.
+N Deje juntas en fachadas.
+N Pida holgura al fabricante de vidrio.
+N No altere las pantallas.
+H Anclar fachada rígida.
+O Comparta valores con fachada e instalaciones.
+T Juntas reducen reposiciones.
+Q ¿Límites? | La norma sísmica.
+Q ¿Instalaciones? | Uniones flexibles.
+S Como libros apilados que resbalan.
+ar
+U الإزاحة النسبية بين الأدوار حركة أفقية من الزلزال والرياح، وكبرها يضر جدران الحشو والزجاج والواجهة، والكود يحددها.
+N اترك فواصل حركة.
+N اطلب خلوص الزجاج من المصنع.
+N لا تغيّر توزيع الجدران.
+H تثبيت الواجهة بصلابة دون خلوص.
+O شارك القيم مع مصممي الواجهة والتمديدات.
+T الفواصل تقلل استبدال الزجاج.
+Q من يحدد الحد؟ | كود الزلازل.
+Q هل تتأثر التمديدات؟ | نعم وتلزم وصلات مرنة.
+S مثل كتب مكدسة تنزلق.
+ru
+U Перекос этажа — горизонтальное смещение между этажами от землетрясения и ветра. Большой повреждает заполнение, стёкла, фасад; нормы ограничивают.
+N Делайте деформационные швы.
+N Уточните запас у производителя стекла.
+N Не меняйте схему стен.
+H Жёстко крепить фасад.
+O Передайте значения фасадчикам и инженерам.
+T Швы сокращают замены.
+Q Кто задаёт? | Сейсмические нормы.
+Q Сети? | Гибкие вставки.
+S Как смещающиеся книги.
+@kesme-catlagi
+tr
+U Kesme çatlağı, kesme gerilmesi betonu aşınca oluşur ve genellikle 45° civarında eğiktir. Depremde iki yöne yüklenince X biçimi alır. Kolon ve perdede görülmesi ciddi bir işarettir.
+N Çatlağın yerini, yönünü ve genişliğini kaydedin.
+N Fotoğrafını tarih ve ölçekle çekin.
+N Genişliyor mu diye izlemeye alın.
+H Çatlağı sıva ve boyayla kapatıp unutmak.
+O Hasar tespit formunda eleman kimliği ve çatlak ölçüsünü yazın.
+T Erken inceleme, büyüyen hasarın onarımından ucuzdur.
+Q Her çatlak tehlikeli mi? | Hayır; sıva çatlağı ile taşıyıcı çatlağı farklıdır, mühendis ayırır.
+Q Ne yapılır? | Güçlendirme ya da onarım kararı hesapla verilir.
+S Kumaşın çaprazından yırtılması gibi.
+en
+U A shear crack forms when shear stress exceeds concrete strength, usually inclined about 45°. Reversing quake loads make an X. In a column or wall it is a serious sign.
+N Record position, direction and width.
+N Photograph with date and scale.
+N Monitor whether it widens.
+H Covering it with plaster and paint.
+O Enter element ID and crack width on the damage form.
+T Early inspection is cheaper than repairing growing damage.
+Q Is every crack dangerous? | No; plaster and structural cracks differ.
+Q What then? | Repair or strengthening decided by calculation.
+S Like fabric tearing on the bias.
+de
+U Schubrisse entstehen, wenn die Schubspannung die Festigkeit übersteigt, meist um 45°, bei Beben als X. An Stütze oder Wand ein ernstes Zeichen.
+N Lage, Richtung, Weite notieren.
+N Mit Datum und Maßstab fotografieren.
+N Wachstum beobachten.
+H Überputzen.
+O Im Schadensprotokoll führen.
+T Frühe Prüfung spart.
+Q Jeder Riss gefährlich? | Nein, Putzrisse unterscheiden.
+Q Dann? | Nachweis entscheidet.
+S Wie diagonal reißender Stoff.
+fr
+U La fissure de cisaillement apparaît quand la contrainte dépasse la résistance, souvent vers 45°, en X au séisme. Sur poteau ou voile, signal sérieux.
+N Notez position, direction, ouverture.
+N Photographiez avec date et échelle.
+N Surveillez l’évolution.
+H L’enduire et oublier.
+O Consignez au relevé de dommages.
+T Inspecter tôt coûte moins.
+Q Toute fissure grave ? | Non.
+Q Ensuite ? | Décision par calcul.
+S Comme un tissu qui se déchire en biais.
+es
+U La fisura de cortante surge cuando la tensión supera la resistencia, a unos 45°, en X en sismo. En pilar o pantalla es grave.
+N Anote posición, dirección y ancho.
+N Fotografíe con fecha y escala.
+N Vigile si crece.
+H Taparla con yeso.
+O Regístrela en el parte de daños.
+T Revisar pronto sale barato.
+Q ¿Toda fisura es grave? | No.
+Q ¿Qué se hace? | Decide el cálculo.
+S Como tela rasgada en diagonal.
+ar
+U شق القص يظهر عند تجاوز الإجهاد مقاومة الخرسانة، مائلًا نحو 45°، ويأخذ شكل X في الزلزال، وظهوره بعمود أو جدار إشارة خطيرة.
+N سجّل الموضع والاتجاه والعرض.
+N صوّره بتاريخ ومقياس.
+N راقب اتساعه.
+H تغطيته باللياسة ونسيانه.
+O أدرجه في محضر الأضرار.
+T الفحص المبكر أرخص.
+Q هل كل شق خطير؟ | لا.
+Q وماذا بعد؟ | يقرر الحساب.
+S مثل قماش يتمزق بالورب.
+ru
+U Трещина среза возникает, когда напряжение превышает прочность, обычно под 45°, при сейсмике крестом. В колонне или стене — тревожный знак.
+N Фиксируйте место, направление, раскрытие.
+N Фото с датой и масштабом.
+N Следите за ростом.
+H Заштукатурить и забыть.
+O Вносите в акт дефектов.
+T Ранний осмотр дешевле.
+Q Всякая опасна? | Нет.
+Q Дальше? | Решает расчёт.
+S Как ткань, рвущаяся по косой.
+@rijitlik-merkezi
+tr
+U Rijitlik merkezi, katın yatay yük altında dönmeden ötelendiği noktadır. Perde ve kolon yerleşimi belirler. Kütle merkeziyle arası açılırsa yapı burulur ve köşe elemanlar zorlanır.
+N Perde yerleşiminin planda dengeli olup olmadığına bakın.
+N Perde boşluğu ekleme taleplerini statikçiye sorun.
+N Simetriyi bozan değişikliklerden kaçının.
+H Bir cephedeki tüm duvarı cam yapıp diğerinde perde bırakmak.
+O Analiz raporunda burulma düzensizliği katsayısını kontrol edin.
+T Baştan dengeli perde yerleşimi ek perde ve güçlendirme maliyetini önler.
+Q Kütle merkeziyle aynı olmalı mı? | Yakın olması istenir.
+Q Nasıl düzeltilir? | Perdeleri karşı tarafa yerleştirerek.
+S Kapıyı menteşe tarafında değil kol tarafında itmek gibi: dönme noktası önemlidir.
+en
+U The centre of rigidity is where a floor translates without rotating under lateral load, set by walls and columns. Far from the mass centre it twists, overloading corner members.
+N Check walls are balanced in plan.
+N Refer new wall openings to the engineer.
+N Avoid changes breaking symmetry.
+H Glazing one whole façade while walls stay on the other.
+O Check torsional irregularity in the report.
+T Balanced walls early avoid extra walls and strengthening.
+Q Same as mass centre? | Should be close.
+Q Fix? | Place walls on the other side.
+S Like where you push a door: the pivot matters.
+de
+U Im Steifigkeitszentrum verschiebt sich die Decke ohne Drehung. Wände und Stützen bestimmen es; Abstand zum Massenmittelpunkt bewirkt Torsion.
+N Wandverteilung prüfen.
+N Neue Öffnungen abklären.
+N Symmetrie erhalten.
+H Eine Fassade ganz verglasen.
+O Torsion im Bericht prüfen.
+T Frühe Balance spart.
+Q Gleich Massenzentrum? | Möglichst nah.
+Q Korrektur? | Wände gegenüber.
+S Wie beim Türenschieben.
+fr
+U Au centre de rigidité, le plancher translate sans tourner. Voiles et poteaux le fixent ; éloigné du centre de masse, il y a torsion.
+N Vérifiez l’équilibre des voiles.
+N Soumettez les ouvertures.
+N Gardez la symétrie.
+H Vitrer toute une façade.
+O Contrôlez la torsion.
+T Équilibre tôt, moins de renforts.
+Q Proche du centre de masse ? | Souhaité.
+Q Corriger ? | Voiles en face.
+S Comme pousser une porte.
+es
+U En el centro de rigidez la planta se desplaza sin girar; lo fijan pantallas y pilares. Lejos del de masas hay torsión.
+N Revise el equilibrio de pantallas.
+N Consulte huecos nuevos.
+N Conserve la simetría.
+H Acristalar una fachada entera.
+O Revise torsión en el informe.
+T Equilibrar pronto ahorra.
+Q ¿Cerca del de masas? | Conviene.
+Q ¿Corregir? | Pantallas enfrente.
+S Como empujar una puerta.
+ar
+U مركز الصلابة نقطة ينزاح فيها السقف دون دوران، تحدده الجدران والأعمدة، وابتعاده عن مركز الكتلة يسبب التواءً.
+N تحقق من توازن الجدران.
+N اعرض الفتحات الجديدة على المهندس.
+N حافظ على التناظر.
+H تزجيج واجهة كاملة.
+O تحقق من عدم انتظام الالتواء.
+T التوازن المبكر يوفر.
+Q هل يطابق مركز الكتلة؟ | يستحسن أن يقاربه.
+Q كيف يصحح؟ | بجدران في الجهة المقابلة.
+S مثل دفع الباب بعيدًا عن المفصل.
+ru
+U В центре жёсткости перекрытие смещается без поворота; задают стены и колонны. Отдаление от центра масс вызывает кручение.
+N Проверьте баланс стен.
+N Согласуйте новые проёмы.
+N Сохраняйте симметрию.
+H Остеклить целый фасад.
+O Проверьте кручение в отчёте.
+T Ранний баланс экономит.
+Q Рядом с центром масс? | Желательно.
+Q Исправить? | Стены напротив.
+S Как толкать дверь.
+@kutle-merkezi
+tr
+U Kütle merkezi, katın toplam ağırlığının etki ettiği varsayılan noktadır. Deprem kuvveti buradan uygulanır. Havuz, depo ve ağır donanım bu noktayı kaydırır.
+N Ağır ekipman yerlerini projeden kontrol edin.
+N Teras havuzu ya da depo eklemelerini hesaba kattırın.
+N Ağırlık dağılımında dengeli kalın.
+H Çatı köşesine büyük su deposu koymak.
+O Sonradan eklenen ağırlıkları yazılı olarak statikçiye bildirin.
+T Ağır donanımı merkeze yakın yerleştirmek burulma ve güçlendirme ihtiyacını azaltır.
+Q Nasıl bulunur? | Kütlelerin ağırlıklı ortalamasıyla.
+Q Katlarda aynı mı? | Plan değişirse farklı olabilir.
+S Tepsiyi bir elle taşırken ağırlığı ortaya koymak gibi.
+en
+U The centre of mass is where a floor’s weight is taken to act; the quake force applies there. Pools, tanks and heavy plant move it.
+N Check heavy equipment positions.
+N Include roof pools or tanks in design.
+N Keep weight distribution balanced.
+H Putting a big water tank in a roof corner.
+O Report added weights to the engineer in writing.
+T Heavy items near the centre reduce torsion and strengthening.
+Q How found? | Weighted average of masses.
+Q Same each floor? | It can differ with plan.
+S Like centring a load on a tray carried in one hand.
+de
+U Im Massenschwerpunkt greift das Gewicht des Geschosses an; dort wirkt die Erdbebenkraft. Becken, Tanks, Technik verschieben ihn.
+N Standorte schwerer Geräte prüfen.
+N Dachtanks einrechnen.
+N Lasten ausgewogen.
+H Großen Tank in die Dachecke.
+O Zusatzgewichte schriftlich melden.
+T Schweres mittig spart Verstärkung.
+Q Ermittlung? | Gewichtetes Mittel.
+Q Je Geschoss gleich? | Nicht immer.
+S Wie ein Tablett auf einer Hand.
+fr
+U Au centre de masse s’applique le poids du niveau et la force sismique. Piscines, cuves et équipements le déplacent.
+N Vérifiez les emplacements lourds.
+N Intégrez cuves et piscines.
+N Répartissez les poids.
+H Grosse cuve en coin de toit.
+O Signalez les ajouts par écrit.
+T Charges au centre, moins de torsion.
+Q Calcul ? | Moyenne pondérée.
+Q Identique par étage ? | Pas toujours.
+S Comme un plateau sur une main.
+es
+U En el centro de masas actúa el peso de la planta y la fuerza sísmica. Piscinas, depósitos y equipos lo mueven.
+N Revise equipos pesados.
+N Incluya depósitos en cubierta.
+N Reparta el peso.
+H Un gran depósito en la esquina.
+O Comunique pesos nuevos por escrito.
+T Cargas centradas evitan torsión.
+Q ¿Cómo se halla? | Media ponderada.
+Q ¿Igual por planta? | No siempre.
+S Como una bandeja en una mano.
+ar
+U مركز الكتلة نقطة يُفترض أن يؤثر فيها وزن الدور وقوة الزلزال، والمسابح والخزانات والأجهزة الثقيلة تزيحه.
+N تحقق من مواقع الأجهزة الثقيلة.
+N أدرج خزانات السطح في التصميم.
+N وزّع الأوزان بتوازن.
+H خزان ماء كبير في زاوية السطح.
+O أبلغ المهندس بالأوزان المضافة كتابيًا.
+T وضع الثقيل قرب المركز يقلل الالتواء.
+Q كيف يحدد؟ | بالمتوسط الوزني.
+Q هل يتطابق بين الأدوار؟ | ليس دائمًا.
+S مثل صينية تحملها بيد واحدة.
+ru
+U В центре масс считается приложенным вес этажа и сейсмическая сила. Бассейны, баки и оборудование смещают его.
+N Проверьте тяжёлое оборудование.
+N Учтите баки на крыше.
+N Распределяйте вес.
+H Большой бак в углу крыши.
+O Сообщайте добавки письменно.
+T Тяжёлое ближе к центру — меньше кручения.
+Q Как найти? | Средневзвешенно.
+Q Одинаков по этажам? | Не всегда.
+S Как поднос на одной руке.
+@ust-yapi
+tr
+U Üst yapı, temelin (ya da sismik izolatörün) üzerinde kalan kolon, kiriş, döşeme, duvar ve çatıdan oluşur. Kullanım alanları burada bulunur. Yükleri temele, oradan zemine aktarır.
+N Aks ve kot aplikasyonunu temel üstünde yeniden doğrulayın.
+N Kat bazında imalat sırasını iş programına bağlayın.
+N İzolatörlü yapıda hareket derzlerini kapatmayın.
+H Temeldeki küçük aks kaçıklığını yok sayıp kolonu eğri yükseltmek.
+O Her kat dökümünden sonra ölçüm krokisi alın.
+T Başta doğru aplikasyon, üst katlarda düzeltme ve kırma giderini önler.
+Q Temel üst yapıya dahil mi? | Hayır, temel alt yapıdır.
+Q Bodrum hangisine girer? | Projeye ve hesap modeline göre değişir.
+S Ağacın gövdesi ve dalları gibi: köklerin üstünde görünen kısım.
+en
+U The superstructure is everything above the foundation (or isolators): columns, beams, slabs, walls and roof. It holds the usable space and passes loads down to the ground.
+N Recheck grid and level on top of foundations.
+N Sequence floors in the programme.
+N Do not close movement gaps on isolated buildings.
+H Ignoring a small axis error and raising crooked columns.
+O Survey after each floor pour.
+T Accurate setting out avoids corrections upstairs.
+Q Are foundations included? | No, they are substructure.
+Q Where do basements fall? | It depends on the design model.
+S Like trunk and branches above the roots.
+de
+U Der Überbau ist alles über der Gründung (oder den Isolatoren): Stützen, Träger, Decken, Wände, Dach. Er leitet Lasten nach unten.
+N Achsen und Höhe über Fundament prüfen.
+N Geschosstakt planen.
+N Bewegungsspalt bei Isolierung offen.
+H Kleine Achsfehler ignorieren.
+O Nach jeder Decke aufmessen.
+T Genaue Absteckung spart Korrekturen.
+Q Fundament dazu? | Nein.
+Q Keller? | Je nach Modell.
+S Wie Stamm und Äste.
+fr
+U La superstructure est tout ce qui est au-dessus des fondations (ou des isolateurs) : poteaux, poutres, dalles, murs, toit.
+N Revérifiez axes et niveau.
+N Séquencez les niveaux.
+N Ne fermez pas le joint d’isolation.
+H Ignorer un petit écart d’axe.
+O Récolez après chaque dalle.
+T Bonne implantation, moins de reprises.
+Q Fondations comprises ? | Non.
+Q Sous-sol ? | Selon le modèle.
+S Comme le tronc et les branches.
+es
+U La superestructura es lo que está sobre la cimentación (o aisladores): pilares, vigas, losas, muros y cubierta.
+N Compruebe ejes y cota sobre cimientos.
+N Secuencie plantas.
+N No cierre la junta de aislamiento.
+H Ignorar un desvío de eje.
+O Mida tras cada forjado.
+T Buen replanteo evita correcciones.
+Q ¿Incluye cimientos? | No.
+Q ¿Sótano? | Según el modelo.
+S Como tronco y ramas.
+ar
+U المنشأ العلوي هو ما فوق الأساس أو العوازل الزلزالية: أعمدة وجسور وبلاطات وجدران وسقف، وينقل الأحمال للأرض.
+N تحقق من المحاور والمنسوب فوق الأساس.
+N رتّب تسلسل الأدوار.
+N لا تغلق فاصل العزل.
+H تجاهل انزياح محور صغير.
+O ارفع بعد كل سقف.
+T التوقيع الدقيق يمنع التصحيح.
+Q هل يشمل الأساس؟ | لا.
+Q والقبو؟ | حسب النموذج.
+S مثل الجذع والأغصان.
+ru
+U Надземная часть — всё над фундаментом (или изоляторами): колонны, балки, плиты, стены, крыша.
+N Проверьте оси и отметку над фундаментом.
+N Планируйте очерёдность этажей.
+N Не заделывайте зазор изоляции.
+H Игнорировать смещение оси.
+O Снимайте после каждой плиты.
+T Точная разбивка — без переделок.
+Q Входит фундамент? | Нет.
+Q Подвал? | По расчётной модели.
+S Как ствол и ветви.
+@kolon-mantolama
+tr
+U Mantolama, yetersiz kolonun çevresine yeni donatı ve beton ya da çelik eklenerek dayanım ve süneklik artırmasıdır. Mevcut yüzey pürüzlendirilir, donatı filizlerle bağlanır. Güçlendirme projesine göre uygulanır.
+N Mevcut betonda karot ve tarama ile durum tespiti yapılmış olsun.
+N Yüzeyi kırpın ve tozdan arındırın.
+N Etriyeyi kesintisiz, filizleri projedeki derinliğe ankrajlayın.
+H Yüzey hazırlığı yapmadan yeni beton dökmek. Katmanlar birlikte çalışmaz.
+O Güçlendirme ruhsatı ve uygulama projesi olmadan başlatmayın.
+T Kat bazında planlı çalışma, boşaltma süresini ve geçici destek giderini azaltır.
+Q Temele de iner mi? | Genellikle evet; yük aktarımı temele kadar sürmeli.
+Q Kullanımdayken yapılır mı? | Mühendisin belirlediği geçici destek ve sıra ile.
+S Çatlayan bardağa dıştan sıkı bir kılıf geçirmek gibi.
+en
+U Jacketing adds reinforcement and concrete or steel around a weak column to raise strength and ductility. The surface is roughened and new steel is tied with dowels, following a strengthening design.
+N Assess existing concrete by cores and scanning.
+N Roughen and clean the surface.
+N Fit continuous ties and anchor dowels to designed depth.
+H Pouring without preparing the surface. Layers will not act together.
+O Do not start without permit and working drawings.
+T Planned floor work cuts vacancy time and temporary support cost.
+Q Down to foundations? | Usually; load transfer must continue.
+Q While occupied? | With temporary support and sequence set by the engineer.
+S Like a tight sleeve around a cracked glass.
+de
+U Beim Ummanteln erhält eine schwache Stütze außen Bewehrung und Beton oder Stahl für Tragkraft und Duktilität, mit aufgerauter Oberfläche und Dübeln.
+N Bestand per Bohrkern prüfen.
+N Aufrauen und entstauben.
+N Bügel durchgehend, Dübel tief genug.
+H Ohne Untergrundvorbereitung betonieren.
+O Ohne Genehmigung nicht beginnen.
+T Geschossweise Planung spart.
+Q Bis ins Fundament? | Meist ja.
+Q Bei Nutzung? | Mit Abstützung.
+S Wie eine Manschette.
+fr
+U Le chemisage ajoute aciers et béton ou acier autour d’un poteau faible pour résistance et ductilité, sur surface rugueuse avec goujons.
+N Diagnostiquez par carottes.
+N Repiquez et nettoyez.
+N Cadres continus et scellements profonds.
+H Couler sans préparer.
+O Pas sans permis ni plans.
+T Travaux par niveau : moins d’étais.
+Q Jusqu’aux fondations ? | En général.
+Q En site occupé ? | Avec étaiement.
+S Comme un manchon serré.
+es
+U El encamisado añade armadura y hormigón o acero a un pilar débil para más resistencia y ductilidad, con superficie rugosa y anclajes.
+N Diagnostique con testigos.
+N Pique y limpie.
+N Cercos continuos y anclajes profundos.
+H Hormigonar sin preparar.
+O No empiece sin licencia y planos.
+T Trabajar por planta ahorra apeos.
+Q ¿Hasta cimientos? | Normalmente.
+Q ¿Habitado? | Con apeos.
+S Como una funda ajustada.
+ar
+U التقميص يضيف حديدًا وخرسانة أو فولاذًا حول عمود ضعيف لزيادة المقاومة والمطيلية، مع تخشين السطح وربط بأسياخ مزروعة.
+N افحص الخرسانة القائمة باللباب والمسح.
+N خشّن السطح ونظفه.
+N اجعل الكانات مستمرة والأسياخ بالعمق.
+H الصب دون تحضير السطح.
+O لا تبدأ دون ترخيص ومخططات.
+T العمل دورًا دورًا يوفر الدعم المؤقت.
+Q هل ينزل للأساس؟ | غالبًا.
+Q مع الإشغال؟ | بدعم وتسلسل من المهندس.
+S مثل غلاف محكم.
+ru
+U Обойма добавляет арматуру и бетон или сталь вокруг слабой колонны для прочности и пластичности, с насечкой поверхности и анкерами.
+N Обследуйте керном и сканом.
+N Насеките и очистите.
+N Непрерывные хомуты и глубокие анкеры.
+H Бетонировать без подготовки.
+O Без разрешения и проекта не начинать.
+T Поэтажная работа экономит.
+Q До фундамента? | Обычно да.
+Q В эксплуатации? | С временными опорами.
+S Как тугой чехол.

@@ -1,0 +1,35 @@
+/* ==========================================================================
+   Kartlar zeminden ayrı ve yükseltilmiş durur (gölge değerleri global.css --card-sh).
+   En sonda yüklenir. Akademik yayın teması (body.paper) düz kalır.
+   ========================================================================== */
+
+/* Büyük yüzeyler: yazı gövdesi, kısa cevap, içindekiler, sağ sütun, hesap araçları */
+html body:not(.paper) main :is(.article.prose, .dt-m, .article.qa, .article.ptoc, .dt-s > *, .tinfo, section.calc, section.ym-tab, .engine > form.inputs) {
+  background-color: var(--card); border-color: var(--card-line); box-shadow: var(--card-sh) }
+body:not(.paper) main :is(.article.qa, .article.ptoc) { border-inline-start-color: var(--acc) }
+
+/* Bağımsız kartlar */
+body:not(.paper) :is(.lt-card, .lx-ih, .lx-feat, .lx-end, .cs-main, .ozx-body, .ikisec) { border-color: var(--card-line); box-shadow: var(--card-sh) }
+body:not(.paper) :is(.kk, .sk, .tpl > li) { background-color: var(--card); border-color: var(--card-line); box-shadow: var(--card-sh) }
+body:not(.paper) .kk.secili { border-color: var(--acc); box-shadow: 0 0 0 2px var(--acc), var(--card-sh) }
+
+/* Izgaradaki yazı kartları (Gündem, Hakkımda) */
+body:not(.paper) .grid3 > .post { padding-inline: 28px; background-color: var(--card); border: 1px solid var(--card-line); border-radius: 24px; box-shadow: var(--card-sh) }
+
+/* Şerit görünümlü kutular: canlı piyasa verisi, ana sayfadaki bölüm dizini, proje göstergeleri */
+body:not(.paper) main .ticker { border-color: var(--card-line); border-radius: 16px; background-color: var(--card); box-shadow: var(--card-sh) }
+body:not(.paper) main .lx-dizin { border: 1px solid var(--card-line); border-radius: 18px; background: var(--card); box-shadow: var(--card-sh) }
+body:not(.paper) main .kpis { border-color: var(--card-line); border-radius: 16px; background-color: var(--card); box-shadow: var(--card-sh) }
+
+/* Kart içindeki küçük kartlar: aynı dil, daha kısa gölge */
+body:not(.paper) main :is(.dt-lnk a, .dt-kart li, .dt-tw, .tbx, .iki a, .tl-kpis div, .edx-stats li) { border-color: var(--card-line); box-shadow: var(--card-sh-s) }
+body:not(.paper) main :is(.dt-lnk a, .dt-kart li, .iki a) { background-color: var(--card) }
+
+@media (hover: hover) {
+  body:not(.paper) main :is(.kk, .sk, .dt-lnk a, .lt-card, .lx-feat, .lx-end, .iki a):hover { border-color: var(--acc); box-shadow: var(--card-sh-h) }
+}
+
+/* Kaydırılan şeritler gölgeyi kesmesin: iç boşluk açılır, dış boşlukla geri alınır */
+.dt-s.dt-yazi { padding: 2px 16px 40px; margin: -2px -16px -40px }
+
+@media print { main :is(.article.prose, .dt-m, .article.qa, .article.ptoc, .dt-s > *, .tinfo, section.calc, section.ym-tab, form.inputs, .kk, .sk, .dt-lnk a, .dt-kart li, .dt-tw, .tbx) { box-shadow: none !important } }

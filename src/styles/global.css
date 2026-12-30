@@ -920,9 +920,12 @@ html[dir=rtl] .sn-rail { direction: ltr }
 /* ---------- Kartlar: zeminden ayrışan yüzey, gölge ve üzerine gelince teal çerçeve ----------
    Kart içindeki --paper-2 kart yüzeyine döner; çipler (--paper) kartın üstünde hafif koyu kalır. */
 :root {
-  --card: light-dark(#fdfdfb, #151e27); --card-line: light-dark(#d5d8d0, #283643);
-  --card-sh: 0 1px 2px light-dark(rgba(16, 20, 24, .06), rgba(0, 0, 0, .4)), 0 14px 30px -18px light-dark(rgba(16, 20, 24, .26), rgba(0, 0, 0, .75));
-  --card-sh-h: 0 0 0 1.5px color-mix(in srgb, var(--acc-ink) 70%, transparent), 0 30px 56px -26px light-dark(rgba(11, 125, 118, .42), rgba(63, 208, 196, .3))
+  --card: light-dark(#ffffff, #182333); --card-line: light-dark(#d0d4cb, #304153); --card-edge: light-dark(#bfc5ba, #05090d); --card-isik: light-dark(#ffffff, rgba(255, 255, 255, .09));
+  /* 3 boyut: üstte ışık çizgisi, altta kenar kalınlığı, yakın ve uzak gölge. Sabit gölgedir, kaydırmayı ağırlaştırmaz. */
+  --card-kalin: inset 0 1px 0 var(--card-isik), 0 4px 0 -1px var(--card-edge);
+  --card-sh: var(--card-kalin), 0 10px 18px -8px light-dark(rgba(18, 36, 44, .2), rgba(0, 0, 0, .7)), 0 30px 50px -22px light-dark(rgba(18, 36, 44, .4), rgba(0, 0, 0, .9));
+  --card-sh-s: inset 0 1px 0 var(--card-isik), 0 3px 0 -1px var(--card-edge), 0 10px 18px -10px light-dark(rgba(18, 36, 44, .34), rgba(0, 0, 0, .8));
+  --card-sh-h: 0 0 0 1.5px color-mix(in srgb, var(--acc-ink) 70%, transparent), 0 34px 56px -24px light-dark(rgba(11, 125, 118, .48), rgba(63, 208, 196, .34))
 }
 :is(.skx-c, .rfx-c, .csx-c, .edx-p, .lgx-c, .bento-c, .tool, #yazilar .post, #posts .post, .rel-grid .post, .disc.apx > article, .tl-card, .edu-c, .lt) { --paper-2: var(--card); --rule: var(--card-line); box-shadow: var(--card-sh) }
 .bp :is(.tool, .tl-card) { --paper-2: var(--bp-2); --rule: rgba(180, 210, 240, .2) }
@@ -964,7 +967,7 @@ html[dir=rtl] .sn-rail { direction: ltr }
 @media (hover: hover) {
   html.has-cur :is(.more, .nav ul:not(.lsm) a, .cs-nav a, .sn-rail a, .rfx-a, .hx-link)::before { opacity: 0 !important }
   html.has-cur :is(main :is(p, li, dd, td, blockquote) a:not([class]), main a.link, .foot a):hover { background-size: 0% 1px, 100% 0%; box-shadow: none }
-  html.has-cur { --card-sh-h: 0 30px 56px -26px light-dark(rgba(11, 125, 118, .42), rgba(63, 208, 196, .3)) }
+  html.has-cur { --card-sh-h: inset 0 1px 0 var(--card-isik), 0 4px 0 -1px var(--card-edge), 0 34px 56px -24px light-dark(rgba(11, 125, 118, .48), rgba(63, 208, 196, .34)) }
 }
 
 /* --- üst menü: Araçlar ve Yazılar açılır paneli (yalnız masaüstü) --- */

@@ -118,10 +118,13 @@ html body main .ptoc a { background-image: linear-gradient(var(--rule), var(--ru
 body.aky { --toc-on: var(--acc-ink); --toc-bg: color-mix(in srgb, var(--acc) 16%, var(--paper)) }
 
 /* Üst menü altında takip eden içindekiler (pagefx.ts → subnav) */
-.subnav { position: fixed; left: 0; right: 0; top: var(--nh, 68px); z-index: 49; background: var(--paper); border-bottom: 1px solid var(--rule); box-shadow: 0 14px 30px -26px rgba(0, 0, 0, .55);
-  transform: translateY(-110%); opacity: 0; visibility: hidden; transition: transform .55s var(--ease), opacity .35s, visibility 0s .55s }
-.subnav.show { transform: none; opacity: 1; visibility: visible; transition: transform .55s var(--ease), opacity .35s, visibility 0s }
-.sn-in { max-width: var(--max); margin-inline: auto; padding-inline: var(--gut); display: flex; align-items: center; gap: 18px; min-height: 52px }
+.subnav { position: fixed; left: 0; right: 0; top: calc(var(--nh, 68px) + 10px); z-index: 49; padding-inline: var(--gut); pointer-events: none;
+  transform: translateY(-22px) scale(.96); opacity: 0; visibility: hidden; transition: transform .6s var(--ease), opacity .35s, visibility 0s .6s }
+.subnav.show { transform: none; opacity: 1; visibility: visible; transition: transform .7s cubic-bezier(.3, 1.45, .4, 1), opacity .35s, visibility 0s }
+/* Hap: kaydırırken içeriğin üstünde süzülür (--sal: kaydırma hızına göre birkaç piksel salınım, pagefx.ts) */
+.sn-in { position: relative; max-width: calc(var(--max) - 2 * var(--gut)); margin-inline: auto; padding-inline: 22px 10px; display: flex; align-items: center; gap: 16px; min-height: 56px; border-radius: 999px; pointer-events: auto;
+  background: var(--hap-isik), var(--hap); box-shadow: var(--hap-golge); -webkit-backdrop-filter: var(--hap-cam); backdrop-filter: var(--hap-cam);
+  translate: 0 var(--sal, 0px); transition: translate .7s cubic-bezier(.25, 1.6, .4, 1) }
 .sn-k { flex: none; display: inline-flex; align-items: center; gap: 10px; font: 500 12.5px/1 var(--mono); color: var(--acc-ink); text-transform: uppercase; letter-spacing: .06em }
 .sn-k i { width: 8px; height: 8px; border-radius: 50%; background: var(--acc); animation: ping 2s infinite }
 .sn-n { display: inline-block; font-weight: 600; color: var(--num); padding-left: 10px; border-left: 1px solid var(--rule); min-width: 4.6em }
@@ -138,7 +141,7 @@ body.aky { --toc-on: var(--acc-ink); --toc-bg: color-mix(in srgb, var(--acc) 16%
 .sn-rail a.on { color: var(--toc-on); font-weight: 600 }
 .sn-rail a.on small { color: var(--toc-on) }
 .sn-ink { position: absolute; z-index: 0; left: 0; top: 8px; height: 36px; border-radius: 999px; background: var(--toc-bg); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--toc-on) 38%, transparent); transition: transform .55s var(--ease), width .55s var(--ease) }
-.sn-k, .sn-x, .sn-in > .sn-pay { align-self: flex-start; height: 52px }
+.sn-k, .sn-x, .sn-in > .sn-pay { align-self: center; height: 44px }
 /* İlerleme (ilerleme.ts): her bölüm adının altında kendi çubuğu, ucunda onay dairesi */
 .sn-sg { display: flex; align-items: center; gap: 4px; height: 14px; margin: 3px 10px 0 }
 .sn-sg i { flex: 1; min-width: 0; height: 4px; border-radius: 99px; overflow: hidden; background: color-mix(in srgb, var(--ink) 11%, transparent) }
@@ -157,6 +160,28 @@ body.aky { --toc-on: var(--acc-ink); --toc-bg: color-mix(in srgb, var(--acc) 16%
 .sn-pay small:empty { display: none }
 .sn-pay em { font-style: normal }
 .sn-pay.tamam { color: var(--acc-ink); font-weight: 700 }
+/* Yüzde rozeti: dolan halka ve büyük rakam; her bölüm bitince ışık geçer */
+.subnav .sn-pay { position: relative; isolation: isolate; overflow: hidden; align-self: center; height: 36px; gap: 8px; padding: 0 13px 0 7px; border-radius: 999px; background: color-mix(in srgb, var(--acc) 11%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--acc-ink) 30%, transparent) }
+.subnav .sn-pay::before { content: ''; width: 22px; height: 22px; flex: none; border-radius: 50%; background: conic-gradient(var(--acc-ink) calc(var(--y, 0) * 1%), color-mix(in srgb, var(--ink) 13%, transparent) 0); -webkit-mask: radial-gradient(closest-side, transparent 62%, #000 66%); mask: radial-gradient(closest-side, transparent 62%, #000 66%) }
+.subnav .sn-pay em { order: 1; font: 700 16px/1 var(--mono); color: var(--acc-ink) }
+.subnav .sn-pay small { order: 2; font: 500 11.5px/1 var(--mono); color: var(--ink-2); padding-inline-start: 8px; border-inline-start: 1px solid var(--rule) }
+.subnav .sn-pay.tamam { background: var(--acc-ink); color: var(--paper) }
+.subnav .sn-pay.tamam::before { content: "✓"; display: grid; place-items: center; width: 14px; height: 14px; background: none; -webkit-mask: none; mask: none; font: 800 15px/1 var(--body) }
+.subnav .sn-pay.tamam em { color: var(--paper); font-size: 13px }
+.subnav .sn-pay::after { content: ''; position: absolute; z-index: -1; inset: 0; background: linear-gradient(105deg, transparent 30%, color-mix(in srgb, var(--acc) 55%, #fff) 50%, transparent 70%); transform: translateX(-110%); pointer-events: none }
+.subnav .sn-pay.parla { animation: sn-aydin 1.2s var(--ease) }
+.subnav .sn-pay.parla::after { animation: sn-isik .9s var(--ease) }
+@keyframes sn-aydin { 25% { box-shadow: inset 0 0 0 1px var(--acc-ink), 0 0 0 4px color-mix(in srgb, var(--acc) 30%, transparent), 0 0 24px 4px color-mix(in srgb, var(--acc) 60%, transparent) } }
+@keyframes sn-isik { to { transform: translateX(110%) } }
+@media (max-width: 700px) {
+  .subnav .sn-pay { height: 34px; gap: 6px; padding: 0 9px 0 5px }
+  .subnav .sn-pay::before { width: 18px; height: 18px }
+  .subnav .sn-pay em { display: inline; font-size: 13.5px }
+  .subnav .sn-pay small, .subnav .sn-pay.tamam em { display: none }
+  .subnav .sn-pay.tamam { padding: 0 7px }
+  .subnav .sn-pay.tamam::after { display: none }
+}
+@media (prefers-reduced-motion: reduce) { .subnav .sn-pay.parla, .subnav .sn-pay.parla::after { animation: none } }
 html[dir=rtl] .sn-sg b { transform-origin: right }
 html[dir=rtl] .sn-sg { direction: rtl }
 html.sub-on .prog { opacity: 0 }
@@ -165,10 +190,10 @@ html.sub-on .prog { opacity: 0 }
 @media (prefers-reduced-motion: reduce) { .sn-sg * { transition: none !important; animation: none !important } .sn-sg em::after { display: none } }
 body.paper .sn-sg b, body.paper .sn-sg.ok em { background: var(--ink) }
 @keyframes sn-flip { from { opacity: 0; transform: translateY(-60%) } }
-html.has-sub { scroll-padding-top: 154px }
-html.open-menu .subnav { transform: translateY(-110%); opacity: 0 }
+html.has-sub { scroll-padding-top: 170px }
+html.open-menu .subnav { transform: translateY(-22px); opacity: 0; visibility: hidden }
 /* Başlık şeridi gelince yapışkan öğeler aşağı kayar */
-html.sub-on main .out { top: 156px !important }
+html.sub-on main .out { top: 170px !important }
 /* Hesap sayfalarında sonuç kısayolu ve başa dön oku */
 .sn-x { flex: none; display: flex; align-items: center; gap: 6px }
 .sn-res { display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--acc-ink); color: var(--acc-ink); font-size: 14px; font-weight: 700; text-decoration: none; white-space: nowrap }
@@ -177,14 +202,15 @@ html.sub-on main .out { top: 156px !important }
 .sn-up svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round }
 @media (hover: hover) { .sn-res:hover { background: var(--acc-ink); color: var(--paper) } .sn-up:hover { background: var(--paper-2) } }
 .out:focus { outline: none }
-html.sub-on .cs-side, html.sub-on .cv-side { top: 158px }
-html.sub-on .tl-years { top: 166px }
+html.sub-on .cs-side, html.sub-on .cv-side { top: 172px }
+html.sub-on .tl-years { top: 180px }
 html.has-sub main .engine .snav { display: none }
 @media (max-width: 700px) {
   .sn-k { font-size: 0; gap: 0 } .sn-k i { display: none }
   .sn-n { font-size: 12px; border-left: 0; padding-left: 0; min-width: 0 }
-  .sn-in { gap: 10px; min-height: 48px }
-  .sn-k, .sn-x, .sn-in > .sn-pay { height: 48px }
+  .subnav { padding-inline: 8px; top: calc(var(--nh, 68px) + 8px) }
+  .sn-in { gap: 6px; min-height: 52px; padding-inline: 14px 6px }
+  .sn-k, .sn-x, .sn-in > .sn-pay { height: 40px }
   .sn-pay em { display: none }
   .sn-pay.tamam small { display: none }
   .sn-rail a { min-height: 32px; font-size: 13.5px; padding: 0 12px }

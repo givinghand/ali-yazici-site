@@ -2,6 +2,7 @@
 // bir hat gerilir; hat kopunca tamamlama kartı açılır. Kaydırma engellenmez: yalnız sahne yapışkan durur,
 // böylece klavye, tekerlek ve parmak her zaman çalışır.
 import { kaydirinca, simdi, degisken } from './kare';
+import { gerSesi, gerSus, kopSesi } from './kutlama';
 
 export function kapi(kart: HTMLElement, acildi: () => void): () => void {
   const k = kart.closest<HTMLElement>('.bt-kapi')!;
@@ -12,8 +13,11 @@ export function kapi(kart: HTMLElement, acildi: () => void): () => void {
   };
   if (matchMedia('(prefers-reduced-motion: reduce)').matches || innerHeight < 520) return duz();
   // Kart tutulan sahneye sığmıyorsa (kısa ekran, uzun içerik) kapı kurulmaz: alt kısmı kesilmesin
+  // Biraz taşıyorsa kart sahneye sığacak kadar küçültülür; çok taşıyorsa düz akar
   k.classList.add('kapi');
-  if (kart.offsetHeight > (k.firstElementChild as HTMLElement).clientHeight) { k.classList.remove('kapi'); return duz(); }
+  const oran = ((k.firstElementChild as HTMLElement).clientHeight - 10) / kart.offsetHeight;
+  if (oran < 0.7) { k.classList.remove('kapi'); return duz(); }
+  if (oran < 1) kart.style.zoom = oran.toFixed(3);
   const ip = k.querySelector<SVGPathElement>('.bt-ip')!, agirlik = k.querySelector<SVGGElement>('.bt-agirlik')!;
   const yuzde = k.querySelector<HTMLElement>('.bt-yuzde')!, metin = document.querySelector<HTMLElement>('main .prose, main .dt-m');
   const bas = kart.querySelector<HTMLElement>('.bt-bas')!;
@@ -26,7 +30,7 @@ export function kapi(kart: HTMLElement, acildi: () => void): () => void {
   mengene.setAttribute('aria-hidden', 'true');
   mengene.innerHTML = '<i></i><i></i><b></b>';
   document.body.append(mengene);
-  let acik = false, kare = 0;
+  let acik = false, kare = 0, onceki = 0;
   const ger = (d: number) => {
     ip.setAttribute('d', `M10 14Q160 ${(14 + d * 2).toFixed(1)} 310 14`);
     agirlik.setAttribute('transform', `translate(0 ${d.toFixed(1)})`);
@@ -44,6 +48,7 @@ export function kapi(kart: HTMLElement, acildi: () => void): () => void {
   const ac = () => {
     if (acik) return;
     acik = true;
+    kopSesi();
     document.body.classList.add('bt-gorunur');
     k.classList.add('acik');
     // Kopan hattın yerinden ekran boyunca ince bir ışık çizgisi geçer
@@ -72,6 +77,7 @@ export function kapi(kart: HTMLElement, acildi: () => void): () => void {
       }
       if (p >= 0.98 || r.bottom < vh * 0.5) { ac(); return; }
       sikis(q * q * 0.55 + p * 0.45);
+      if (Math.abs(p - onceki) > 0.004) { onceki = p; gerSesi(p); }
       // Direnç: çektikçe hat daha az esner
       ger(78 * Math.pow(p, 0.6));
       k.classList.toggle('geriliyor', p > 0.02);
@@ -94,5 +100,5 @@ export function kapi(kart: HTMLElement, acildi: () => void): () => void {
   kart.addEventListener('focusin', odak);
   simdi(f);
   const off = kaydirinca(f);
-  return () => { off(); gozcu.disconnect(); document.body.classList.remove('bt-gorunur'); cancelAnimationFrame(kare); kart.removeEventListener('focusin', odak); kart.removeEventListener('pointermove', isik); mengene.remove(); if (metin) { metin.style.transform = ''; metin.classList.remove('bt-yay'); } };
+  return () => { off(); gerSus(); kart.style.zoom = ''; gozcu.disconnect(); document.body.classList.remove('bt-gorunur'); cancelAnimationFrame(kare); kart.removeEventListener('focusin', odak); kart.removeEventListener('pointermove', isik); mengene.remove(); if (metin) { metin.style.transform = ''; metin.classList.remove('bt-yay'); } };
 }

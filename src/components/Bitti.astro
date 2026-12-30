@@ -19,10 +19,11 @@ const toz = Array.from({ length: 34 }, (_, i) => {
         <path class="bt-iz" d="M10 14H310" />
         <path class="bt-ip" d="M10 14Q160 14 310 14" />
         <circle class="bt-uc" cx="10" cy="14" r="4" /><circle class="bt-uc" cx="310" cy="14" r="4" />
-        <g class="bt-agirlik"><circle cx="160" cy="14" r="17" /><path d="m153 12 7 7 7-7" /></g>
+        <g class="bt-agirlik"><circle cx="160" cy="14" r="17" /><path d="m153 17 7-7 7 7" /></g>
       </svg>
       <b class="bt-yuzde"></b>
     </div>
+    <div class="bt-cosku" aria-hidden="true"><i></i><em></em><em></em>{Array.from({ length: 26 }, (_, i) => <b style={`--x:${(i * 61.8) % 100}%;--d:${(i * 137) % 900}ms;--s:${1800 + ((i * 263) % 1400)}ms;--g:${2 + (i % 3)}px`}></b>)}</div>
     <aside class="bitti" aria-label={sablon ? T('Sayfa tamamlandı', 'Page completed') : terim ? T('Madde tamamlandı', 'Entry completed') : T('Yazı tamamlandı', 'Post completed')} data-tur={tur}>
       <i class="bt-pafta" aria-hidden="true"></i>
       <i class="bt-isik" aria-hidden="true"></i>

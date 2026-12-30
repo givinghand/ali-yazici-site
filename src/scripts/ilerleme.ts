@@ -13,7 +13,7 @@ export function okumaCizgisi(ustte: number) {
 }
 
 export function yol(bar: HTMLElement, els: HTMLElement[], linkler: HTMLAnchorElement[][]) {
-  const yazili = document.querySelector<HTMLElement>('main .prose');
+  const yazili = document.querySelector<HTMLElement>('main .prose, main article.dt-m');
   const son = yazili || document.querySelector<HTMLElement>('main .cs-main') || document.getElementById('main')!;
   // Süre, sayfa başında yazan okuma süresiyle aynı kaynaktan gelir
   const dk = yazili ? Number(yazili.dataset.dk) || Math.max(1, Math.round((yazili.textContent || '').trim().split(/\s+/).length / 200)) : 0;
@@ -70,6 +70,8 @@ export function yol(bar: HTMLElement, els: HTMLElement[], linkler: HTMLAnchorEle
         degisken(s.querySelector('b'), '--d', dolu[i].toFixed(3));
         const ok = dolu[i] >= 0.999;
         if (ok === durum[i]) return;
+        // Bölüm okurken bitince yüzde rozeti kısaca aydınlanır
+        if (ok && !ilk) { pay.classList.remove('parla'); void pay.offsetWidth; pay.classList.add('parla'); }
         durum[i] = ok;
         s.classList.toggle('ok', ok);
         // Animasyon yalnız okurken biten bölümde oynar; sayfa ortasından açılınca hepsi hazır gelir
@@ -81,6 +83,7 @@ export function yol(bar: HTMLElement, els: HTMLElement[], linkler: HTMLAnchorEle
       if (yazi.textContent !== t) yazi.textContent = t;
       const s = dk && !bitti ? `${Math.max(1, Math.ceil(dk * (1 - uc)))} ${m('dk', 'min')}` : '';
       if (kalan.textContent !== s) kalan.textContent = s;
+      degisken(pay, '--y', String(bitti ? 100 : Math.floor(uc * 100)));
       pay.classList.toggle('tamam', bitti);
     };
     return { c, yaz };

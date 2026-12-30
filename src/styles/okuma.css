@@ -106,7 +106,7 @@ html[dir=rtl] .bt-kopru a[href*="/tools/"] i { transform: scaleX(-1) }
 /* Yazılar dizini: bu cihazda bitirilen yazı sayısı */
 .okunan-say { margin: 10px 0 0; font: 500 13px var(--mono); color: var(--ink-2) }
 /* Kapı: sahne ekranda tutulur, aradaki yükseklik "çekme payı"dır */
-.bt-kapi.kapi { --ust: 140px; height: calc(100svh - var(--ust) + 62svh) }
+.bt-kapi.kapi { --ust: 164px; height: calc(100svh - var(--ust) + 62svh) }
 .kapi .bt-sahne { position: sticky; top: var(--ust); height: calc(100svh - var(--ust)); display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); align-items: center }
 .kapi .bt-sahne > * { grid-area: 1 / 1 }
 .kapi .bt-gergi { display: block; align-self: center; text-align: center; transition: opacity .35s, transform .5s var(--ease); transform: translateY(calc(var(--p, 0) * 26px)) }
@@ -118,7 +118,7 @@ html[dir=rtl] .bt-kopru a[href*="/tools/"] i { transform: scaleX(-1) }
 .bt-agirlik circle { fill: var(--paper); stroke-width: 1.5 }
 .bt-agirlik path { stroke-width: 2; animation: bt-ok 1.4s ease-in-out infinite }
 .geriliyor .bt-agirlik path { animation: none }
-@keyframes bt-ok { 50% { transform: translateY(3px) } }
+@keyframes bt-ok { 50% { transform: translateY(-4px) } }
 .bt-yuzde { display: block; min-height: 1.3em; margin-top: 12px; font: 600 calc(14px + var(--p, 0) * 22px)/1.3 var(--display); color: var(--acc-ink); font-variant-numeric: tabular-nums }
 .bt-yuzde:not(:empty)::after { content: '%'; font-size: .6em; margin-inline-start: 2px }
 .kapi .bitti:not(.in) { opacity: 0; pointer-events: none }
@@ -161,7 +161,7 @@ html[dir=rtl] .bt-kopru a[href*="/tools/"] i { transform: scaleX(-1) }
 @keyframes bt-dalga { 0% { opacity: .7; transform: scale(1) } 100% { opacity: 0; transform: scale(2.3) } }
 @keyframes bt-supur { to { transform: translateX(360%) skewX(-16deg) } }
 @keyframes bt-gel { from { opacity: 0; transform: translateY(14px) } }
-@media (max-width: 700px) { .bt-kapi.kapi { --ust: 128px } .bt-im { margin-top: -44px; margin-bottom: -20px } .bt-ozet span { min-width: 0; flex: 1 } }
+@media (max-width: 700px) { .bt-kapi.kapi { --ust: 148px } .bt-im { margin-top: -44px; margin-bottom: -20px } .bt-ozet span { min-width: 0; flex: 1 } }
 @media (max-height: 700px) { .kapi .bitti { padding-block: 22px 16px } .kapi .bt-toz { top: 74px } .kapi .bt-im { margin: -52px auto -30px } .kapi .bt-say { margin-top: 14px; padding: 9px 14px } .kapi .bt-say > b { min-width: 42px; height: 42px; font-size: 20px } .kapi .bt-say .bt-olcek { margin: 6px 0 4px } .kapi .bt-sira { margin-top: 18px; padding-block: 12px } .kapi .bt-ozet { margin-top: 14px } .kapi .bt-ozet b { font-size: 26px } }
 
 a.kk.okundu, a.post.okundu { position: relative }
@@ -170,6 +170,24 @@ a.kk.okundu::after, a.post.okundu::after { content: '✓'; position: absolute; t
 @media (prefers-reduced-motion: reduce) { .ac-grup details > div, .bitti, .bitti * { animation: none !important } }
 @media (max-width: 700px) { body.bt-gorunur .totop { opacity: 0; pointer-events: none } }
 /* Terim sayfası: dar ekranda kart yan bağlantılardan önce gelir; geniş ekranda ikisinin altında durur */
+/* Coşku: kartın arkasından açılan ışık, iki ince halka ve yükselen ışık zerreleri */
+.bt-sahne { position: relative }
+.bt-cosku { position: absolute; inset: 0; pointer-events: none; z-index: 0; overflow: hidden }
+.bt-cosku > * { position: absolute; display: block; opacity: 0 }
+.bt-cosku i { left: 50%; top: 50%; width: min(130vw, 1100px); aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; background: radial-gradient(closest-side, color-mix(in srgb, var(--acc) 34%, transparent), color-mix(in srgb, var(--acc) 12%, transparent) 55%, transparent) }
+.bt-cosku em { left: 50%; top: 50%; width: min(92vw, 760px); aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; border: 1px solid var(--acc) }
+.bt-cosku b { left: var(--x); bottom: 6%; width: var(--g); height: var(--g); border-radius: 50%; background: var(--acc); box-shadow: 0 0 8px 1px color-mix(in srgb, var(--acc) 70%, transparent) }
+.bitti { z-index: 1 }
+.bt-sahne:has(.bitti.in) .bt-cosku i { animation: bt-isima 3.2s var(--ease) 1.1s }
+.bt-sahne:has(.bitti.in) .bt-cosku em { animation: bt-genis 1.9s var(--ease) 1.2s }
+.bt-sahne:has(.bitti.in) .bt-cosku em + em { animation-delay: 1.55s }
+.bt-sahne:has(.bitti.in) .bt-cosku b { animation: bt-yuksel var(--s) cubic-bezier(.25, .6, .4, 1) calc(1.2s + var(--d)) }
+@keyframes bt-isima { 0% { opacity: 0; scale: .5 } 30% { opacity: 1; scale: 1.05 } 100% { opacity: 0; scale: 1.15 } }
+@keyframes bt-genis { 0% { opacity: .65; scale: .3 } 100% { opacity: 0; scale: 1.35 } }
+@keyframes bt-yuksel { 0% { opacity: 0; translate: 0 0 } 15% { opacity: .85 } 100% { opacity: 0; translate: 0 -62vh } }
+.bitti.in .bt-im { animation: bt-atim .7s cubic-bezier(.3, 1.6, .4, 1) 1.15s }
+@keyframes bt-atim { 45% { scale: 1.14 } }
+@media (prefers-reduced-motion: reduce) { .bt-cosku { display: none } }
 .dt-bitti { margin-top: clamp(0px, 2vw, 32px) }
 /* Yapışkan yan sütun kendi satırının içinde kalır, kartın üstüne binmez */
 @media (min-width: 961px) { .dt-bitti { grid-column: 1 / -1; grid-row: 2 } .dt-yer { grid-column: 2; grid-row: 1; align-self: stretch } }

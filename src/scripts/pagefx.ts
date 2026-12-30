@@ -46,7 +46,7 @@ function sections(): Item[] {
   // ASRS motoru: kendi bölüm çubuğu
   links = [...document.querySelectorAll<HTMLAnchorElement>('main .snav a[href^="#"]')];
   if (links.length) return fromLinks(links);
-  const prose = [...document.querySelectorAll<HTMLElement>('.prose h2')];
+  const prose = [...document.querySelectorAll<HTMLElement>('.prose h2, article.dt-m > h2')];
   // Yazılarda başlığın 2 kelimelik kısası kullanılır (lib/kisa.ts → data-kisa)
   const kisa: Record<string, string> = JSON.parse(document.querySelector<HTMLElement>('.prose[data-kisa]')?.dataset.kisa || '{}');
   if (prose.length) return fromEls(prose, (h) => kisa[h.id] || txt(h));
@@ -110,7 +110,7 @@ export function subnav(): Clean {
   // Hesap araçlarında sonuç numaralı sıraya girmez, ayrı kısayoldur; yanında başa dön bağlantısı durur
   const sonuc = document.querySelector<HTMLElement>('main .calc .out, main .engine .out');
   if (sonuc && !sonuc.id) sonuc.id = 'sonuc';
-  const yazi = document.querySelector<HTMLElement>('main .prose');
+  const yazi = document.querySelector<HTMLElement>('main .prose, main article.dt-m');
   const root = document.documentElement;
   const U = JSON.parse(root.dataset.ui || '{}');
   const nav = document.querySelector<HTMLElement>('.nav');
@@ -146,14 +146,14 @@ export function subnav(): Clean {
     const first = items[0].el.getBoundingClientRect().top;
     const past = stage ? stage.getBoundingClientRect().bottom < t + 10 : first < innerHeight * 0.6;
     const show = past && !root.classList.contains('open-menu');
-    const line = t + bar.offsetHeight + 24;
+    const line = t + bar.offsetHeight + 34;
     // Etkin bölüm ilerleme çubuklarıyla aynı okuma çizgisinden gelir
-    const olcum = ciz(t + bar.offsetHeight);
+    const olcum = ciz(t + bar.offsetHeight + 10);
     let c = olcum.c;
     if (Date.now() < lock) c = cur;
     const sonucta = !!res && getComputedStyle(sonuc!).position !== 'sticky' && sonuc!.getBoundingClientRect().top <= line + 60 && sonuc!.getBoundingClientRect().bottom > line;
     return () => {
-    const ust = `${t - 1}px`;
+    const ust = `${Math.round(t) + (innerWidth <= 700 ? 8 : 10)}px`;
     if (bar.style.top !== ust) bar.style.top = ust;
     if (show !== shown) { shown = show; bar.classList.toggle('show', show); root.classList.toggle('sub-on', show); if (show) { requestAnimationFrame(place); setTimeout(place, 700); } }
     res?.classList.toggle('on', sonucta);
@@ -171,7 +171,7 @@ export function subnav(): Clean {
   const res = bar.querySelector<HTMLAnchorElement>('.sn-res');
   // Üstte duran çubukların toplam yüksekliği: menü ve bu şerit.
   // Başlıkların scroll-margin-top değeri de aynı sayıdan gelir (pages.css → --ust).
-  const ustler = () => (nav?.offsetHeight || 68) + bar.offsetHeight;
+  const ustler = () => (nav?.offsetHeight || 68) + bar.offsetHeight + 10;
   // Değişken yalnız onu kullanan öğelere yazılır: kök öğeye yazılınca bütün sayfanın stili yeniden hesaplanıyordu
   const ustHedef = [...document.querySelectorAll<HTMLElement>('main :is(.prose, .cs-main, .dt-s.dt-yazi)')];
   const ustYaz = () => { if (ustHedef.length) { const v = `${ustler()}px`; ustHedef.forEach((el) => degisken(el, '--ust', v)); } };
@@ -215,11 +215,21 @@ export function subnav(): Clean {
   bar.addEventListener('click', click);
   simdi(f);
   const off = kaydirinca(f, false);
+  // Süzülme: hap kaydırmanın ardından birkaç piksel geciker, durunca yerine oturur
+  const hap = bar.querySelector<HTMLElement>('.sn-in')!;
+  let sonY = scrollY, dur = 0;
+  const salin = () => {
+    const d = scrollY - sonY; sonY = scrollY;
+    if (reduce() || !shown) return;
+    degisken(hap, '--sal', `${Math.max(-4, Math.min(5, -d * 0.12)).toFixed(1)}px`);
+    clearTimeout(dur); dur = window.setTimeout(() => degisken(hap, '--sal', '0px'), 120);
+  };
+  addEventListener('scroll', salin, { passive: true });
   const rs = () => { iste(f); place(); ustYaz(); };
   addEventListener('resize', rs);
   const boy = new ResizeObserver(() => iste(f));
   boy.observe(document.getElementById('main')!);
-  return () => { off(); boy.disconnect(); removeEventListener('resize', rs); bar.remove(); root.classList.remove('has-sub', 'sub-on'); ustHedef.forEach((el) => el.style.removeProperty('--ust')); };
+  return () => { off(); boy.disconnect(); removeEventListener('resize', rs); removeEventListener('scroll', salin); clearTimeout(dur); bar.remove(); root.classList.remove('has-sub', 'sub-on'); ustHedef.forEach((el) => el.style.removeProperty('--ust')); };
 }
 
 // ------------------------------------------------------------------ filtrelerde kayan seçim hapı

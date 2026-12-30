@@ -203,7 +203,7 @@ export function listen(): Clean {
   // Dar ekran: oynatıcı ekrandan çıkınca sağ üstte oynat düğmesi belirir; okuma sürerken aynı yerden sola açılan ince çubuk olur
   const dar = matchMedia('(max-width: 960px)'), az = matchMedia('(prefers-reduced-motion: reduce)');
   // Yapışkan menünün, açıksa altındaki içindekiler şeridinin alt kenarı
-  const ustKenar = () => (document.querySelector<HTMLElement>('.nav')?.getBoundingClientRect().bottom || 0) + (document.querySelector<HTMLElement>('.subnav.show')?.offsetHeight || 0);
+  const ustKenar = () => (document.querySelector<HTMLElement>('.nav')?.getBoundingClientRect().bottom || 0) + (document.querySelector<HTMLElement>('.subnav.show') ? document.querySelector<HTMLElement>('.subnav.show')!.offsetHeight + 8 : 0);
   let kapaniyor = 0;
   const fab = document.createElement('button');
   fab.type = 'button'; fab.className = 'ls-fab';

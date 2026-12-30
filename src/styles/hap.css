@@ -1,0 +1,13 @@
+/* Yazıyı takip eden arayüzlerin ortak yüzeyi: menüden ayrık, havada duran sıvı cam hap.
+   İçindekiler şeridi (pages.css) ve sesli dinleme oynatıcısı (listen.css) bu aileden.
+   Bulanıklık yalnız bu küçük yüzeylerdedir; sürekli çalışan canlandırma yoktur. */
+:root {
+  --hap: light-dark(rgba(252, 253, 251, .66), rgba(18, 29, 40, .64));
+  --hap-isik: linear-gradient(180deg, light-dark(rgba(255, 255, 255, .7), rgba(255, 255, 255, .11)), light-dark(rgba(255, 255, 255, .08), rgba(255, 255, 255, 0)) 50%, light-dark(rgba(255, 255, 255, .34), rgba(255, 255, 255, .05)));
+  --hap-golge: inset 0 1px 1px light-dark(rgba(255, 255, 255, .95), rgba(255, 255, 255, .22)), inset 0 -1px 1px light-dark(rgba(255, 255, 255, .6), rgba(255, 255, 255, .08)),
+    inset 0 0 14px color-mix(in srgb, var(--acc) 13%, transparent), 0 0 0 1px light-dark(rgba(16, 36, 44, .1), rgba(170, 215, 235, .12)),
+    0 3px 8px -3px rgba(8, 24, 40, .16), 0 22px 38px -18px light-dark(rgba(8, 24, 40, .38), rgba(0, 0, 0, .75));
+  --hap-cam: blur(16px) saturate(1.9);
+}
+body.paper { --hap-golge: 0 0 0 1px var(--ink), 0 18px 30px -18px rgba(0, 0, 0, .35) }
+@media (prefers-reduced-transparency: reduce) { :root { --hap: var(--paper) } }

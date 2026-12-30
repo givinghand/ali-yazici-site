@@ -76,11 +76,66 @@ export const SOZLUK: SozlukKonu[] = [
   ] },
 ];
 // Haftalık içerik üretiminin eklediği terimler kendi alt konusuna yerleşir
-for (const t of OTO.terimler as { id: string; konu: string }[]) { const [k, x] = t.konu.split('/'); SOZLUK.find((y) => y.id === k)?.alt.find((y) => y.id === x)?.t.push(t.id); }
+const bul = (yol: string) => { const [k, x] = yol.split('/'); return SOZLUK.find((y) => y.id === k)?.alt.find((y) => y.id === x); };
+for (const t of OTO.terimler as { id: string; konu: string }[]) bul(t.konu)?.t.push(t.id);
 // Malzemelerin asıl yeri malzeme grubudur; öbür terimlerin asıl yeri ilk yazıldığı alt konudur
-const SIRA = [...SOZLUK].sort((x, y) => +(y.id === 'malzeme') - +(x.id === 'malzeme'));
+const YER = new Map<string, { konu: SozlukKonu; alt: SozlukAlt }>();
+for (const konu of [...SOZLUK].sort((x, y) => +(y.id === 'malzeme') - +(x.id === 'malzeme'))) for (const alt of konu.alt) for (const id of alt.t) if (!YER.has(id)) YER.set(id, { konu, alt });
 export const terimYeri = (id: string) => {
-  for (const k of SIRA) for (const alt of k.alt) if (alt.t.includes(id)) return { konu: k, alt };
-  throw new Error(`"${id}" teriminin konusu yok: src/data/sozluk-konu.ts`);
+  const y = YER.get(id);
+  if (!y) throw new Error(`"${id}" teriminin konusu yok: src/data/sozluk-konu.ts`);
+  return y;
 };
+// Bir terimin asıl yeri dışında göründüğü alt konular: o başlığa bakan kişi konuyla ilgili bütün terimleri bir arada görür.
+// Sayfa ve adres tektir; asıl yer (terimYeri, arama, sayfa yolu) bu listeden etkilenmez.
+const EK = `
+betonarme/beton: cimento portland-cimento agrega tesviye-betonu grobeton saha-betonu helikopter-perdahi baski-beton puskurtme-beton beton-santrali transmikser kalip-sokme-suresi su-tutucu-bant ano
+betonarme/donati: kimyasal-ankraj
+betonarme/kalip: brut-beton
+betonarme/eleman: temel surekli-temel somel radye-temel kazik-temel istinat-duvari baslik-kirisi
+malzeme/betonarme-malzemeleri: beton kalkerli-cimento kopuk-beton donati plywood kalip-yagi
+malzeme/harc-ve-dolgu: seramik-yapistirici alci siva yuzer-sap kopuk-beton
+malzeme/celik-ve-baglanti: insaat-demiri celik-hasir tie-rod
+malzeme/duvar-malzemeleri: beton-briket
+malzeme/yalitim-malzemeleri: su-tutucu-bant
+malzeme/kaplama-malzemeleri: derz-dolgu baski-beton
+malzeme/cati-ve-cephe: yagmur-olugu harpusta denizlik sove mertek-asik
+celik/baglanti: akma-dayanimi cekme-dayanimi en-15512
+asrs/sistem: saha-betonu
+zemin/kazi: fore-kazik baslik-kirisi ankraj kompaksiyon
+zemin/temel: zemin-etudu zemin-tasima-gucu temel-oturmasi hafriyat aplikasyon
+zemin/drenaj: negatif-yalitim bitumlu-membran surme-izolasyon barbakan
+tasiyici/sistem: temel kolon kiris perde-beton doseme dilatasyon
+tasiyici/davranis: akma-dayanimi cekme-dayanimi basinc-dayanimi aderans
+tasiyici/deprem: suneklik perde-beton etriye ciroz dilatasyon
+mimari/ince: bims tugla-mi-gazbeton-mi seramik-yapistirici lento hatil
+mimari/cephe: trapez-sac sandvic-panel brut-beton
+mimari/yalitim: bohcalama drenaj-levhasi su-tutucu-bant cift-cam yuzer-sap
+mimari/plan: aks kolon-yerlesimi brut-net-metrekare karolaj karo-doseme-plani
+mimari/cevre: rogar otopark-olculeri istinat-duvari
+tesisat/elektrik: mekanik-elektrik-tesisat saft
+tesisat/su: saft kolektor yagmur-olugu drenaj mekanik-elektrik-tesisat
+tesisat/isitma: basinc-testi mekanik-elektrik-tesisat
+santiye/yonetim: look-ahead adam-saat
+santiye/kalite: slump karot onay-dosyasi yapi-denetim
+santiye/olcum: aks roperli-kroki
+santiye/ekipman: transmikser beton-santrali nivo total-station
+teknik-ofis/ihale: gecikme-cezasi taseron muteahhitlik-belgesi kat-karsiligi fiyat-farki
+teknik-ofis/metraj: kesif boq yaklasik-maliyet demir-hesabi demir-agirlik-tablosu atasman brut-net-metrekare toplam-insaat-alani
+teknik-ofis/hakedis: metraj icmal is-artisi ek-is gecikme-cezasi insaat-yuzdesi birim-fiyat-sozlesme teminat
+teknik-ofis/planlama: sure-uzatimi adam-saat verim gunluk-rapor 5d-bim
+teknik-ofis/dokuman: gunluk-rapor atasman dokum-onayi avan-proje
+imar/arsa: vaziyet-plani toplam-insaat-alani kat-karsiligi
+imar/tapu: ada-pafta-parsel
+imar/ruhsat: imar-durumu tadilat-izni esasli-tadilat basit-tadilat
+imar/proje: esasli-tadilat basit-tadilat emsal
+`;
+for (const satir of EK.trim().split('\n')) {
+  const [yol, liste] = satir.split(': '), alt = bul(yol);
+  if (!alt) throw new Error(`EK listesinde olmayan alt konu: ${yol}`);
+  for (const id of liste.split(' ')) {
+    if (!YER.has(id)) throw new Error(`EK listesinde olmayan terim: ${id}`);
+    if (!alt.t.includes(id)) alt.t.push(id);
+  }
+}
 export const MALZEME = SOZLUK.find((k) => k.id === 'malzeme')!;

@@ -74,7 +74,8 @@ export function sozlukKonulari(lang: Lang): AcilirKonu[] {
 export function terimKonum(id: string, lang: Lang) {
   const { konu, alt } = terimYeri(id), kok = href('/sozluk', lang), ad = yerAd(alt, lang);
   const h = konu.id === 'malzeme' ? grupYol(alt.id, lang) : `${kok}#k-${konu.id}-${alt.id}`;
-  const l = altTerimler(alt, lang), i = l.findIndex((x) => x.id === id);
+  // Önceki ve sonraki, asıl yeri burası olan terimler arasında gezer
+  const l = altTerimler(alt, lang).filter((x) => terimYeri(x.id).alt === alt), i = l.findIndex((x) => x.id === id);
   const ust: [string, string] = [yerAd(konu, lang), konu.id === 'malzeme' ? href(`/sozluk/${MALZEME_YOL}`, lang) : `${kok}#k-${konu.id}`];
   return { konu, ad, h, ust, once: l[i - 1], sonra: l[i + 1] };
 }

@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import { ClientRouter } from 'astro:transitions';
 import { ogKey } from '../data/og';
 import '../styles/fonts.css';
+import baslikKod from '../scripts/baslik.js?raw';
 import '../styles/global.css';
 import '../styles/showcase.css';
 import '../styles/media.css';
@@ -186,6 +187,7 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
   <!-- "js" sınıfı sayfa okunurken eklenir: sonradan eklenince bütün sayfanın stili baştan hesaplanıyordu. Betik yüklenemezse sınıf geri alınır. -->
   <script is:inline>(function(d){d.classList.add('js');setTimeout(function(){if(!window.__ay)d.classList.remove('js')},8000)})(document.documentElement)</script>
   <script is:inline>try{var th=localStorage.getItem('ay-theme');if(th)document.documentElement.dataset.theme=th}catch(e){}</script>
+  <script is:inline set:html={baslikKod}></script>
   <ClientRouter />
   <slot name="head" />
   {GC && <script is:inline async src="https://gc.zgo.at/count.js" data-goatcounter={`https://${GC}.goatcounter.com/count`} data-goatcounter-settings='{"no_onload":true}'></script>}

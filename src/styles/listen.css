@@ -5,6 +5,14 @@
    Makale teması (body.paper) siyah-beyaz ve köşesiz alır.
    ========================================================================== */
 .listen { position: relative; z-index: 40; margin-bottom: 26px }
+/* Dikey çubuk, yazı ve sağ sütun tek grup olarak ortalanır: çubuğun solundaki boşluk, sağ sütunun sağındaki boşluğa eşittir
+   (56 px çubuk + 24 px ara, listen.ts; geniş ekrandaki %85 ölçek için 80/.85 = 94) */
+@media (min-width: 1101px) and (min-height: 480px) {
+  body:has(.listen) :is(main, .subnav) { --gut: max(3vw, 32px) }
+  body:has(.listen) :is(main .wrap, .sn-in) { padding-inline-start: calc(var(--gut) + 94px) }
+  /* Başlık sağdaki çizime taşmasın */
+  body:has(.listen) :is(.ph .phead > *, .ph-art .article > *) { max-width: min(calc(var(--phw) - 94px), 900px) }
+}
 .listen[hidden] { display: none }
 .ls-bar { display: flex; align-items: center; gap: 14px; padding: 7px 10px 7px 7px; border: 1px solid var(--rule); border-radius: 999px;
   background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(14px) saturate(1.3); -webkit-backdrop-filter: blur(14px) saturate(1.3);

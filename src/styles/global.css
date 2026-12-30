@@ -299,9 +299,8 @@ html[data-theme=dark] .nav .theme .t-d { display: inline }
 
 /* ---------- Footer ---------- */
 .foot { background: var(--bp); color: #bfd0e2; padding-block: 28px; font-size: 14px; border-top: 1px solid rgba(180, 210, 240, .18) }
-.foot .wrap { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center }
+.foot .wrap { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; justify-content: center; text-align: center }
 .foot a { text-decoration: none } .foot a:hover { color: #fff }
-.foot .sp { margin-left: auto }
 .foot-nav { padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid rgba(180, 210, 240, .18); font-weight: 600 }
 
 /* ---------- Page header (inner pages) ---------- */

@@ -558,3 +558,9 @@ html[lang=ar] :is(h1, h2, h3), html[lang=ar] .ph .phead h1:not(.x) { line-height
 html:not([lang=tr], [lang=en]) h3 { overflow-wrap: anywhere; hyphens: auto }
 [dir=rtl] .cs-rel a { padding: 18px 18px 18px 44px } [dir=rtl] .cs-rel .ar { right: auto; left: 18px; scale: -1 1 }
 /* Sözlükte çizimli terimler */
+/* Yatay ve masaüstü düzende sayfa başlığı büyük; telefonda boyut aynı kalır.
+   !important: bileşenlerdeki satır içi font-size'ı geçmek için */
+@media (min-width: 901px) and (orientation: landscape) {
+  .ph .phead h1 { font-size: clamp(52px, min(6vw, 11.5vh), 96px) !important; line-height: 1 }
+  .ph .ph-art h1 { font-size: clamp(46px, min(5.2vw, 10vh), 86px) !important; line-height: 1.04 }
+}

@@ -1,0 +1,858 @@
+@moment-diyagrami
+tr
+U Moment eğrisi, yük altındaki elemanın her noktasında ne kadar eğilme etkisi olduğunu gösterir. Eğri elemanın hangi yüzünün çekmeye çalıştığını da belirtir; donatı o yüze konur. Sürekli kirişte açıklıkta altta, mesnette üstte oluşur.
+N Projede mesnet ve açıklık donatısını moment şekline göre okuyun.
+N Eğrinin büyük olduğu yerde donatının artırıldığını kontrol edin.
+N Kalıp sökümünde konsol ve mesnet bölgelerini dikkatle izleyin.
+H Üst ve alt donatının yerini simetrik sanıp karıştırmak.
+O Revizyonda yük değiştiyse moment ve donatı kontrolünü yeniden isteyin.
+T Donatı boyları momente göre kesilirse gereksiz çelik kullanılmaz.
+Q Eğri neden üstte olur? | Mesnet üstünde eleman ters yöne eğilir ve üst yüz gerilir.
+Q Sıfır moment noktası nedir? | Eğrinin yön değiştirdiği, eğilmenin sıfır olduğu yerdir.
+S Yüklü bir raf tahtasının ortada sarkması, duvar dibinde ise tersine gerilmesi gibi.
+en
+U A moment diagram shows how much bending acts at every point of a loaded member. It also shows which face is in tension, where the steel goes. In a continuous beam it is bottom at mid span and top at supports.
+N Read support and span steel against the moment shape.
+N Check steel increases where the curve is large.
+N Watch cantilevers and supports when striking.
+H Assuming top and bottom steel are symmetrical and mixing them up.
+O If loads change in a revision, ask for a new moment and steel check.
+T Cutting bars to suit the moment avoids wasted steel.
+Q Why does the curve flip? | Over supports the member bends the other way.
+Q What is a zero moment point? | Where the curve changes side and bending is zero.
+S Like a loaded shelf sagging in the middle and stretching the other way at the wall.
+de
+U Die Momentenlinie zeigt an jeder Stelle die Biegebeanspruchung und die Zugseite, wo der Stahl liegt. Beim Durchlaufträger unten im Feld, oben über der Stütze.
+N Stütz- und Feldbewehrung mit der Momentenform vergleichen.
+N Mehr Stahl bei großem Moment prüfen.
+N Kragarme und Auflager beim Ausschalen beachten.
+H Obere und untere Lage für symmetrisch halten und vertauschen.
+O Bei Laständerung neue Bemessung anfordern.
+T Stablängen nach Momentenverlauf sparen Stahl.
+Q Warum wechselt die Seite? | Über der Stütze biegt das Bauteil andersherum.
+Q Was ist der Momentennullpunkt? | Wo die Linie die Seite wechselt.
+S Wie ein Regalbrett, das mittig durchhängt.
+fr
+U Le diagramme des moments montre la flexion en chaque point et la face tendue, où va l’acier. En poutre continue : en bas en travée, en haut sur appui.
+N Comparez aciers d’appui et de travée au diagramme.
+N Vérifiez le renfort là où le moment est fort.
+N Surveillez consoles et appuis au décoffrage.
+H Croire les nappes symétriques et les inverser.
+O Si les charges changent, redemandez le calcul.
+T Des barres coupées selon le moment économisent l’acier.
+Q Pourquoi la courbe s’inverse-t-elle ? | Sur appui l’élément plie dans l’autre sens.
+Q Moment nul ? | Là où la courbe change de côté.
+S Comme une étagère qui fléchit au milieu.
+es
+U El diagrama de momentos muestra la flexión en cada punto y la cara traccionada, donde va el acero. En viga continua: abajo en vano, arriba en apoyo.
+N Compare armado de apoyo y vano con el diagrama.
+N Revise el refuerzo donde el momento es alto.
+N Vigile voladizos y apoyos al desencofrar.
+H Creer las capas simétricas y confundirlas.
+O Si cambian las cargas, pida recalcular.
+T Cortar barras según el momento ahorra acero.
+Q ¿Por qué cambia de lado? | Sobre el apoyo la pieza se curva al revés.
+Q ¿Momento nulo? | Donde la curva cruza.
+S Como una balda que se comba en medio.
+ar
+U مخطط العزم يبين مقدار الانحناء عند كل نقطة والوجه المشدود الذي يوضع فيه الحديد. في الجسر المستمر أسفل وسط البحر وأعلى عند المسند.
+N قارن حديد المسند والبحر بشكل العزم.
+N تحقق من زيادة الحديد حيث العزم كبير.
+N راقب الكوابيل والمساند عند فك القالب.
+H ظن الطبقتين متماثلتين وتبديلهما.
+O إن تغيرت الأحمال فاطلب إعادة الحساب.
+T قص الأسياخ حسب العزم يوفر الحديد.
+Q لماذا تنقلب جهة المنحنى؟ | فوق المسند ينحني العنصر بالعكس.
+Q ما نقطة العزم الصفري؟ | حيث يغير المنحنى جهته.
+S مثل رف محمّل يتدلى وسطه.
+ru
+U Эпюра моментов показывает изгиб в каждой точке и растянутую грань, куда ставят сталь. В неразрезной балке — низ в пролёте, верх над опорой.
+N Сверяйте арматуру опор и пролётов с эпюрой.
+N Проверяйте усиление там, где момент велик.
+N Следите за консолями и опорами при распалубке.
+H Считать сетки симметричными и путать их.
+O При изменении нагрузок запросите пересчёт.
+T Длины стержней по эпюре экономят сталь.
+Q Почему меняется сторона? | Над опорой элемент гнётся наоборот.
+Q Что такое нулевая точка? | Где эпюра переходит на другую сторону.
+S Как полка, прогнувшаяся посередине.
+@gonye
+tr
+U Gönye, demir ucunun dik açıyla bükülmüş kısmıdır ve kenetlenme sağlar. Kolon filizinin temele oturtulmasında, kiriş üst donatısının uç mesnette sonlanmasında kullanılır. Gönye boyu ve büküm çapı çubuk çapına göre projede verilir.
+N Büküm mandreli çapını doğru seçin.
+N Temelde filiz gönyesini alt hasıra oturtup bağlayın.
+N Gönye boyunu projeden ölçüp kontrol edin.
+H Demiri küçük çapla keskin bükmek ya da ısıtarak bükmek. Çatlak oluşabilir.
+O Büküm listesinde gönye boyunu ayrı ölçü olarak gösterin.
+T Atölyede doğru bükülen demir sahada kesme ve yeniden bükme kaybını azaltır.
+Q Bükülen demir geri açılabilir mi? | Tekrar tekrar büküp açmak dayanımı zedeler; mühendise sorun.
+Q Gönye neden gerekli? | Düz boy yetmediğinde kenetlenme sağlar.
+S Askıdaki kancanın ucu gibi: düz tel kayar, kıvrık uç tutunur.
+en
+U A hook here is the end of a bar bent at a right angle to anchor it. It is used where column starters sit in the foundation and where beam top bars end at an edge support. Length and bend diameter follow the bar size on the drawing.
+N Choose the correct bending mandrel.
+N Seat and tie starter hooks on the bottom mesh.
+N Measure hook length against the drawing.
+H Bending sharply on a small pin or with heat. Cracks can form.
+O Show hook length as its own dimension in the bar list.
+T Correct shop bending reduces cutting and rebending waste.
+Q Can a bent bar be straightened? | Repeated bending damages it; ask the engineer.
+Q Why is it needed? | It gives anchorage where straight length is not enough.
+S Like the tip of a hook: straight wire slips, a bend holds.
+de
+U Der Winkelhaken ist das rechtwinklig abgebogene Stabende zur Verankerung, etwa bei Stützenanschlüssen im Fundament oder oberen Balkenstäben am Endauflager. Länge und Biegerolle richten sich nach dem Durchmesser.
+N Richtige Biegerolle wählen.
+N Anschlusshaken auf die untere Matte setzen und binden.
+N Hakenlänge nach Plan messen.
+H Mit kleinem Dorn oder unter Hitze biegen. Risse drohen.
+O Hakenlänge in der Biegeliste eigens angeben.
+T Sauberes Biegen im Werk mindert Verschnitt.
+Q Zurückbiegen erlaubt? | Wiederholtes Biegen schädigt; Ingenieur fragen.
+Q Wozu? | Verankerung, wenn die gerade Länge nicht reicht.
+S Wie die Spitze eines Hakens: gebogen hält.
+fr
+U Le retour d’équerre est le bout d’acier plié à angle droit pour l’ancrage : attentes de poteaux en fondation, aciers hauts en appui de rive. Longueur et mandrin selon le diamètre.
+N Choisissez le bon mandrin.
+N Posez et ligaturez les retours sur la nappe basse.
+N Mesurez la longueur au plan.
+H Plier serré ou à chaud. Des fissures apparaissent.
+O Cotez le retour à part dans la nomenclature.
+T Un façonnage juste réduit les chutes.
+Q Peut-on redresser ? | Les pliages répétés abîment ; demandez à l’ingénieur.
+Q Pourquoi ? | Pour ancrer quand la longueur droite manque.
+S Comme la pointe d’un crochet.
+es
+U La patilla es el extremo doblado a 90° para anclar: esperas de pilar en cimentación y barras superiores en apoyo extremo. Longitud y mandril según diámetro.
+N Use el mandril correcto.
+N Apoye y ate las patillas en la malla inferior.
+N Mida la longitud en plano.
+H Doblar muy cerrado o con calor. Puede fisurar.
+O Acote la patilla aparte en el despiece.
+T Buen doblado en taller reduce desperdicio.
+Q ¿Se puede enderezar? | Doblar varias veces daña; consulte.
+Q ¿Para qué? | Anclar cuando no alcanza la longitud recta.
+S Como la punta de un gancho.
+ar
+U الرجل هي طرف القضيب المثني بزاوية قائمة للتثبيت، كأسياخ الأعمدة في الأساس والحديد العلوي عند المسند الطرفي. طولها وقطر الثني حسب قطر القضيب.
+N اختر قطر بكرة الثني الصحيح.
+N أسند الأرجل على الشبكة السفلية واربطها.
+N قِس الطول حسب المخطط.
+H ثني حاد أو بالحرارة. قد تنشأ شقوق.
+O بيّن طول الرجل بُعدًا مستقلًا في الجدول.
+T الثني الصحيح في الورشة يقلل الهالك.
+Q هل يُعاد فرده؟ | تكرار الثني يضر؛ اسأل المهندس.
+Q لماذا تلزم؟ | للتثبيت حين لا يكفي الطول المستقيم.
+S مثل طرف الخطاف: المثني يمسك.
+ru
+U Лапка — конец стержня, отогнутый под прямым углом для анкеровки: выпуски колонн в фундаменте, верхние стержни балок на крайней опоре. Длина и оправка зависят от диаметра.
+N Подберите оправку.
+N Опирайте лапки на нижнюю сетку и вяжите.
+N Проверьте длину по чертежу.
+H Гнуть круто или с нагревом. Появятся трещины.
+O Задавайте длину лапки отдельным размером.
+T Точная гибка в цехе снижает отходы.
+Q Можно разгибать? | Повторный изгиб вредит; спросите инженера.
+Q Зачем? | Когда прямой анкеровки не хватает.
+S Как кончик крюка: загнутый держит.
+@kaynakli-baglanti
+tr
+U Kaynaklı bağlantıda çelik parçaların birleşim yeri ilave metalle eritilerek kaynatılır. Köşe ve küt kaynak en yaygın tiplerdir. Kalitesi kaynakçının belgesine, yöntem şartnamesine ve muayeneye bağlıdır.
+N Kaynak sembolünü ve kalınlığını projeden okuyun.
+N Belgeli kaynakçı ve onaylı elektrot kullanın.
+N Cürufu temizleyip görsel muayene, gerekiyorsa tahribatsız test yaptırın.
+H Yağlı, paslı ya da ıslak yüzeye kaynak atmak. Gözenek oluşur.
+O Kaynak haritası çıkarın; muayene sonuçlarını numara ile eşleştirin.
+T Mümkün olanı atölyede kaynatmak sahada düzeltme giderini azaltır.
+Q Tahribatsız muayene ne demek? | Parçaya zarar vermeden ultrason ya da manyetik testle kusur aramaktır.
+Q Cıvata mı kaynak mı? | Projedeki karar geçerlidir; sahada değiştirmek onay ister.
+S İki kâğıdı yapıştırmak gibi: yüzey kirliyse ne kadar sürerseniz sürün tutmaz.
+en
+U In a welded connection the steel joint is fused with filler metal. Fillet and butt welds are most common. Quality depends on welder qualification, procedure and inspection.
+N Read weld symbol and throat on the drawing.
+N Use qualified welders and approved consumables.
+N Remove slag, inspect visually and test non destructively where required.
+H Welding on oily, rusty or wet surfaces. Porosity results.
+O Make a weld map and link inspection results to numbers.
+T Welding in the shop where possible reduces site rework.
+Q What is non destructive testing? | Finding flaws with ultrasound or magnetics without damage.
+Q Bolt or weld? | The design decides; changing on site needs approval.
+S Like gluing paper: on a dirty surface it will not hold.
+de
+U Bei der Schweißverbindung wird die Fuge mit Zusatzwerkstoff verschmolzen. Kehl- und Stumpfnähte sind üblich. Die Güte hängt von Schweißerprüfung, Anweisung und Kontrolle ab.
+N Nahtsymbol und a-Maß aus dem Plan lesen.
+N Geprüfte Schweißer und zugelassene Zusätze einsetzen.
+N Schlacke entfernen, sichten, bei Bedarf zerstörungsfrei prüfen.
+H Auf öligen, rostigen oder nassen Flächen schweißen. Poren entstehen.
+O Schweißnahtplan mit Prüfnummern führen.
+T Werkstattschweißen reduziert Nacharbeit vor Ort.
+Q Zerstörungsfreie Prüfung? | Ultraschall oder Magnetpulver ohne Schaden.
+Q Schraube oder Naht? | Die Planung entscheidet; Änderung braucht Freigabe.
+S Wie Kleben auf Schmutz: hält nicht.
+fr
+U Dans l’assemblage soudé, le joint est fondu avec un métal d’apport. Cordons d’angle et soudures bout à bout sont courants. La qualité dépend de la qualification, du mode opératoire et du contrôle.
+N Lisez symbole et gorge au plan.
+N Soudeurs qualifiés et consommables agréés.
+N Ôtez le laitier, contrôlez, testez si exigé.
+H Souder sur une surface grasse, rouillée ou humide. Porosités.
+O Tenez un plan de soudure numéroté.
+T Souder à l’atelier limite les reprises.
+Q Contrôle non destructif ? | Ultrasons ou magnétoscopie sans dommage.
+Q Boulon ou soudure ? | Le projet décide ; changer requiert accord.
+S Comme coller sur une surface sale.
+es
+U En la unión soldada la junta se funde con material de aporte. Son habituales el cordón de ángulo y a tope. La calidad depende de la homologación, el procedimiento y la inspección.
+N Lea símbolo y garganta en plano.
+N Soldadores homologados y consumibles aprobados.
+N Quite escoria, inspeccione y ensaye si se exige.
+H Soldar sobre aceite, óxido o humedad. Salen poros.
+O Lleve un mapa de soldaduras numerado.
+T Soldar en taller reduce retrabajos.
+Q ¿Ensayo no destructivo? | Ultrasonidos o partículas sin dañar.
+Q ¿Tornillo o soldadura? | Lo decide el proyecto; cambiar requiere aprobación.
+S Como pegar sobre suciedad: no agarra.
+ar
+U في الوصلة الملحومة يُصهر مفصل الفولاذ مع معدن الإضافة. اللحام الزاوي والتقابلي هما الأشيع. الجودة تعتمد على تأهيل اللحام وطريقة العمل والفحص.
+N اقرأ رمز اللحام وسماكته من المخطط.
+N استخدم لحامين مؤهلين ومواد معتمدة.
+N أزل الخبث وافحص بصريًا واختبر دون إتلاف عند اللزوم.
+H اللحام على سطح زيتي أو صدئ أو مبلل. تنشأ مسام.
+O أعدّ خريطة لحام مرقمة واربط بها النتائج.
+T اللحام في الورشة يقلل إعادة العمل في الموقع.
+Q ما الفحص غير المتلف؟ | كشف العيوب بالموجات أو المغناطيس دون ضرر.
+Q برغي أم لحام؟ | المشروع يقرر والتغيير يحتاج اعتمادًا.
+S مثل اللصق على سطح متسخ: لا يثبت.
+ru
+U В сварном соединении стык сплавляют с присадочным металлом. Чаще всего угловые и стыковые швы. Качество зависит от аттестации, технологии и контроля.
+N Прочитайте обозначение и катет по чертежу.
+N Аттестованные сварщики и одобренные материалы.
+N Удалите шлак, осмотрите, при необходимости проверьте неразрушающе.
+H Варить по маслу, ржавчине или влаге. Появятся поры.
+O Ведите схему швов с номерами.
+T Сварка в цехе сокращает переделки.
+Q Что такое неразрушающий контроль? | Ультразвук или магнитный метод без повреждения.
+Q Болт или сварка? | Решает проект, замена требует согласования.
+S Как клеить по грязи: не держит.
+@ongerme-halati
+tr
+U Öngerme halatı, yüksek dayanımlı ince tellerin birlikte bükülmesiyle oluşur. Gerilip bırakılınca betona basınç verir; böylece yük altında oluşacak çekme azalır. Uzun açıklıklı kirişlerde, prefabrik döşemelerde ve köprülerde kullanılır.
+N Halat sınıfını ve çapını belgeden kontrol edin.
+N Germe sırasını ve kuvvetini projeden uygulayın.
+N Her halat için kuvvet ve uzama kaydı tutun.
+H Halatı kaynak kıvılcımından ya da sivri kenardan korumamak. Kopabilir.
+O Germe tutanaklarını hesaplanan uzama ile karşılaştırıp arşivleyin.
+T Germe kaydının düzenli tutulması sonradan yapılacak araştırma ve test giderini önler.
+Q Normal demirden farkı ne? | Çok daha yüksek dayanımlıdır ve bilerek gerilir.
+Q Germe sırasında neden hizada durulmaz? | Kopan halat büyük enerjiyle fırlayabilir.
+S Gerilmiş lastik gibi: ne kadar çektiğinizi bilmeden bırakmak tehlikelidir.
+en
+U Prestressing strand is made of high strength wires twisted together. Tensioned and released, it puts concrete into compression and reduces tension under load. It is used in long span beams, precast slabs and bridges.
+N Check grade and size on certificates.
+N Follow the stressing order and force in the design.
+N Record force and elongation for each strand.
+H Not protecting strand from weld sparks or sharp edges. It may snap.
+O Compare stressing records with calculated elongation and file them.
+T Good records avoid later investigation and testing costs.
+Q How is it different from rebar? | Much stronger and deliberately tensioned.
+Q Why stay out of line during stressing? | A broken strand can fly with great energy.
+S Like a stretched rubber band: release it without knowing the pull and it is dangerous.
+de
+U Spannlitze besteht aus verdrillten hochfesten Drähten. Gespannt und verankert drückt sie den Beton zusammen und mindert Zug unter Last. Einsatz bei weiten Trägern, Fertigteildecken, Brücken.
+N Güte und Durchmesser am Zeugnis prüfen.
+N Spannfolge und -kraft nach Plan.
+N Kraft und Dehnweg je Litze protokollieren.
+H Litze nicht vor Schweißfunken oder Kanten schützen. Sie kann reißen.
+O Spannprotokolle mit Rechenwerten vergleichen und ablegen.
+T Gute Protokolle ersparen spätere Untersuchungen.
+Q Unterschied zum Betonstahl? | Viel fester und gezielt vorgespannt.
+Q Warum nicht in der Flucht stehen? | Eine reißende Litze schnellt heraus.
+S Wie ein gespanntes Gummiband.
+fr
+U Le toron de précontrainte réunit des fils à haute résistance. Tendu puis ancré, il comprime le béton et réduit la traction sous charge : grandes portées, dalles préfabriquées, ponts.
+N Vérifiez classe et diamètre au certificat.
+N Suivez l’ordre et la force de mise en tension.
+N Notez force et allongement de chaque toron.
+H Ne pas protéger du soudage ou des arêtes. Il peut rompre.
+O Comparez les PV aux allongements calculés.
+T De bons relevés évitent des essais ultérieurs.
+Q Différence avec l’acier ordinaire ? | Bien plus résistant et tendu volontairement.
+Q Pourquoi ne pas rester dans l’axe ? | Un toron rompu part violemment.
+S Comme un élastique tendu.
+es
+U El cordón de pretensado son alambres de alta resistencia trenzados. Tesado y anclado comprime el hormigón y reduce la tracción: grandes luces, placas prefabricadas, puentes.
+N Verifique clase y diámetro.
+N Siga orden y fuerza de tesado.
+N Registre fuerza y alargamiento por cordón.
+H No protegerlo de chispas o aristas. Puede romper.
+O Compare partes de tesado con lo calculado.
+T Buenos registros evitan ensayos posteriores.
+Q ¿Diferencia con la armadura? | Mucho más resistente y tensado a propósito.
+Q ¿Por qué no situarse en línea? | Un cordón roto sale disparado.
+S Como una goma estirada.
+ar
+U كابل سبق الإجهاد أسلاك عالية المقاومة مجدولة. يُشد ثم يُثبت فيضغط الخرسانة ويقلل الشد تحت الحمل، ويستخدم في البحور الطويلة والبلاطات الجاهزة والجسور.
+N تحقق من الرتبة والقطر من الشهادة.
+N اتبع ترتيب وقوة الشد.
+N سجّل القوة والاستطالة لكل كابل.
+H ترك الكابل دون حماية من شرر اللحام أو الحواف. قد ينقطع.
+O قارن محاضر الشد بالاستطالة المحسوبة واحفظها.
+T السجلات الجيدة تغني عن فحوص لاحقة.
+Q ما الفرق عن حديد التسليح؟ | أقوى بكثير ويُشد عمدًا.
+Q لماذا لا نقف على خطه؟ | الكابل المقطوع ينطلق بقوة.
+S مثل مطاط مشدود.
+ru
+U Арматурный канат свит из высокопрочных проволок. Натянутый и заанкеренный, он обжимает бетон и уменьшает растяжение: большие пролёты, сборные плиты, мосты.
+N Проверьте класс и диаметр по сертификату.
+N Соблюдайте порядок и усилие натяжения.
+N Записывайте усилие и удлинение каждого каната.
+H Не защищать от искр и острых кромок. Может лопнуть.
+O Сравнивайте акты натяжения с расчётом.
+T Хорошие записи избавляют от проверок позже.
+Q Чем отличается от арматуры? | Гораздо прочнее и натягивается намеренно.
+Q Почему не стоять на оси? | Оборванный канат вылетает с силой.
+S Как натянутая резинка.
+@ardgerme-kilifi
+tr
+U Kılıf, ardgerme halatının beton içinde serbest hareket edeceği boşluğu oluşturur. Çelik saç ya da plastik borudan yapılır, projedeki eğriye göre sabitlenir. Germeden sonra içine şerbet enjekte edilerek halat korozyondan korunur.
+N Kılıf güzergâhını projedeki yüksekliklere göre sehpalarla sabitleyin.
+N Ek yerlerini bantlayıp sızdırmaz yapın.
+N Döküm öncesi delik ve ezik kontrolü yapın.
+H Vibratörü kılıfa dayamak. Ezilir ya da yerinden kayar.
+O Kılıf yüksekliklerini döküm öncesi ölçüm tutanağına yazın.
+T Sağlam ek bandı tıkanan kılıfı açma giderinden çok ucuzdur.
+Q Halat ne zaman takılır? | Projeye göre döküm öncesi ya da sonrası.
+Q Enjeksiyon neden gerekli? | Boşluğu doldurup halatı paslanmaya karşı korur.
+S Perde kornişindeki kanal gibi: içi tıkanırsa perde yürümez.
+en
+U The duct forms the space in which a post tensioning tendon can move inside concrete. It is corrugated steel or plastic, fixed to the designed profile. After stressing, grout is injected to protect the tendon.
+N Fix the profile with chairs to the design heights.
+N Tape joints so they are watertight.
+N Check for holes and dents before pouring.
+H Resting the vibrator on the duct. It crushes or shifts.
+O Record duct heights before the pour.
+T Good joint tape is far cheaper than clearing a blocked duct.
+Q When is the tendon inserted? | Before or after pouring, per design.
+Q Why grout? | It fills voids and protects against corrosion.
+S Like a curtain track: if it is blocked the curtain will not run.
+de
+U Das Hüllrohr schafft den Hohlraum, in dem das Spannglied sich bewegen kann. Es besteht aus Wellblech oder Kunststoff und folgt dem geplanten Verlauf. Nach dem Spannen wird Mörtel verpresst.
+N Höhenlage mit Stützen nach Plan fixieren.
+N Stöße dicht abkleben.
+N Vor dem Betonieren auf Löcher und Beulen prüfen.
+H Rüttler ans Rohr halten. Es wird gedrückt oder verschoben.
+O Höhen vor dem Betonieren protokollieren.
+T Gutes Klebeband ist billiger als Freibohren.
+Q Wann kommt die Litze rein? | Vor oder nach dem Betonieren.
+Q Warum verpressen? | Füllt Hohlräume, schützt vor Korrosion.
+S Wie eine Vorhangschiene: verstopft läuft nichts.
+fr
+U La gaine crée le vide où le câble de post-contrainte peut coulisser. En acier ondulé ou plastique, elle suit le tracé prévu ; après tension on injecte un coulis.
+N Calez le tracé sur chaises aux cotes.
+N Étanchez les raccords au ruban.
+N Cherchez trous et écrasements avant coulage.
+H Poser le vibrateur sur la gaine. Elle s’écrase ou se déplace.
+O Relevez les hauteurs avant coulage.
+T Un bon ruban coûte moins qu’un débouchage.
+Q Quand enfiler le câble ? | Avant ou après coulage.
+Q Pourquoi injecter ? | Remplir et protéger de la corrosion.
+S Comme un rail de rideau bouché.
+es
+U La vaina forma el hueco donde el tendón de postesado puede moverse. Es de chapa corrugada o plástico y sigue el trazado previsto; tras tesar se inyecta lechada.
+N Fije el trazado con apoyos a las cotas.
+N Selle las uniones con cinta.
+N Revise agujeros y abolladuras antes de hormigonar.
+H Apoyar el vibrador en la vaina. Se aplasta o mueve.
+O Registre las cotas antes del vertido.
+T Una buena cinta cuesta menos que desatascar.
+Q ¿Cuándo entra el cable? | Antes o después, según proyecto.
+Q ¿Por qué inyectar? | Rellena y protege de la corrosión.
+S Como un riel de cortina atascado.
+ar
+U الغمد يشكل الفراغ الذي يتحرك فيه كابل الشد اللاحق داخل الخرسانة، وهو من الصاج المموج أو البلاستيك ويتبع المسار المصمم، وبعد الشد يُحقن بالملاط.
+N ثبّت المسار بالكراسي على المناسيب.
+N أحكم الوصلات بالشريط.
+N افحص الثقوب والانبعاجات قبل الصب.
+H ملامسة الهزاز للغمد. ينسحق أو ينزاح.
+O سجّل المناسيب قبل الصب.
+T الشريط الجيد أرخص بكثير من تسليك غمد مسدود.
+Q متى يُدخل الكابل؟ | قبل الصب أو بعده حسب المشروع.
+Q لماذا الحقن؟ | لملء الفراغ والحماية من الصدأ.
+S مثل سكة الستارة المسدودة.
+ru
+U Каналообразователь создаёт полость, где может двигаться напрягаемый канат. Это гофрированная сталь или пластик по проектной траектории; после натяжения канал инъецируют раствором.
+N Закрепите траекторию на подставках по отметкам.
+N Герметизируйте стыки лентой.
+N Перед бетонированием ищите дыры и вмятины.
+H Прислонять вибратор к каналу. Сомнётся или сместится.
+O Фиксируйте отметки до бетонирования.
+T Хорошая лента дешевле прочистки.
+Q Когда заводят канат? | До или после бетонирования.
+Q Зачем инъекция? | Заполнить и защитить от коррозии.
+S Как забитый карниз для штор.
+@gerilme
+tr
+U Gerilme, kuvvetin etkidiği alana bölünmesiyle bulunur ve genelde MPa ile ifade edilir. Basınç, çekme ve kayma gerilmesi olarak incelenir. Malzeme dayanımı aşılmasın diye hesapta güvenlik katsayıları kullanılır.
+N Yükün hangi alana aktarıldığını projeden görün.
+N Küçük alana binen yüklerde dağıtma plakası kullanın.
+N Delik ve keskin köşelerde gerilme yığılmasını unutmayın.
+H Geçici yükü ince döşemede tek noktaya koymak. Zımbalama riski doğar.
+O Ağır ekipman yerleşimi için döşeme kontrol hesabı isteyin.
+T Küçük bir altlık plakası, ezilen beton onarımından çok ucuzdur.
+Q Kuvvet ile gerilme farkı ne? | Gerilme, kuvvetin birim alandaki payıdır.
+Q Birimi nedir? | MPa, yani N/mm².
+S Sivri topuk ile düz taban farkı gibi: aynı kilo, küçük alanda zemine daha çok batar.
+en
+U Stress is force divided by the area it acts on, usually in MPa. It can be compression, tension or shear. Safety factors keep it below material strength.
+N See in the design which area takes the load.
+N Use spreader plates for loads on small areas.
+N Remember stress concentrates at holes and sharp corners.
+H Placing a temporary load on one point of a thin slab. Punching risk.
+O Ask for a slab check for heavy equipment.
+T A small base plate is far cheaper than repairing crushed concrete.
+Q Force versus stress? | Stress is force per unit area.
+Q Unit? | MPa, that is N/mm².
+S Like a stiletto versus a flat sole: same weight, more pressure.
+de
+U Spannung ist Kraft durch Fläche, meist in MPa, als Druck, Zug oder Schub. Sicherheitsbeiwerte halten sie unter der Festigkeit.
+N Lastfläche im Plan ansehen.
+N Bei kleinen Flächen Lastverteilplatten nutzen.
+N Spannungsspitzen an Löchern und Ecken beachten.
+H Eine Baulast punktförmig auf dünne Decke stellen. Durchstanzgefahr.
+O Für schweres Gerät Deckennachweis verlangen.
+T Eine Unterlegplatte ist billiger als Betonsanierung.
+Q Kraft und Spannung? | Spannung ist Kraft je Fläche.
+Q Einheit? | MPa gleich N/mm².
+S Wie Stöckelschuh gegen flache Sohle.
+fr
+U La contrainte est la force divisée par la surface, en MPa : compression, traction, cisaillement. Des coefficients de sécurité la maintiennent sous la résistance.
+N Voyez au projet la surface qui reprend la charge.
+N Plaques de répartition sur petites surfaces.
+N Pensez aux concentrations aux trous et angles.
+H Poser une charge ponctuelle sur dalle mince. Poinçonnement.
+O Demandez une vérification pour les engins lourds.
+T Une platine coûte bien moins qu’un béton écrasé.
+Q Force ou contrainte ? | La contrainte est la force par unité d’aire.
+Q Unité ? | MPa, soit N/mm².
+S Comme un talon aiguille face à une semelle plate.
+es
+U La tensión es fuerza dividida por área, en MPa: compresión, tracción y cortante. Los coeficientes de seguridad la mantienen bajo la resistencia.
+N Vea en proyecto el área que recibe la carga.
+N Use placas de reparto en áreas pequeñas.
+N Recuerde las concentraciones en huecos y esquinas.
+H Cargar un punto de una losa fina. Riesgo de punzonamiento.
+O Pida comprobación para equipos pesados.
+T Una placa cuesta mucho menos que reparar hormigón aplastado.
+Q ¿Fuerza o tensión? | Tensión es fuerza por área.
+Q ¿Unidad? | MPa, es decir N/mm².
+S Como un tacón fino frente a una suela plana.
+ar
+U الإجهاد هو القوة مقسومة على المساحة ويقاس عادة بالميغاباسكال، ويكون ضغطًا أو شدًا أو قصًا. معاملات الأمان تبقيه دون مقاومة المادة.
+N انظر في المشروع إلى المساحة التي تستقبل الحمل.
+N استخدم صفائح توزيع للمساحات الصغيرة.
+N تذكر تركز الإجهاد عند الفتحات والزوايا الحادة.
+H وضع حمل مؤقت على نقطة في بلاطة رقيقة. خطر الثقب.
+O اطلب تحققًا للبلاطة قبل المعدات الثقيلة.
+T صفيحة صغيرة أرخص كثيرًا من إصلاح خرسانة مسحوقة.
+Q ما الفرق بين القوة والإجهاد؟ | الإجهاد قوة لكل وحدة مساحة.
+Q وحدته؟ | ميغاباسكال أي نيوتن/مم².
+S مثل الكعب الرفيع مقابل النعل المسطح.
+ru
+U Напряжение — это сила, делённая на площадь, обычно в МПа: сжатие, растяжение, сдвиг. Коэффициенты надёжности держат его ниже прочности.
+N Смотрите в проекте площадь передачи нагрузки.
+N На малых площадях ставьте распределительные плиты.
+N Помните о концентрации у отверстий и углов.
+H Ставить временный груз точкой на тонкую плиту. Риск продавливания.
+O Для тяжёлой техники запросите проверку плиты.
+T Подкладка намного дешевле ремонта смятого бетона.
+Q Сила и напряжение? | Напряжение — сила на единицу площади.
+Q Единица? | МПа, то есть Н/мм².
+S Как шпилька против плоской подошвы.
+@birim-uzama
+tr
+U Birim uzama, boy değişiminin ilk boya bölünmesidir ve birimsizdir; çoğunlukla binde ya da yüzde olarak yazılır. Gerilme ile birlikte malzemenin davranışını anlatır. Sünek malzeme kırılmadan önce çok uzar, gevrek malzeme az uzar.
+N Deney raporunda kopma uzamasını okuyun.
+N Demirde istenen en az uzama değerini şartnameden kontrol edin.
+N Uzun elemanlarda sıcaklıktan doğan boy değişimini derzle karşılayın.
+H Yalnız akma dayanımına bakıp uzamayı gözden kaçırmak.
+O Malzeme onayında uzama sonucunu dayanımla birlikte değerlendirin.
+T Sünek malzeme seçimi deprem sonrası onarım riskini azaltır.
+Q Uzama neden önemli? | Haber veren davranış kırılmadan önce uyarı süresi verir.
+Q Betonun uzaması yüksek mi? | Hayır, beton çekmede çok az uzar ve çatlar.
+S Sakız ile cam çubuk gibi: biri uzayarak, öteki birden kopar.
+en
+U Strain is the change in length divided by the original length; it has no unit and is often given per mille or percent. With stress it describes material behaviour. Ductile materials stretch a lot before failing, brittle ones little.
+N Read elongation at rupture on test reports.
+N Check the minimum elongation required for rebar.
+N Allow for thermal movement with joints in long elements.
+H Looking only at yield strength and ignoring elongation.
+O Assess elongation together with strength in material approval.
+T Ductile material lowers repair risk after earthquakes.
+Q Why does it matter? | It gives warning before failure.
+Q Does concrete stretch much? | No, it cracks at very small tensile strain.
+S Like chewing gum versus a glass rod: one stretches, the other snaps.
+de
+U Dehnung ist Längenänderung durch Ausgangslänge, ohne Einheit, oft in Promille oder Prozent. Mit der Spannung beschreibt sie das Verhalten: duktil dehnt viel, spröde wenig.
+N Bruchdehnung im Prüfbericht lesen.
+N Mindestdehnung für Betonstahl prüfen.
+N Temperaturbewegung mit Fugen aufnehmen.
+H Nur auf die Streckgrenze schauen.
+O Dehnung mit Festigkeit bewerten.
+T Duktiles Material senkt Schäden nach Beben.
+Q Warum wichtig? | Ankündigung vor dem Bruch.
+Q Dehnt Beton viel? | Nein, er reißt sehr früh.
+S Wie Kaugummi gegen Glasstab.
+fr
+U La déformation est la variation de longueur divisée par la longueur initiale, sans unité, souvent en pour mille ou pour cent. Avec la contrainte, elle décrit le comportement : ductile ou fragile.
+N Lisez l’allongement à rupture au PV.
+N Vérifiez l’allongement minimal des aciers.
+N Prévoyez des joints pour la dilatation.
+H Ne regarder que la limite élastique.
+O Jugez allongement et résistance ensemble.
+T Un matériau ductile réduit les réparations après séisme.
+Q Pourquoi important ? | Il prévient avant rupture.
+Q Le béton s’allonge-t-il ? | Très peu, il fissure.
+S Comme chewing-gum contre baguette de verre.
+es
+U La deformación unitaria es el cambio de longitud entre la longitud inicial, sin unidad, en milésimas o por ciento. Con la tensión describe el comportamiento: dúctil o frágil.
+N Lea el alargamiento de rotura en el ensayo.
+N Compruebe el mínimo exigido al acero.
+N Prevea juntas para la dilatación.
+H Mirar solo el límite elástico.
+O Valore alargamiento y resistencia juntos.
+T Material dúctil reduce reparaciones tras un sismo.
+Q ¿Por qué importa? | Avisa antes de romper.
+Q ¿El hormigón se estira? | Muy poco, fisura.
+S Como chicle frente a varilla de vidrio.
+ar
+U الانفعال هو تغير الطول مقسومًا على الطول الأصلي، بلا وحدة ويكتب غالبًا بالألف أو المئة. مع الإجهاد يصف سلوك المادة: المطيلة تستطيل كثيرًا والهشة قليلًا.
+N اقرأ استطالة الكسر في تقرير الفحص.
+N تحقق من الحد الأدنى المطلوب لحديد التسليح.
+N استوعب التمدد الحراري بفواصل.
+H النظر إلى مقاومة الخضوع وحدها.
+O قيّم الاستطالة مع المقاومة عند اعتماد المادة.
+T المادة المطيلة تقلل خطر الإصلاح بعد الزلازل.
+Q لماذا تهم؟ | تنذر قبل الانهيار.
+Q هل تستطيل الخرسانة كثيرًا؟ | لا، تتشقق مبكرًا.
+S مثل العلكة مقابل قضيب الزجاج.
+ru
+U Деформация — изменение длины, делённое на исходную; безразмерна, часто в промилле или процентах. Вместе с напряжением описывает поведение: пластичное или хрупкое.
+N Читайте удлинение при разрыве в протоколе.
+N Проверьте минимум для арматуры.
+N Компенсируйте температурные перемещения швами.
+H Смотреть только на предел текучести.
+O Оценивайте удлинение вместе с прочностью.
+T Пластичный материал снижает ремонт после землетрясения.
+Q Почему важно? | Предупреждает до разрушения.
+Q Бетон сильно тянется? | Нет, трескается рано.
+S Как жвачка и стеклянная палочка.
+@elastik-davranis
+tr
+U Elastik davranışta şekil değişimi yük ile birlikte artar ve yük kalkınca geri döner. Akma sınırı aşılırsa kalıcı şekil değişimi başlar; bu plastik bölgedir. Yapı günlük yükte elastik kalacak, büyük depremde ise kontrollü biçimde süneklik gösterecek şekilde tasarlanır.
+N Deneyde akma noktasını ve sonrasını ayırt edin.
+N Kalıcı sehim görürseniz yük kaynağını kayda alın.
+N Hasarlı elemanı mühendis değerlendirmeden kullanmayın.
+H Geri dönen küçük sehimle kalıcı hasarı birbirine karıştırmak.
+O Sehim ölçümlerini yük öncesi ve sonrası olarak kaydedin.
+T Erken teşhis, büyüyen kalıcı hasarın onarımından ucuzdur.
+Q Elastik modül nedir? | Gerilmenin birim uzamaya oranıdır ve rijitliği gösterir.
+Q Plastik davranış kötü mü? | Depremde enerji yutması için bazı bölgelerde istenir.
+S Yayı hafif çekip bırakınca eski hâline dönmesi, fazla çekince uzun kalması gibi.
+en
+U In elastic behaviour deformation grows with load and returns when the load is removed. Beyond yield, permanent deformation starts: the plastic range. Structures stay elastic under daily loads and show controlled ductility in strong earthquakes.
+N Tell yield and post yield apart in tests.
+N Record the load source if permanent deflection appears.
+N Do not use a damaged element without engineer review.
+H Confusing small recoverable deflection with permanent damage.
+O Record deflections before and after loading.
+T Early diagnosis is cheaper than repairing growing damage.
+Q What is the elastic modulus? | Stress over strain; it shows stiffness.
+Q Is plastic behaviour bad? | It is wanted in places to absorb quake energy.
+S Like a spring: stretch gently and it returns, too far and it stays long.
+de
+U Elastisch heißt: Verformung wächst mit der Last und geht zurück. Jenseits der Streckgrenze bleibt sie. Bauwerke bleiben im Alltag elastisch und reagieren bei starkem Beben kontrolliert duktil.
+N Streckgrenze im Versuch erkennen.
+N Bleibende Durchbiegung mit Ursache notieren.
+N Geschädigte Bauteile erst nach Prüfung nutzen.
+H Rückfederung mit bleibendem Schaden verwechseln.
+O Verformungen vor und nach Last messen.
+T Frühe Diagnose ist billiger.
+Q E-Modul? | Spannung durch Dehnung, Maß der Steifigkeit.
+Q Ist Plastizität schlecht? | Stellenweise gewollt für Energieaufnahme.
+S Wie eine Feder, die zu weit gezogen bleibt.
+fr
+U En comportement élastique la déformation suit la charge et disparaît au déchargement. Au-delà de la limite elle reste. L’ouvrage reste élastique au quotidien et ductile de façon maîtrisée au séisme.
+N Repérez la limite élastique à l’essai.
+N Notez la cause d’une flèche permanente.
+N N’utilisez pas un élément abîmé sans avis.
+H Confondre flèche réversible et dommage permanent.
+O Mesurez avant et après chargement.
+T Diagnostiquer tôt coûte moins.
+Q Module d’élasticité ? | Contrainte sur déformation, mesure la raideur.
+Q Plasticité mauvaise ? | Voulue à certains endroits pour dissiper.
+S Comme un ressort trop tiré.
+es
+U En comportamiento elástico la deformación crece con la carga y desaparece al quitarla. Pasado el límite queda permanente. La estructura es elástica a diario y dúctil de forma controlada en sismo.
+N Distinga la fluencia en el ensayo.
+N Anote la causa de una flecha permanente.
+N No use piezas dañadas sin revisión.
+H Confundir flecha recuperable con daño.
+O Mida antes y después de cargar.
+T Diagnosticar pronto sale barato.
+Q ¿Módulo elástico? | Tensión entre deformación, rigidez.
+Q ¿Es mala la plasticidad? | Se busca en zonas para disipar.
+S Como un muelle estirado de más.
+ar
+U في السلوك المرن يزداد التشوه مع الحمل ويزول برفعه. بعد حد الخضوع يصبح دائمًا. يُصمم المبنى ليبقى مرنًا في الأحمال اليومية ومطيلًا بشكل مضبوط في الزلزال القوي.
+N ميّز نقطة الخضوع في الفحص.
+N سجّل مصدر الحمل إن ظهر ترخيم دائم.
+N لا تستخدم عنصرًا متضررًا دون تقييم المهندس.
+H الخلط بين ترخيم يعود وضرر دائم.
+O قِس الترخيم قبل التحميل وبعده.
+T التشخيص المبكر أرخص من إصلاح ضرر متزايد.
+Q ما معامل المرونة؟ | الإجهاد على الانفعال ويدل على الصلابة.
+Q هل السلوك اللدن سيئ؟ | مطلوب في مواضع لامتصاص الطاقة.
+S مثل نابض شُد أكثر من اللازم فبقي طويلًا.
+ru
+U При упругой работе деформация растёт с нагрузкой и исчезает после снятия. За пределом текучести она остаётся. Здание в обычных условиях упруго, при сильном землетрясении управляемо пластично.
+N Различайте текучесть в испытании.
+N При остаточном прогибе фиксируйте источник нагрузки.
+N Повреждённый элемент не использовать без осмотра.
+H Путать упругий прогиб с повреждением.
+O Измеряйте до и после нагружения.
+T Ранняя диагностика дешевле.
+Q Модуль упругости? | Напряжение на деформацию, жёсткость.
+Q Плохо ли пластичность? | Местами нужна для поглощения энергии.
+S Как перетянутая пружина.
+@lazer-terazi
+tr
+U Lazer terazi, dönen ışınla sahada ortak bir yatay ya da düşey referans oluşturur. Alıcı ya da mira ile tek kişi birçok noktada kot okuyabilir. Şap, tavan, temel kalıbı ve dolgu işlerinde kullanılır.
+N Cihazı sağlam, titreşimsiz bir yere kurun.
+N Bilinen bir kottan kontrol okuması alın.
+N Alıcıyı mira üzerinde sabitleyip noktaları işaretleyin.
+H Kalibrasyonu yapılmamış cihazla bütün katın kotunu vermek.
+O Cihazın kalibrasyon tarihini kayıt altında tutun.
+T Tek kişilik ölçüm işçilik tasarrufu sağlar; doğru kot fazla şap ve harcı önler.
+Q Hatası ne kadar? | Modele göre değişir; üretici değerini uzaklıkla birlikte okuyun.
+Q Güneşte görülür mü? | Zor görülür; alıcı kullanılır.
+S Odada herkesin baktığı tek bir çizgi gibi: ölçü ona göre alınır.
+en
+U A rotating laser level creates one horizontal or vertical reference across the site. With a receiver or staff, one person can read many points. It is used for screeds, ceilings, footing forms and fill.
+N Set it up on a firm, vibration free spot.
+N Check against a known level.
+N Fix the receiver on the staff and mark points.
+H Setting a whole floor with an uncalibrated unit.
+O Keep the calibration date on record.
+T One person measuring saves labour and correct levels save screed.
+Q How accurate is it? | It depends on the model; read the maker value with distance.
+Q Visible in sun? | Hardly; use a receiver.
+S Like one line everyone in a room looks at.
+de
+U Ein Rotationslaser erzeugt eine gemeinsame waagerechte oder senkrechte Bezugsebene. Mit Empfänger und Latte misst eine Person viele Punkte: Estrich, Decken, Fundamente, Auffüllung.
+N Erschütterungsfrei aufstellen.
+N An bekannter Höhe kontrollieren.
+N Empfänger an der Latte fixieren.
+H Ein ganzes Geschoss mit ungeprüftem Gerät anlegen.
+O Kalibrierdatum dokumentieren.
+T Ein-Mann-Messung spart Lohn, richtige Höhen sparen Estrich.
+Q Genauigkeit? | Modellabhängig, Herstellerangabe je Entfernung.
+Q In der Sonne sichtbar? | Kaum, Empfänger nutzen.
+S Wie eine gemeinsame Linie im Raum.
+fr
+U Le niveau laser rotatif donne une référence horizontale ou verticale commune. Avec cellule et mire, une seule personne relève de nombreux points : chape, plafond, fondations, remblai.
+N Installez sur un support stable.
+N Contrôlez sur un niveau connu.
+N Fixez la cellule sur la mire.
+H Implanter un étage avec un appareil non étalonné.
+O Conservez la date d’étalonnage.
+T Mesurer seul économise ; de bons niveaux économisent la chape.
+Q Précision ? | Selon le modèle et la distance.
+Q Visible au soleil ? | Peu ; utilisez la cellule.
+S Comme une ligne commune dans la pièce.
+es
+U El nivel láser giratorio crea una referencia horizontal o vertical común. Con receptor y mira una persona toma muchos puntos: soleras, techos, cimientos, rellenos.
+N Monte sobre base firme.
+N Compruebe con una cota conocida.
+N Fije el receptor en la mira.
+H Replantear una planta con equipo sin calibrar.
+O Registre la fecha de calibración.
+T Medir solo ahorra mano de obra; buenas cotas ahorran mortero.
+Q ¿Precisión? | Según modelo y distancia.
+Q ¿Se ve al sol? | Apenas; use receptor.
+S Como una línea común en la sala.
+ar
+U ميزان الليزر الدوار ينشئ مرجعًا أفقيًا أو رأسيًا مشتركًا في الموقع. بالمستقبِل والقامة يقرأ شخص واحد نقاطًا كثيرة: اللياسة والأسقف وقوالب الأساس والردم.
+N ثبّته على موضع متين بلا اهتزاز.
+N تحقق من منسوب معلوم.
+N ثبّت المستقبِل على القامة وعلّم النقاط.
+H ضبط دور كامل بجهاز غير معاير.
+O احفظ تاريخ المعايرة.
+T القياس بشخص واحد يوفر العمالة والمنسوب الصحيح يوفر المونة.
+Q ما دقته؟ | حسب الطراز والمسافة.
+Q هل يُرى في الشمس؟ | بصعوبة؛ استخدم المستقبِل.
+S مثل خط واحد ينظر إليه الجميع.
+ru
+U Ротационный лазерный нивелир даёт общую горизонтальную или вертикальную базу. С приёмником и рейкой один человек берёт много точек: стяжка, потолки, опалубка фундаментов, засыпка.
+N Ставьте на устойчивое место без вибрации.
+N Проверяйте по известной отметке.
+N Закрепите приёмник на рейке.
+H Разбивать этаж неповеренным прибором.
+O Храните дату поверки.
+T Замер одним человеком экономит труд, верные отметки — раствор.
+Q Точность? | Зависит от модели и расстояния.
+Q Виден на солнце? | Плохо, нужен приёмник.
+S Как одна общая черта в комнате.
+@kenar-bandi
+tr
+U Kenar bandı, şapın duvar ve kolonlara doğrudan değmesini engeller. Genleşmeye yer bırakır ve adım sesinin yapıya geçmesini azaltır. Yüzer döşemede, özellikle yerden ısıtmalı şapta gereklidir.
+N Bandı şaptan önce tüm çevreye ve kolon diplerine yapıştırın.
+N Köşelerde ve kapı eşiklerinde süreklilik sağlayın.
+N Fazlasını kaplama bittikten sonra kesin.
+H Bandı şaptan önce kesip yüksekliği kaplamadan kısa bırakmak. Harç kaçar.
+O Kalemi metraja uzunluk olarak ayrı yazın.
+T Ucuz bir şerit, çatlayan seramiği ve ses şikâyetini önler.
+Q Sadece yerden ısıtmada mı gerekli? | Hayır, ses yalıtımlı yüzer şapta da gerekir.
+Q Kalınlığı ne kadar? | Projede ve üretici föyünde verilir.
+S Kapı ile kasa arasındaki boşluk gibi: biraz pay bırakmazsanız sıkışır.
+en
+U Edge strip stops screed touching walls and columns directly. It leaves room for expansion and reduces impact sound transfer. It is needed for floating floors, especially with underfloor heating.
+N Fix it round all walls and columns before screeding.
+N Keep it continuous at corners and thresholds.
+N Trim the excess after the finish is laid.
+H Cutting it low before the finish. Mortar gets behind it.
+O Measure it as a separate length item.
+T A cheap strip prevents cracked tiles and noise complaints.
+Q Only with underfloor heating? | No, also for acoustic floating screed.
+Q How thick? | As given in design and data sheet.
+S Like the gap between door and frame: without clearance it jams.
+de
+U Der Randdämmstreifen trennt Estrich von Wänden und Stützen, lässt Ausdehnung zu und mindert Trittschall. Nötig bei schwimmendem Estrich, besonders mit Fußbodenheizung.
+N Vor dem Estrich rundum ansetzen.
+N Ecken und Türschwellen lückenlos führen.
+N Überstand erst nach dem Belag abschneiden.
+H Zu früh abschneiden. Mörtel läuft dahinter.
+O Als eigene Meterposition führen.
+T Ein billiger Streifen verhindert Risse und Beschwerden.
+Q Nur bei Heizung? | Auch beim schallentkoppelten Estrich.
+Q Wie dick? | Nach Planung und Datenblatt.
+S Wie das Spiel zwischen Tür und Zarge.
+fr
+U La bande périphérique sépare la chape des murs et poteaux, permet la dilatation et réduit les bruits de choc. Indispensable en chape flottante, surtout chauffante.
+N Posez-la tout autour avant la chape.
+N Continuité aux angles et seuils.
+N Arasez après le revêtement.
+H La couper trop tôt. Le mortier passe derrière.
+O Métrez-la en linéaire à part.
+T Une bande bon marché évite fissures et plaintes.
+Q Seulement avec plancher chauffant ? | Non, aussi pour l’acoustique.
+Q Épaisseur ? | Selon projet et fiche.
+S Comme le jeu entre porte et huisserie.
+es
+U La banda perimetral separa la solera de muros y pilares, permite dilatar y reduce el ruido de impacto. Necesaria en suelo flotante, sobre todo radiante.
+N Colóquela en todo el contorno antes de la solera.
+N Continuidad en esquinas y umbrales.
+N Recorte tras el pavimento.
+H Cortarla antes. El mortero se cuela.
+O Mídala como partida lineal.
+T Una tira barata evita grietas y quejas.
+Q ¿Solo con suelo radiante? | No, también acústico.
+Q ¿Grosor? | Según proyecto y ficha.
+S Como la holgura de una puerta.
+ar
+U شريط الحافة يمنع ملامسة اللياسة للجدران والأعمدة، فيسمح بالتمدد ويقلل انتقال صوت الخطوات. ضروري في الأرضيات العائمة خاصة مع التدفئة الأرضية.
+N ألصقه حول المحيط كاملًا قبل اللياسة.
+N حافظ على استمراره عند الزوايا والعتبات.
+N قص الزائد بعد التشطيب.
+H قصه قبل التبليط فتتسرب المونة خلفه.
+O اذكره بندًا طوليًا منفصلًا في الحصر.
+T شريط رخيص يمنع تشقق البلاط وشكاوى الضجيج.
+Q هل يلزم فقط مع التدفئة؟ | لا، أيضًا للعزل الصوتي.
+Q كم سماكته؟ | حسب المشروع ونشرة المصنع.
+S مثل الخلوص بين الباب وإطاره.
+ru
+U Кромочная лента отделяет стяжку от стен и колонн, даёт расширяться и снижает ударный шум. Нужна в плавающих полах, особенно с тёплым полом.
+N Клейте по всему периметру до стяжки.
+N Без разрывов в углах и порогах.
+N Излишек срезайте после покрытия.
+H Срезать рано. Раствор затечёт за ленту.
+O Считайте отдельной погонной позицией.
+T Дешёвая лента избавляет от трещин и жалоб.
+Q Только с тёплым полом? | Нет, и для звукоизоляции.
+Q Толщина? | По проекту и паспорту.
+S Как зазор между дверью и коробкой.
+@mastar
+tr
+U Mastar, uzun ve düz bir alüminyum ya da ahşap profildir. Kot verilmiş şap anolarının ve sıva kılavuzlarının üzerinde çekilerek fazla malzemeyi sıyırır ve düzlem oluşturur. Düzlük kontrolünde de kullanılır.
+N Kılavuz kotlarını lazerle kontrol edin.
+N Mastarı iki kılavuz üstünde testere hareketiyle çekin.
+N İş bitince yıkayıp düz bir yerde saklayın.
+H Eğilmiş ya da harç yapışmış mastarla çalışmak.
+O Kabul ölçümünde 2 m mastar altındaki açıklığı tolerans ile kaydedin.
+T Düz yüzey, sonradan tamir harcı ve kalın yapıştırıcı masrafını azaltır.
+Q Boyu ne olmalı? | Anonun genişliğine göre; kontrol için genelde 2 m kullanılır.
+Q Perdah aletinden farkı ne? | Mastar düzlemi kurar, mala ve perdah yüzeyi sıklaştırır.
+S Pastanın üstündeki kremayı cetvelle sıyırmak gibi.
+en
+U A screed board is a long straight aluminium or timber section. Drawn over levelled screed bays or plaster guides it strikes off excess and forms a plane. It is also used to check flatness.
+N Check guide levels with a laser.
+N Draw it in a sawing motion on two guides.
+N Wash it and store it flat.
+H Working with a bent or mortar caked board.
+O Record the gap under a 2 m straightedge against tolerance.
+T A flat surface cuts repair mortar and thick adhesive costs.
+Q How long? | To suit the bay; 2 m is common for checks.
+Q Versus a trowel? | It forms the plane, the trowel compacts the surface.
+S Like levelling cake cream with a ruler.
+de
+U Die Abziehlatte ist ein langes gerades Profil. Über Lehren gezogen streift sie überschüssiges Material ab und bildet eine Ebene; sie dient auch zur Ebenheitskontrolle.
+N Lehrenhöhen mit Laser prüfen.
+N Mit Sägebewegung abziehen.
+N Reinigen und gerade lagern.
+H Mit krummer oder verkrusteter Latte arbeiten.
+O Stichmaß unter der 2-m-Latte dokumentieren.
+T Ebene Flächen sparen Ausgleichsmasse.
+Q Wie lang? | Nach Feldbreite, zur Prüfung oft 2 m.
+Q Unterschied zur Kelle? | Latte bildet die Ebene, Kelle verdichtet.
+S Wie Sahne mit dem Lineal abstreichen.
+fr
+U La règle est un profilé long et droit. Tirée sur des repères de chape ou d’enduit, elle enlève l’excédent et forme un plan ; elle sert aussi au contrôle de planéité.
+N Vérifiez les repères au laser.
+N Tirez en mouvement de scie.
+N Lavez et rangez à plat.
+H Travailler avec une règle tordue ou encroûtée.
+O Notez le jeu sous la règle de 2 m.
+T Une surface plane économise le ragréage.
+Q Quelle longueur ? | Selon la travée ; 2 m pour le contrôle.
+Q Différence avec la truelle ? | La règle crée le plan, la truelle serre.
+S Comme araser la crème d’un gâteau.
+es
+U La regla es un perfil largo y recto. Pasada sobre maestras retira el sobrante y forma el plano; también controla la planeidad.
+N Verifique las maestras con láser.
+N Tire con movimiento de sierra.
+N Lave y guarde plana.
+H Usar una regla torcida o con costra.
+O Registre la flecha bajo la regla de 2 m.
+T Superficie plana ahorra mortero de reparación.
+Q ¿Largo? | Según paño; 2 m para control.
+Q ¿Y la llana? | La regla nivela, la llana compacta.
+S Como alisar la nata de una tarta.
+ar
+U المسطرة مقطع طويل مستقيم تُسحب فوق دلائل اللياسة أو الأرضية فتزيل الزائد وتشكل مستوى، وتستخدم أيضًا لفحص الاستواء.
+N تحقق من مناسيب الدلائل بالليزر.
+N اسحبها بحركة منشارية على دليلين.
+N اغسلها واحفظها مستوية.
+H العمل بمسطرة منحنية أو عليها مونة.
+O سجّل الفراغ تحت مسطرة 2 م مقارنة بالسماح.
+T السطح المستوي يوفر مونة الإصلاح واللاصق السميك.
+Q كم طولها؟ | حسب عرض المساحة، و2 م شائعة للفحص.
+Q ما الفرق عن المالج؟ | المسطرة تصنع المستوى والمالج يرص السطح.
+S مثل تسوية كريمة الكعكة بمسطرة.
+ru
+U Правило — длинный прямой профиль. Ведя по маякам, им снимают излишки и формируют плоскость; им же проверяют ровность.
+N Проверьте маяки лазером.
+N Ведите пилящим движением.
+N Мойте и храните ровно.
+H Работать кривым или залипшим правилом.
+O Фиксируйте зазор под 2-метровым правилом.
+T Ровная поверхность экономит ремонтный раствор.
+Q Какой длины? | По ширине захватки; 2 м для контроля.
+Q Отличие от кельмы? | Правило задаёт плоскость, кельма уплотняет.
+S Как разровнять крем линейкой.

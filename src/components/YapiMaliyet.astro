@@ -22,6 +22,7 @@ const SINIF_AD: Record<string, [string, string]> = { I: ['I. sınıf', 'Class I'
 const post = href('/yazilar/yapi-yaklasik-birim-maliyetleri-2026', lang);
 const faq = [T(['Yapı yaklaşık birim maliyeti nedir?', `Çevre, Şehircilik ve İklim Değişikliği Bakanlığı'nın her yıl yayımladığı, yapı sınıfı ve grubuna göre metrekare başına yaklaşık maliyettir. ${YIL} değerleri ${RG.uzun} tarihli, ${RG.sayi} sayılı Resmî Gazete'de yayımlandı.`], ['What is the approximate building unit cost?', `It is the per-m² cost that Türkiye's Ministry of Environment, Urbanisation and Climate Change publishes every year by building class and group. The ${YIL} values were published in the Official Gazette no. ${RG.sayi} of ${RG.tarih}.`]), T(['Bu değerler neyi içerir?', 'Birim maliyetlere %15 genel gider ve %10 yüklenici kârı dahildir; KDV dahil değildir. Arsa bedeli, proje ve ruhsat giderleri bu rakamın dışındadır.'], ['What do the values include?', 'Unit costs include 15% overheads and 10% contractor profit; VAT is not included. Land, design and permit costs are outside this figure.']), T(['Nerede kullanılır?', 'Mimarlık ve mühendislik hizmet bedelleri, ruhsat ve harç hesapları ile ilk aşama bütçe kontrolünde referans alınır. Yapı denetim hizmet bedeli Haziran 2025’ten beri yönetmelikteki ayrı birim maliyetlerle hesaplanır.'], ['Where is it used?', 'It is the reference for architecture and engineering fees, permit charges and early-stage budget checks in Türkiye. Building inspection fees have used separate unit costs set by regulation since June 2025.']), T(['Gerçek inşaat maliyetini verir mi?', 'Hayır. Bir yönetmelik referansıdır; piyasa fiyatı, yapı kalitesi ve zemin koşulları gerçek maliyeti değiştirir. Kaba yapı için kalem kalem hesap isterseniz kaba inşaat maliyeti aracını kullanabilirsiniz.'], ['Is it the real construction cost?', 'No. It is a regulatory reference; market prices, quality and ground conditions change the real cost. For an item-by-item frame estimate, use the structural frame cost calculator.'])];
 const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }, { '@type': 'WebApplication', name: T(`Yapı yaklaşık maliyet hesaplama ${YIL}`, E`Approximate building cost calculator ${YIL}`), applicationCategory: 'BusinessApplication', operatingSystem: 'Web', inLanguage: lang, offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' }, author: { '@id': PERSON_ID }, isAccessibleForFree: true }] };
+import Sorular from './Sorular.astro';
 ---
 <Base lang={lang} title={T(`Yapı Yaklaşık Maliyeti Hesaplama ${ONCEKI.yil} ve ${YIL}`, E`Building Unit Cost Calculator ${ONCEKI.yil} & ${YIL} (Türkiye)`)} description={T(`${ONCEKI.yil} veya ${YIL} tebliğinden yapı grubunu seçin. Birim maliyeti, toplam alanı ve KDV etkisini aynı hesapta inceleyin.`, E`Select a building group from the ${ONCEKI.yil} or ${YIL} communiqué. See the unit cost, the total area and the VAT effect in one calculation.`)} darkTop>
   <Sozcuk lang={lang} slug="yapi-yaklasik-maliyet" />
@@ -85,7 +86,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
     <MaliyetLinks lang={lang} />
     <Anlati lang={lang} metin={anlati(lang, 'sayfa', 'yapi-yaklasik-maliyet')} />
     <h2 style="margin-top:56px">{T('Sık sorulanlar', 'FAQ')}</h2>
-    <dl class="ym-faq">{faq.map(([q, a]) => <><dt>{q}</dt><dd>{a}</dd></>)}</dl>
+    <Sorular sorular={faq} />
   </section>
   <p class="fine wrap">{T('Hesaplar tarayıcınızda çalışır; girdiler hiçbir yere gönderilmez, yalnızca bu cihazda saklanır.', 'Calculations run in your browser; inputs are never sent anywhere and are stored only on this device.')}</p>
 </Base>
@@ -143,8 +144,6 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
     .ym-sinif tbody tr.on { box-shadow: inset 6px 0 0 light-dark(#075950, #6fe3d8) } .ym-sinif tbody tr.on > td:first-child { box-shadow: none }
     .ym-sinif tbody tr.on :is(.c-s, .c-y::before, .c-e::before) { color: var(--ink) }
   }
-  .ym-faq dt { font: 800 19px/1.3 var(--display); margin-top: 22px }
-  .ym-faq dd { margin: 6px 0 0; max-width: 72ch; color: var(--ink-2) }
 </style>
 
 <script>

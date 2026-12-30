@@ -31,6 +31,7 @@ const S: Record<string, string[]> = {
   'D-PPI sub-indices: {a}': ['Yİ-ÜFE-Teilindizes: {a}', 'Sous-indices Yİ-ÜFE : {a}', 'Subíndices Yİ-ÜFE: {a}', 'مؤشرات Yİ-ÜFE الفرعية: {a}', 'Субиндексы Yİ-ÜFE: {a}'],
   'Completed': ['Geschafft', 'Terminé', 'Completado', 'اكتمل', 'Прочитано'],
   '{a} of {b} opened': ['{a} von {b} geöffnet', '{a} sur {b} ouvertes', '{a} de {b} abiertas', 'تم فتح {a} من {b}', 'Открыто {a} из {b}'],
+  '{a} of {b} questions opened': ['{a} von {b} Fragen geöffnet', '{a} questions ouvertes sur {b}', '{a} de {b} preguntas abiertas', 'تم فتح {a} من {b} من الأسئلة', 'Открыто вопросов: {a} из {b}'],
   'Open all': ['Alle öffnen', 'Tout ouvrir', 'Abrir todo', 'فتح الكل', 'Открыть все'],
   'Close all': ['Alle schließen', 'Tout fermer', 'Cerrar todo', 'إغلاق الكل', 'Закрыть все'],
   'Posts you have completed on this device: {a}': ['Auf diesem Gerät zu Ende gelesene Beiträge: {a}', 'Articles terminés sur cet appareil : {a}', 'Artículos terminados en este dispositivo: {a}', 'المقالات التي أكملتها على هذا الجهاز: {a}', 'Статей дочитано на этом устройстве: {a}'],

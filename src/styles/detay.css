@@ -19,7 +19,6 @@ body.oku :is(.prose, .dt-m) > .not { max-width: none }
 .dt-tan { font-size: clamp(18px, 2vw, 21px); line-height: 1.6 !important; padding-inline-start: 18px; border-inline-start: 4px solid var(--acc) }
 .dt-orn { padding: 16px 18px; border-radius: 14px; margin: 18px 0; line-height: 1.65; background: color-mix(in srgb, var(--acc) 9%, transparent) }
 .dt-orn b:first-child { display: block; font: 700 13px var(--mono); margin-bottom: 4px; color: var(--acc-ink) }
-.dt-faq { margin: 0 } .dt-faq dt { font-weight: 700; font-size: 17px; margin-top: 18px } .dt-faq dd { margin: 6px 0 0; line-height: 1.65; color: var(--ink-2) }
 .dt-tw { overflow-x: auto; border: 1px solid var(--rule); border-radius: 14px; background: var(--paper-2); margin: 0 0 14px }
 .dt-tw table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45 }
 .dt-tw :is(th, td) { text-align: start; padding: 10px 14px; border-bottom: 1px solid var(--rule); vertical-align: top }

@@ -6,6 +6,7 @@ import PageStage from './PageStage.astro';
 import Crumbs from './Crumbs.astro';
 import Listen from './Listen.astro';
 import Yan from './Yan.astro';
+import Sorular from './Sorular.astro';
 import { PUBLIC_SITE, PERSON_ID } from '../data/site';
 import { tt, locale, type Lang } from '../i18n';
 type Link = [string, string];
@@ -34,7 +35,7 @@ const yanVar = yanlar.length > 0 || Astro.slots.has('yan');
     <article class="dt-m glass">
       {dinle && <Listen lang={lang} mins={2} ad={T('Dinle', 'Listen')} read=".phead h1|.phead .lede|.dt-m" />}
       <slot />
-      {faq.length > 0 && <><h2>{T('Sık sorulanlar', 'FAQ')}</h2><dl class="dt-faq">{faq.map(([q, a]) => <><dt>{q}</dt><dd>{a}</dd></>)}</dl></>}
+      {faq.length > 0 && <><h2>{T('Sık sorulanlar', 'FAQ')}</h2><Sorular sorular={faq} /></>}
       <slot name="son" />
     </article>
     {yanVar && <Yan etiket={T('İlgili sayfalar', 'Related pages')} gruplar={yanlar}><slot name="yan" /></Yan>}

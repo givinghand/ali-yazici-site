@@ -1,0 +1,6 @@
+---
+// Sık sorulan sorular: yazılardakiyle aynı açılır biçim. Cevaplar HTML'de durur; sayaç scripts/okuma.ts'te eklenir.
+interface Props { sorular: [string, string][] }
+const { sorular } = Astro.props;
+---
+<div class="ac-grup sss">{sorular.map(([q, a]) => <details><summary>{q}</summary><div><p>{a}</p></div></details>)}</div>

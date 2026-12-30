@@ -417,8 +417,6 @@ mark { padding: 0 .1em; border-radius: 3px; background: light-dark(#ffe08a, #6b4
 .tinfo h2 { font-size: clamp(22px, 3vw, 30px); margin: 40px 0 12px }
 .tinfo h2:first-child { margin-top: 0 }
 .tinfo ol { padding-left: 22px; display: grid; gap: 8px; line-height: 1.6 }
-.tinfo dt { font-weight: 700; margin-top: 18px }
-.tinfo dd { margin: 6px 0 0; line-height: 1.6; color: var(--ink-2) }
 .tpl { list-style: none; max-width: 920px; margin: 0 auto; padding: 0; display: grid; gap: 18px }
 .tpl > li { min-width: 0; padding: clamp(18px, 2.6vw, 28px); border: 1px solid var(--rule); border-radius: 20px; background: light-dark(#fcfcf9, #10171e) }
 .tpl h2 { font-size: clamp(20px, 2.4vw, 25px); margin: 0 0 6px }

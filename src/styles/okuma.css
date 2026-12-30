@@ -2,10 +2,16 @@
 .ac-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px; margin: 1.2em 0 10px; font-size: 14px; font-weight: 600; color: var(--ink-2) }
 .ac-bar.tam span::before { content: '✓ '; color: var(--acc-ink); font-weight: 800 }
 .ac-bar button { min-height: 44px; padding: 8px 14px; border: 1px solid var(--rule); border-radius: 999px; background: none; color: var(--ink); font: 600 14px var(--body); cursor: pointer }
-.prose .ac-grup { margin: 0 0 1.6em; padding: 0; list-style: none; border-top: 1px solid var(--rule) }
-.prose ol.ac-grup { counter-reset: hata }
-.prose .ac-grup li { margin: 0; padding: 0; counter-increment: hata; transform: none !important }
-.prose .ac-grup li::before, .prose .ac-grup li::marker { content: none }
+/* Sayacın altındaki ince çizgi açtıkça dolar */
+.ac-bar { position: relative; padding-bottom: 8px }
+.ac-bar::before, .ac-bar::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; border-radius: 2px; background: var(--rule) }
+.ac-bar::after { background: var(--acc-ink); transform: scaleX(var(--o, 0)); transform-origin: 0 50%; transition: transform .6s var(--ease) }
+html[dir=rtl] .ac-bar::after { transform-origin: 100% 50% }
+main .ac-grup p { margin: 0 0 10px; line-height: 1.65 }
+main .ac-grup { margin: 0 0 1.6em; padding: 0; list-style: none; border-top: 1px solid var(--rule) }
+main ol.ac-grup { counter-reset: hata }
+main .ac-grup li { margin: 0; padding: 0; counter-increment: hata; transform: none !important }
+main .ac-grup li::before, main .ac-grup li::marker { content: none }
 .ac-grup details { border-bottom: 1px solid var(--rule) }
 .ac-grup summary { display: flex; align-items: center; gap: 14px; min-height: 56px; padding: 14px 4px; cursor: pointer; list-style: none; font-weight: 600; line-height: 1.4 }
 .ac-grup summary::-webkit-details-marker { display: none }

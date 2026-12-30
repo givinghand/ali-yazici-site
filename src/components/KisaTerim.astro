@@ -17,9 +17,10 @@ interface Props { lang: Lang; id: string }
 const { lang, id } = Astro.props;
 const T = tt(lang), t = kisa(id)!, [ad, tan, saha] = t.dil[lang], yer = terimKonum(id, lang), g = yer.ad, kok = href('/sozluk', lang);
 const yol = (x: string) => href(`/sozluk/${x}`, lang), adlar = terimAdlari(lang), adi = (x: string) => adlar.get(x)!.replace(/ \([^)]*\)$/, '');
-const h1 = soru(ad, lang), { once, sonra } = yer;
+const h1 = soru(ad, lang), { sonra } = yer;
 const gectigi = gectigiCizimler(id).filter((x) => adlar.has(x));
 const yakin = [...new Set([...gectigi, t.ciz].flatMap(cizimTerimleri))].filter((x) => x !== id && adlar.has(x)).slice(0, 8);
+const liste = gectigi.length ? gectigi : yakin; // iki kutuyu ayıran liste her maddede bulunsun
 const z = zengin(id, lang);
 const not = (tur: NotTur, m?: string) => m ? notHtml(tur, m, lang) : '';
 const ld = [{ '@type': 'DefinedTerm', '@id': `${PUBLIC_SITE}${yol(id)}/#terim`, name: ad, description: tan, url: `${PUBLIC_SITE}${yol(id)}/`, inDefinedTermSet: `${PUBLIC_SITE}${kok}/#set`, inLanguage: locale(lang) }, cizimLd(id, lang, yol(id))];
@@ -29,24 +30,19 @@ const yan = [{ ad: T('Birlikte okunanlar', 'Related terms'), link: yakin.map((x)
   crumbs={[[T('Sözlük', 'Glossary'), kok], yer.ust, [g, yer.h], [ad]]}
   meta={[[T('Proje', 'Sheet'), `K-${101 + KISA.indexOf(t)}`], [T('Tür', 'Type'), T('Terim', 'Term')], [T('Bölüm', 'Section'), g], lang === 'tr' ? ['Ölçek', 'Ölçeksiz'] : [T('', 'In Turkish'), t.dil.tr[0].replace(/ \([^)]*\)$/, '')]]}
   ld={ld} yan={yan} image={`${cizimYol(id, lang)}.png`}>
+  {/* Sayfa sırası: notlar soruların üstünde, iki kutu art arda gelmez; sorulardan sonra yalnız bitiş kartı */}
+  <Anlati lang={lang} metin={z?.s} />
   <Cizim id={id} lang={lang} />
+  <Fragment set:html={not('P', saha)} />
   {z && <>
     <h2>{T('Bilmeniz gerekenler', 'What you need to know')}</h2>
     <p>{z.u}</p>
-    <Anlati lang={lang} metin={z.s} />
-  </>}
-  <Fragment set:html={not('P', saha)} />
-  {z && <>
     <Fragment set:html={not('O', z.o)} />
     <h2>{T('Adım adım', 'Step by step')}</h2>
     <ol>{z.n.map((x) => <li>{x}</li>)}</ol>
     <Fragment set:html={not('H', z.h)} />
   </>}
-  {gectigi.length > 0 && <><h2>{KISA_YAZI.gectigi[lang]}</h2><ul>{gectigi.map((x) => <li><a class="link" href={yol(x)}>{adi(x)}</a></li>)}</ul></>}
-  <Fragment slot="son" set:html={not('T', z?.t)} />
-  <nav class="dt-nav" slot="son" aria-label={T('Bölümdeki terimler', 'Terms in this section')}>
-    {once ? <a class="link" href={yol(once.id)} rel="prev">← {once.ad}</a> : <a class="link" href={yer.h}>← {g}</a>}
-    {sonra ? <a class="link" href={yol(sonra.id)} rel="next">{sonra.ad} →</a> : <a class="link" href={kok}>{T('Tüm terimler', 'All terms')} →</a>}
-  </nav>
+  {liste.length > 0 && <><h2>{gectigi.length ? KISA_YAZI.gectigi[lang] : T('Birlikte okunanlar', 'Related terms')}</h2><ul>{liste.map((x) => <li><a class="link" href={yol(x)}>{adi(x)}</a></li>)}</ul></>}
+  <Fragment set:html={not('T', z?.t)} />
   <Bitti slot="bitti" lang={lang} tur="terim" ozet={[[z?.n.length ?? 0, T('adım', 'steps')], [z?.f.length ?? 0, T('soru', 'questions')]]} sira={sonra ? { h: yol(sonra.id), ad: sonra.ad } : { h: kok, ad: T('Tüm terimler', 'All terms') }} />
 </Detay>

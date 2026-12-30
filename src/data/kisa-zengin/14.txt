@@ -1,0 +1,780 @@
+@kirma-cati
+tr
+U Kırma çatıda yağmur ve rüzgâr her yönde eğimli yüzeylere gelir; kalkan duvarı yoktur ve saçak dört yanda döner. Rüzgâra dayanıklıdır. Mahya, eğimli mahya ve dere çizgileri arttıkça işçilik ve yalıtım detayı çoğalır.
+N Eğimli mahya ve dere noktalarını kalıp ya da karkasta işaretleyin.
+N Dere birleşimlerine ek su yalıtımı yapın.
+N Kesimi şablonla yaparak fireyi planlayın.
+H Dere yalıtımını ince bırakmak. En çok oradan su sızar.
+O Çatı metrajını gerçek eğimli alan üzerinden hesaplayın.
+T Kesim planı, örtü malzemesinde fireyi belirgin azaltır.
+Q Beşik çatıdan pahalı mı? | Genellikle evet; kesim ve detay daha fazladır.
+Q Dere nedir? | İki eğimli yüzeyin içe doğru birleştiği çizgidir.
+S Piramit gibi: her yüz aşağı su akıtır.
+en
+U A hip roof slopes on all sides, with no gables and eaves all around. It resists wind well. More hips and valleys mean more labour and flashing detail.
+N Mark hips and valleys on the frame.
+N Add extra waterproofing at valleys.
+N Plan cuts with templates.
+H Thin valley waterproofing. Most leaks start there.
+O Measure roofing on the true sloped area.
+T A cutting plan clearly reduces covering waste.
+Q Costlier than gable? | Usually, more cuts and details.
+Q What is a valley? | The inward line where two slopes meet.
+S Like a pyramid: every face sheds water.
+de
+U Das Walmdach ist an allen Seiten geneigt, ohne Giebel, mit umlaufender Traufe; windfest. Mehr Grate und Kehlen bedeuten mehr Aufwand.
+N Grate und Kehlen anreißen.
+N Kehlen zusätzlich abdichten.
+N Zuschnitt planen.
+H Dünne Kehlabdichtung.
+O Fläche geneigt ermitteln.
+T Schnittplan senkt Verschnitt.
+Q Teurer? | Meist ja.
+Q Kehle? | Innenlinie zweier Flächen.
+S Wie eine Pyramide.
+fr
+U Le toit à croupes est en pente sur tous les côtés, sans pignons : résistant au vent. Arêtiers et noues accroissent la main-d’œuvre.
+N Tracez arêtiers et noues.
+N Renforcez l’étanchéité des noues.
+N Planifiez les coupes.
+H Noue mal étanchée.
+O Métrez la surface réelle en pente.
+T Un plan de coupe réduit les chutes.
+Q Plus cher ? | En général.
+Q Noue ? | Angle rentrant de deux pans.
+S Comme une pyramide.
+es
+U La cubierta a cuatro aguas tiene pendiente en todos los lados, sin hastiales; resiste el viento. Más limas suponen más mano de obra.
+N Marque limas.
+N Refuerce limahoyas.
+N Planifique cortes.
+H Limahoya mal impermeabilizada.
+O Mida en superficie inclinada.
+T Plan de corte reduce merma.
+Q ¿Más cara? | Normalmente.
+Q ¿Limahoya? | Encuentro hacia dentro.
+S Como una pirámide.
+ar
+U السقف الرباعي مائل من كل الجهات دون جدران مثلثة، مقاوم للرياح، وكلما زادت الحواف والوديان زادت التفاصيل.
+N علّم الحواف والوديان.
+N أضف عزلًا للوديان.
+N خطط القص بقوالب.
+H عزل ضعيف في الوادي.
+O احسب المساحة المائلة الفعلية.
+T خطة القص تقلل الهالك.
+Q هل أغلى؟ | غالبًا.
+Q ما الوادي؟ | خط التقاء ميلين للداخل.
+S مثل الهرم.
+ru
+U Вальмовая крыша имеет скаты со всех сторон без фронтонов, устойчива к ветру. Чем больше рёбер и ендов, тем больше работы.
+N Разметьте рёбра и ендовы.
+N Дополнительная гидроизоляция ендов.
+N Планируйте раскрой.
+H Слабая гидроизоляция ендовы.
+O Считайте площадь по уклону.
+T Раскрой снижает отходы.
+Q Дороже? | Обычно да.
+Q Ендова? | Внутренний стык скатов.
+S Как пирамида.
+@sundurma-cati
+tr
+U Sundurma çatı tek yöne eğimlidir; suyu tek saçağa toplar. Basit ve ekonomiktir, ek yapı ve sanayi binalarında sık görülür. Yüksek kenarda duvar birleşimi su yalıtımı açısından en hassas noktadır.
+N Eğimi oluk yönüne verin.
+N Duvar birleşiminde membran ya da çinko yukarı dönsün.
+N Oluk ve iniş borusunu debiye göre boyutlandırın.
+H Eğimi yetersiz bırakmak. Su göllenir ve sızar.
+O Komşu parsele su akıtılmadığını planda kontrol edin.
+T Az parçalı yapısı malzeme ve işçilikte tasarruf sağlar.
+Q En az eğim? | Örtü malzemesine göre üretici belirler.
+Q Panel döşenebilir mi? | Güney yönlü eğim güneş panelleri için uygundur.
+S Eğik tutulan bir tepsi gibi su bir yana akar.
+en
+U A mono pitch roof slopes one way, sending water to a single eave. It is simple and economical, common on annexes and sheds. The wall junction at the high side is the weak point.
+N Fall toward the gutter.
+N Upturn membrane or flashing at the wall.
+N Size gutter and downpipe by flow.
+H Too little fall. Water ponds and leaks.
+O Check no water drains onto neighbours.
+T Few parts save material and labour.
+Q Minimum pitch? | Set by the covering maker.
+Q Solar panels? | A south facing slope suits them.
+S Like a tilted tray: water runs one way.
+de
+U Das Pultdach neigt sich nach einer Seite zur einzigen Traufe: einfach und günstig. Kritisch ist der Wandanschluss oben.
+N Gefälle zur Rinne.
+N Anschluss hochführen.
+N Rinne nach Abfluss bemessen.
+H Zu wenig Gefälle.
+O Kein Wasser zum Nachbarn.
+T Wenige Teile sparen.
+Q Mindestneigung? | Herstellerangabe.
+Q Solar? | Südneigung geeignet.
+S Wie ein gekipptes Tablett.
+fr
+U Le toit à un pan évacue vers un seul égout : simple et économique. Le raccord au mur en haut est sensible.
+N Pente vers la gouttière.
+N Relevé au mur.
+N Dimensionnez la descente.
+H Pente trop faible.
+O Pas d’eau chez le voisin.
+T Peu de pièces, économie.
+Q Pente mini ? | Selon fabricant.
+Q Solaire ? | Pan sud idéal.
+S Comme un plateau incliné.
+es
+U La cubierta a un agua vierte a un solo alero: sencilla y barata. El encuentro alto con el muro es delicado.
+N Pendiente hacia canalón.
+N Remate subido en muro.
+N Dimensione bajante.
+H Poca pendiente.
+O No verter al vecino.
+T Pocas piezas ahorran.
+Q ¿Mínima? | Según fabricante.
+Q ¿Solar? | Al sur va bien.
+S Como una bandeja inclinada.
+ar
+U السقف أحادي الميل يصرف نحو إفريز واحد، بسيط واقتصادي، وأضعف نقطة فيه التقاؤه بالجدار العلوي.
+N ميّل نحو المزراب.
+N ارفع العزل على الجدار.
+N قدّر المزراب والأنبوب.
+H ميل قليل.
+O لا تصرّف نحو الجار.
+T قلة القطع توفر.
+Q أقل ميل؟ | حسب المصنع.
+Q الألواح الشمسية؟ | الميل الجنوبي مناسب.
+S مثل صينية مائلة.
+ru
+U Односкатная крыша отводит воду к одному карнизу: проста и дешева. Уязвим верхний примык к стене.
+N Уклон к жёлобу.
+N Заведите кровлю на стену.
+N Подберите водосток.
+H Малый уклон.
+O Не лить на соседа.
+T Мало деталей — экономия.
+Q Минимум? | По производителю.
+Q Панели? | Южный скат хорош.
+S Как наклонённый поднос.
+@teras-cati
+tr
+U Teras çatıda su yalıtımı kritiktir; çünkü su hemen akmaz. Eğim betonu, yalıtım, ısı katmanı ve koruma kaplaması sırayla yapılır. Ters çatı düzeninde ısı yalıtımı su yalıtımının üstündedir.
+N Eğim betonunu giderlere doğru verin.
+N Parapete yalıtımı yükselterek döndürün.
+N Kaplamadan önce su tutma testi yapın.
+H Test yapmadan seramik döşemek. Kaçak ancak alt kattan anlaşılır.
+O Katman kesitini ve gider yerlerini çatı paftasında netleştirin.
+T Baştan test edilen yalıtım, sonradan kırıp yenilemeyi önler.
+Q Su testi ne kadar sürer? | Şartnameye göre; genellikle en az 1–3 gün.
+Q Yürünebilir mi? | Koruma kaplamasıyla.
+S Çatıya kurulan sığ bir havuz tabanı gibi düşünün; su beklemeden gitmeli.
+en
+U On a flat roof waterproofing is critical as water leaves slowly. Fall screed, membrane, insulation and protection are built in order. In an inverted roof the insulation sits above the membrane.
+N Fall the screed to outlets.
+N Turn the membrane up parapets.
+N Flood test before finishing.
+H Tiling without a test. Leaks show only below.
+O Fix build up and outlet positions on the roof drawing.
+T A tested membrane avoids breaking and redoing.
+Q Test duration? | Per spec, usually 1 to 3 days or more.
+Q Walkable? | With protective finish.
+S Like a shallow tray: water should not linger.
+de
+U Beim Flachdach ist die Abdichtung entscheidend: Gefälleestrich, Bahn, Dämmung, Schutz. Beim Umkehrdach liegt die Dämmung oben.
+N Gefälle zu Abläufen.
+N Aufkantung hochführen.
+N Flutprobe vor Belag.
+H Ohne Probe fliesen.
+O Aufbau und Abläufe im Plan.
+T Geprüfte Abdichtung spart Rückbau.
+Q Dauer? | Laut Vorgabe, 1–3 Tage.
+Q Begehbar? | Mit Schutzbelag.
+S Wie eine flache Wanne.
+fr
+U En toiture terrasse l’étanchéité est cruciale : forme de pente, membrane, isolant, protection. En toiture inversée l’isolant est dessus.
+N Pente vers les évacuations.
+N Relevés sur acrotères.
+N Mise en eau avant finition.
+H Carreler sans essai.
+O Fixez le complexe au plan.
+T Étanchéité testée, pas de reprise.
+Q Durée ? | 1 à 3 jours selon CCTP.
+Q Accessible ? | Avec protection.
+S Comme un bac peu profond.
+es
+U En cubierta plana la impermeabilización es clave: pendientes, lámina, aislante y protección. En invertida el aislante va arriba.
+N Pendiente a sumideros.
+N Suba en petos.
+N Prueba de agua.
+H Solar sin prueba.
+O Defina capas y sumideros.
+T Probada evita rehacer.
+Q ¿Duración? | 1 a 3 días según pliego.
+Q ¿Transitable? | Con protección.
+S Como una bandeja plana.
+ar
+U في السطح المستوي يكون العزل المائي حاسمًا: خرسانة الميول والغشاء والعزل الحراري والحماية، وفي السقف المقلوب العزل الحراري فوق الغشاء.
+N ميّل نحو المصارف.
+N ارفع العزل على الدراوي.
+N اختبر الغمر قبل التبليط.
+H التبليط دون اختبار.
+O حدد الطبقات والمصارف في المخطط.
+T العزل المختبر يغني عن الهدم.
+Q مدة الاختبار؟ | حسب المواصفات 1–3 أيام.
+Q هل يُمشى عليه؟ | بطبقة حماية.
+S مثل صينية ضحلة.
+ru
+U На плоской крыше гидроизоляция критична: уклонная стяжка, ковёр, утеплитель, защита. В инверсионной утеплитель сверху.
+N Уклон к воронкам.
+N Заведите на парапеты.
+N Пролив водой до отделки.
+H Плитка без испытания.
+O Пирог и воронки на чертеже.
+T Испытанный ковёр не придётся переделывать.
+Q Сколько? | 1–3 дня по спецификации.
+Q Эксплуатируемая? | С защитой.
+S Как мелкий поддон.
+@yagmur-inis-borusu
+tr
+U İniş borusu, oluk ya da çatı süzgecinden gelen suyu yağmur hattına veya zemine ulaştırır. Çapı çatı alanı ve yağış şiddetine göre hesaplanır. Galvaniz, plastik ya da çinko olabilir.
+N Kelepçeleri projedeki aralıkla bağlayın.
+N Ek yerlerini suyu içeri alacak yönde geçirin.
+N Alt ucu filtreli rögara ya da drenaja bağlayın.
+H Tek boruya fazla alan bağlamak. Sağanakta taşar.
+O Çatı alanına göre boru sayısı hesabını paftaya yazın.
+T Doğru tahliye, temel ve cephe nem hasarını önler.
+Q Tıkanırsa? | Yaprak tutucu ve temizleme kapağı kullanın.
+Q Kışın donar mı? | Soğuk bölgelerde ısıtma kablosu düşünülebilir.
+S Mutfak gideri gibi: su gidecek yolu yoksa taşar.
+en
+U A downpipe carries water from gutter or outlet to the storm line or ground. Size follows roof area and rainfall intensity. It may be galvanised, plastic or zinc.
+N Fix clips at design spacing.
+N Lap joints in the flow direction.
+N Connect to a trap pit or drainage.
+H Feeding too much area to one pipe.
+O Show pipe count calculation on the drawing.
+T Proper drainage prevents damp in footings and façade.
+Q If blocked? | Use leaf guards and access caps.
+Q Freezing? | Heating cable may help in cold regions.
+S Like a kitchen drain: no way out means overflow.
+de
+U Das Fallrohr führt Wasser von Rinne oder Ablauf zur Grundleitung oder ins Gelände; Querschnitt nach Fläche und Regenspende.
+N Schellen nach Plan.
+N Stöße in Fließrichtung.
+N An Schacht oder Drainage.
+H Zu viel Fläche je Rohr.
+O Rohranzahl nachweisen.
+T Gute Entwässerung verhindert Feuchteschäden.
+Q Verstopfung? | Laubfang.
+Q Frost? | Heizband.
+S Wie ein Küchenabfluss.
+fr
+U La descente conduit l’eau de la gouttière au réseau ou au sol ; section selon surface et pluviométrie.
+N Colliers selon plan.
+N Emboîtements dans le sens de l’eau.
+N Raccordez à un regard.
+H Trop de surface par tuyau.
+O Justifiez le nombre.
+T Bonne évacuation, pas d’humidité.
+Q Bouchée ? | Crapaudine.
+Q Gel ? | Câble chauffant.
+S Comme un évier.
+es
+U La bajante lleva el agua del canalón a la red o al terreno; sección según área y lluvia.
+N Abrazaderas según plano.
+N Uniones a favor del agua.
+N Conecte a arqueta.
+H Demasiada área por bajante.
+O Justifique el número.
+T Buen desagüe evita humedades.
+Q ¿Atasco? | Rejilla para hojas.
+Q ¿Hielo? | Cable calefactor.
+S Como un desagüe de cocina.
+ar
+U أنبوب تصريف المطر ينقل الماء من المزراب إلى الشبكة أو الأرض، وقطره حسب المساحة وشدة المطر.
+N ثبّت الأطواق بالتباعد.
+N ركّب الوصلات باتجاه الجريان.
+N اربطه بغرفة تفتيش.
+H ربط مساحة كبيرة بأنبوب واحد.
+O بيّن حساب عدد الأنابيب.
+T التصريف الجيد يمنع الرطوبة.
+Q إن انسد؟ | مصفاة أوراق.
+Q التجمد؟ | كابل تدفئة.
+S مثل مصرف المطبخ.
+ru
+U Водосточная труба отводит воду из жёлоба в сеть или на грунт; сечение по площади и интенсивности дождя.
+N Хомуты по проекту.
+N Стыки по течению.
+N Подключите к колодцу.
+H Слишком большая площадь на трубу.
+O Обоснуйте число труб.
+T Хороший отвод — без сырости.
+Q Засор? | Листоуловитель.
+Q Мороз? | Греющий кабель.
+S Как кухонный слив.
+@cati-ortusu
+tr
+U Çatı örtüsü suyu, karı ve güneşi ilk karşılayan katmandır. Seçim eğim, iklim, ağırlık ve bütçeye göre yapılır. Altında su yalıtımı ya da havalandırma boşluğu gerekir. Rüzgâr emmesine karşı sabitleme çok önemlidir.
+N Üreticinin sabitleme ve bindirme kurallarını uygulayın.
+N Alt örtüyü yırtmadan döşeyin.
+N Kenar ve mahya parçalarını rüzgâr yönüne göre sabitleyin.
+H Az eğimli çatıya kiremit döşemek. Rüzgârlı yağmurda su geri gider.
+O Örtü ve sabitleme malzemesini birlikte onaylatın.
+T Hafif örtü taşıyıcı yükünü azaltır; ömür maliyetiyle birlikte kıyaslayın.
+Q Hangisi en ucuz? | İlk maliyet kadar ömür ve bakım da hesaba katılmalı.
+Q Yalıtım şart mı? | Yaşanan alanlarda ısı yalıtımı gerekir.
+S Yağmurluk gibi: dikişleri doğru değilse içi ıslanır.
+en
+U Roof covering is the first layer against water, snow and sun. Choose by pitch, climate, weight and budget. It needs underlay or ventilation, and fixing against wind uplift.
+N Follow maker fixing and lap rules.
+N Lay underlay without tears.
+N Secure edges and ridges against wind.
+H Tiles on a very low pitch. Wind driven rain goes back up.
+O Approve covering and fixings together.
+T Light covering lowers structural load; compare life cycle cost.
+Q Cheapest? | Count life and maintenance too.
+Q Insulation needed? | In occupied spaces yes.
+S Like a raincoat: bad seams mean wet inside.
+de
+U Die Dacheindeckung ist die erste Schicht gegen Wetter; Wahl nach Neigung, Klima, Gewicht, Budget. Windsog sichern.
+N Befestigung nach Hersteller.
+N Unterdeckung ohne Risse.
+N Rand und First sichern.
+H Ziegel bei zu flacher Neigung.
+O Deckung und Befestiger gemeinsam freigeben.
+T Leichte Deckung senkt Lasten; Lebenszyklus rechnen.
+Q Am billigsten? | Auch Lebensdauer zählen.
+Q Dämmung? | In Wohnräumen ja.
+S Wie ein Regenmantel.
+fr
+U La couverture est la première protection ; choix selon pente, climat, poids et budget. Fixez contre le soulèvement au vent.
+N Respectez fixations et recouvrements.
+N Écran sans déchirure.
+N Sécurisez rives et faîtage.
+H Tuiles sur pente trop faible.
+O Validez couverture et fixations.
+T Plus léger, moins de charges ; coût global.
+Q La moins chère ? | Comptez la durée de vie.
+Q Isolation ? | En locaux habités.
+S Comme un imperméable.
+es
+U La cubrición es la primera capa contra el agua; se elige por pendiente, clima, peso y presupuesto. Asegure contra la succión del viento.
+N Siga fijaciones y solapes.
+N Lámina sin roturas.
+N Fije bordes y cumbrera.
+H Teja en pendiente baja.
+O Apruebe teja y fijaciones.
+T Ligera reduce cargas; mire ciclo de vida.
+Q ¿Más barata? | Cuente vida útil.
+Q ¿Aislamiento? | En habitables, sí.
+S Como un chubasquero.
+ar
+U غطاء السقف أول طبقة ضد الماء والثلج والشمس، ويُختار حسب الميل والمناخ والوزن والميزانية، ويجب تثبيته ضد سحب الرياح.
+N اتبع قواعد التثبيت والتراكب.
+N افرش العازل دون تمزق.
+N ثبّت الحواف والقمة.
+H القرميد على ميل قليل.
+O اعتمد الغطاء والمثبتات معًا.
+T الغطاء الخفيف يقلل الأحمال؛ قارن تكلفة العمر.
+Q ما الأرخص؟ | احسب العمر والصيانة.
+Q هل يلزم العزل؟ | في الأماكن المسكونة.
+S مثل معطف المطر.
+ru
+U Кровельное покрытие первым встречает воду и солнце; выбирают по уклону, климату, весу и бюджету. Крепят от ветрового отрыва.
+N Крепёж и нахлёсты по производителю.
+N Подкровельная плёнка без разрывов.
+N Закрепите края и конёк.
+H Черепица на малом уклоне.
+O Согласуйте покрытие с крепежом.
+T Лёгкое покрытие разгружает; считайте жизненный цикл.
+Q Дешевле всего? | Учитывайте срок службы.
+Q Утепление? | В жилых да.
+S Как дождевик.
+@damlalik
+tr
+U Damlalık, yatay yüzeyin alt kenarına açılan küçük bir oluktur. Su bu oluktan geçemeyip damla olarak düşer. Denizlik, parapet harpuştası, balkon altı ve saçakta kullanılır.
+N Denizliği duvardan yeterince taşırın.
+N Alt yüzde damlalık oluğunu bırakın.
+N Denizliğe dışa doğru eğim verin.
+H Damlalığı sıva ya da boyayla doldurmak.
+O Cephe detay çiziminde damlalık ölçüsünü gösterin.
+T Bedava denecek bir detay cephe boyasının ve onarımın ömrünü uzatır.
+Q Kaç santim taşmalı? | Projede genellikle birkaç santim verilir.
+Q Balkonda gerekli mi? | Evet, alt yüzde suyu keser.
+S Çay dökerken ibriğin ağzındaki keskin kenar gibi: su geri akmaz.
+en
+U A drip is a small groove under the edge of a horizontal element so water cannot run back and drops off. Used under sills, parapet copings, balconies and eaves.
+N Project the sill beyond the wall.
+N Leave the groove underneath.
+N Slope the sill outward.
+H Filling the groove with render or paint.
+O Show drip size on façade details.
+T A nearly free detail extends paint and façade life.
+Q How much projection? | Usually a few cm, per design.
+Q Needed on balconies? | Yes, underneath.
+S Like a teapot spout edge: it stops dribbling back.
+de
+U Die Tropfnase ist eine Nut unter der Kante, damit Wasser abtropft: Fensterbänke, Mauerabdeckungen, Balkone, Traufen.
+N Überstand geben.
+N Nut unten vorsehen.
+N Gefälle nach außen.
+H Nut zuputzen.
+O Maß im Detail zeigen.
+T Fast kostenlos, verlängert Fassade.
+Q Überstand? | Einige cm.
+Q Balkon? | Ja.
+S Wie die Kanne, die nicht tropft.
+fr
+U Le larmier est une rainure sous le bord qui fait tomber l’eau : appuis, couvertines, balcons, égouts.
+N Débord suffisant.
+N Rainure en sous-face.
+N Pente vers l’extérieur.
+H Boucher la rainure.
+O Cotez au détail.
+T Détail quasi gratuit, façade durable.
+Q Débord ? | Quelques cm.
+Q Balcon ? | Oui.
+S Comme un bec qui ne goutte pas.
+es
+U El goterón es una ranura bajo el borde para que el agua caiga: alféizares, albardillas, balcones, aleros.
+N Vuele lo suficiente.
+N Ranura inferior.
+N Pendiente hacia fuera.
+H Taparla con mortero.
+O Acótela en detalle.
+T Casi gratis, alarga la fachada.
+Q ¿Vuelo? | Pocos cm.
+Q ¿Balcón? | Sí.
+S Como el pico de una tetera.
+ar
+U قناة القطر أخدود صغير تحت حافة العنصر الأفقي فيسقط الماء قطرات، تحت العتبات وأغطية الدراوي والشرفات.
+N ابرز العتبة عن الجدار.
+N اترك الأخدود أسفلها.
+N ميّل للخارج.
+H سد الأخدود باللياسة.
+O بيّن المقاس في التفصيلة.
+T تفصيلة شبه مجانية تطيل عمر الواجهة.
+Q كم البروز؟ | بضعة سنتيمترات.
+Q والشرفة؟ | نعم.
+S مثل فم الإبريق.
+ru
+U Слезник — канавка под краем, чтобы вода капала, а не затекала: подоконники, парапеты, балконы, карнизы.
+N Дайте вынос.
+N Канавка снизу.
+N Уклон наружу.
+H Заштукатурить канавку.
+O Укажите на узле.
+T Почти бесплатно и бережёт фасад.
+Q Вынос? | Несколько см.
+Q На балконе? | Да.
+S Как носик чайника.
+@basamak
+tr
+U Basamak genişliği, merdivende ayağın rahat basmasını sağlayan yatay ölçüdür; rıht yüksekliğiyle birlikte ergonomiyi belirler. Bitiş kaplaması ve burun çıkıntısı kullanışlı genişliği etkiler. Yönetmelikler en az değer koyar.
+N Kaplamalı ölçüyü esas alarak kalıbı hazırlayın.
+N Tüm basamaklarda eşit genişlik verin.
+N Burunda kaymaz profil ya da şerit kullanın.
+H Son basamakta kaplama farkı yüzünden kısa adım bırakmak.
+O Basamak planını kaplama kalınlığıyla birlikte çizin.
+T Ölçüsünde imal edilen basamak, kesim firesi ve düzeltme işçiliğini azaltır.
+Q Yaygın genişlik? | Konutta çoğunlukla 25–30 cm arası; yönetmeliğe bakın.
+Q Döner merdivende? | Ölçüm çizgisi boyunca değerlendirilir.
+S Ayağınızın rahatça sığdığı bir raf gibi.
+en
+U Tread width is the horizontal depth where the foot rests; with the riser it sets comfort. Finish and nosing affect the usable width. Codes set minimums.
+N Set formwork to finished sizes.
+N Keep all treads equal.
+N Use anti slip nosing.
+H A short last tread caused by finish differences.
+O Draw the stair with finish thickness.
+T Accurate steps cut waste and rework.
+Q Typical width? | Often 25 to 30 cm in housing; check codes.
+Q Winders? | Measured along the walking line.
+S Like a shelf that fits your foot.
+de
+U Der Auftritt ist die Trittfläche; mit der Steigung bestimmt er den Komfort. Belag und Unterschneidung zählen; Normen geben Minima.
+N Schalung auf Fertigmaß.
+N Alle Stufen gleich.
+N Rutschhemmende Kante.
+H Letzte Stufe verkürzt.
+O Belag im Plan einrechnen.
+T Genaue Stufen sparen.
+Q Üblich? | Oft 25–30 cm.
+Q Wendeltreppe? | An der Lauflinie.
+S Wie ein Regal für den Fuß.
+fr
+U La largeur de marche (giron) règle le confort avec la contremarche ; revêtement et nez comptent ; normes minimales.
+N Coffrez aux cotes finies.
+N Girons égaux.
+N Nez antidérapant.
+H Dernière marche courte.
+O Intégrez le revêtement.
+T Marches justes, moins de reprises.
+Q Courant ? | 25 à 30 cm.
+Q Balancées ? | Sur la ligne de foulée.
+S Comme une étagère pour le pied.
+es
+U La huella es la profundidad donde apoya el pie; con la contrahuella fija la comodidad. El acabado y la nariz cuentan.
+N Encofre a medida acabada.
+N Huellas iguales.
+N Nariz antideslizante.
+H Último peldaño corto.
+O Incluya el acabado.
+T Peldaños exactos ahorran.
+Q ¿Común? | 25 a 30 cm.
+Q ¿Compensadas? | En la línea de huella.
+S Como una repisa para el pie.
+ar
+U عرض النائمة المسافة الأفقية التي تستقر عليها القدم، وبها مع القائمة تتحدد الراحة، ويؤثر التشطيب وبروز الحافة، وللأكواد حد أدنى.
+N جهّز القالب على المقاس النهائي.
+N ساوِ النوائم.
+N ضع حافة مانعة للانزلاق.
+H درجة أخيرة قصيرة.
+O ادمج سماكة التشطيب في المخطط.
+T الدقة تقلل الإعادة.
+Q الشائع؟ | 25–30 سم.
+Q الدرج الدائري؟ | على خط المشي.
+S مثل رف للقدم.
+ru
+U Ширина проступи вместе с высотой подступенка задаёт удобство; учитывают отделку и свес; есть минимумы по нормам.
+N Опалубка по чистовым размерам.
+N Одинаковые проступи.
+N Противоскользящий край.
+H Короткая последняя ступень.
+O Учтите отделку.
+T Точные ступени — без переделок.
+Q Обычно? | 25–30 см.
+Q Забежные? | По линии хода.
+S Как полочка для стопы.
+@merdiven-kolu
+tr
+U Merdiven kolu, sahanlıktan sahanlığa uzanan eğik döşeme ve basamaklardır. Betonarme kol eğik bir döşeme gibi çalışır. Kol uzunsa arada sahanlık gerekir. Kaçış merdivenlerinde genişlik kuralları uygulanır.
+N Kol donatısını sahanlık donatısıyla kenetleyin.
+N Eğik kalıbı sağlam dikmelerle destekleyin.
+N Baş kurtarma yüksekliğini kalıp öncesi kontrol edin.
+H Kalıp dikmelerini eğimde takozsuz bırakmak. Kayar.
+O Merdiven kesitinde kiriş ve döşeme altı kotlarını birlikte gösterin.
+T Katlarda aynı kol tipini tekrarlamak kalıp maliyetini düşürür.
+Q Kaç basamakta sahanlık? | Yönetmelik sınır koyar; projeye bakın.
+Q Kol döşeme gibi mi hesaplanır? | Evet, eğik döşeme olarak.
+S Yokuş bir rampanın üstüne basamak koymak gibi.
+en
+U A flight is the sloped slab and steps between landings. It acts as an inclined slab; long flights need an intermediate landing. Escape stairs have width rules.
+N Anchor flight steel into landings.
+N Prop the sloped formwork firmly.
+N Check headroom before formwork.
+H Props on a slope without wedges. They slide.
+O Show beam and slab soffit levels on the section.
+T Repeating one flight type lowers formwork cost.
+Q How many steps before a landing? | Codes limit it.
+Q Designed as slab? | Yes, inclined.
+S Like steps laid on a ramp.
+de
+U Der Treppenlauf ist die schräge Platte mit Stufen zwischen Podesten; lange Läufe brauchen Zwischenpodeste.
+N Bewehrung in Podeste verankern.
+N Schräge Schalung sichern.
+N Kopfhöhe prüfen.
+H Stützen ohne Keile.
+O Unterkanten im Schnitt.
+T Gleiche Läufe sparen.
+Q Stufenzahl? | Normgrenze.
+Q Berechnung? | Schräge Platte.
+S Wie Stufen auf einer Rampe.
+fr
+U La volée est la paillasse inclinée et ses marches entre paliers ; longue, elle demande un palier.
+N Ancrez dans les paliers.
+N Étayez le coffrage incliné.
+N Vérifiez l’échappée.
+H Étais sans cales.
+O Indiquez les sous-faces.
+T Volées répétées, coffrage moins cher.
+Q Nombre de marches ? | Limité par la norme.
+Q Calcul ? | Dalle inclinée.
+S Comme des marches sur une rampe.
+es
+U El tramo es la losa inclinada con peldaños entre descansillos; si es largo lleva descansillo intermedio.
+N Ancle en descansillos.
+N Apuntale bien.
+N Revise la altura libre.
+H Puntales sin cuñas.
+O Cotas de sofito en sección.
+T Tramos repetidos ahorran.
+Q ¿Cuántos peldaños? | Lo limita la norma.
+Q ¿Cálculo? | Losa inclinada.
+S Como peldaños en rampa.
+ar
+U قلبة الدرج هي البلاطة المائلة ودرجاتها بين البسطات، والطويلة تحتاج بسطة وسطية.
+N ثبّت الحديد في البسطات.
+N ادعم القالب المائل جيدًا.
+N تحقق من ارتفاع الرأس.
+H دعامات على ميل دون أوتاد.
+O بيّن مناسيب أسفل الكمرات.
+T تكرار القلبة يقلل القوالب.
+Q كم درجة قبل البسطة؟ | يحدده الكود.
+Q كيف تحسب؟ | كبلاطة مائلة.
+S مثل درجات على منحدر.
+ru
+U Марш — наклонная плита со ступенями между площадками; длинный требует промежуточной площадки.
+N Заанкерите в площадки.
+N Раскрепите наклонную опалубку.
+N Проверьте высоту прохода.
+H Стойки без клиньев.
+O Отметки низа на разрезе.
+T Повтор маршей экономит.
+Q Сколько ступеней? | Ограничено нормами.
+Q Расчёт? | Как наклонная плита.
+S Как ступени на пандусе.
+@zemin-kat
+tr
+U Zemin kat, dış mekâna doğrudan bağlanan kattır. Kot, yağmur suyu eğimi ve yalıtım burada belirleyicidir. Girişte erişilebilirlik için eşik ve rampa düşünülür. Toprakla temas eden döşemeler nem yalıtımı ister.
+N Giriş kotunu yol kotuna göre teyit edin.
+N Toprak temaslı yüzeylerde su yalıtımı yapın.
+N Rampa eğimini yönetmeliğe uygun verin.
+H Zemin döşemesini yoldan alçak bırakmak. Sağanakta su içeri girer.
+O Kot planını yol ve rögar kotlarıyla birlikte hazırlayın.
+T Kot sorunu projede çözülürse pompa ve onarım gideri çıkmaz.
+Q Bodrum ile farkı? | Zemin kat girişle aynı seviyededir, bodrum altındadır.
+Q Isı yalıtımı gerekli mi? | Toprağa ya da ısıtılmayan alana bakan döşemede evet.
+S Evin kapı önü: dışarıyla en çok temas eden yer.
+en
+U The ground floor connects directly to outside. Level, drainage falls and insulation matter here. Thresholds and ramps serve access; slabs on ground need damp proofing.
+N Confirm entrance level against the street.
+N Waterproof surfaces touching soil.
+N Set ramp slope to code.
+H Leaving the floor below street level. Storm water enters.
+O Prepare levels with road and manhole data.
+T Solving levels in design avoids pumps and repairs.
+Q Versus basement? | Ground is at entrance level.
+Q Insulation? | Yes over soil or unheated space.
+S Like a doorstep: most contact with outside.
+de
+U Das Erdgeschoss hat direkten Außenbezug; Höhe, Gefälle und Abdichtung sind wichtig; Barrierefreiheit beachten.
+N Eingangshöhe zur Straße prüfen.
+N Erdberührtes abdichten.
+N Rampenneigung normgerecht.
+H Boden unter Straßenniveau.
+O Höhenplan mit Schächten.
+T Geplante Höhen sparen Pumpen.
+Q Keller? | Liegt darunter.
+Q Dämmung? | Gegen Erdreich ja.
+S Wie die Türschwelle.
+fr
+U Le rez-de-chaussée donne sur l’extérieur : niveau, pentes et étanchéité comptent ; accessibilité à prévoir.
+N Vérifiez le niveau par rapport à la rue.
+N Étanchéité au contact du sol.
+N Pente de rampe réglementaire.
+H Plancher sous la rue.
+O Plan de niveaux avec regards.
+T Niveaux étudiés, pas de pompes.
+Q Sous-sol ? | En dessous.
+Q Isolation ? | Sur terre-plein oui.
+S Comme le seuil de la porte.
+es
+U La planta baja conecta con el exterior: cota, pendientes y aislamiento importan; accesibilidad.
+N Confirme cota respecto a la calle.
+N Impermeabilice contacto con terreno.
+N Rampa según norma.
+H Suelo bajo la calle.
+O Plano de cotas con pozos.
+T Cotas bien resueltas evitan bombas.
+Q ¿Sótano? | Está debajo.
+Q ¿Aislar? | Sobre terreno, sí.
+S Como el umbral.
+ar
+U الطابق الأرضي يتصل مباشرة بالخارج، والمنسوب وميول الصرف والعزل مهمة، مع مراعاة سهولة الوصول.
+N تحقق من منسوب المدخل مقابل الشارع.
+N اعزل ما يلامس التربة.
+N ميّل المنحدر حسب الكود.
+H أرضية أخفض من الشارع.
+O مخطط مناسيب مع غرف التفتيش.
+T حل المناسيب يغني عن المضخات.
+Q وما القبو؟ | أسفل الأرضي.
+Q هل يلزم عزل حراري؟ | فوق التربة نعم.
+S مثل عتبة الباب.
+ru
+U Первый этаж связан с улицей: отметка, уклоны и изоляция важны; нужна доступность.
+N Проверьте отметку входа к дороге.
+N Гидроизоляция контакта с грунтом.
+N Уклон пандуса по нормам.
+H Пол ниже дороги.
+O План отметок с колодцами.
+T Решённые отметки — без насосов.
+Q Подвал? | Ниже.
+Q Утеплять? | По грунту да.
+S Как порог.
+@tabii-zemin
+tr
+U Tabii zemin, arazinin hiç müdahale görmemiş yüzeyidir. Kot alma, hafriyat hacmi ve imar ölçümlerinde referanstır. Kazıya başlanınca kaybolur; bu yüzden önceden belgelenir.
+N Araziyi grid noktalarıyla ölçün.
+N Referans röperi sabit noktaya koyun.
+N Fotoğraf ve ölçü tutanağını imzalatın.
+H Ölçmeden kazıya başlamak. Hacim anlaşmazlığı çıkar.
+O İlk kot krokisini hakediş dosyasının ilk eki yapın.
+T Sağlam ilk ölçüm, hafriyatta fazla ödemeyi ve tartışmayı önler.
+Q Neden tutanak? | Sonradan doğrulanamaz.
+Q Dolgu zemin tabii sayılır mı? | Hayır.
+S Fotoğraf çekmeden boya yapılan duvar gibi: önce halini kaydedin.
+en
+U Natural ground is the untouched surface. It is the reference for levels, earthwork volumes and zoning measures. It disappears once digging starts, so record it first.
+N Survey on a grid.
+N Set a fixed benchmark.
+N Sign photos and level sheets.
+H Digging before surveying. Volume disputes follow.
+O Make the first level sketch the first annex of the payment file.
+T A solid first survey prevents overpayment and argument.
+Q Why a record? | It cannot be checked later.
+Q Is fill natural ground? | No.
+S Like photographing a wall before painting.
+de
+U Gewachsenes Gelände ist die unberührte Oberfläche, Bezug für Höhen und Erdmassen. Vor dem Aushub dokumentieren.
+N Im Raster aufmessen.
+N Festpunkt setzen.
+N Protokoll unterschreiben.
+H Ohne Aufmaß graben.
+O Erste Skizze in die Abrechnung.
+T Gutes Erstaufmaß verhindert Streit.
+Q Warum? | Später nicht prüfbar.
+Q Auffüllung? | Nein.
+S Wie Foto vor dem Streichen.
+fr
+U Le terrain naturel est la surface non remaniée, référence des cotes et volumes. Relevez-le avant de creuser.
+N Levé sur quadrillage.
+N Repère fixe.
+N PV signé avec photos.
+H Creuser sans relevé.
+O Premier levé joint aux situations.
+T Évite surpaiement et litiges.
+Q Pourquoi un PV ? | Invérifiable après.
+Q Remblai ? | Non.
+S Comme photographier avant de peindre.
+es
+U El terreno natural es la superficie intacta, referencia de cotas y volúmenes. Regístrelo antes de excavar.
+N Levante en malla.
+N Base fija.
+N Acta firmada con fotos.
+H Excavar sin medir.
+O Primer croquis anexo a certificaciones.
+T Evita sobrepagos.
+Q ¿Por qué acta? | Luego no se verifica.
+Q ¿Relleno? | No.
+S Como fotografiar antes de pintar.
+ar
+U الأرض الطبيعية سطح الأرض قبل أي تدخل، وهي مرجع المناسيب وكميات الحفر، وتُوثَّق قبل الحفر.
+N ارفعها على شبكة.
+N ثبّت نقطة مرجعية.
+N وقّع المحضر والصور.
+H الحفر قبل الرفع.
+O أرفق أول مخطط بملف المستخلص.
+T الرفع الجيد يمنع الدفع الزائد.
+Q لماذا محضر؟ | لا يمكن التحقق لاحقًا.
+Q هل الردم أرض طبيعية؟ | لا.
+S مثل تصوير الجدار قبل الدهان.
+ru
+U Естественный рельеф — нетронутая поверхность, база отметок и объёмов. Зафиксируйте до копки.
+N Съёмка по сетке.
+N Постоянный репер.
+N Подписанный акт с фото.
+H Копать без съёмки.
+O Первую схему приложите к акту оплаты.
+T Точная съёмка избавит от переплат.
+Q Зачем акт? | Позже не проверить.
+Q Насыпь? | Нет.
+S Как фото стены до покраски.

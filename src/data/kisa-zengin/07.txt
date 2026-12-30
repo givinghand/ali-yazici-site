@@ -1,0 +1,1170 @@
+@doner-firin
+tr
+U Döner fırın, çimento üretiminin kalbidir. Kalker ve kilden hazırlanan ham karışım, hafif eğimli borunun üst ucundan verilir ve döndükçe aleve doğru ilerler. Yolda kireçleşir, sonra yaklaşık 1450 °C’de kısmen eriyip klinkere dönüşür.
+N Ham karışımın hazırlanıp ön ısıtıldığını bilin; verim buna bağlıdır.
+N Pişmiş klinker soğutulduktan sonra değirmende alçıtaşıyla öğütülür.
+N Şantiyede çimento belgesindeki tip ve dayanım sınıfını kontrol edin.
+H Çimento tiplerini yalnız isme bakarak birbirinin yerine kullanmak. İçindeki klinker oranı ve davranış farklıdır.
+O Sürdürülebilirlik istenen projede düşük klinkerli çimento tipini şartnameye baştan yazın.
+T Uygun katkılı çimento, performans yeterliyse hem maliyeti hem karbon salımını düşürür.
+Q Fırın neden döner? | Malzeme karışsın, eşit ısınsın ve aşağı ilerlesin diye.
+Q Klinker çimento mu? | Henüz değil; öğütülüp alçıtaşı katılınca çimento olur.
+S Simit fırınında tepsiyi döndürmek gibi: her tarafı aynı pişsin diye sürekli çevrilir.
+en
+U The rotary kiln is the heart of cement making. Raw meal of limestone and clay enters the upper end of a slightly inclined tube and moves toward the flame as it turns. It calcines on the way and partly melts at about 1450 °C into clinker.
+N Raw meal is prepared and preheated first; efficiency depends on it.
+N Cooled clinker is ground with gypsum in the mill.
+N On site, check cement type and strength class on the certificate.
+H Swapping cement types by name only. Clinker share and behaviour differ.
+O Where sustainability is required, specify a low clinker cement from the start.
+T A suitable blended cement cuts cost and carbon if performance is enough.
+Q Why does it rotate? | So material mixes, heats evenly and moves down.
+Q Is clinker cement? | Not yet; it becomes cement when ground with gypsum.
+S Like turning a tray in a bakery so everything bakes evenly.
+de
+U Der Drehofen ist das Herz der Zementherstellung. Rohmehl aus Kalk und Ton tritt am oberen Ende des leicht geneigten Rohrs ein und wandert drehend zur Flamme. Es wird entsäuert und sintert bei rund 1450 °C zu Klinker.
+N Rohmehl wird vorbereitet und vorgewärmt.
+N Gekühlter Klinker wird mit Gips gemahlen.
+N Auf der Baustelle Zementart und Festigkeitsklasse prüfen.
+H Zemente nur nach Namen austauschen. Klinkeranteil und Verhalten unterscheiden sich.
+O Bei Nachhaltigkeitszielen klinkerarmen Zement früh ausschreiben.
+T Ein passender Kompositzement spart Kosten und CO₂.
+Q Warum dreht er? | Zum Mischen, gleichmäßigen Erhitzen und Fördern.
+Q Ist Klinker schon Zement? | Erst nach dem Mahlen mit Gips.
+S Wie ein Blech im Ofen drehen: alles gart gleich.
+fr
+U Le four rotatif est le cœur de la cimenterie. Le cru de calcaire et d’argile entre en haut d’un tube incliné et avance vers la flamme en tournant. Il se décarbonate puis se clinkérise vers 1450 °C.
+N Le cru est préparé et préchauffé.
+N Le clinker refroidi est broyé avec du gypse.
+N Sur site, vérifiez type et classe du ciment.
+H Remplacer un ciment par un autre sur son seul nom. La part de clinker change tout.
+O Pour un objectif durable, prescrivez tôt un ciment bas clinker.
+T Un ciment composé adapté réduit coût et carbone.
+Q Pourquoi tourne-t-il ? | Pour mélanger, chauffer uniformément et faire avancer.
+Q Le clinker est-il du ciment ? | Pas encore, après broyage avec le gypse.
+S Comme tourner un plat au four pour cuire partout.
+es
+U El horno rotatorio es el corazón del cemento. El crudo de caliza y arcilla entra por arriba de un tubo inclinado y avanza girando hacia la llama. Se descarbonata y a unos 1450 °C se convierte en clínker.
+N El crudo se prepara y precalienta.
+N El clínker frío se muele con yeso.
+N En obra, revise tipo y clase del cemento.
+H Cambiar cementos solo por el nombre. La proporción de clínker cambia el comportamiento.
+O Si hay objetivos de sostenibilidad, prescriba pronto cemento con poco clínker.
+T Un cemento compuesto adecuado reduce coste y carbono.
+Q ¿Por qué gira? | Para mezclar, calentar igual y avanzar.
+Q ¿El clínker ya es cemento? | Aún no; tras molerlo con yeso.
+S Como girar la bandeja del horno para cocer parejo.
+ar
+U الفرن الدوار قلب صناعة الإسمنت. يدخل الخليط الخام من الكلس والطين من الطرف العلوي لأنبوب مائل ويتقدم وهو يدور نحو اللهب. يتكلس في الطريق ثم يتحول عند نحو 1450 °C إلى كلنكر.
+N يُحضّر الخليط الخام ويُسخن مسبقًا.
+N يُطحن الكلنكر المبرد مع الجبس.
+N في الموقع تحقق من نوع الإسمنت ورتبته.
+H استبدال أنواع الإسمنت بالاسم فقط. نسبة الكلنكر تغير سلوكه.
+O إن طُلبت الاستدامة فحدد إسمنتًا قليل الكلنكر من البداية.
+T الإسمنت المخلوط المناسب يقلل التكلفة والكربون.
+Q لماذا يدور؟ | ليختلط ويسخن بالتساوي ويتقدم.
+Q هل الكلنكر إسمنت؟ | ليس بعد؛ يصبح إسمنتًا بعد طحنه مع الجبس.
+S مثل تدوير الصينية في الفرن لينضج كل شيء بالتساوي.
+ru
+U Вращающаяся печь — сердце цементного производства. Сырьевую муку из известняка и глины подают в верхний конец наклонной трубы, и она, вращаясь, идёт к факелу. По пути декарбонизируется и при около 1450 °C превращается в клинкер.
+N Сырьё готовят и подогревают.
+N Охлаждённый клинкер мелют с гипсом.
+N На объекте проверяйте вид и класс цемента.
+H Заменять цементы по одному названию. Доля клинкера меняет свойства.
+O При экологических целях сразу задавайте малоклинкерный цемент.
+T Подходящий смешанный цемент снижает стоимость и CO₂.
+Q Зачем вращается? | Чтобы перемешивать, греть равномерно и продвигать.
+Q Клинкер — это цемент? | Ещё нет, после помола с гипсом.
+S Как поворачивать противень, чтобы пропеклось всё.
+@klinker
+tr
+U Klinker, çimentoya dayanım veren ana bileşiktir. Portland çimentosunda en büyük pay klinkerdir; katkılı çimentolarda bir kısmının yerine uçucu kül, cüruf ya da kalker geçer. Klinker oranı priz hızını, ısıyı ve ilerideki dayanım artışını etkiler.
+N Çimento tipinden klinker oranını öğrenin.
+N Katkılı tipte kür süresini uzun planlayın.
+N Silo ve torbalarda nemden koruyun.
+H Nemden taşlaşmış çimentoyu eleyip kullanmak. Dayanım kaybetmiştir.
+O Çimento sevkiyatında üretim tarihini kayda geçirin.
+T Büyük kütle dökümlerinde düşük klinkerli çimento, ısı çatlağı onarımını azaltır.
+Q Klinker neden öğütülür? | Yüzey alanı artıp suyla hızlı tepkimeye girsin diye.
+Q Fazla klinker iyi mi? | Amaca göre değişir; sıcak döküm ve sülfatlı ortamda az olması tercih edilebilir.
+S Çorbanın et suyu gibi: tadı o verir, gerisi ona eklenir.
+en
+U Clinker is the main compound that gives cement its strength. It is the largest part of Portland cement; blended cements replace some of it with fly ash, slag or limestone. The share affects setting, heat and later strength gain.
+N Learn the clinker share from the cement type.
+N Plan longer curing for blended types.
+N Protect silos and bags from moisture.
+H Sieving cement lumped by damp and using it. It has lost strength.
+O Record the production date with deliveries.
+T In mass pours low clinker cement reduces thermal crack repairs.
+Q Why is it ground? | More surface means faster reaction with water.
+Q Is more clinker better? | It depends; less may suit hot pours or sulphate ground.
+S Like the stock in a soup: it gives the taste, the rest is added to it.
+de
+U Klinker ist der Hauptträger der Zementfestigkeit. Im Portlandzement bildet er den größten Anteil; Kompositzemente ersetzen Teile durch Flugasche, Hüttensand oder Kalkstein. Der Anteil beeinflusst Erstarren, Wärme und Nacherhärtung.
+N Klinkeranteil aus der Zementart ablesen.
+N Bei Kompositzementen länger nachbehandeln.
+N Silo und Säcke trocken halten.
+H Feucht verklumpten Zement sieben und verwenden. Er hat Festigkeit verloren.
+O Herstelldatum bei Lieferung vermerken.
+T Bei Massenbeton senkt klinkerarmer Zement Rissreparaturen.
+Q Warum mahlen? | Mehr Oberfläche, schnellere Reaktion.
+Q Ist viel Klinker besser? | Je nach Zweck; bei Hitze oder Sulfat eher weniger.
+S Wie die Brühe in der Suppe: Sie gibt den Kern.
+fr
+U Le clinker est le principal porteur de résistance du ciment. Majoritaire dans le Portland, il est en partie remplacé par cendres, laitier ou calcaire dans les ciments composés. Sa part influe sur prise, chaleur et durcissement.
+N Lisez la part de clinker dans le type.
+N Curez plus longtemps les ciments composés.
+N Protégez silos et sacs de l’humidité.
+H Tamiser un ciment pris par l’humidité et l’employer. Il a perdu sa force.
+O Notez la date de fabrication à la livraison.
+T En béton de masse, moins de clinker, moins de réparations de fissures.
+Q Pourquoi le broyer ? | Plus de surface, réaction plus rapide.
+Q Plus de clinker, mieux ? | Selon l’usage ; moins par chaleur ou sulfates.
+S Comme le bouillon d’une soupe : la base du goût.
+es
+U El clínker da la resistencia al cemento. Es la mayor parte del Portland; los cementos compuestos sustituyen parte por ceniza, escoria o caliza. Su proporción afecta fraguado, calor y ganancia posterior.
+N Vea la proporción en el tipo de cemento.
+N Alargue el curado en cementos compuestos.
+N Proteja silos y sacos de la humedad.
+H Cribar cemento apelmazado por humedad y usarlo. Ha perdido resistencia.
+O Anote la fecha de fabricación al recibir.
+T En hormigón masivo, menos clínker reduce reparaciones por fisuras térmicas.
+Q ¿Por qué se muele? | Más superficie, reacción más rápida.
+Q ¿Más clínker es mejor? | Depende; con calor o sulfatos, menos.
+S Como el caldo de una sopa: da la base.
+ar
+U الكلنكر هو المكوّن الرئيسي الذي يمنح الإسمنت مقاومته. يشكل معظم الإسمنت البورتلاندي، وفي المخلوط يحل محل جزء منه الرماد أو الخبث أو الكلس. نسبته تؤثر في الشك والحرارة وتطور المقاومة.
+N اعرف نسبة الكلنكر من نوع الإسمنت.
+N أطل المعالجة للأنواع المخلوطة.
+N احمِ الصوامع والأكياس من الرطوبة.
+H نخل إسمنت تكتل بالرطوبة واستعماله. فقد مقاومته.
+O سجّل تاريخ الإنتاج مع الشحنات.
+T في الصب الكتلي يقلل الإسمنت القليل الكلنكر من إصلاح الشقوق الحرارية.
+Q لماذا يُطحن؟ | لزيادة السطح وتسريع التفاعل.
+Q هل الأكثر أفضل؟ | حسب الغرض؛ في الحر أو الكبريتات قد يُفضل الأقل.
+S مثل مرق الحساء: منه الطعم والباقي يضاف.
+ru
+U Клинкер — главный носитель прочности цемента. В портландцементе его большинство, в смешанных часть заменяют золой, шлаком или известняком. Доля влияет на схватывание, тепло и набор прочности.
+N Узнайте долю клинкера по марке.
+N Для смешанных цементов уход дольше.
+N Берегите силосы и мешки от влаги.
+H Просеять слежавшийся от влаги цемент и использовать. Прочность потеряна.
+O Записывайте дату выпуска при поставке.
+T В массивах малоклинкерный цемент снижает ремонт термотрещин.
+Q Зачем молоть? | Больше поверхность, быстрее реакция.
+Q Чем больше, тем лучше? | По назначению: в жару и при сульфатах меньше.
+S Как бульон в супе: он даёт основу.
+@alcitasi
+tr
+U Alçıtaşı kalsiyum sülfatın sulu hâlidir. Çimento öğütülürken az miktarda katılır ve priz süresini ayarlar. Yaklaşık 150 °C’ye ısıtılıp suyunun bir kısmı uçurulunca yapı alçısı olur; su ile karıştırınca yeniden sertleşir ve hızla donar.
+N Alçılı ürünleri kuru yerde, palet üstünde saklayın.
+N Islak alanlarda alçı yerine çimento esaslı ürün seçin.
+N Alçı ve çimento temasında üretici astarını kullanın.
+H Islak zeminlere alçı şap ya da sıva uygulamak. Yumuşar ve kalkar.
+O Malzeme onayında alçı esaslı ürünlerin kullanım alanını mahal listesine yazın.
+T Doğru ürün seçimi nem hasarından sonra sökme ve yeniden yapma giderini önler.
+Q Alçıtaşı ile alçı aynı mı? | Alçıtaşı ham maddedir; ısıtılınca yapı alçısı olur.
+Q Neden hızlı donar? | Suyunu geri alırken kristaller çabuk oluşur.
+S Kırılan kolu sardıkları alçı gibi: suyla buluşur, sertleşir.
+en
+U Gypsum rock is hydrated calcium sulphate. A small amount is ground with cement to control setting. Heated to about 150 °C it loses part of its water and becomes building plaster, which hardens quickly again with water.
+N Store gypsum products dry, on pallets.
+N Choose cement based products in wet areas.
+N Use the maker’s primer where gypsum meets cement.
+H Using gypsum screed or plaster in wet areas. It softens and lifts.
+O State the use areas of gypsum products in the room schedule.
+T The right product avoids strip and redo after moisture damage.
+Q Gypsum rock and plaster? | The rock is raw material; heating makes plaster.
+Q Why does it set fast? | Crystals form quickly as it takes back water.
+S Like the cast on a broken arm: add water and it hardens.
+de
+U Gipsstein ist wasserhaltiges Calciumsulfat. Eine kleine Menge wird mit dem Klinker vermahlen und regelt das Erstarren. Auf etwa 150 °C erhitzt verliert er Wasser und wird Baugips, der mit Wasser schnell wieder erhärtet.
+N Gipsprodukte trocken auf Paletten lagern.
+N In Nassräumen zementgebundene Produkte wählen.
+N Bei Kontakt Gips–Zement die Herstellergrundierung nutzen.
+H Gips in Nassbereichen einsetzen. Er weicht auf und löst sich.
+O Einsatzbereiche von Gipsprodukten im Raumbuch festlegen.
+T Die richtige Wahl vermeidet Rückbau nach Feuchteschäden.
+Q Gipsstein gleich Gips? | Der Stein ist Rohstoff, Brennen macht Baugips.
+Q Warum so schnell? | Beim Wasseraufnehmen bilden sich rasch Kristalle.
+S Wie der Gips am Arm: mit Wasser hart.
+fr
+U Le gypse est du sulfate de calcium hydraté. Une petite part est broyée avec le ciment pour régler la prise. Chauffé vers 150 °C il perd de l’eau et devient plâtre, qui redurcit vite au contact de l’eau.
+N Stockez les produits à base de plâtre au sec sur palettes.
+N En pièces humides, préférez le ciment.
+N Au contact plâtre–ciment, primaire du fabricant.
+H Mettre du plâtre en zone humide. Il ramollit et se décolle.
+O Précisez au tableau des locaux où le plâtre est admis.
+T Le bon produit évite dépose et reprise après humidité.
+Q Gypse et plâtre ? | Le gypse est la matière, la cuisson donne le plâtre.
+Q Pourquoi si vite ? | Les cristaux se forment en reprenant l’eau.
+S Comme le plâtre d’un bras cassé : l’eau le durcit.
+es
+U La piedra de yeso es sulfato cálcico hidratado. Una pequeña parte se muele con el cemento para regular el fraguado. A unos 150 °C pierde agua y se vuelve yeso de obra, que endurece rápido con agua.
+N Almacene productos de yeso en seco sobre palés.
+N En zonas húmedas use productos de cemento.
+N En contacto yeso-cemento use la imprimación indicada.
+H Usar yeso en zonas húmedas. Se ablanda y se levanta.
+O Indique en el cuadro de estancias dónde se admite yeso.
+T El producto correcto evita demoler tras daños por humedad.
+Q ¿Piedra y yeso? | La piedra es materia prima; al calentarla da yeso.
+Q ¿Por qué fragua rápido? | Forma cristales al recuperar agua.
+S Como la escayola de un brazo: con agua endurece.
+ar
+U حجر الجبس كبريتات كالسيوم مائية. تُطحن منه كمية صغيرة مع الإسمنت لضبط الشك. وبتسخينه إلى نحو 150 °C يفقد بعض مائه فيصبح جص البناء الذي يتصلب سريعًا بالماء.
+N خزّن منتجات الجبس جافة على منصات.
+N في الأماكن الرطبة اختر منتجات إسمنتية.
+N عند تلامس الجص والإسمنت استخدم أساس المصنع.
+H استخدام الجص في أماكن رطبة. يلين وينفصل.
+O حدد في جدول الفراغات أماكن استعمال منتجات الجبس.
+T المنتج الصحيح يمنع الفك وإعادة العمل بعد ضرر الرطوبة.
+Q هل الحجر هو الجص؟ | الحجر خام وبالتسخين يصير جصًا.
+Q لماذا يشك بسرعة؟ | تتكون البلورات سريعًا عند استعادة الماء.
+S مثل جبيرة الذراع المكسورة: يتصلب بالماء.
+ru
+U Гипсовый камень — водный сульфат кальция. Небольшую долю мелют с цементом для регулирования схватывания. При около 150 °C он теряет часть воды и становится строительным гипсом, быстро твердеющим с водой.
+N Храните гипсовые материалы сухими на поддонах.
+N В мокрых зонах берите цементные.
+N На стыке гипса и цемента — грунт производителя.
+H Применять гипс во влажных помещениях. Он размокает и отслаивается.
+O Укажите в ведомости помещений, где допустим гипс.
+T Правильный материал избавит от переделки после увлажнения.
+Q Камень и гипс — одно? | Камень — сырьё, обжиг даёт гипс.
+Q Почему быстро? | Кристаллы быстро растут, забирая воду.
+S Как гипс на сломанной руке: с водой твердеет.
+@klor-etkisi
+tr
+U Klorür iyonu, beton boşluklarından içeri girip donatı yüzeyindeki koruyucu tabakayı bozar ve paslanma başlatır. Pas demirden fazla yer kaplar, beton çatlayıp dökülür. Deniz yapıları, köprüler, otoparklar ve buz çözme tuzu kullanılan yerler risklidir.
+N Çevre etki sınıfını projeden okuyun.
+N Düşük su/çimento oranı ve yeterli paspayı sağlayın.
+N Kürü tam yapın, çatlakları erkenden onarın.
+H Deniz kumu ya da tuzlu su kullanmak. Klor baştan betonun içine konmuş olur.
+O Kıyı projelerinde paspayı ve beton sınıfını kontrol listesine ayrı madde yapın.
+T Geçirimsiz beton ve doğru paspayı, yıllar sonraki pahalı güçlendirmeden ucuzdur.
+Q Hasarı nasıl anlarım? | Pas lekesi, donatı boyunca çatlak ve kabaran beton işaretidir.
+Q Onarılır mı? | Evet, ama derin hasar mühendis değerlendirmesi ve güçlendirme isteyebilir.
+S Deniz kenarında paslanan bahçe demiri gibi; beton kalkanı ince kalırsa içerideki de paslanır.
+en
+U Chloride ions penetrate concrete pores, break the protective film on steel and start corrosion. Rust takes more volume than steel, so concrete cracks and spalls. Marine works, bridges, car parks and de-icing salt areas are at risk.
+N Read the exposure class in the design.
+N Provide low water/cement ratio and enough cover.
+N Cure fully and repair cracks early.
+H Using sea sand or salty water. Chloride is built in from the start.
+O On coastal projects list cover and concrete class as separate check items.
+T Tight concrete and proper cover are cheaper than strengthening years later.
+Q How to spot damage? | Rust stains, cracks along bars and bulging concrete.
+Q Can it be repaired? | Yes, but deep damage may need assessment and strengthening.
+S Like a garden rail rusting by the sea; a thin shield lets the inside rust too.
+de
+U Chlorid dringt durch die Poren, zerstört die Passivschicht und startet Korrosion. Rost braucht mehr Volumen, der Beton reißt und platzt. Gefährdet sind Seebauten, Brücken, Parkhäuser und Tausalzbereiche.
+N Expositionsklasse aus der Planung lesen.
+N Niedrigen w/z-Wert und ausreichende Deckung sichern.
+N Voll nachbehandeln und Risse früh sanieren.
+H Meersand oder Salzwasser verwenden. Chlorid ist dann von Anfang an drin.
+O Bei Küstenprojekten Deckung und Betonklasse gesondert prüfen.
+T Dichter Beton und richtige Deckung sind billiger als spätere Verstärkung.
+Q Wie erkennt man Schäden? | Rostflecken, Risse entlang der Stäbe, Abplatzungen.
+Q Reparierbar? | Ja, tiefe Schäden brauchen Gutachten und Verstärkung.
+S Wie ein rostendes Geländer am Meer.
+fr
+U Les chlorures pénètrent les pores, détruisent la couche protectrice de l’acier et déclenchent la corrosion. La rouille gonfle et fait éclater le béton. Ouvrages marins, ponts, parkings et sels de déneigement sont exposés.
+N Lisez la classe d’exposition au projet.
+N Assurez un faible E/C et un enrobage suffisant.
+N Curez bien et réparez tôt les fissures.
+H Utiliser sable ou eau de mer. Le chlore est là dès l’origine.
+O En bord de mer, contrôlez à part enrobage et classe de béton.
+T Un béton étanche et bien enrobé coûte moins qu’un renforcement.
+Q Comment le voir ? | Taches de rouille, fissures le long des aciers, éclats.
+Q Réparable ? | Oui, mais un dégât profond demande diagnostic et renfort.
+S Comme une grille qui rouille en bord de mer.
+es
+U Los cloruros entran por los poros, rompen la capa protectora del acero e inician la corrosión. El óxido ocupa más y el hormigón fisura y salta. Obras marinas, puentes, aparcamientos y sales de deshielo tienen riesgo.
+N Lea la clase de exposición en el proyecto.
+N Asegure baja a/c y recubrimiento suficiente.
+N Cure bien y repare pronto las fisuras.
+H Usar arena o agua de mar. El cloro queda dentro desde el inicio.
+O En costa, revise recubrimiento y clase como puntos propios.
+T Hormigón compacto y buen recubrimiento cuestan menos que reforzar.
+Q ¿Cómo se detecta? | Manchas de óxido, fisuras en las barras y desprendimientos.
+Q ¿Se repara? | Sí, el daño profundo pide evaluación y refuerzo.
+S Como una verja que se oxida junto al mar.
+ar
+U تخترق أيونات الكلوريد مسام الخرسانة وتكسر الطبقة الواقية على الحديد فيبدأ الصدأ. الصدأ يشغل حجمًا أكبر فتتشقق الخرسانة وتتساقط. المنشآت البحرية والجسور والمواقف وأماكن ملح إذابة الثلج معرضة.
+N اقرأ فئة التعرض من المشروع.
+N وفّر نسبة ماء منخفضة وغطاءً كافيًا.
+N أتمّ المعالجة وأصلح الشقوق مبكرًا.
+H استخدام رمل أو ماء البحر. يُزرع الكلور من البداية.
+O في المشاريع الساحلية اجعل الغطاء ورتبة الخرسانة بندين مستقلين للفحص.
+T الخرسانة الكتيمة والغطاء الصحيح أرخص من التقوية لاحقًا.
+Q كيف يُكتشف الضرر؟ | بقع صدأ وشقوق على امتداد القضبان وانتفاخ.
+Q هل يُصلح؟ | نعم، والضرر العميق يحتاج تقييمًا وتقوية.
+S مثل درابزين يصدأ قرب البحر.
+ru
+U Хлориды проникают через поры, разрушают защитную плёнку на стали и запускают коррозию. Ржавчина объёмнее металла, бетон трескается и отваливается. В зоне риска морские сооружения, мосты, паркинги и участки с солью.
+N Прочитайте класс воздействия в проекте.
+N Обеспечьте низкое В/Ц и достаточный защитный слой.
+N Ухаживайте полноценно и рано ремонтируйте трещины.
+H Использовать морской песок или солёную воду. Хлор заложен сразу.
+O На побережье проверяйте слой и класс отдельными пунктами.
+T Плотный бетон и правильный слой дешевле будущего усиления.
+Q Как заметить? | Ржавые пятна, трещины вдоль стержней, отслоения.
+Q Можно ли отремонтировать? | Да, глубокие повреждения требуют обследования и усиления.
+S Как ограда, ржавеющая у моря.
+@karbonatlasma
+tr
+U Beton bazik olduğu için demiri korur. Havadaki CO₂ zamanla betonun yüzeyinden içeri işler ve bu koruma azalır. Karbonatlaşma cephesi donatıya ulaşırsa nem varlığında paslanma başlar. Gözenekli ve az kürlenmiş betonda daha hızlı ilerler.
+N Eski betonda yeni kırılan yüzeye fenolftalein çözeltisi püskürtün.
+N Renksiz kalan derinliği paspayı ile karşılaştırın.
+N Sonuca göre mühendisle onarım yöntemi seçin.
+H Yalnız yüzeyi boyayıp pas belirtisini kapatmak. İçerideki bozulma sürer.
+O Güçlendirme raporunda ölçüm noktalarını ve derinlikleri tabloyla verin.
+T İyi kür ve yeterli paspayı yeni yapıda bu sorunu ucuza geciktirir.
+Q Fenolftalein ne gösterir? | Pembe kalan yer bazik, renksiz yer karbonatlaşmış betondur.
+Q Hızı ne belirler? | Beton kalitesi, nem ve CO₂ ortamı.
+S Elmanın kesilen yerinin kararması gibi: hava yavaş yavaş içeri işler.
+en
+U Concrete protects steel because it is alkaline. CO₂ from air slowly penetrates and reduces that protection. When the carbonation front reaches the bars, corrosion starts if moisture is present. It advances faster in porous, poorly cured concrete.
+N Spray phenolphthalein on a freshly broken surface.
+N Compare the colourless depth with the cover.
+N Choose a repair method with the engineer.
+H Just painting over signs of rust. Damage continues inside.
+O Tabulate test points and depths in the strengthening report.
+T Good curing and cover delay it cheaply in new buildings.
+Q What does phenolphthalein show? | Pink is alkaline; colourless is carbonated.
+Q What controls the speed? | Concrete quality, moisture and CO₂.
+S Like a cut apple browning: air works its way in.
+de
+U Beton schützt Stahl, weil er alkalisch ist. CO₂ aus der Luft dringt langsam ein und mindert den Schutz. Erreicht die Front die Bewehrung, beginnt bei Feuchte Korrosion. In porösem, schlecht nachbehandeltem Beton geht es schneller.
+N Phenolphthalein auf frische Bruchfläche sprühen.
+N Farblose Tiefe mit der Deckung vergleichen.
+N Instandsetzung mit dem Ingenieur festlegen.
+H Rostspuren nur überstreichen. Innen geht der Schaden weiter.
+O Messpunkte und Tiefen tabellarisch im Gutachten angeben.
+T Nachbehandlung und Deckung verzögern es günstig.
+Q Was zeigt Phenolphthalein? | Rosa ist alkalisch, farblos karbonatisiert.
+Q Was bestimmt das Tempo? | Betonqualität, Feuchte, CO₂.
+S Wie ein brauner Apfelschnitt: Luft dringt ein.
+fr
+U Le béton protège l’acier par son alcalinité. Le CO₂ pénètre lentement et réduit cette protection. Quand le front atteint les aciers, la corrosion démarre en présence d’humidité. Il avance plus vite dans un béton poreux mal curé.
+N Pulvérisez de la phénolphtaléine sur une cassure fraîche.
+N Comparez la profondeur incolore à l’enrobage.
+N Choisissez la réparation avec l’ingénieur.
+H Peindre par-dessus les traces de rouille. Le mal continue.
+O Donnez points et profondeurs en tableau dans le diagnostic.
+T Cure et enrobage le retardent à bas coût.
+Q Que montre la phénolphtaléine ? | Rose : alcalin ; incolore : carbonaté.
+Q Qu’est-ce qui règle la vitesse ? | Qualité du béton, humidité, CO₂.
+S Comme une pomme coupée qui brunit.
+es
+U El hormigón protege el acero por ser alcalino. El CO₂ penetra despacio y reduce la protección. Cuando el frente llega a las barras, hay corrosión si existe humedad. Avanza más en hormigón poroso y mal curado.
+N Rocíe fenolftaleína en una rotura fresca.
+N Compare la profundidad incolora con el recubrimiento.
+N Elija la reparación con el ingeniero.
+H Pintar encima del óxido. El daño sigue dentro.
+O Tabule puntos y profundidades en el informe.
+T Buen curado y recubrimiento lo retrasan barato.
+Q ¿Qué muestra? | Rosa, alcalino; incoloro, carbonatado.
+Q ¿Qué marca la velocidad? | Calidad, humedad y CO₂.
+S Como una manzana cortada que se oxida.
+ar
+U تحمي الخرسانة الحديد لأنها قلوية. يتغلغل ثاني أكسيد الكربون من الهواء ببطء فيقلل الحماية. عند وصول جبهة الكربنة إلى القضبان يبدأ الصدأ بوجود الرطوبة. تتقدم أسرع في خرسانة مسامية سيئة المعالجة.
+N رش الفينولفثالين على سطح مكسور حديثًا.
+N قارن العمق عديم اللون بالغطاء.
+N اختر طريقة الإصلاح مع المهندس.
+H طلاء آثار الصدأ فقط. يستمر التلف في الداخل.
+O اعرض نقاط القياس والأعماق في جدول ضمن تقرير التقوية.
+T المعالجة والغطاء الكافي يؤخرانها بتكلفة قليلة.
+Q ماذا يُظهر الفينولفثالين؟ | الوردي قلوي وعديم اللون متكربن.
+Q ما يحدد سرعتها؟ | جودة الخرسانة والرطوبة وغاز الكربون.
+S مثل تفاحة مقطوعة تسمرّ.
+ru
+U Бетон защищает сталь своей щёлочностью. CO₂ из воздуха медленно проникает и снижает защиту. Когда фронт доходит до арматуры, при влаге начинается коррозия. В пористом, плохо выдержанном бетоне процесс быстрее.
+N Побрызгайте фенолфталеином на свежий скол.
+N Сравните бесцветную глубину с защитным слоем.
+N Выберите ремонт вместе с инженером.
+H Просто закрасить следы ржавчины. Разрушение идёт внутри.
+O Дайте точки и глубины таблицей в заключении.
+T Уход и защитный слой дёшево отодвигают проблему.
+Q Что показывает фенолфталеин? | Розовый — щелочной, бесцветный — карбонизированный.
+Q Что задаёт скорость? | Качество бетона, влажность, CO₂.
+S Как темнеющий срез яблока.
+@donma-cozulme
+tr
+U Betona işleyen su donunca hacmi yaklaşık %9 büyür. Tekrar eden döngüler yüzeyde dökülme ve çatlak yapar; buz çözme tuzları hasarı artırır. Yollar, rampalar, balkonlar ve dış merdivenler risklidir.
+N Yüzeye su birikmeyecek eğim verin.
+N Düşük su/çimento oranı ve istenen hava miktarını sağlayın.
+N Betonu soğukta örtün, ilk donmadan koruyun.
+H Taze betonun donmasına izin vermek. Dayanım kalıcı olarak düşer.
+O Dış mekân elemanlarında etki sınıfı ve hava miktarını projeye yazdırın.
+T Doğru eğim bedava denecek kadar ucuzdur ve yüzey onarımını yıllarca erteler.
+Q Hangi elemanlar risk altında? | Dışarıda su alan yatay yüzeyler.
+Q Tuz ne yapar? | Buzu eritirken donma döngüsünü ve su alımını artırır.
+S Buzlukta suyla dolu şişenin çatlaması gibi: su donunca yer ister.
+en
+U Water in concrete expands about 9% on freezing. Repeated cycles scale and crack the surface and de-icing salts worsen it. Roads, ramps, balconies and external stairs are at risk.
+N Give falls so water does not pond.
+N Provide low water/cement ratio and the required air.
+N Cover concrete in cold and protect it from early freezing.
+H Letting fresh concrete freeze. Strength is lost permanently.
+O State exposure class and air content for external elements in the design.
+T Proper falls cost almost nothing and postpone surface repair for years.
+Q Which elements are at risk? | Horizontal outdoor surfaces that take water.
+Q What does salt do? | It melts ice but adds cycles and water uptake.
+S Like a full bottle cracking in the freezer: ice needs room.
+de
+U Wasser dehnt sich beim Gefrieren um etwa 9 % aus. Wiederholte Zyklen lassen die Oberfläche abwittern; Tausalze verstärken das. Gefährdet sind Straßen, Rampen, Balkone und Außentreppen.
+N Gefälle geben, damit nichts steht.
+N Niedrigen w/z-Wert und geforderten Luftgehalt sichern.
+N Bei Kälte abdecken und vor frühem Frost schützen.
+H Frischbeton gefrieren lassen. Die Festigkeit ist dauerhaft verloren.
+O Exposition und Luftgehalt für Außenbauteile in der Planung festlegen.
+T Richtiges Gefälle kostet fast nichts und spart Sanierung.
+Q Was ist gefährdet? | Waagerechte Außenflächen mit Wasser.
+Q Was tut Salz? | Es taut, erhöht aber Zyklen und Wasseraufnahme.
+S Wie eine volle Flasche im Gefrierfach.
+fr
+U L’eau gonfle d’environ 9 % en gelant. Les cycles répétés écaillent la surface et les sels aggravent. Routes, rampes, balcons et escaliers extérieurs sont exposés.
+N Donnez des pentes pour éviter les flaques.
+N Faible E/C et air requis.
+N Couvrez par froid et protégez du gel précoce.
+H Laisser geler un béton frais. La résistance est perdue.
+O Inscrivez classe et air des ouvrages extérieurs au projet.
+T Une bonne pente ne coûte presque rien et repousse les réparations.
+Q Quels ouvrages ? | Les surfaces horizontales extérieures.
+Q Le sel ? | Il dégèle mais multiplie cycles et absorption.
+S Comme une bouteille pleine qui fend au congélateur.
+es
+U El agua se expande un 9 % al helarse. Los ciclos repetidos descascarillan la superficie y las sales agravan. Caminos, rampas, balcones y escaleras exteriores tienen riesgo.
+N Dé pendientes para que no se encharque.
+N Baja a/c y aire requerido.
+N Abrigue en frío y proteja de heladas tempranas.
+H Dejar helar hormigón fresco. Pierde resistencia para siempre.
+O Fije en el proyecto clase y aire de elementos exteriores.
+T Una buena pendiente casi no cuesta y aplaza reparaciones.
+Q ¿Qué elementos? | Superficies horizontales exteriores.
+Q ¿Y la sal? | Derrite, pero aumenta ciclos y absorción.
+S Como una botella llena que revienta en el congelador.
+ar
+U يتمدد الماء نحو 9٪ عند التجمد. تكرار الدورات يقشر السطح ويشققه، وملح إذابة الثلج يزيد الضرر. الطرق والمنحدرات والشرفات والأدراج الخارجية معرضة.
+N اعمل ميولًا تمنع تجمع الماء.
+N وفّر نسبة ماء منخفضة ومحتوى الهواء المطلوب.
+N غطِّ الخرسانة في البرد واحمها من التجمد المبكر.
+H ترك الخرسانة الطازجة تتجمد. تُفقد المقاومة نهائيًا.
+O اذكر في المشروع فئة التعرض ومحتوى الهواء للعناصر الخارجية.
+T الميل الصحيح شبه مجاني ويؤخر الإصلاح سنوات.
+Q ما العناصر المعرضة؟ | الأسطح الأفقية الخارجية.
+Q وماذا يفعل الملح؟ | يذيب الثلج لكنه يزيد الدورات وامتصاص الماء.
+S مثل زجاجة ممتلئة تنشق في المجمد.
+ru
+U Вода при замерзании расширяется примерно на 9 %. Повторные циклы шелушат поверхность, соли усиливают разрушение. В зоне риска дороги, рампы, балконы и наружные лестницы.
+N Делайте уклоны, чтобы не было луж.
+N Низкое В/Ц и требуемый воздух.
+N В холод укрывайте и берегите от раннего замерзания.
+H Дать свежему бетону замёрзнуть. Прочность теряется навсегда.
+O Укажите в проекте класс и воздух для наружных элементов.
+T Правильный уклон почти бесплатен и надолго отодвигает ремонт.
+Q Что под угрозой? | Наружные горизонтальные поверхности.
+Q Что делает соль? | Топит лёд, но добавляет циклы и влагу.
+S Как полная бутылка, лопнувшая в морозилке.
+@emniyet-dikmesi
+tr
+U Beton, kalıp söküldüğünde henüz tam dayanımını almamış olabilir. Emniyet dikmeleri yükü bir süre daha alt katlara aktarır ve sehimi sınırlar. Üst katta döküm yapılırken gelen ek yükü de paylaşır. Yerleri ve süresi kalıp projesinde belirlenir.
+N Kalıp sökümünde dikme düzenini projeden uygulayın.
+N Üst ve alt kat dikmelerini aynı hizaya koyun.
+N Kaldırmadan önce dayanım sonucunu ve süreyi kontrol edin.
+H Kalıp malzemesine ihtiyaç var diye dikmeleri erken almak. Döşeme kalıcı sehim yapar.
+O Dikme sökümünü yazılı izne bağlayın ve tarihini kaydedin.
+T Planlı bir söküm sırası kalıbın dönmesini hızlandırırken sehim onarımını önler.
+Q Kaç kat dikme kalmalı? | Döküm hızına, açıklığa ve dayanıma göre kalıp projesi belirler.
+Q Dikme hizası neden önemli? | Yük doğrudan alta inmezse döşemeyi zımbalar.
+S Yeni alçılanan kola bir süre askı takmak gibi: tam güçlenene kadar destek gerekir.
+en
+U Concrete may not have full strength when formwork is struck. Back props carry load a while longer to the floors below and limit deflection. They also share the load from pouring the floor above. Layout and duration come from the formwork design.
+N Follow the propping layout when striking.
+N Line up props floor over floor.
+N Check strength results and time before removal.
+H Removing props early because the material is needed. The slab deflects permanently.
+O Require written permission for prop removal and record the date.
+T A planned sequence turns formwork faster and avoids deflection repairs.
+Q How many floors stay propped? | The formwork design decides by pour rate, span and strength.
+Q Why align props? | Otherwise the load punches into the slab.
+S Like a sling after a cast: support until full strength.
+de
+U Beim Ausschalen hat Beton oft noch nicht die volle Festigkeit. Hilfsstützen leiten die Last noch eine Weile ab und begrenzen die Durchbiegung; sie tragen auch die Betonage darüber mit. Lage und Dauer legt die Schalungsplanung fest.
+N Stützenplan beim Ausschalen einhalten.
+N Stützen geschossweise übereinander setzen.
+N Vor dem Entfernen Festigkeit und Frist prüfen.
+H Stützen früh entfernen, weil Material gebraucht wird. Die Decke biegt bleibend durch.
+O Entfernen nur mit schriftlicher Freigabe und Datum.
+T Geplante Abfolge beschleunigt den Umschlag und vermeidet Sanierung.
+Q Wie viele Geschosse stützen? | Je nach Takt, Spannweite und Festigkeit laut Planung.
+Q Warum fluchtend? | Sonst stanzt die Last in die Decke.
+S Wie eine Schlinge nach dem Gips.
+fr
+U Au décoffrage le béton n’a pas forcément sa résistance. Les étais de reprise portent encore la charge et limitent la flèche, et partagent le coulage de l’étage supérieur. Implantation et durée figurent à l’étude de coffrage.
+N Suivez le plan d’étaiement au décoffrage.
+N Alignez les étais d’un étage à l’autre.
+N Vérifiez résistance et délai avant retrait.
+H Retirer tôt les étais faute de matériel. La dalle fléchit définitivement.
+O Retrait sur autorisation écrite et datée.
+T Une séquence planifiée accélère la rotation et évite les reprises.
+Q Combien de niveaux étayés ? | L’étude le fixe selon cadence, portée et résistance.
+Q Pourquoi alignés ? | Sinon la charge poinçonne la dalle.
+S Comme une écharpe après un plâtre.
+es
+U Al desencofrar el hormigón quizá no tenga toda su resistencia. Los puntales de reapuntalamiento siguen llevando carga y limitan la flecha, y reparten el vertido del piso superior. Posición y plazo salen del proyecto de encofrado.
+N Siga el plan de apuntalado al desencofrar.
+N Alinee puntales planta sobre planta.
+N Compruebe resistencia y plazo antes de retirar.
+H Retirar pronto por falta de material. El forjado queda flechado.
+O Retire solo con permiso escrito y fecha.
+T Una secuencia planificada acelera la rotación y evita reparar.
+Q ¿Cuántas plantas apuntaladas? | Lo fija el proyecto según ritmo, luz y resistencia.
+Q ¿Por qué alineados? | Si no, la carga punzona el forjado.
+S Como el cabestrillo tras la escayola.
+ar
+U قد لا تكون الخرسانة قد بلغت مقاومتها الكاملة عند فك القالب. قوائم الدعم المتبقية تنقل الحمل مدة إضافية للأدوار السفلية وتحد الترخيم، وتشارك في حمل صب الدور العلوي. مواقعها ومدتها من تصميم الشدة.
+N طبّق توزيع القوائم عند الفك.
+N حاذِ القوائم دورًا فوق دور.
+N تحقق من المقاومة والمدة قبل الإزالة.
+H إزالة القوائم مبكرًا للحاجة إلى المواد. يترخم السقف دائمًا.
+O اربط الإزالة بإذن خطي وسجّل التاريخ.
+T تسلسل مخطط يسرّع دوران القالب ويمنع إصلاح الترخيم.
+Q كم دورًا يبقى مدعمًا؟ | يحدده التصميم حسب سرعة الصب والبحر والمقاومة.
+Q لماذا المحاذاة؟ | وإلا ثقب الحمل البلاطة.
+S مثل حمالة الذراع بعد الجبس.
+ru
+U После распалубки бетон может ещё не набрать прочность. Страховочные стойки некоторое время передают нагрузку вниз и ограничивают прогиб, а также делят вес бетонирования верхнего этажа. Расстановку и срок задаёт проект опалубки.
+N Соблюдайте схему стоек при распалубке.
+N Ставьте стойки этаж над этажом соосно.
+N Перед снятием проверьте прочность и срок.
+H Снять раньше из-за нехватки инвентаря. Плита прогнётся навсегда.
+O Снимайте только по письменному разрешению с датой.
+T Плановая очерёдность ускоряет оборот и избавляет от ремонта.
+Q Сколько этажей держать? | По проекту: темп, пролёт и прочность.
+Q Зачем соосно? | Иначе нагрузка продавит плиту.
+S Как повязка после гипса: держать до полной силы.
+@proje-muellifi
+tr
+U Proje müellifi, projenin fikir ve hesap sorumluluğunu taşır. Mimari, statik, mekanik ve elektrik projelerinin her birinin müellifi vardır ve meslek odasına kayıtlıdır. Ruhsat projeleri onun imzasıyla sunulur. Değişiklikler müellifin onayıyla yapılır.
+N Projede her disiplinin müellif bilgisini kontrol edin.
+N Sahadaki uyuşmazlıkları yazılı olarak müellife iletin.
+N Cevabı revizyon numarasıyla projeye işletin.
+H Sahada kolon ya da duvar yerini sözlü onayla değiştirmek. Sorumluluk belirsizleşir.
+O Bilgi talepleri için numaralı bir takip listesi tutun.
+T Sorular imalattan önce sorulursa yıkıp yeniden yapma gideri oluşmaz.
+Q Başka mühendis projeyi değiştirebilir mi? | Mevzuata göre müellif haklarına uyulur; yazılı izin ya da gerekli prosedür aranır.
+Q Müellif sahada olmak zorunda mı? | Sürekli değil; denetim ve sorular için ulaşılır olmalıdır.
+S Yemeğin tarifini yazan aşçı gibi: tarifi değiştirecekseniz ona sorarsınız.
+en
+U The design author carries responsibility for the design and its calculations. Architecture, structure, mechanical and electrical each have an author registered with a professional chamber. Permit drawings are submitted with their signature and changes need their approval.
+N Check author details for each discipline.
+N Send site clashes to the author in writing.
+N Have the answer entered in the drawings with a revision number.
+H Moving a column or wall on verbal approval. Responsibility gets unclear.
+O Keep a numbered log of requests for information.
+T Asking before building avoids demolish and rebuild costs.
+Q May another engineer change the design? | Author rights apply; written consent or the required procedure is needed.
+Q Must the author be on site? | Not always, but reachable for supervision and questions.
+S Like the cook who wrote the recipe: ask before changing it.
+de
+U Der Entwurfsverfasser verantwortet Planung und Berechnung. Architektur, Tragwerk, Technik haben je einen Verfasser mit Kammereintrag. Bauvorlagen tragen seine Unterschrift; Änderungen brauchen seine Zustimmung.
+N Angaben zu jedem Fachplaner prüfen.
+N Konflikte auf der Baustelle schriftlich melden.
+N Antwort mit Änderungsindex in den Plan übernehmen.
+H Stütze oder Wand auf mündliche Zusage versetzen. Die Verantwortung wird unklar.
+O Eine nummerierte Liste der Rückfragen führen.
+T Fragen vor dem Bauen vermeiden Abbruch.
+Q Darf ein anderer ändern? | Urheberrechte beachten; schriftliche Zustimmung oder Verfahren.
+Q Muss er vor Ort sein? | Nicht ständig, aber erreichbar.
+S Wie der Koch des Rezepts: erst fragen, dann ändern.
+fr
+U L’auteur du projet porte la responsabilité de la conception et des calculs. Architecture, structure et réseaux ont chacun un auteur inscrit à son ordre. Les plans du permis portent sa signature et les modifications requièrent son accord.
+N Vérifiez l’auteur de chaque lot.
+N Transmettez les conflits par écrit.
+N Faites porter la réponse au plan avec indice.
+H Déplacer un poteau sur accord verbal. La responsabilité devient floue.
+O Tenez un registre numéroté des demandes d’information.
+T Demander avant de construire évite de démolir.
+Q Un autre ingénieur peut-il modifier ? | Droits d’auteur à respecter : accord écrit ou procédure.
+Q Doit-il être sur site ? | Pas en permanence, mais joignable.
+S Comme le cuisinier de la recette : on demande avant de changer.
+es
+U El autor del proyecto responde del diseño y sus cálculos. Arquitectura, estructura e instalaciones tienen cada una su autor colegiado. Los planos de licencia llevan su firma y los cambios requieren su aprobación.
+N Revise el autor de cada disciplina.
+N Comunique por escrito los conflictos de obra.
+N Que la respuesta entre en plano con revisión.
+H Mover un pilar con permiso verbal. La responsabilidad se diluye.
+O Lleve un registro numerado de consultas.
+T Preguntar antes de construir evita demoler.
+Q ¿Puede otro cambiarlo? | Se respetan derechos de autor: permiso escrito o trámite.
+Q ¿Debe estar en obra? | No siempre, pero localizable.
+S Como el cocinero de la receta: se pregunta antes de cambiarla.
+ar
+U مؤلف المشروع يتحمل مسؤولية التصميم وحساباته. لكل من المعماري والإنشائي والميكانيك والكهرباء مؤلف مسجل في نقابته. تُقدم مخططات الترخيص بتوقيعه ويلزم اعتماده لأي تغيير.
+N تحقق من بيانات مؤلف كل تخصص.
+N أرسل تعارضات الموقع إليه كتابيًا.
+N أدخل رده في المخطط برقم مراجعة.
+H نقل عمود أو جدار بموافقة شفهية. تضيع المسؤولية.
+O احتفظ بسجل مرقم لطلبات المعلومات.
+T السؤال قبل التنفيذ يمنع الهدم وإعادة البناء.
+Q هل يغيّره مهندس آخر؟ | تُراعى حقوق المؤلف؛ بإذن خطي أو الإجراء المطلوب.
+Q هل يجب أن يكون في الموقع؟ | ليس دائمًا لكن يمكن الوصول إليه.
+S مثل الطاهي صاحب الوصفة: تسأله قبل تغييرها.
+ru
+U Автор проекта отвечает за решения и расчёты. У архитектуры, конструкций и сетей свои авторы, состоящие в палате. Проект на разрешение подаётся за их подписью, изменения — только с их согласия.
+N Проверьте автора по каждому разделу.
+N Направляйте коллизии письменно.
+N Ответ вносите в чертежи с номером изменения.
+H Переносить колонну по устному согласию. Ответственность размывается.
+O Ведите нумерованный журнал запросов.
+T Спросить до работ — не придётся ломать.
+Q Может ли другой инженер менять? | Действуют авторские права: письменное согласие или процедура.
+Q Должен ли он быть на объекте? | Не постоянно, но доступен.
+S Как повар, написавший рецепт: сначала спросите, потом меняйте.
+@cekme-donatisi
+tr
+U Beton basınca güçlü, çekmeye zayıftır. Çekme bölgesine yerleştirilen demir bu gerilmeyi taşır. Açıklık ortasında alt yüz, mesnet üstünde ve konsolda üst yüz çekmeye çalışır. Çubuk sayısı ve çapı statik hesapla belirlenir.
+N Projede hangi çubuğun altta, hangisinin üstte olduğunu işaretleyin.
+N Paspayını takozla, üst donatıyı sehpa ile koruyun.
+N Kenetlenme ve bindirme boylarını ölçerek kontrol edin.
+H Üst donatıyı döküm sırasında basıp aşağıya indirmek. Mesnette çatlak oluşur.
+O Demir kabulünde alt-üst yerleşimini fotoğrafla belgeleyin.
+T Doğru yerleştirme sonradan karbon lifle güçlendirme giderini önler.
+Q Konsolda neden üstte? | Ağırlık ucu aşağı çeker, üst yüz gerilir.
+Q Basınç bölgesinde demir olmaz mı? | Olur; ama ana görevi çekme donatısınınki değildir.
+S Cetveli ortasından bastırınca alt yüzün gerilmesi gibi: demir gerilen tarafa konur.
+en
+U Concrete is strong in compression and weak in tension. Steel in the tension zone takes that stress. At mid span the bottom is in tension; over supports and in cantilevers it is the top. Number and size come from structural design.
+N Mark which bars are bottom and top on the drawing.
+N Keep cover with spacers and top steel with chairs.
+N Measure anchorage and lap lengths.
+H Treading top steel down during the pour. Cracks form at supports.
+O Photograph the top and bottom layout at rebar inspection.
+T Correct placing avoids carbon fibre strengthening later.
+Q Why on top in a cantilever? | The load pulls the tip down and stretches the top.
+Q Is there no steel in compression? | There can be, but that is not the tension steel’s role.
+S Like pressing a ruler in the middle: the bottom stretches, so steel goes there.
+de
+U Beton ist druckfest, aber zugschwach. Stahl in der Zugzone nimmt die Spannung auf. In Feldmitte ist unten Zug, über Auflagern und bei Kragarmen oben. Anzahl und Durchmesser folgen aus der Statik.
+N Im Plan untere und obere Stäbe markieren.
+N Deckung mit Abstandhaltern, obere Lage mit Unterstützungen sichern.
+N Verankerungs- und Stoßlängen messen.
+H Die obere Lage beim Betonieren heruntertreten. Risse an den Auflagern.
+O Lage bei der Bewehrungsabnahme fotografieren.
+T Richtiges Verlegen erspart spätere CFK-Verstärkung.
+Q Warum oben beim Kragarm? | Die Last zieht die Spitze, oben entsteht Zug.
+Q Kein Stahl in der Druckzone? | Möglich, aber das ist nicht Zugbewehrung.
+S Wie ein Lineal in der Mitte drücken: unten dehnt es.
+fr
+U Le béton résiste à la compression mais mal à la traction. L’acier en zone tendue reprend l’effort. En travée c’est le bas, sur appui et en console le haut. Nombre et diamètre viennent du calcul.
+N Repérez les aciers bas et hauts au plan.
+N Enrobage par cales, nappe haute sur chaises.
+N Mesurez ancrages et recouvrements.
+H Piétiner la nappe haute au coulage. Fissures sur appui.
+O Photographiez les nappes à la réception.
+T Une bonne pose évite un renfort carbone plus tard.
+Q Pourquoi en haut sur console ? | La charge tire le bout et tend le haut.
+Q Pas d’acier comprimé ? | Possible, mais ce n’est pas l’acier tendu.
+S Comme une règle appuyée au milieu : le dessous s’allonge.
+es
+U El hormigón resiste compresión pero poco tracción. El acero en la zona traccionada la asume. En vano es abajo; sobre apoyos y voladizos, arriba. Número y diámetro salen del cálculo.
+N Marque en plano barras inferiores y superiores.
+N Recubrimiento con separadores y arriba con caballetes.
+N Mida anclajes y solapes.
+H Pisar el armado superior al hormigonar. Fisuras en apoyos.
+O Fotografíe las capas en la revisión.
+T Colocar bien evita refuerzos de carbono después.
+Q ¿Por qué arriba en voladizo? | La carga baja la punta y tracciona arriba.
+Q ¿No hay acero en compresión? | Puede haber, pero no es el traccionado.
+S Como apretar una regla en medio: abajo se estira.
+ar
+U الخرسانة قوية في الضغط ضعيفة في الشد، والحديد في منطقة الشد يتحمل الإجهاد. في وسط البحر يكون الشد أسفل، وفوق المساند وفي الكابولي أعلى. العدد والقطر من الحساب الإنشائي.
+N حدد في المخطط القضبان السفلية والعلوية.
+N احفظ الغطاء بالقطع والحديد العلوي بالكراسي.
+N قِس أطوال التماسك والتراكب.
+H دوس الحديد العلوي أثناء الصب. تتشقق المساند.
+O صوّر توزيع الطبقتين عند استلام الحديد.
+T التركيب الصحيح يمنع التقوية بألياف الكربون لاحقًا.
+Q لماذا فوق في الكابولي؟ | الحمل يسحب الطرف فيشد الوجه العلوي.
+Q ألا يوجد حديد في الضغط؟ | قد يوجد لكنه ليس حديد الشد.
+S مثل ضغط المسطرة من وسطها: يتمدد الأسفل.
+ru
+U Бетон силён на сжатие и слаб на растяжение. Растяжение берёт сталь. В пролёте растянут низ, над опорами и в консолях — верх. Число и диаметр задаёт расчёт.
+N Отметьте на чертеже нижние и верхние стержни.
+N Слой держите фиксаторами, верх — «лягушками».
+N Измерьте анкеровку и нахлёст.
+H Затоптать верхнюю арматуру при бетонировании. Трещины на опорах.
+O Фотографируйте раскладку при приёмке.
+T Правильная укладка избавит от усиления углеволокном.
+Q Почему в консоли сверху? | Нагрузка тянет конец вниз, растягивая верх.
+Q Нет ли стали в сжатой зоне? | Бывает, но это не растянутая арматура.
+S Как нажать линейку посередине: низ растягивается.
+@montaj-donatisi
+tr
+U Montaj donatısı, kafesin şeklini ve etriyelerin aralığını korur. Genellikle kirişin üst köşelerinden boydan boya geçer ve etriyeler ona bağlanır. Hesapta basınç donatısı olarak da görev alabilir. Çapı ve adedi projede gösterilir.
+N Projede montaj demirinin çapını ve sayısını okuyun.
+N Etriyeleri montaj demirine tel ile düzgün aralıkla bağlayın.
+N Kafesi kalıba takozla yerleştirin.
+H Montaj demirini az çaplı artık parçayla değiştirmek. Kafes eğilir.
+O İmalat listesinde montaj demirini ayrı poz olarak gösterin.
+T Atölyede hazır kafes, sahada bağlama süresini kısaltır.
+Q Taşıyıcı değil mi? | Ana görevi yerleşimi korumak; projede taşıyıcı sayılabilir de.
+Q Bindirme gerekir mi? | Evet, projedeki boya uyulur.
+S Çadırın direkleri gibi: yükün asıl taşıyıcısı olmasa da şekli onlar tutar.
+en
+U Hanger bars keep the cage shape and stirrup spacing. They usually run along the top corners of beams and stirrups are tied to them. They may also act as compression steel. Size and number are shown on the drawing.
+N Read hanger diameter and number.
+N Tie stirrups at even spacing.
+N Place the cage with spacers.
+H Replacing hangers with thin offcuts. The cage bends.
+O Show hangers as a separate mark in the bar schedule.
+T Prefabricated cages cut fixing time on site.
+Q Are they structural? | Their main job is placement; the design may count them.
+Q Do they need laps? | Yes, follow the designed length.
+S Like tent poles: not the main load, but they keep the shape.
+de
+U Montagestäbe halten die Form des Korbs und den Bügelabstand. Meist laufen sie in den oberen Balkenecken, die Bügel werden daran gebunden. Sie können auch als Druckbewehrung wirken.
+N Durchmesser und Anzahl aus dem Plan lesen.
+N Bügel in gleichem Abstand anbinden.
+N Korb mit Abstandhaltern einsetzen.
+H Durch dünne Reststücke ersetzen. Der Korb verbiegt.
+O Als eigene Position in der Biegeliste führen.
+T Vorgefertigte Körbe sparen Zeit.
+Q Sind sie tragend? | Vor allem zur Lagesicherung, teils angerechnet.
+Q Stoß nötig? | Ja, nach Plan.
+S Wie Zeltstangen: Sie halten die Form.
+fr
+U Les aciers de montage maintiennent la forme de la cage et l’espacement des cadres. Ils filent souvent aux angles supérieurs des poutres ; ils peuvent aussi travailler en compression.
+N Lisez diamètre et nombre au plan.
+N Ligaturez les cadres régulièrement.
+N Posez la cage sur cales.
+H Les remplacer par des chutes fines. La cage se déforme.
+O Faites-en un repère distinct à la nomenclature.
+T Des cages préfabriquées réduisent la pose.
+Q Sont-ils porteurs ? | Surtout de montage, parfois comptés.
+Q Recouvrement ? | Oui, selon le plan.
+S Comme les mâts d’une tente : ils gardent la forme.
+es
+U Las barras de montaje mantienen la forma de la jaula y la separación de cercos. Suelen ir en las esquinas superiores de vigas y pueden trabajar a compresión.
+N Lea diámetro y número en plano.
+N Ate los cercos con separación regular.
+N Coloque la jaula con separadores.
+H Sustituirlas por recortes finos. La jaula se deforma.
+O Póngalas como marca aparte en el despiece.
+T Las jaulas prefabricadas ahorran tiempo.
+Q ¿Son resistentes? | Sobre todo de montaje, a veces computan.
+Q ¿Llevan solape? | Sí, según proyecto.
+S Como los palos de una tienda: sostienen la forma.
+ar
+U حديد التعليق يحفظ شكل القفص وتباعد الكانات، ويمر غالبًا في الزوايا العلوية للجسر وتُربط به الكانات، وقد يعمل أيضًا حديد ضغط.
+N اقرأ قطره وعدده من المخطط.
+N اربط الكانات بتباعد منتظم.
+N ضع القفص على قطع الغطاء.
+H استبداله ببقايا رفيعة. ينحني القفص.
+O اذكره بندًا منفصلًا في جدول التفريد.
+T الأقفاص الجاهزة تقلل وقت الربط.
+Q هل هو حامل؟ | مهمته التثبيت وقد يُحتسب في التصميم.
+Q هل يحتاج تراكبًا؟ | نعم حسب المشروع.
+S مثل أعمدة الخيمة: تحفظ الشكل.
+ru
+U Монтажные стержни держат форму каркаса и шаг хомутов. Обычно идут по верхним углам балки, к ним вяжут хомуты; могут работать и как сжатая арматура.
+N Прочитайте диаметр и число.
+N Вяжите хомуты с равным шагом.
+N Установите каркас на фиксаторы.
+H Заменять тонкими обрезками. Каркас гнётся.
+O В спецификации — отдельной позицией.
+T Готовые каркасы сокращают вязку.
+Q Они несущие? | В основном монтажные, иногда учитываются.
+Q Нужен нахлёст? | Да, по проекту.
+S Как стойки палатки: держат форму.
+@nervur
+tr
+U Nervür, demirin yüzeyindeki eğik ve boyuna çıkıntılardır. Betonla mekanik kenetlenme sağlar, çubuğun sıyrılmasını önler. Nervür dizilişi üretici ve sınıfı tanımaya da yardım eder. Düz yüzeyli demir bugün betonarmede taşıyıcı olarak pratikte kullanılmaz.
+N Sahaya gelen demirin işaretlerini belgeyle karşılaştırın.
+N Pas ve yağı temizletin; yüzey kirliyse aderans düşer.
+N Kenetlenme boyunu projeye göre verin.
+H Nervürü aşınmış ya da yağlı demiri kalıba koymak.
+O Demir kabulünde çap, sınıf ve döküm numarasını kaydedin.
+T Doğru sınıf demir baştan alınırsa sökme ve deney gideri çıkmaz.
+Q Hafif pas zararlı mı? | Gevşek pul pul olmayan hafif pas genellikle sorun sayılmaz.
+Q Nervür neden eğik? | Kuvveti betona daha iyi aktarmak için.
+S Kışlık ayakkabının tabanındaki dişler gibi: kaymayı önler.
+en
+U Ribs are the inclined and longitudinal ridges on rebar. They interlock with concrete and stop the bar pulling out. The rib pattern also helps identify maker and grade. Plain bars are hardly used as main reinforcement today.
+N Compare bar markings with certificates.
+N Clean rust scale and oil; dirty surfaces lower bond.
+N Give anchorage length as designed.
+H Placing worn or oily bars.
+O Record size, grade and heat number at acceptance.
+T Buying the right grade at first avoids removal and test costs.
+Q Is light rust harmful? | Light tight rust is usually fine.
+Q Why inclined ribs? | To transfer force into concrete better.
+S Like the tread on winter shoes: stops slipping.
+de
+U Rippen sind die Schräg- und Längsstege auf dem Betonstahl. Sie verzahnen sich mit dem Beton und verhindern das Herausziehen. Das Rippenbild kennzeichnet Werk und Sorte. Glatte Stäbe werden kaum noch tragend verwendet.
+N Kennzeichnung mit Zeugnis vergleichen.
+N Losen Rost und Öl entfernen.
+N Verankerungslänge nach Plan.
+H Abgenutzte oder ölige Stäbe einbauen.
+O Durchmesser, Sorte und Chargennummer erfassen.
+T Die richtige Sorte von Anfang an erspart Ausbau und Prüfung.
+Q Schadet leichter Rost? | Fest haftender meist nicht.
+Q Warum schräg? | Bessere Kraftübertragung.
+S Wie das Profil von Winterschuhen.
+fr
+U Les verrous sont les nervures inclinées et longitudinales des aciers. Ils s’accrochent au béton et empêchent l’arrachement ; leur dessin identifie usine et nuance. Les ronds lisses ne servent guère en structure.
+N Comparez les marques aux certificats.
+N Retirez rouille écaillée et huile.
+N Ancrez selon le plan.
+H Poser des barres usées ou grasses.
+O Notez diamètre, nuance et numéro de coulée.
+T La bonne nuance dès le départ évite dépose et essais.
+Q La rouille légère gêne-t-elle ? | Adhérente, en général non.
+Q Pourquoi inclinés ? | Meilleur transfert d’effort.
+S Comme les crampons d’une chaussure d’hiver.
+es
+U Las corrugas son resaltes inclinados y longitudinales de la barra. Se traban con el hormigón e impiden que deslice; su dibujo identifica fábrica y clase. La barra lisa casi no se usa como armadura principal.
+N Compare marcas con certificados.
+N Quite óxido en escamas y aceite.
+N Ancle según proyecto.
+H Colocar barras gastadas o aceitosas.
+O Anote diámetro, clase y número de colada.
+T Comprar bien la clase evita retirar y ensayar.
+Q ¿Molesta el óxido leve? | Si está adherido, normalmente no.
+Q ¿Por qué inclinadas? | Transmiten mejor.
+S Como la suela de una bota de invierno.
+ar
+U النتوءات هي الحزوز المائلة والطولية على قضيب التسليح. تتشابك مع الخرسانة وتمنع انسحاب القضيب، ويساعد شكلها على معرفة المصنع والرتبة. القضبان الملساء لا تكاد تُستخدم كتسليح رئيسي.
+N قارن العلامات بالشهادات.
+N أزل الصدأ المتقشر والزيت.
+N نفّذ طول التماسك حسب المشروع.
+H استخدام قضبان متآكلة أو زيتية.
+O سجّل القطر والرتبة ورقم الصبة.
+T شراء الرتبة الصحيحة يغني عن الفك والاختبار.
+Q هل يضر الصدأ الخفيف؟ | المتماسك لا يضر غالبًا.
+Q لماذا مائلة؟ | لنقل القوة إلى الخرسانة أفضل.
+S مثل نقشة حذاء الشتاء تمنع الانزلاق.
+ru
+U Рёбра — наклонные и продольные выступы на арматуре. Они сцепляются с бетоном и не дают стержню выдернуться; по рисунку узнают завод и класс. Гладкая арматура как рабочая почти не применяется.
+N Сверяйте клейма с сертификатом.
+N Удаляйте отслаивающуюся ржавчину и масло.
+N Анкеровку делайте по проекту.
+H Ставить изношенные или масляные стержни.
+O Записывайте диаметр, класс и номер плавки.
+T Правильный класс сразу избавит от демонтажа и испытаний.
+Q Вредна ли лёгкая ржавчина? | Плотная обычно нет.
+Q Почему наклонные? | Лучше передают усилие.
+S Как протектор зимних ботинок.
+@etriye-kancasi
+tr
+U Kanca, etriyenin beton dışı kabuk dökülse bile açılmamasını sağlar. Deprem bölgesinde etriye uçları 135° bükülür ve çekirdek betonuna saplanır. Kanca boyu çapa göre verilir. 90° kancalı etriye yük altında açılabilir.
+N Bükümde 135° şablon kullanın.
+N Kanca uzunluğunu projedeki katsayıya göre kontrol edin.
+N Komşu etriyelerin kancalarını farklı köşelere dağıtın.
+H Sahada 135° yerine 90° büküp geçmek. Depremde kolon sargısız kalır.
+O Bükülmüş etriyeyi döküm öncesi numune olarak kontrol edip fotoğraflayın.
+T Atölyede makine ile bükülen etriye, sahada yeniden büküm ve ret giderini azaltır.
+Q Neden 135°? | Kanca çekirdek betona saplanır, kabuk dökülse de tutunur.
+Q Çiroz için de geçerli mi? | Çiroz uçlarının bükümü de projede gösterilen açıda olmalıdır.
+S Kemer tokasının dilini deliğe geçirmek gibi: sadece bastırılan uç kolay açılır.
+en
+U The hook keeps a stirrup from opening even if the cover spalls. In seismic areas the ends are bent 135° into the core concrete, with a tail length related to bar size. A 90° hook can open under load.
+N Bend with a 135° jig.
+N Check tail length against the design factor.
+N Alternate hook corners between neighbouring stirrups.
+H Bending 90° instead on site. In an earthquake the column loses confinement.
+O Check and photograph a sample stirrup before pouring.
+T Machine bent stirrups cut rebending and rejection.
+Q Why 135°? | The hook anchors in the core even without cover.
+Q Also for cross ties? | Their hooks must follow the angles in the design.
+S Like threading a belt buckle: a tab just pressed down opens easily.
+de
+U Der Haken hält den Bügel auch bei abgeplatzter Deckung geschlossen. In Erdbebengebieten werden die Enden um 135° in den Kern gebogen, Länge nach Durchmesser. 90°-Haken können sich öffnen.
+N Mit 135°-Schablone biegen.
+N Hakenlänge nach Plan prüfen.
+N Hakenecken versetzen.
+H Vor Ort nur 90° biegen. Im Beben fehlt die Umschnürung.
+O Ein Musterbügel vor dem Betonieren prüfen und fotografieren.
+T Maschinell gebogene Bügel sparen Nacharbeit.
+Q Warum 135°? | Der Haken sitzt im Kern.
+Q Auch bei S-Haken? | Winkel laut Plan.
+S Wie eine Gürtelschnalle richtig eingefädelt.
+fr
+U Le crochet empêche le cadre de s’ouvrir même si l’enrobage éclate. En zone sismique les bouts sont pliés à 135° dans le noyau, longueur selon le diamètre. Un crochet à 90° peut s’ouvrir.
+N Pliez au gabarit 135°.
+N Contrôlez la longueur de retour.
+N Alternez les angles des crochets.
+H Plier à 90° sur site. Au séisme le poteau n’est plus fretté.
+O Contrôlez et photographiez un cadre témoin.
+T Des cadres façonnés machine réduisent les rebuts.
+Q Pourquoi 135° ? | Le crochet s’ancre dans le noyau.
+Q Et les épingles ? | Angles selon le plan.
+S Comme une boucle de ceinture bien passée.
+es
+U El gancho evita que el cerco se abra aunque salte el recubrimiento. En zonas sísmicas los extremos se doblan 135° hacia el núcleo, con longitud según el diámetro. Un gancho de 90° puede abrirse.
+N Doble con plantilla de 135°.
+N Revise la longitud de la patilla.
+N Alterne las esquinas de ganchos.
+H Doblar a 90° en obra. En un sismo falta confinamiento.
+O Revise y fotografíe un cerco de muestra.
+T Cercos doblados a máquina reducen rechazos.
+Q ¿Por qué 135°? | El gancho ancla en el núcleo.
+Q ¿Y las horquillas? | Ángulos según proyecto.
+S Como una hebilla bien pasada.
+ar
+U يمنع الخطاف انفتاح الكانة حتى لو تساقط الغطاء. في المناطق الزلزالية تُثنى الأطراف 135° داخل لب الخرسانة بطول يتناسب مع القطر. خطاف 90° قد ينفتح.
+N اثنِ بقالب 135°.
+N تحقق من طول الخطاف حسب المشروع.
+N وزّع زوايا الخطاطيف بالتناوب.
+H ثني 90° في الموقع. يفقد العمود الاحتواء في الزلزال.
+O افحص وصوّر كانة نموذجية قبل الصب.
+T الكانات المثنية آليًا تقلل الرفض.
+Q لماذا 135°؟ | يثبت الخطاف في اللب.
+Q وينطبق على الكانات المفردة؟ | زواياها حسب المشروع.
+S مثل إبزيم حزام مُدخل جيدًا.
+ru
+U Крюк не даёт хомуту раскрыться даже при отколе защитного слоя. В сейсмических районах концы гнут на 135° в ядро, длина по диаметру. Крюк 90° может раскрыться.
+N Гните по шаблону 135°.
+N Проверьте длину отгиба.
+N Чередуйте углы с крюками.
+H Согнуть на 90° на объекте. При землетрясении колонна теряет обжатие.
+O Проверьте и сфотографируйте образец до бетонирования.
+T Хомуты со станка уменьшают брак.
+Q Почему 135°? | Крюк анкерится в ядре.
+Q А шпильки? | Углы по проекту.
+S Как правильно застёгнутая пряжка.
+@boyuna-donati
+tr
+U Boyuna donatı kolonda ve kirişte asıl eğilme ve basınç yüklerini betonla birlikte taşır. Kolonda köşeler ve yüzler boyunca yerleştirilir, katlar arasında bindirilir. Kesit alanına oranı yönetmelikte alt ve üst sınırlarla belirlenir.
+N Çap ve adedi projeden sayın.
+N Bindirme bölgesini projedeki kat yüksekliğinde yapın.
+N Filizleri şaşırtmalı ve düşey tutun.
+H Bindirmeyi düğümün hemen içinde yapmak ya da filizi kısa bırakmak.
+O Kolon tip listesindeki donatıyı kat bazında imalat listesine aktarın.
+T Demir boylarını kat yüksekliğine göre kestirip artık parçayı azaltın.
+Q Neden hem köşede hem yüzde? | Eğilme her yönde gelebilir; dış yüzde daha etkilidir.
+Q Filiz eğilir mi? | Zorlayarak sıcakla düzeltilmez; mühendise bildirilir.
+S Masanın ayakları gibi: asıl yük onlarda, sargı olmadan burkulurlar.
+en
+U Longitudinal bars carry bending and compression together with concrete in columns and beams. In columns they sit at corners and faces and are lapped between floors. Codes set minimum and maximum ratios to the section.
+N Count size and number on the drawing.
+N Lap in the zone given for the storey.
+N Keep starter bars staggered and plumb.
+H Lapping right in the joint or leaving starters short.
+O Carry the column schedule into the bar list floor by floor.
+T Cut bar lengths to storey height to reduce offcuts.
+Q Why corners and faces? | Bending can come from any direction; outer bars work best.
+Q Can starters be bent back? | Not by force or heat; tell the engineer.
+S Like table legs: they take the load, but buckle without ties.
+de
+U Die Längsbewehrung trägt mit dem Beton Biegung und Druck. In Stützen liegt sie in Ecken und Seiten, gestoßen von Geschoss zu Geschoss. Normen geben Mindest- und Höchstanteil vor.
+N Durchmesser und Anzahl prüfen.
+N Im vorgesehenen Bereich stoßen.
+N Anschlussstäbe versetzt und lotrecht halten.
+H Im Knoten stoßen oder Anschlüsse zu kurz lassen.
+O Stützenliste geschossweise in die Biegeliste übernehmen.
+T Längen auf Geschosshöhe zuschneiden, weniger Verschnitt.
+Q Warum Ecken und Seiten? | Biegung kommt aus jeder Richtung.
+Q Darf man zurückbiegen? | Nicht mit Gewalt oder Hitze.
+S Wie Tischbeine: ohne Bügel knicken sie.
+fr
+U Les aciers longitudinaux reprennent flexion et compression avec le béton. Dans les poteaux ils sont aux angles et faces, recouverts d’un étage à l’autre. Les normes fixent des taux mini et maxi.
+N Vérifiez diamètres et nombre.
+N Recouvrez dans la zone prévue.
+N Attentes décalées et d’aplomb.
+H Recouvrir dans le nœud ou laisser des attentes courtes.
+O Reportez le tableau des poteaux à la nomenclature par niveau.
+T Coupez à la hauteur d’étage pour limiter les chutes.
+Q Pourquoi angles et faces ? | La flexion vient de toute direction.
+Q Peut-on redresser des attentes ? | Pas à force ni à chaud.
+S Comme des pieds de table qui flambent sans liens.
+es
+U El armado longitudinal soporta con el hormigón flexión y compresión. En pilares va en esquinas y caras y se solapa entre plantas. La norma fija cuantías mínima y máxima.
+N Cuente diámetros y número.
+N Solape en la zona prevista.
+N Esperas escalonadas y a plomo.
+H Solapar en el nudo o dejar esperas cortas.
+O Pase el cuadro de pilares al despiece por planta.
+T Corte a la altura de planta para reducir recortes.
+Q ¿Por qué esquinas y caras? | La flexión llega en cualquier dirección.
+Q ¿Se enderezan las esperas? | No a la fuerza ni con calor.
+S Como las patas de una mesa: sin cercos pandean.
+ar
+U الحديد الطولي يتحمل مع الخرسانة الانحناء والضغط في الأعمدة والجسور. في الأعمدة يوضع في الزوايا والأوجه ويُتراكب بين الأدوار. تحدد الأكواد نسبة دنيا وقصوى.
+N تحقق من الأقطار والعدد.
+N نفّذ التراكب في المنطقة المحددة.
+N اجعل الأسياخ البارزة متبادلة ورأسية.
+H التراكب داخل العقدة أو ترك أسياخ قصيرة.
+O انقل جدول الأعمدة إلى جدول التفريد دورًا دورًا.
+T قص الأطوال حسب ارتفاع الدور لتقليل الهالك.
+Q لماذا الزوايا والأوجه؟ | قد يأتي الانحناء من أي اتجاه.
+Q هل تُعدل الأسياخ المنحنية؟ | لا بالقوة أو الحرارة.
+S مثل أرجل الطاولة: دون رباط تنبعج.
+ru
+U Продольная арматура вместе с бетоном берёт изгиб и сжатие. В колоннах стоит по углам и граням, стыкуется между этажами. Нормы задают минимальный и максимальный процент.
+N Проверьте диаметры и число.
+N Стыкуйте в заданной зоне.
+N Выпуски вразбежку и по отвесу.
+H Стыковать в узле или оставить короткие выпуски.
+O Переносите ведомость колонн в спецификацию по этажам.
+T Режьте по высоте этажа, меньше отходов.
+Q Почему углы и грани? | Изгиб приходит с любой стороны.
+Q Можно ли отгибать выпуски? | Не силой и не нагревом.
+S Как ножки стола: без связок выгибаются.
+@mesnet
+tr
+U Mesnet, elemanın yükünü aşağıya ilettiği noktadır: kolon, duvar ya da kiriş olabilir. Sürekli kirişte mesnet üstünde eğilme ters döner, bu yüzden üst donatı yoğunlaşır. Kayma kuvveti de mesnede yakın en büyüktür; etriyeler burada sıklaşır.
+N Projede mesnet bölgesindeki ek donatıyı işaretleyin.
+N Mesnede yakın sık etriyeyi ölçerek bağlayın.
+N Döküm sırasında üst donatının kaymasını önleyin.
+H Mesnet ek donatısını açıklık ortasına kadar kaydırmak.
+O Kalıp kontrolünde mesnet genişliğinin projeye uyduğunu kaydedin.
+T Üst donatı boylarını projede verildiği gibi kestirmek fazlalığı ve eksikliği önler.
+Q Açıklık ile mesnet farkı ne? | Açıklık iki mesnet arasındaki bölge, mesnet destek noktasıdır.
+Q Çatlak nerede çıkar? | Üst donatı eksikse mesnet üstünde görülebilir.
+S Köprünün ayağı gibi: yük oraya gelir ve oradan yere iner.
+en
+U A support is where a member passes its load down: a column, wall or beam. Over an inner support of a continuous beam bending reverses, so top steel increases. Shear is also highest near supports, so stirrups are closer there.
+N Mark the extra support steel on the drawing.
+N Fix the close stirrups near supports by measurement.
+N Stop top steel moving during the pour.
+H Sliding the support steel toward mid span.
+O Record that support widths match in formwork checks.
+T Cutting top bars to design lengths avoids excess and shortage.
+Q Span versus support? | The span is between supports; the support holds it.
+Q Where do cracks appear? | Over supports if top steel is short.
+S Like a bridge pier: the load arrives there and goes to ground.
+de
+U Am Auflager gibt das Bauteil seine Last ab: Stütze, Wand oder Balken. Über Zwischenauflagern kehrt sich die Biegung um, oben liegt mehr Stahl. Die Querkraft ist dort am größten, Bügel enger.
+N Zulagen über dem Auflager markieren.
+N Enge Bügel nach Maß binden.
+N Obere Lage beim Betonieren sichern.
+H Auflagerzulagen ins Feld verschieben.
+O Auflagerbreiten bei der Schalungsabnahme notieren.
+T Zulagen auf Planlänge schneiden.
+Q Feld und Auflager? | Das Feld liegt zwischen Auflagern.
+Q Wo reißt es? | Oben über dem Auflager bei zu wenig Stahl.
+S Wie ein Brückenpfeiler: Dort kommt die Last an.
+fr
+U L’appui est là où l’élément transmet sa charge : poteau, mur ou poutre. Sur appui intermédiaire, la flexion s’inverse, d’où plus d’aciers en haut ; l’effort tranchant y est maximal et les cadres serrés.
+N Repérez les chapeaux au plan.
+N Ligaturez les cadres serrés à la cote.
+N Maintenez la nappe haute au coulage.
+H Décaler les chapeaux vers la travée.
+O Notez les largeurs d’appui au contrôle du coffrage.
+T Coupez les chapeaux à la longueur prévue.
+Q Travée et appui ? | La travée est entre les appuis.
+Q Où fissure-t-il ? | Sur appui si l’acier haut manque.
+S Comme une pile de pont : la charge y arrive.
+es
+U El apoyo es donde el elemento entrega su carga: pilar, muro o viga. En apoyos intermedios la flexión se invierte y hay más acero arriba; el cortante es máximo y los cercos se juntan.
+N Marque los refuerzos de apoyo en plano.
+N Ate los cercos juntos a medida.
+N Sujete el armado superior al hormigonar.
+H Desplazar el refuerzo hacia el vano.
+O Anote los anchos de apoyo al revisar encofrado.
+T Corte los negativos a la longitud prevista.
+Q ¿Vano y apoyo? | El vano está entre apoyos.
+Q ¿Dónde fisura? | Sobre el apoyo si falta acero arriba.
+S Como la pila de un puente.
+ar
+U المسند هو حيث ينقل العنصر حمله: عمود أو جدار أو جسر. فوق المساند الوسطى ينعكس الانحناء فيزداد الحديد العلوي، والقص أعلى قرب المساند فتتقارب الكانات.
+N علّم الحديد الإضافي عند المساند في المخطط.
+N اربط الكانات المتقاربة بالقياس.
+N امنع تحرك الحديد العلوي أثناء الصب.
+H إزاحة حديد المسند نحو وسط البحر.
+O سجّل عرض المساند عند فحص القالب.
+T قص الحديد العلوي بالأطوال المحددة.
+Q ما الفرق بين البحر والمسند؟ | البحر بين مسندين.
+Q أين يظهر الشق؟ | فوق المسند إن نقص الحديد العلوي.
+S مثل ركيزة الجسر: عندها يصل الحمل.
+ru
+U Опора — место, где элемент передаёт нагрузку: колонна, стена или балка. Над средней опорой изгиб меняет знак, сверху больше стали; поперечная сила максимальна, хомуты чаще.
+N Отметьте дополнительные стержни у опор.
+N Вяжите частые хомуты по размеру.
+N Не давайте верхней арматуре смещаться.
+H Сдвинуть опорную арматуру к пролёту.
+O Фиксируйте ширину опор при приёмке опалубки.
+T Режьте верхние стержни по проекту.
+Q Пролёт и опора? | Пролёт между опорами.
+Q Где трещит? | Над опорой при нехватке верхней стали.
+S Как опора моста: туда приходит нагрузка.
+@aciklik
+tr
+U Açıklık, elemanın iki desteği arasında kalan kısmıdır. Açıklık büyüdükçe eğilme momenti ve sehim hızla artar; bu yüzden kesit yüksekliği ve donatı da büyür. Döşeme tipi ve kolon yerleşimi açıklığa göre seçilir.
+N Aks aralıklarını projeden okuyun.
+N Açıklık ortasında alt donatıyı tam bağlayın.
+N Kalıpta ters sehim istenmişse uygulayın.
+H Mimari istek diye kolonu kaldırıp açıklığı büyütmek. Kesit yetersiz kalır.
+O Kolon kaldırma talebini yazılı olarak statik projeciye gönderin.
+T Kolon aralığını tasarımda düzenli tutmak kalıp tekrarını ve malzemeyi azaltır.
+Q Açıklık iki katına çıkarsa ne olur? | Moment yaklaşık 4 kat, sehim ise çok daha fazla artar.
+Q Büyük açıklıkta ne kullanılır? | Kirişli, ardgermeli ya da çelik çözümler tercih edilebilir.
+S İki sandalye arasına konan tahta gibi: aralık büyüdükçe ortası daha çok sarkar.
+en
+U The span is the part of a member between two supports. As it grows, bending moment and deflection rise fast, so depth and steel grow too. Floor type and column layout are chosen around it.
+N Read grid spacing on the drawing.
+N Fix bottom steel fully at mid span.
+N Apply pre-camber if specified.
+H Removing a column for layout reasons and enlarging the span. The section becomes inadequate.
+O Send any column removal request to the structural designer in writing.
+T A regular grid increases formwork reuse and saves material.
+Q What if the span doubles? | Moment grows about 4 times and deflection far more.
+Q What suits long spans? | Beams, post-tensioning or steel.
+S Like a plank between two chairs: the wider apart, the more it sags.
+de
+U Die Spannweite ist der Teil zwischen zwei Auflagern. Mit ihr wachsen Moment und Durchbiegung schnell, also auch Höhe und Stahl. Deckensystem und Stützenraster richten sich danach.
+N Achsabstände aus dem Plan lesen.
+N Untere Bewehrung in Feldmitte vollständig binden.
+N Überhöhung nach Vorgabe ausführen.
+H Eine Stütze für den Grundriss entfernen. Der Querschnitt reicht nicht mehr.
+O Jede Stützenentfernung schriftlich an den Statiker.
+T Regelmäßiges Raster erhöht den Schalungsumschlag.
+Q Doppelte Spannweite? | Moment etwa vierfach, Durchbiegung viel mehr.
+Q Lösungen für große Weiten? | Unterzüge, Vorspannung oder Stahl.
+S Wie ein Brett auf zwei Stühlen.
+fr
+U La portée est la partie entre deux appuis. Quand elle grandit, moment et flèche montent vite, donc hauteur et aciers aussi. Le plancher et la trame s’en déduisent.
+N Lisez les entraxes au plan.
+N Posez tous les aciers bas en travée.
+N Appliquez la contre-flèche demandée.
+H Supprimer un poteau pour l’agencement. La section ne suffit plus.
+O Toute suppression de poteau passe par écrit à l’ingénieur.
+T Une trame régulière accroît le réemploi du coffrage.
+Q Portée doublée ? | Moment environ quadruplé, flèche bien plus.
+Q Grandes portées ? | Poutres, précontrainte ou acier.
+S Comme une planche entre deux chaises.
+es
+U La luz es la parte entre dos apoyos. Al crecer, momento y flecha suben rápido, así que canto y acero también. El forjado y la malla de pilares se deciden según ella.
+N Lea las separaciones de ejes.
+N Coloque todo el armado inferior en vano.
+N Aplique contraflecha si se pide.
+H Quitar un pilar por la distribución. La sección no basta.
+O Toda supresión de pilar va por escrito al calculista.
+T Una malla regular aumenta la reutilización del encofrado.
+Q ¿Si se duplica? | El momento se cuadruplica aproximadamente, la flecha mucho más.
+Q ¿Grandes luces? | Vigas, postesado o acero.
+S Como una tabla entre dos sillas.
+ar
+U البحر هو الجزء بين مسندين. كلما كبر زاد العزم والترخيم بسرعة فيزداد ارتفاع المقطع والحديد. يُختار نوع السقف وتوزيع الأعمدة حسبه.
+N اقرأ المسافات بين المحاور.
+N اربط الحديد السفلي كاملًا في وسط البحر.
+N نفّذ الحدبة المسبقة إن طُلبت.
+H إزالة عمود لأجل التوزيع المعماري. يصبح المقطع غير كافٍ.
+O أرسل أي طلب لإزالة عمود للمصمم الإنشائي كتابيًا.
+T الشبكة المنتظمة تزيد إعادة استخدام القالب.
+Q وإن تضاعف البحر؟ | يزداد العزم نحو 4 أضعاف والترخيم أكثر بكثير.
+Q ما الحلول للبحور الكبيرة؟ | جسور أو شد لاحق أو فولاذ.
+S مثل لوح بين كرسيين: كلما تباعدا تدلى وسطه.
+ru
+U Пролёт — участок между двумя опорами. С его ростом момент и прогиб быстро растут, значит, и высота, и сталь. Тип перекрытия и сетку колонн выбирают под него.
+N Прочитайте шаг осей.
+N Полностью свяжите нижнюю арматуру в пролёте.
+N Сделайте строительный подъём, если задан.
+H Убрать колонну ради планировки. Сечения не хватит.
+O Любое удаление колонны письменно согласуйте с конструктором.
+T Регулярная сетка повышает оборачиваемость опалубки.
+Q Пролёт вдвое больше? | Момент примерно в 4 раза, прогиб гораздо больше.
+Q Для больших пролётов? | Балки, натяжение или сталь.
+S Как доска между двумя стульями.

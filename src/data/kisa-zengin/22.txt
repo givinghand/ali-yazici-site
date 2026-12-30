@@ -1,0 +1,1170 @@
+@alt-taseron
+tr
+U Alt taşeron, taşeronun sözleşmesindeki işin bir bölümünü devrettiği firma ya da ekiptir. Asıl yüklenici sahada bu ekiplerden de etkilenir. Sözleşmede devir şartı ve onay yolu yazılmalıdır.
+N Alt taşeronu yazılı bildirim ve onayla kabul edin.
+N Ücret, sigorta ve eğitim belgelerini toplayın.
+N Sahadaki personel listesini güncel tutun.
+H Kimin çalıştığını bilmeden sahaya giriş vermek.
+O Alt taşeron listesini sözleşme ve giriş kayıtlarıyla eşleştirin.
+T Belge takibi, sonradan çıkan ücret ve prim taleplerinden doğan riski azaltır.
+Q Alt taşeron sorumluluğu kimde? | Sözleşme ve yasaya göre; üst taraflar da etkilenebilir.
+Q Onaysız devir olursa? | Sözleşmede yaptırım yazılmalıdır.
+S Evi boyayan ustanın kendi yardımcısını getirmesi gibi.
+en
+U A sub subcontractor is a firm to whom the subcontractor passes part of its work; the main contractor is affected too, so approval rules belong in the contract.
+N Accept only with written approval.
+N Collect wage and insurance records.
+N Keep the site list current.
+H Letting unknown workers in.
+O Match list with contracts and entry logs.
+T Records reduce later claims.
+Q Who is liable? | Per contract and law.
+Q Unapproved transfer? | State remedies in contract.
+S Like a painter bringing a helper.
+de
+U Der Nachunternehmer des Nachunternehmers übernimmt Teilarbeit; Zustimmung regeln.
+N Schriftlich genehmigen.
+N Nachweise sammeln.
+N Liste pflegen.
+H Unbekannte einlassen.
+O Mit Zutritt abgleichen.
+T Nachweise senken Risiko.
+Q Haftung? | Vertrag und Gesetz.
+Q Ohne Zustimmung? | Sanktion.
+S Wie ein Helfer des Malers.
+fr
+U Le sous-traitant de rang 2 reprend une partie ; prévoyez l’agrément.
+N Agrément écrit.
+N Pièces sociales.
+N Liste à jour.
+H Laisser entrer des inconnus.
+O Croisez avec les accès.
+T Moins de réclamations.
+Q Responsabilité ? | Contrat et loi.
+Q Sans accord ? | Sanctions.
+S Comme l’aide du peintre.
+es
+U La subsubcontrata asume parte del trabajo; regule la aprobación.
+N Apruebe por escrito.
+N Reúna documentos.
+N Actualice la lista.
+H Dejar entrar desconocidos.
+O Cruce con accesos.
+T Menos reclamaciones.
+Q ¿Responsable? | Contrato y ley.
+Q ¿Sin permiso? | Sanciones.
+S Como el ayudante del pintor.
+ar
+U مقاول الباطن من الباطن يتولى جزءًا من العمل، ويجب تنظيم الموافقة في العقد.
+N اقبله بموافقة كتابية.
+N اجمع وثائق الأجور والتأمين.
+N حدّث قائمة العمال.
+H إدخال مجهولين.
+O طابق مع سجل الدخول.
+T التوثيق يقلل المطالبات.
+Q من المسؤول؟ | حسب العقد والقانون.
+Q دون موافقة؟ | حدد الجزاء.
+S مثل مساعد الدهان.
+ru
+U Субподрядчик второго уровня выполняет часть работ; согласование прописывают в договоре.
+N Письменное согласие.
+N Документы на людей.
+N Актуальный список.
+H Впускать неизвестных.
+O Сверять с проходной.
+T Меньше претензий.
+Q Ответственность? | По договору и закону.
+Q Без согласия? | Санкции.
+S Как помощник маляра.
+@ikame
+tr
+U İkame ifa, borcunu yerine getirmeyen yüklenicinin işinin, masrafı onda kalacak şekilde başkasına yaptırılmasıdır. Yazılı ihtar ve süre verilmesi gerekir. Mevcut durum tespit ettirilmelidir.
+N İhtarla süre verin.
+N Yapılan ve eksik işi tutanak ve fotoğrafla tespit edin.
+N Yeni teklifleri karşılaştırıp masrafı belgeleyin.
+H Bildirim yapmadan işi başkasına verip sonra para istemek.
+O Tespit, teklif ve faturaları tek dosyada toplayın.
+T Doğru belge, masrafın geri alınma şansını artırır.
+Q Mahkeme izni gerekir mi? | Sözleşme ve hukuka göre; hukuki görüş alın.
+Q Süre nasıl verilmeli? | Yazılı ve makul.
+S Tesisatçı gelmeyince başkasını çağırıp faturayı ona yansıtmak gibi, ama yazılı.
+en
+U Substitute performance has another party do a defaulting contractor’s work at its cost, after written notice and a recorded state of works.
+N Give notice with a period.
+N Record done and missing work.
+N Compare quotes and keep costs.
+H Hiring others without notice.
+O Keep records, quotes and invoices together.
+T Good records improve recovery.
+Q Court leave needed? | Take legal advice.
+Q Period? | Written and reasonable.
+S Like calling another plumber, in writing.
+de
+U Ersatzvornahme: andere führen auf Kosten des säumigen Unternehmers aus, nach Frist.
+N Frist setzen.
+N Stand dokumentieren.
+N Angebote vergleichen.
+H Ohne Mahnung.
+O Akte führen.
+T Belege helfen.
+Q Gericht? | Rat einholen.
+Q Frist? | Angemessen.
+S Wie ein anderer Klempner.
+fr
+U L’exécution aux frais de l’entreprise défaillante suit une mise en demeure.
+N Fixez un délai.
+N Constatez l’état.
+N Comparez les devis.
+H Agir sans mise en demeure.
+O Un seul dossier.
+T Les preuves aident.
+Q Juge ? | Prenez conseil.
+Q Délai ? | Raisonnable.
+S Comme un autre plombier.
+es
+U La ejecución sustitutoria encarga a otro el trabajo a costa del incumplidor, tras requerimiento.
+N Dé plazo.
+N Documente el estado.
+N Compare ofertas.
+H Sin avisar.
+O Un expediente.
+T Las pruebas ayudan.
+Q ¿Juez? | Asesórese.
+Q ¿Plazo? | Razonable.
+S Como otro fontanero.
+ar
+U التنفيذ على حساب المقصر يكلف غيره بالعمل بعد إنذار وتوثيق الحالة.
+N امنح مدة بالإنذار.
+N وثّق المنجز والناقص.
+N قارن العروض.
+H التكليف دون إنذار.
+O اجمع المستندات في ملف.
+T التوثيق يزيد فرص الاسترداد.
+Q هل يلزم إذن القضاء؟ | استشر قانونيًا.
+Q أي مدة؟ | معقولة ومكتوبة.
+S مثل استدعاء سباك آخر.
+ru
+U Замещающее исполнение — работы выполняет другой за счёт нарушителя после уведомления.
+N Дайте срок.
+N Зафиксируйте объём.
+N Сравните цены.
+H Без уведомления.
+O Единая папка.
+T Доказательства помогут.
+Q Суд? | Нужен юрист.
+Q Срок? | Разумный.
+S Как позвать другого сантехника.
+@fesih
+tr
+U Fesih, sözleşmeyi ileriye dönük sona erdirir. Nedeni, usulü ve sonuçları sözleşmede yazar. Fesih öncesi yapılan işin tespiti ve hesabı yapılır.
+N Fesih nedenini ve maddesini belirleyin.
+N Bildirim ve süre sırasını uygulayın.
+N Sahayı, malzemeyi ve işi tutanakla devralın.
+H Sinirle, yazışmasız işi durdurmak.
+O Fesih dosyasına hakediş, teminat ve tespit kayıtlarını koyun.
+T Doğru usul, uzun dava ve tazminat riskini azaltır.
+Q Fesih sonrası ödeme? | Yapılan iş ve sözleşmeye göre hesaplanır.
+Q Teminat ne olur? | Sözleşme koşullarına bağlıdır.
+S Kira sözleşmesini kuralına göre bildirim yaparak bitirmek gibi.
+en
+U Termination ends the contract going forward; grounds, procedure and effects are in the contract, and work to date is surveyed.
+N Identify ground and clause.
+N Follow notice steps.
+N Take over site with records.
+H Stopping work in anger.
+O File accounts, security and surveys.
+T Right procedure lowers claim risk.
+Q Payment after? | Per work done and contract.
+Q Security? | Per terms.
+S Like ending a lease by notice.
+de
+U Die Kündigung beendet den Vertrag; Grund und Verfahren stehen im Vertrag.
+N Grund und Klausel.
+N Fristen.
+N Übergabe protokollieren.
+H Im Zorn abbrechen.
+O Akte.
+T Richtig vermeidet Klagen.
+Q Zahlung? | Erbrachte Leistung.
+Q Sicherheit? | Vertrag.
+S Wie Mietkündigung.
+fr
+U La résiliation met fin au contrat selon ses clauses.
+N Motif et clause.
+N Respectez les délais.
+N Constatez l’état.
+H Arrêter sous le coup de la colère.
+O Dossier complet.
+T Procédure juste, moins de litiges.
+Q Paiement ? | Selon travaux.
+Q Garantie ? | Selon contrat.
+S Comme un bail.
+es
+U La resolución termina el contrato según sus cláusulas.
+N Causa y cláusula.
+N Siga los plazos.
+N Documente la obra.
+H Parar por enfado.
+O Expediente completo.
+T Procedimiento evita pleitos.
+Q ¿Pago? | Según lo hecho.
+Q ¿Fianza? | Según contrato.
+S Como un alquiler.
+ar
+U الفسخ ينهي العقد للمستقبل، وأسبابه وإجراءاته في العقد ويُحصر المنجز.
+N حدد السبب والبند.
+N اتبع خطوات الإشعار.
+N استلم الموقع بمحضر.
+H إيقاف العمل غضبًا.
+O اجمع المستخلصات والضمانات.
+T الإجراء الصحيح يقلل النزاع.
+Q الدفع بعده؟ | حسب المنجز والعقد.
+Q الضمان؟ | حسب الشروط.
+S مثل إنهاء الإيجار بإشعار.
+ru
+U Расторжение прекращает договор по его правилам с учётом выполненного.
+N Основание и пункт.
+N Соблюдайте сроки.
+N Примите объект по акту.
+H Остановить в гневе.
+O Полная папка.
+T Верная процедура без споров.
+Q Оплата? | За выполненное.
+Q Обеспечение? | По договору.
+S Как расторжение аренды.
+@kar-yuku
+tr
+U Kar yükü, bölgeye, yüksekliğe ve çatı şekline göre hesaplanır. Rüzgârla biriken kar bazı yerlerde yükü artırır. Proje değerleri ilgili standart ve iklim verisine dayanır.
+N Bölge ve rakımı belirleyin.
+N Çatı eğimi ve kot farklarını inceleyin.
+N Birikme bölgelerinde yükü ayrıca hesaplayın.
+H Yalnız düz yayılı yükle yetinip birikmeyi unutmak.
+O Çatıya sonradan eklenen ekipmanı yük hesabına bildirin.
+T Doğru yük kabulü, gereksiz ağır kesit ya da sonradan güçlendirme masrafını önler.
+Q Eğim kar yükünü azaltır mı? | Eğim arttıkça azalabilir; standarda bakın.
+Q Kar temizlenmeli mi? | Tasarım yüküne ve duruma göre.
+S Sırt çantasına eklenen her kitap gibi, kar da yapıya ağırlık bindirir.
+en
+U Snow load depends on region, altitude and roof shape; drifting raises it locally, and design values come from standards and climate data.
+N Fix region and altitude.
+N Study slopes and level steps.
+N Calculate drifts separately.
+H Forgetting drifts.
+O Report added roof equipment.
+T Right load avoids over or under design.
+Q Does slope reduce it? | Often; check the standard.
+Q Clear the snow? | Per design and situation.
+S Like books added to a backpack.
+de
+U Die Schneelast hängt von Region, Höhe und Dachform ab.
+N Region.
+N Dachneigung.
+N Verwehungen.
+H Verwehung vergessen.
+O Aufbauten melden.
+T Richtige Last spart.
+Q Neigung? | Senkt oft.
+Q Räumen? | Nach Bedarf.
+S Wie ein Rucksack.
+fr
+U La charge de neige dépend de la région, altitude et toiture.
+N Région.
+N Pentes.
+N Accumulations.
+H Oublier les congères.
+O Signalez les équipements.
+T Bonne charge, économie.
+Q Pente ? | Réduit souvent.
+Q Déneiger ? | Selon cas.
+S Comme un sac.
+es
+U La carga de nieve depende de zona, altitud y cubierta.
+N Zona.
+N Pendientes.
+N Acumulaciones.
+H Olvidarlas.
+O Avise equipos.
+T Carga correcta ahorra.
+Q ¿Pendiente? | Suele reducir.
+Q ¿Quitar? | Según caso.
+S Como una mochila.
+ar
+U حمل الثلج يعتمد على المنطقة والارتفاع وشكل السقف، والتراكم يزيده موضعيًا.
+N حدد المنطقة والارتفاع.
+N ادرس الميول والمناسيب.
+N احسب التراكم منفصلًا.
+H نسيان التراكم.
+O أبلغ عن معدات السقف المضافة.
+T الحمل الصحيح يوفر.
+Q هل الميل يقلله؟ | غالبًا، راجع المعيار.
+Q إزالة الثلج؟ | حسب الحالة.
+S مثل كتب في حقيبة.
+ru
+U Снеговая нагрузка зависит от района, высоты и формы кровли.
+N Район.
+N Уклоны.
+N Снеговые мешки.
+H Забыть мешки.
+O Сообщайте об оборудовании.
+T Верная нагрузка экономит.
+Q Уклон? | Обычно снижает.
+Q Убирать? | По ситуации.
+S Как рюкзак.
+@ruzgar-yuku
+tr
+U Rüzgâr yükü hızına, yapı yüksekliğine, arazi durumuna ve biçime bağlıdır. Basınç ve emme birlikte etki eder. Cephe ve çatı bağlantıları buna göre seçilir.
+N Bölge ve arazi sınıfını belirleyin.
+N Köşe ve saçak bölgelerini ayrı inceleyin.
+N Bağlantı aralığını projeden alın.
+H Ortadaki bağlantı aralığını köşede de kullanmak.
+O Cephe ankraj testlerini kayıt altına alın.
+T Doğru bağlantı aralığı, panel kopması ve onarım masrafını önler.
+Q Emme neden tehlikeli? | Kaplamayı yerinden kaldırır.
+Q Yapım sırasında önemli mi? | Geçici elemanlar da rüzgâra karşı bağlanmalı.
+S Şemsiyeyi ters çeviren rüzgâr gibi: yalnız itmez, çeker de.
+en
+U Wind load depends on speed, height, terrain and shape, with pressure and suction; fixings are chosen for it.
+N Set zone and terrain.
+N Treat corners and eaves separately.
+N Take spacing from design.
+H Using field spacing at corners.
+O Record anchor tests.
+T Correct spacing avoids lost panels.
+Q Why suction? | It lifts cladding.
+Q During works? | Brace temporary parts.
+S Like wind flipping an umbrella.
+de
+U Windlast: Druck und Sog je nach Höhe, Gelände, Form.
+N Zone.
+N Ecken.
+N Abstände.
+H Ecken wie Mitte.
+O Ankerprüfung.
+T Richtig befestigt spart.
+Q Sog? | Hebt Bekleidung.
+Q Bauzeit? | Aussteifen.
+S Wie ein Schirm.
+fr
+U La charge de vent combine pression et dépression.
+N Zone et terrain.
+N Angles.
+N Entraxes.
+H Même entraxe aux angles.
+O Essais d’ancrage.
+T Bonnes fixations.
+Q Dépression ? | Soulève.
+Q En chantier ? | Contreventez.
+S Comme un parapluie.
+es
+U El viento genera presión y succión.
+N Zona y terreno.
+N Esquinas.
+N Separación.
+H Igual en esquinas.
+O Ensayos de anclaje.
+T Fijación correcta ahorra.
+Q ¿Succión? | Levanta.
+Q ¿En obra? | Arriostrar.
+S Como un paraguas.
+ar
+U حمل الرياح يعتمد على السرعة والارتفاع والتضاريس والشكل، بضغط وشفط.
+N حدد المنطقة والتضاريس.
+N ادرس الزوايا والأطراف.
+N خذ تباعد التثبيت من المشروع.
+H استعمال تباعد الوسط في الزوايا.
+O سجّل اختبارات التثبيت.
+T التثبيت الصحيح يمنع التلف.
+Q لماذا الشفط؟ | يرفع الكسوة.
+Q أثناء التنفيذ؟ | دعّم المؤقتات.
+S مثل ريح تقلب المظلة.
+ru
+U Ветер даёт давление и отсос в зависимости от высоты и формы.
+N Район и местность.
+N Углы.
+N Шаг креплений.
+H Тот же шаг в углах.
+O Испытания анкеров.
+T Верные крепления экономят.
+Q Отсос? | Срывает обшивку.
+Q Во время работ? | Раскрепляйте.
+S Как вывернутый зонт.
+@raf-koridoru
+tr
+U Raf koridoru, istif aracının hareket edip paletleri alıp koyduğu boşluktur. Genişliği araç tipi ve palet yönüne göre değişir. Dar koridor yoğunluğu artırır ama özel araç isteyebilir.
+N Araç dönüş ölçüsünü tedarikçiden alın.
+N Palet yönü ve boşlukları ekleyin.
+N Zemin düzlüğünü hat boyunca ölçün.
+H Koridoru araç seçilmeden daraltmak.
+O Raf yerleşimini kolon ve yangın sistemiyle çakıştırın.
+T Uygun koridor, aynı hacimde daha fazla palet sağlar.
+Q Dar koridor her zaman iyi mi? | Araç ve akış hızı maliyeti de hesaplanmalı.
+Q Kolon koridorda olabilir mi? | Olmamalı; kolon raf sırasında saklanır.
+S Market reyonları arasındaki yol gibi; alışveriş arabasına göre genişlik.
+en
+U The aisle is where the truck moves and places pallets; width depends on truck and pallet orientation, narrow ones raising density.
+N Get truck turning data.
+N Add pallet and clearances.
+N Measure floor flatness along.
+H Narrowing before choosing the truck.
+O Coordinate with columns and sprinklers.
+T Right width fits more pallets.
+Q Narrow always better? | Count truck cost and throughput.
+Q Columns in aisle? | Avoid.
+S Like supermarket aisles.
+de
+U Der Gang richtet sich nach Stapler und Palette.
+N Wendemaß.
+N Abstände.
+N Ebenheit.
+H Vor Gerätewahl verengen.
+O Mit Stützen abstimmen.
+T Richtige Breite spart.
+Q Schmal? | Gerätekosten.
+Q Stütze? | Vermeiden.
+S Wie Supermarktgang.
+fr
+U L’allée dépend du chariot et de la palette.
+N Rayon de braquage.
+N Jeux.
+N Planéité.
+H Réduire avant choix.
+O Coordonnez poteaux.
+T Bonne largeur, plus de places.
+Q Étroit ? | Coût du chariot.
+Q Poteau ? | À éviter.
+S Comme un rayon.
+es
+U El pasillo depende de la carretilla y el palé.
+N Radio de giro.
+N Holguras.
+N Planitud.
+H Estrechar antes de elegir.
+O Coordine pilares.
+T Buen ancho da más huecos.
+Q ¿Estrecho? | Coste del equipo.
+Q ¿Pilar? | Evitar.
+S Como en el súper.
+ar
+U ممر الرفوف هو مساحة حركة الرافعة، وعرضه حسب نوعها واتجاه الطبلية.
+N خذ نصف دوران الرافعة.
+N أضف الفراغات.
+N قس استواء الأرض.
+H تضييقه قبل اختيار الرافعة.
+O نسّق مع الأعمدة والرشاشات.
+T العرض المناسب يزيد السعة.
+Q هل الضيق أفضل؟ | احسب كلفة الآلة.
+Q عمود في الممر؟ | تجنبه.
+S مثل ممرات السوبرماركت.
+ru
+U Проход зависит от погрузчика и паллеты.
+N Радиус поворота.
+N Зазоры.
+N Ровность.
+H Сузить до выбора техники.
+O Увязать с колоннами.
+T Ширина даёт места.
+Q Узкий? | Цена техники.
+Q Колонна? | Избегать.
+S Как проход в магазине.
+@somun
+tr
+U Somun, dişli gövdeye takılıp sıkılarak parçaları birbirine bağlayan elemandır. Cıvata sınıfı ve kaplamasıyla uyumlu seçilir. Titreşimli yerde gevşemeyi önleyici çözüm gerekir.
+N Cıvata sınıfı ve diş ölçüsünü kontrol edin.
+N Pulu doğru yöne koyun.
+N Sıkma torkunu projeden alın ve işaretleyin.
+H Farklı sınıf ve ölçüleri aynı kutuda karıştırmak.
+O Sıkılan bağlantıları boya işaretiyle ve föyle takip edin.
+T Uyumlu set, sökme ve yeniden montaj masrafını önler.
+Q Somun tekrar kullanılır mı? | Ön yüklemeli cıvatalarda önerilmez.
+Q Gevşeme nasıl önlenir? | Projede belirtilen kilitleme yöntemiyle.
+S Kavanoz kapağını yeterince sıkmak ama dişi bozmamak gibi.
+en
+U A nut threads onto a bolt to clamp parts, matched to bolt grade and coating; vibration needs locking.
+N Check grade and thread.
+N Place washers correctly.
+N Torque per design and mark.
+H Mixing grades in one box.
+O Mark tightened joints and record.
+T Matched sets avoid rework.
+Q Reuse? | Not for preloaded bolts.
+Q Loosening? | Use specified locking.
+S Like a jar lid: firm, not stripped.
+de
+U Die Mutter klemmt mit der Schraube; Klasse passend wählen.
+N Klasse, Gewinde.
+N Scheiben.
+N Drehmoment.
+H Klassen mischen.
+O Markieren.
+T Passende Sätze sparen.
+Q Wiederverwenden? | Nicht vorgespannt.
+Q Lösen? | Sicherung.
+S Wie ein Deckel.
+fr
+U L’écrou serre avec le boulon ; classes assorties.
+N Classe et filet.
+N Rondelles.
+N Couple.
+H Mélanger les classes.
+O Marquez.
+T Lots assortis.
+Q Réutiliser ? | Non si précontraint.
+Q Desserrage ? | Frein prévu.
+S Comme un couvercle.
+es
+U La tuerca aprieta con el perno; clases compatibles.
+N Clase y rosca.
+N Arandelas.
+N Par de apriete.
+H Mezclar clases.
+O Marque.
+T Juegos correctos.
+Q ¿Reutilizar? | No pretensados.
+Q ¿Aflojado? | Freno previsto.
+S Como una tapa.
+ar
+U الصامولة تشد مع البرغي وتختار بنفس الرتبة والطلاء.
+N تحقق من الرتبة والسن.
+N ضع الحلقة صحيحًا.
+N شد بالعزم المطلوب وعلّم.
+H خلط الرتب.
+O سجّل الوصلات المشدودة.
+T الطقم المتوافق يوفر.
+Q إعادة الاستعمال؟ | لا للمسبقة الشد.
+Q الارتخاء؟ | قفل حسب المشروع.
+S مثل غطاء البرطمان.
+ru
+U Гайка стягивает с болтом; класс должен соответствовать.
+N Класс и резьба.
+N Шайбы.
+N Момент затяжки.
+H Смешивать классы.
+O Маркируйте.
+T Комплект экономит.
+Q Повторно? | Не для преднатяжных.
+Q Откручивание? | Стопорение.
+S Как крышка банки.
+@kompozit-doseme
+tr
+U Kompozit döşemede trapez sac kalıp görevi görür, beton sertleşince sacla birlikte yük taşır. Kayma bağlantısı ve donatı projede gösterilir. Kalıp işi azalır.
+N Sac yönü ve mesnet oturmasını kontrol edin.
+N Stud ve donatıyı projeye göre yerleştirin.
+N Döküm sırasında beton yığmayın.
+H Geçici destek gerektiren açıklıkta desteksiz dökmek.
+O Sac teslim ve montaj planını döküm sırasıyla uyumlayın.
+T Kalıp ve iskele ihtiyacı azaldığı için süre kısalır.
+Q Sac ne zaman kalkar? | Kalıcıdır, sökülmez.
+Q Yangın koruması gerekir mi? | Proje ve yönetmeliğe göre.
+S Kalıbı yerinde bırakılan kek kalıbı gibi.
+en
+U In composite slabs profiled sheet is formwork and, once concrete hardens, shares the load; shear studs and bars per design.
+N Check sheet direction and bearing.
+N Place studs and bars.
+N Do not heap concrete.
+H Pouring without required props.
+O Plan delivery with pour sequence.
+T Less formwork saves time.
+Q Removed? | No, permanent.
+Q Fire protection? | Per design and code.
+S Like a cake tin left in.
+de
+U Trapezblech ist Schalung und trägt mit dem Beton.
+N Auflager.
+N Dübel.
+N Nicht anhäufen.
+H Ohne Stützen.
+O Ablauf planen.
+T Weniger Schalung.
+Q Ausbau? | Nein.
+Q Brandschutz? | Nach Vorgabe.
+S Wie verlorene Form.
+fr
+U Le bac acier coffre puis travaille avec le béton.
+N Appuis.
+N Goujons.
+N Pas d’amas.
+H Sans étais requis.
+O Phasage.
+T Moins de coffrage.
+Q Déposé ? | Non.
+Q Feu ? | Selon étude.
+S Comme un moule laissé.
+es
+U La chapa encofra y luego trabaja con el hormigón.
+N Apoyos.
+N Conectores.
+N Sin acopios.
+H Sin puntales necesarios.
+O Secuencia.
+T Menos encofrado.
+Q ¿Se quita? | No.
+Q ¿Fuego? | Según proyecto.
+S Como un molde perdido.
+ar
+U في السقف المركب يعمل الصاج قالبًا ثم يتعاون مع الخرسانة.
+N تحقق من الاتجاه والارتكاز.
+N ضع المسامير والحديد.
+N لا تكوّم الخرسانة.
+H الصب دون دعم لازم.
+O خطط التوريد مع الصب.
+T قوالب أقل توفر الوقت.
+Q هل يزال؟ | لا، دائم.
+Q حماية الحريق؟ | حسب المشروع.
+S مثل قالب يبقى.
+ru
+U Профнастил служит опалубкой и работает вместе с бетоном.
+N Опирание.
+N Упоры.
+N Не наваливать бетон.
+H Без нужных стоек.
+O График поставок.
+T Меньше опалубки.
+Q Снимают? | Нет.
+Q Огнезащита? | По проекту.
+S Как несъёмная форма.
+@saloma
+tr
+U Şalümo, gaz tüpüne bağlı hortum ve uçtan oluşur. Bitümlü membranın alt yüzünü ısıtıp yapıştırmak için kullanılır. Açık alevle çalışıldığından yangın önlemi gerekir.
+N Hortum ve regülatör bağlantılarını kontrol edin.
+N Alevi ayarlayıp membranı eşit ısıtın.
+N İş bitince tüpü kapatıp alanı yangına karşı izleyin.
+H Yanıcı yalıtım levhasının yanında alev tutmak.
+O Sıcak çalışma iznini ve nöbet süresini kayda alın.
+T Düzgün ısıtma, kabaran ek ve sonradan su sızıntısı onarımını azaltır.
+Q Alevsiz yöntem var mı? | Kendinden yapışkan ürünler ve sıcak hava yöntemi.
+Q Tüp nerede durmalı? | Dik, sabit ve ısıdan uzak.
+S Ocak gibi: açtığınız yerde başında durulur.
+en
+U A torch with hose and gas cylinder heats bitumen membrane to bond it; open flame needs fire precautions.
+N Check hose and regulator.
+N Heat evenly.
+N Close cylinder and watch for fire.
+H Flame near combustible boards.
+O Record hot work permit and watch.
+T Even heating avoids leaks.
+Q Flameless options? | Self adhesive or hot air.
+Q Cylinder position? | Upright, secured, away from heat.
+S Like a stove: never leave it.
+de
+U Der Brenner erwärmt Bitumenbahnen; offene Flamme.
+N Schlauch prüfen.
+N Gleichmäßig.
+N Nachkontrolle.
+H Nahe Brennbarem.
+O Heißarbeitserlaubnis.
+T Dicht spart.
+Q Flammenlos? | Selbstklebend.
+Q Flasche? | Aufrecht.
+S Wie ein Herd.
+fr
+U Le chalumeau chauffe la membrane ; flamme nue.
+N Flexible.
+N Chauffe régulière.
+N Surveillance.
+H Près de combustibles.
+O Permis feu.
+T Étanchéité réussie.
+Q Sans flamme ? | Autocollant.
+Q Bouteille ? | Debout.
+S Comme une cuisinière.
+es
+U El soplete calienta la membrana con llama abierta.
+N Manguera.
+N Calor uniforme.
+N Vigilancia.
+H Cerca de combustibles.
+O Permiso de fuego.
+T Buen sellado ahorra.
+Q ¿Sin llama? | Autoadhesiva.
+Q ¿Botella? | Vertical.
+S Como la cocina.
+ar
+U موقد اللحام يسخن أغشية البيتومين بلهب مكشوف، فيلزم احتياط الحريق.
+N افحص الخرطوم والمنظم.
+N سخّن بالتساوي.
+N أغلق الأسطوانة وراقب.
+H اللهب قرب مواد قابلة للاشتعال.
+O سجّل تصريح العمل الساخن.
+T التسخين الجيد يمنع التسرب.
+Q دون لهب؟ | ذاتي اللصق.
+Q وضع الأسطوانة؟ | قائمة وثابتة.
+S مثل الموقد.
+ru
+U Горелка греет битумную мембрану открытым огнём.
+N Шланг и редуктор.
+N Равномерный нагрев.
+N Наблюдение.
+H Рядом с горючим.
+O Наряд на огневые.
+T Плотный шов экономит.
+Q Без огня? | Самоклейка.
+Q Баллон? | Вертикально.
+S Как плита.
+@lata
+tr
+U Lata, kiremidin tutunduğu yatay ahşap çıtadır. Merteklerin üzerine, baskı çıtalarının üstünde çakılır. Aralığı kiremit tipine göre belirlenir.
+N Kiremit ölçüsünü ve bindirme payını alın.
+N Saçak ve mahya başlangıçlarını ölçüp işaretleyin.
+N Latayı her mertekte sabitleyin.
+H Aralığı gözle ayarlayıp son sırada kiremit kesmek zorunda kalmak.
+O Malzeme listesinde kiremit, lata ve çivi miktarını birlikte hesaplayın.
+T Doğru aralık, kesilen kiremit firesini azaltır.
+Q Kereste nasıl olmalı? | Kuru ve düzgün.
+Q Lata altında örtü olmalı mı? | Çatı detayına göre çoğunlukla önerilir.
+S Fayans dizmeden önce çizgi çekmek gibi.
+en
+U A batten is the horizontal timber holding tiles, nailed over counter battens on rafters, spaced to suit the tile.
+N Take tile size and lap.
+N Set out eaves and ridge.
+N Fix at each rafter.
+H Spacing by eye.
+O List tiles, battens and nails together.
+T Right spacing cuts waste.
+Q Timber? | Dry and straight.
+Q Membrane under? | Usually, per detail.
+S Like chalk lines before tiling.
+de
+U Die Latte trägt die Dachziegel; Abstand je Ziegel.
+N Deckmaß.
+N Einteilen.
+N Befestigen.
+H Nach Augenmaß.
+O Mengen listen.
+T Genau spart.
+Q Holz? | Trocken.
+Q Unterspannung? | Meist.
+S Wie Fliesenlinien.
+fr
+U Le liteau porte les tuiles ; pureau selon la tuile.
+N Dimensions.
+N Tracez.
+N Clouez.
+H À l’œil.
+O Quantités ensemble.
+T Moins de coupes.
+Q Bois ? | Sec.
+Q Écran ? | Souvent.
+S Comme des repères.
+es
+U El rastrel sujeta las tejas; separación según teja.
+N Medidas.
+N Replantee.
+N Fije.
+H A ojo.
+O Cómputo conjunto.
+T Menos cortes.
+Q ¿Madera? | Seca.
+Q ¿Lámina? | Casi siempre.
+S Como líneas guía.
+ar
+U اللاتة خشبة أفقية تحمل القرميد فوق الجوائز، بتباعد حسب نوعه.
+N خذ أبعاد القرميد.
+N خطط الحافة والقمة.
+N ثبّت على كل عارضة.
+H التباعد بالنظر.
+O احصر القرميد واللاتات معًا.
+T التباعد الصحيح يقلل الهالك.
+Q الخشب؟ | جاف ومستقيم.
+Q غشاء تحته؟ | غالبًا.
+S مثل خطوط قبل البلاط.
+ru
+U Обрешётина держит черепицу; шаг по её типу.
+N Размеры.
+N Разметка.
+N Крепление.
+H На глаз.
+O Общий расход.
+T Меньше обрезков.
+Q Древесина? | Сухая.
+Q Плёнка? | Обычно.
+S Как разметка под плитку.
+@kaplama-tahtasi
+tr
+U Kaplama tahtası, merteklerin üstünü kapatarak su yalıtım örtüsü ve kiremit altlığına zemin olur. OSB ya da kontrplak da kullanılabilir. Nem ve hareket payı önemlidir.
+N Kerestenin nemini kontrol edin.
+N Ekleri mertek üstünde yapın.
+N Aralarda hareket boşluğu bırakın.
+H Ekleri boşlukta yapmak.
+O Levha kesim planını çatı ölçüsüne göre çıkarın.
+T Doğru kesim planı levha firesini düşürür.
+Q OSB olur mu? | Projeye ve neme dayanımına göre.
+Q Havalandırma gerekir mi? | Çatı altında nem birikmesin diye gerekir.
+S Kitap rafının tahtası gibi, üstüne gelen her şeyi taşır.
+en
+U Roof boarding covers rafters to carry the membrane and tile support; OSB or plywood may be used, with moisture and movement gaps.
+N Check moisture.
+N Join over rafters.
+N Leave gaps.
+H Joints in mid air.
+O Plan panel cuts.
+T Good cutting plan lowers waste.
+Q OSB? | Per design and rating.
+Q Ventilation? | Needed against damp.
+S Like a shelf board.
+de
+U Die Schalung trägt Bahn und Deckung.
+N Feuchte.
+N Stöße auf Sparren.
+N Fugen.
+H Freie Stöße.
+O Zuschnitt.
+T Weniger Verschnitt.
+Q OSB? | Nach Vorgabe.
+Q Lüftung? | Nötig.
+S Wie ein Brett.
+fr
+U Le voligeage porte l’écran et la couverture.
+N Humidité.
+N Joints sur chevrons.
+N Jeux.
+H Joints dans le vide.
+O Calepinage.
+T Moins de chutes.
+Q OSB ? | Selon étude.
+Q Ventilation ? | Nécessaire.
+S Comme une étagère.
+es
+U El entablado soporta lámina y cubierta.
+N Humedad.
+N Juntas sobre cabios.
+N Holguras.
+H Juntas al aire.
+O Despiece.
+T Menos merma.
+Q ¿OSB? | Según proyecto.
+Q ¿Ventilar? | Sí.
+S Como un estante.
+ar
+U ألواح تكسية السقف تغطي الجوائز لتحمل الغشاء والقرميد.
+N تحقق من الرطوبة.
+N اجعل الوصلات على الجوائز.
+N اترك فواصل.
+H وصلات في الفراغ.
+O خطط القص.
+T خطة قص جيدة تقلل الهالك.
+Q OSB مسموح؟ | حسب المشروع.
+Q تهوية؟ | لازمة.
+S مثل رف.
+ru
+U Сплошной настил несёт мембрану и покрытие.
+N Влажность.
+N Стыки на стропилах.
+N Зазоры.
+H Стыки на весу.
+O Раскрой.
+T Меньше отходов.
+Q OSB? | По проекту.
+Q Вентиляция? | Нужна.
+S Как полка.
+@su-yalitim-ortusu
+tr
+U Çatı altı su yalıtım örtüsü, kiremitten sızabilecek suyu ve toz karı dışarı yönlendirir. Buhar geçirgen tipleri tercih edilebilir. Bindirmeler üstten alta akışı koruyacak yönde yapılır.
+N Saçaktan başlayıp yukarı serin.
+N Bindirmeleri üreticinin payına göre yapın.
+N Baca ve vadilerde ek detay uygulayın.
+H Üst örtüyü alt örtünün altında bırakmak.
+O Ürün belgesini ve ek detay fotoğraflarını dosyalayın.
+T Sızıntı onarımı, tavan boyası ve yalıtım değişimi masrafını önler.
+Q Buhar geçirgen mi olmalı? | Çatı yapısına göre seçilir.
+Q Kiremit hemen döşenmeli mi? | UV süresi üreticiye göre sınırlıdır.
+S Yağmurlukta üstteki parçanın alttakinin üstüne gelmesi gibi.
+en
+U A roofing underlay guides water and drift snow out; lap so water runs over, often with vapour open types.
+N Start at eaves.
+N Lap per maker.
+N Detail chimneys and valleys.
+H Upper sheet tucked under.
+O File data sheets and photos.
+T Avoids leak repairs.
+Q Vapour open? | Depends on roof.
+Q Cover soon? | UV exposure is limited.
+S Like raincoat flaps overlapping.
+de
+U Die Unterspannbahn führt Wasser ab.
+N Von der Traufe.
+N Überlappen.
+N Anschlüsse.
+H Falsch überlappt.
+O Nachweise.
+T Keine Lecks.
+Q Diffusionsoffen? | Je Dach.
+Q UV? | Begrenzt.
+S Wie Regenjacke.
+fr
+U L’écran de sous-toiture évacue l’eau.
+N Depuis l’égout.
+N Recouvrez.
+N Traitez noues.
+H Recouvrement inversé.
+O Fiches et photos.
+T Évite les fuites.
+Q HPV ? | Selon toit.
+Q UV ? | Limité.
+S Comme un ciré.
+es
+U La lámina bajo teja evacúa agua.
+N Desde alero.
+N Solape.
+N Limahoyas.
+H Solape al revés.
+O Fichas y fotos.
+T Evita goteras.
+Q ¿Transpirable? | Según cubierta.
+Q ¿UV? | Limitado.
+S Como un chubasquero.
+ar
+U الغشاء تحت القرميد يصرف الماء المتسرب إلى الخارج.
+N ابدأ من الحافة.
+N راكب حسب المصنّع.
+N عالج المداخن والأودية.
+H تراكب معكوس.
+O احفظ النشرات والصور.
+T يمنع إصلاح التسرب.
+Q منفذ للبخار؟ | حسب السقف.
+Q الأشعة؟ | مدة محدودة.
+S مثل معطف المطر.
+ru
+U Подкровельная мембрана отводит воду наружу.
+N От карниза.
+N Нахлёст по инструкции.
+N Узлы труб и ендов.
+H Обратный нахлёст.
+O Паспорта и фото.
+T Без протечек.
+Q Паропроницаемая? | По крыше.
+Q УФ? | Ограничено.
+S Как дождевик.
+@silte
+tr
+U Şilte, parke ile zemin arasına serilen köpük, mantar ya da benzeri ince tabakadır. Ayak sesini azaltır ve küçük pürüzleri giderir. Zemin kuruluğu ölçülmelidir.
+N Şap nemini ölçün.
+N Gerekirse nem kesici serin.
+N Şilte eklerini yan yana bantlayın.
+H Eğri zemini şilteyle düzeltmeye çalışmak.
+O Parke ve şilte ürün belgesini birlikte onaylatın.
+T Nem kontrolü şişen parkenin sökme ve yenileme masrafını önler.
+Q Kalın şilte daha mı iyi? | Hayır; parke üreticisinin önerisine uyun.
+Q Yerden ısıtmada? | Isıyı az tutan uygun ürün seçin.
+S Halının altına serilen keçe gibi.
+en
+U Underlay under parquet cuts footfall noise and hides minor unevenness; measure floor moisture.
+N Test screed moisture.
+N Add a damp barrier.
+N Tape butt joints.
+H Using it to level.
+O Approve with the floor.
+T Moisture control avoids swelling.
+Q Thicker better? | Follow the maker.
+Q Underfloor heating? | Low resistance type.
+S Like felt under a rug.
+de
+U Die Unterlage mindert Trittschall.
+N Feuchte messen.
+N Sperre.
+N Kleben.
+H Unebenheit ausgleichen.
+O Gemeinsam freigeben.
+T Feuchte prüfen spart.
+Q Dicker? | Nach Hersteller.
+Q Fußbodenheizung? | Geeignet.
+S Wie Filz.
+fr
+U La sous-couche réduit les bruits de pas.
+N Mesurez l’humidité.
+N Pare-vapeur.
+N Joints bord à bord.
+H Rattraper le niveau.
+O Validez avec le parquet.
+T Évite le gonflement.
+Q Plus épais ? | Selon fabricant.
+Q Plancher chauffant ? | Adaptée.
+S Comme un feutre.
+es
+U La base bajo parqué reduce ruido de pisada.
+N Mida humedad.
+N Barrera.
+N Cinta en juntas.
+H Nivelar con ella.
+O Apruebe con el parqué.
+T Evita hinchazón.
+Q ¿Más gruesa? | Según fabricante.
+Q ¿Suelo radiante? | Adecuada.
+S Como un fieltro.
+ar
+U طبقة تحت الباركيه تقلل صوت الخطى وتستر العيوب الصغيرة.
+N قس رطوبة اللياسة.
+N أضف حاجز رطوبة.
+N الصق الوصلات.
+H تسوية الأرض بها.
+O اعتمدها مع الأرضية.
+T ضبط الرطوبة يمنع الانتفاخ.
+Q الأسمك أفضل؟ | حسب المصنّع.
+Q تدفئة أرضية؟ | نوع مناسب.
+S مثل لباد تحت السجادة.
+ru
+U Подложка под паркет гасит шаги.
+N Замерьте влажность.
+N Пароизоляция.
+N Проклейте стыки.
+H Выравнивать ею.
+O Согласуйте с паркетом.
+T Без вздутий.
+Q Толще? | По инструкции.
+Q Тёплый пол? | Подходящая.
+S Как войлок.
+@kalip-kusagi
+tr
+U Kuşak, perde kalıbında dikmelere ve yüzey levhasına destek olan yatay elemandır. Taze betonun basıncı altta en büyüktür, bu yüzden aralık aşağıda sıktır. Gergilerle birlikte çalışır.
+N Kalıp projesindeki aralıkları işaretleyin.
+N Gergi somunlarını tam sıkın.
+N Döküm hızını projeyle uyumlu tutun.
+H Döküm hızını artırıp aralıkları aynı bırakmak.
+O Kalıp hesabındaki döküm hızını beton siparişiyle paylaşın.
+T Sağlam kalıp, şişme ve patlamadan doğan beton ve tamir kaybını önler.
+Q Aralık neden farklı? | Basınç derinlikle artar.
+Q Ahşap olabilir mi? | Ahşap ya da çelik; hesaba uygun olmalı.
+S Fıçıyı saran çemberler gibi: altta sıkı.
+en
+U Walers support the form face of wall formwork; fresh concrete pressure peaks at the bottom so spacing tightens there, with ties.
+N Mark spacing.
+N Tighten tie nuts.
+N Keep pour rate.
+H Faster pour, same spacing.
+O Share pour rate with concrete order.
+T Sound forms avoid blowouts.
+Q Why vary? | Pressure rises with depth.
+Q Timber? | Timber or steel per calculation.
+S Like barrel hoops.
+de
+U Die Gurtung trägt die Schalhaut; unten enger.
+N Abstände.
+N Spannmuttern.
+N Betoniergeschwindigkeit.
+H Schneller betonieren.
+O Geschwindigkeit teilen.
+T Keine Ausbrüche.
+Q Warum? | Druck.
+Q Holz? | Nach Statik.
+S Wie Fassreifen.
+fr
+U La lierne soutient la face coffrante, plus serrée en bas.
+N Entraxes.
+N Écrous.
+N Vitesse de coulage.
+H Couler plus vite.
+O Partagez la vitesse.
+T Pas de rupture.
+Q Pourquoi ? | Pression.
+Q Bois ? | Selon calcul.
+S Comme des cerceaux.
+es
+U El larguero apoya el tablero; más junto abajo.
+N Separación.
+N Tuercas.
+N Velocidad de vertido.
+H Verter más rápido.
+O Comparta el ritmo.
+T Sin reventones.
+Q ¿Por qué? | Presión.
+Q ¿Madera? | Según cálculo.
+S Como aros de barril.
+ar
+U الحزام الأفقي يسند وجه قالب الجدار، ويتقارب أسفل حيث الضغط أكبر.
+N علّم التباعد.
+N شد صواميل الشدادات.
+N التزم بسرعة الصب.
+H تسريع الصب مع نفس التباعد.
+O شارك سرعة الصب مع الطلب.
+T القالب السليم يمنع الانفجار.
+Q لماذا يختلف؟ | الضغط يزيد بالعمق.
+Q خشب؟ | حسب الحساب.
+S مثل أطواق البرميل.
+ru
+U Схватка поддерживает палубу стены, внизу чаще.
+N Шаг.
+N Гайки тяжей.
+N Скорость бетонирования.
+H Быстрее при том же шаге.
+O Согласуйте скорость.
+T Без прорывов.
+Q Почему? | Давление.
+Q Дерево? | По расчёту.
+S Как обручи бочки.
+@destek-ayagi
+tr
+U Destek ayağı, pompa ya da mobil vincin lastikleri yerine yükü zemine aktarır. Tam açılmadan kaldırma ya da pompalama yapılmaz. Altındaki zemin taşıma gücü önemlidir.
+N Zemini ve kazı mesafesini inceleyin.
+N Ayakları tam açıp takozları yerleştirin.
+N Teraziyi gösterge ile doğrulayın.
+H Ayağı boşluğun ya da dolgunun üstüne basmak.
+O Operasyon planında ayak yüklerini ve güzergâhı gösterin.
+T Doğru kurulum devrilme ve hasar kaynaklı büyük masrafı önler.
+Q Zemin yumuşaksa? | Büyük plaka ya da hazırlanmış zemin gerekir.
+Q Kısmi açma olur mu? | Üretici yük tablosuna göre.
+S Merdivenin dört ayağını düzgün yere basmak gibi.
+en
+U Outriggers carry pump or crane loads to ground; do not work unless properly extended, and ground capacity matters.
+N Study ground and excavation distance.
+N Extend and pad.
+N Level with gauge.
+H Setting on voids or fill.
+O Show pad loads in the lift plan.
+T Correct setup prevents overturning.
+Q Soft ground? | Larger mats or prepared base.
+Q Partial extension? | Per load chart.
+S Like four feet of a ladder.
+de
+U Die Abstützung leitet Lasten in den Boden.
+N Boden prüfen.
+N Ausfahren, unterlegen.
+N Nivellieren.
+H Über Hohlraum.
+O Lasten im Plan.
+T Verhindert Umkippen.
+Q Weich? | Platten.
+Q Teilweise? | Traglasttabelle.
+S Wie Leiterfüße.
+fr
+U Les stabilisateurs transmettent les charges au sol.
+N Sol et fouille.
+N Sortez, calez.
+N Niveau.
+H Sur vide ou remblai.
+O Charges au plan.
+T Évite le renversement.
+Q Sol mou ? | Plaques.
+Q Partiel ? | Selon abaque.
+S Comme une échelle.
+es
+U Los estabilizadores llevan la carga al suelo.
+N Suelo y zanja.
+N Extienda y calce.
+N Nivele.
+H Sobre huecos.
+O Cargas en el plan.
+T Evita vuelcos.
+Q ¿Blando? | Placas.
+Q ¿Parcial? | Según tabla.
+S Como una escalera.
+ar
+U أرجل التثبيت تنقل حمل المضخة أو الرافعة إلى الأرض.
+N افحص الأرض وبعد الحفر.
+N افتحها وضع القواعد.
+N تأكد من الاستواء.
+H وضعها فوق فراغ أو ردم.
+O بيّن أحمالها في الخطة.
+T التركيب الصحيح يمنع الانقلاب.
+Q أرض رخوة؟ | صفائح أكبر.
+Q فتح جزئي؟ | حسب جدول الأحمال.
+S مثل أرجل السلم.
+ru
+U Выносные опоры передают нагрузку на грунт.
+N Грунт и котлован.
+N Выдвиньте и подложите.
+N Выровняйте.
+H Над пустотой.
+O Нагрузки в плане.
+T Не опрокинется.
+Q Слабый грунт? | Плиты.
+Q Неполный вылет? | По таблице.
+S Как ножки лестницы.

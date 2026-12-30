@@ -1,0 +1,1014 @@
+@naylon-ortu
+tr
+U Polietilen örtü, zemin betonunun altında suyun aşağı kaçmasını ve alttan nemin yükselmesini sınırlayan ince tabakadır. Kalınlık ve ek detayı projeye göre seçilir. Döküm öncesi delik kontrol edilir.
+N Zemini keskin taşlardan temizleyin.
+N Ekleri bindirip bantlayın.
+N Döküm öncesi yırtıkları yamayın.
+H Üstünde yürürken delip kontrol etmeden dökmek.
+O Ürün kalınlığı ve alanını keşifte bindirme payıyla yazın.
+T Sağlam örtü, nem hasarı ve döşeme onarımı riskini azaltır.
+Q Su yalıtımı yerine geçer mi? | Hayır, ayrı bir su yalıtımı değildir.
+Q Kalınlık ne olmalı? | Projede belirtilen değer.
+S Bahçe fidesinin altına serilen koruyucu örtü gibi.
+en
+U A polythene sheet under ground slabs limits water loss and rising damp; thickness and laps per design.
+N Clear sharp stones.
+N Lap and tape joints.
+N Patch tears.
+H Pouring over holes.
+O Include lap allowance in quantities.
+T Sound sheet lowers damp damage.
+Q Waterproofing? | No.
+Q Thickness? | As designed.
+S Like a ground sheet.
+de
+U Die PE-Folie unter der Bodenplatte begrenzt Feuchte.
+N Steine entfernen.
+N Überlappen.
+N Flicken.
+H Über Löcher.
+O Zuschlag rechnen.
+T Weniger Feuchteschäden.
+Q Abdichtung? | Nein.
+Q Dicke? | Nach Plan.
+S Wie eine Unterlage.
+fr
+U Le film polyéthylène sous dallage limite l’humidité.
+N Ôtez les pierres.
+N Recouvrez.
+N Rapiécez.
+H Couler sur trous.
+O Recouvrement au métré.
+T Moins de dégâts.
+Q Étanchéité ? | Non.
+Q Épaisseur ? | Selon plan.
+S Comme une bâche.
+es
+U El polietileno bajo solera limita la humedad.
+N Quite piedras.
+N Solape.
+N Parchee.
+H Verter sobre roturas.
+O Solape en cómputo.
+T Menos daños.
+Q ¿Impermeabiliza? | No.
+Q ¿Espesor? | Según plano.
+S Como una lona.
+ar
+U غشاء البولي إيثيلين تحت بلاطة الأرض يحد من الرطوبة.
+N أزل الحجارة الحادة.
+N راكب والصق.
+N رقّع التمزقات.
+H الصب فوق ثقوب.
+O احسب زيادة التراكب.
+T يقلل ضرر الرطوبة.
+Q هل هو عزل ماء؟ | لا.
+Q السماكة؟ | حسب المشروع.
+S مثل غطاء أرضي.
+ru
+U Полиэтилен под плитой по грунту ограничивает влагу.
+N Уберите камни.
+N Нахлёст и скотч.
+N Залатайте.
+H Лить по дырам.
+O Учтите нахлёст.
+T Меньше повреждений.
+Q Это гидроизоляция? | Нет.
+Q Толщина? | По проекту.
+S Как подстилка.
+@kirmatas-alt-temel
+tr
+U Kırmataş alt temel, zemin betonunun altında yükü dağıtan ve suyun toplanmasını azaltan tabakadır. Tane dağılımı ve sıkışma önemlidir. Kalınlık projeden alınır.
+N Malzemeyi tabaka tabaka serin.
+N Silindir ya da kompaktörle sıkıştırın.
+N Kot ve sıkışmayı ölçüp onaylayın.
+H Kalın tek tabaka serip yalnız üstünü sıkıştırmak.
+O Deney sonuçlarını döküm onayından önce dosyaya koyun.
+T Sağlam alt temel, çatlak ve çökme onarımını azaltır.
+Q Hangi boyut? | Projede tanımlanan gradasyon.
+Q Deney şart mı? | Onay için önerilir ve çoğu projede istenir.
+S Halının altı düzgün olmadan üstü düz durmaz.
+en
+U A crushed stone sub base spreads load under the slab and limits water; grading, compaction and design thickness matter.
+N Place in layers.
+N Compact.
+N Check level and density.
+H One thick layer compacted on top only.
+O File test results before pouring.
+T Good base avoids cracks.
+Q Size? | Design grading.
+Q Test needed? | Usually required.
+S Like a smooth base under a rug.
+de
+U Die Schottertragschicht verteilt Lasten.
+N Lagenweise.
+N Verdichten.
+N Prüfen.
+H Eine dicke Lage.
+O Prüfprotokoll.
+T Weniger Risse.
+Q Körnung? | Nach Plan.
+Q Prüfung? | Üblich.
+S Wie ebener Grund.
+fr
+U La couche de forme en concassé répartit les charges.
+N Par couches.
+N Compactez.
+N Contrôlez.
+H Une couche épaisse.
+O Résultats avant coulage.
+T Moins de fissures.
+Q Calibre ? | Selon plan.
+Q Essai ? | Souvent requis.
+S Comme un sol plat.
+es
+U La subbase de zahorra reparte cargas.
+N Por capas.
+N Compacte.
+N Controle.
+H Una capa gruesa.
+O Ensayos antes de verter.
+T Menos grietas.
+Q ¿Tamaño? | Según proyecto.
+Q ¿Ensayo? | Suele exigirse.
+S Como base lisa.
+ar
+U طبقة الحجر المكسر تحت البلاطة توزع الحمل وتقلل تجمع الماء.
+N افرشها طبقات.
+N ادمكها.
+N تحقق من المنسوب والدمك.
+H طبقة سميكة واحدة.
+O أرفق نتائج الفحص قبل الصب.
+T القاعدة الجيدة تمنع التشقق.
+Q المقاس؟ | حسب المشروع.
+Q فحص؟ | يُطلب غالبًا.
+S مثل أرضية مستوية.
+ru
+U Щебёночное основание распределяет нагрузку под плитой.
+N Слоями.
+N Уплотнить.
+N Проверить.
+H Один толстый слой.
+O Протоколы до заливки.
+T Меньше трещин.
+Q Фракция? | По проекту.
+Q Испытания? | Обычно нужны.
+S Как ровное основание.
+@elektrik-panosu
+tr
+U Elektrik panosu, ana girişten gelen akımı devrelere dağıtır ve koruma elemanlarını barındırır. Kaçak akım koruması ve etiketleme önemlidir. Bağlantılar yetkili elektrikçi tarafından yapılır.
+N Tek hat şemasını panoyla eşleştirin.
+N Devreleri okunaklı etiketleyin.
+N Koruma testlerini yapıp kaydedin.
+H Kapasiteyi kontrol etmeden ek devre takmak.
+O Güncel pano şemasını kapağın içine koyun.
+T Düzgün etiket, arıza arama süresini ve işçilik masrafını azaltır.
+Q Kaçak akım rölesi ne işe yarar? | Kaçağı algılayıp enerjiyi keser.
+Q Yedek boşluk olmalı mı? | Gelecek ekler için faydalıdır.
+S Evin trafik merkezi gibi: her yol ayrı kontrol edilir.
+en
+U A distribution board splits supply into circuits with protection; residual current protection and labelling matter, wired by a qualified electrician.
+N Match single line diagram.
+N Label circuits.
+N Test protection.
+H Adding circuits without checking capacity.
+O Keep the diagram in the door.
+T Good labels shorten fault finding.
+Q RCD? | Trips on leakage.
+Q Spare ways? | Useful.
+S Like a traffic centre.
+de
+U Der Verteiler speist Stromkreise mit Schutz.
+N Schema.
+N Beschriften.
+N Prüfen.
+H Ohne Reserveprüfung.
+O Plan in Tür.
+T Fehlersuche schneller.
+Q FI? | Löst bei Fehlerstrom.
+Q Reserve? | Sinnvoll.
+S Wie Verkehrszentrale.
+fr
+U Le tableau répartit et protège les circuits.
+N Schéma.
+N Repérez.
+N Testez.
+H Ajouter sans vérifier.
+O Schéma sur la porte.
+T Dépannage rapide.
+Q Différentiel ? | Coupe en fuite.
+Q Réserve ? | Utile.
+S Comme un poste.
+es
+U El cuadro reparte y protege circuitos.
+N Esquema.
+N Rotule.
+N Pruebe.
+H Añadir sin revisar.
+O Esquema en la puerta.
+T Averías rápidas.
+Q ¿Diferencial? | Corta fugas.
+Q ¿Reserva? | Útil.
+S Como un centro de control.
+ar
+U لوحة الكهرباء توزع التغذية على الدوائر مع الحماية، ويركبها كهربائي مؤهل.
+N طابق المخطط الأحادي.
+N علّم الدوائر.
+N اختبر الحماية.
+H إضافة دوائر دون فحص السعة.
+O ضع المخطط داخل الباب.
+T التعليم الجيد يسرّع الأعطال.
+Q قاطع التسرب؟ | يفصل عند التسرب.
+Q فراغ احتياطي؟ | مفيد.
+S مثل مركز المرور.
+ru
+U Щит распределяет питание по защищённым линиям.
+N Схема.
+N Маркировка.
+N Испытания.
+H Добавлять без расчёта.
+O Схема на дверце.
+T Быстрый поиск неисправности.
+Q УЗО? | Отключает утечку.
+Q Резерв? | Полезен.
+S Как диспетчерская.
+@es-potansiyel-bara
+tr
+U Eş potansiyel bara, metal borular, donatı topraklaması ve koruma iletkenlerini tek noktada birleştirir. Amaç arıza anında parçalar arasında tehlikeli gerilim farkını azaltmaktır. Bağlantılar ölçülüp test edilir.
+N Projede bara yerini belirleyin.
+N Temiz yüzeye sıkı ve etiketli bağlantı yapın.
+N Süreklilik ölçümünü kaydedin.
+H Boyalı yüzeye bağlayıp temassızlık bırakmak.
+O Test sonucu ve fotoğrafı teslim dosyasına ekleyin.
+T Erken bağlantı, sonradan duvar ve şap açma masrafını önler.
+Q Topraklama ile aynı mı? | Birbirine bağlı ama görevleri tamamlayıcıdır.
+Q Banyoda da gerekir mi? | Yönetmelik ve projeye göre.
+S Metal parçaları el ele tutuşturmak gibi: aralarında fark kalmaz.
+en
+U The equipotential bar joins pipes, earthing and protective conductors to limit dangerous voltage differences; continuity is tested.
+N Fix its location.
+N Clean tight labelled joints.
+N Record continuity.
+H Clamping over paint.
+O Add test and photo to handover.
+T Early connection avoids chasing.
+Q Same as earthing? | Linked, complementary.
+Q Bathrooms? | Per code and design.
+S Like holding hands: no difference between.
+de
+U Die Potentialausgleichsschiene verbindet leitfähige Teile.
+N Ort.
+N Saubere Klemmen.
+N Durchgang messen.
+H Über Farbe.
+O Protokoll.
+T Früh spart.
+Q Erdung? | Ergänzt.
+Q Bad? | Nach Norm.
+S Wie Hand in Hand.
+fr
+U La borne d’équipotentialité relie les masses.
+N Emplacement.
+N Connexions propres.
+N Continuité.
+H Sur peinture.
+O PV et photo.
+T Tôt, sans saignées.
+Q Terre ? | Complète.
+Q Salle de bains ? | Selon norme.
+S Comme se tenir la main.
+es
+U La barra equipotencial une masas.
+N Ubicación.
+N Conexiones limpias.
+N Continuidad.
+H Sobre pintura.
+O Acta y foto.
+T Pronto evita rozas.
+Q ¿Tierra? | La complementa.
+Q ¿Baño? | Según norma.
+S Como darse la mano.
+ar
+U قضيب المساواة الكهربائية يربط المعادن والتأريض لتقليل فرق الجهد.
+N حدد موقعه.
+N وصلات نظيفة محكمة ومعلّمة.
+N قس الاستمرارية.
+H الربط فوق دهان.
+O أرفق القياس والصورة.
+T الربط المبكر يمنع التكسير.
+Q هل هو التأريض؟ | مكمّل له.
+Q في الحمام؟ | حسب الكود.
+S مثل تشابك الأيدي.
+ru
+U Шина уравнивания потенциалов соединяет металл и заземление.
+N Место.
+N Чистые контакты.
+N Замер цепи.
+H Поверх краски.
+O Акт и фото.
+T Без штробления.
+Q Это заземление? | Дополняет.
+Q В санузле? | По нормам.
+S Как взяться за руки.
+@silikon
+tr
+U Silikon dolgu, su geçmemesi gereken ve az hareket eden birleşimleri kapatan esnek macundur. Yüzey temiz ve kuru olmalıdır. Uygulama sonrası kürlenme beklenir.
+N Eski dolguyu ve tozu temizleyin.
+N Kenarları maskeleyip tek çizgide çekin.
+N Parmak ya da spatulayla düzeltip bandı sökün.
+H Islak yüzeye sürmek.
+O Ürün tipini mekâna göre listeleyin.
+T Doğru ürün, küf ve sızıntı onarımını geciktirir.
+Q Boyanır mı? | Çoğu silikon boyanmaz; boyanabilir tip ayrıdır.
+Q Ne kadar beklenir? | Ambalaj talimatına göre.
+S Dikişin açık yerini kapatmak gibi.
+en
+U Silicone is a flexible sealant for wet or moving joints; surfaces must be clean and dry, then it cures.
+N Remove old sealant.
+N Mask and apply in one pass.
+N Tool and peel tape.
+H Applying on wet surfaces.
+O List type per room.
+T Right product delays mould.
+Q Paintable? | Usually not.
+Q Curing? | Follow the label.
+S Like closing a seam.
+de
+U Silikon dichtet Fugen elastisch ab.
+N Altes entfernen.
+N Abkleben.
+N Glätten.
+H Nasser Grund.
+O Typ je Raum.
+T Weniger Schimmel.
+Q Überstreichbar? | Meist nicht.
+Q Härtung? | Laut Etikett.
+S Wie eine Naht.
+fr
+U Le silicone étanche les joints mobiles.
+N Retirez l’ancien.
+N Masquez.
+N Lissez.
+H Support humide.
+O Type par pièce.
+T Moins de moisissure.
+Q Peignable ? | Rarement.
+Q Séchage ? | Selon notice.
+S Comme une couture.
+es
+U La silicona sella juntas con movimiento.
+N Quite la vieja.
+N Encinte.
+N Alise.
+H Superficie húmeda.
+O Tipo por estancia.
+T Menos moho.
+Q ¿Pintable? | Normalmente no.
+Q ¿Curado? | Según envase.
+S Como una costura.
+ar
+U السيليكون مانع تسرب مرن للفواصل الرطبة والمتحركة.
+N أزل القديم والغبار.
+N غطّ الأطراف وطبّق بخط واحد.
+N سوّه وانزع الشريط.
+H تطبيقه على سطح رطب.
+O اذكر النوع حسب المكان.
+T المنتج الصحيح يؤخر العفن.
+Q هل يُدهن؟ | غالبًا لا.
+Q زمن الجفاف؟ | حسب التعليمات.
+S مثل سد الدرزة.
+ru
+U Силикон герметизирует подвижные и влажные швы.
+N Уберите старый.
+N Заклейте края.
+N Разгладьте.
+H По мокрому.
+O Тип по помещению.
+T Меньше плесени.
+Q Красить? | Обычно нет.
+Q Сушка? | По инструкции.
+S Как зашить шов.
+@kirpi-rulo
+tr
+U Kirpi rulo, dikenli yüzeyiyle akıcı şapın içindeki havayı çıkarır ve ürünü eşit yayar. Uygulama süresi üreticinin belirlediği sürede yapılır. Dikenli ayakkabı ile üzerinde yürünebilir.
+N Rulonun temiz olduğunu kontrol edin.
+N Döktükten hemen sonra gezdirin.
+N Kürlenmeye başlayınca dokunmayın.
+H Geç kalıp sertleşen yüzeyi bozmak.
+O Uygulama ekibini ve ürünün çalışma süresini planlayın.
+T Kabarcıksız yüzey, zımpara ve tamir işçiliğini azaltır.
+Q Her şapta gerekir mi? | Özellikle self leveling ürünlerde.
+Q Rulo boyu? | Alana göre seçilir.
+S Hamurdaki hava kabarcığını çıkarmak gibi.
+en
+U A spiked roller releases trapped air from flowing screed and spreads it, within the working time.
+N Check it is clean.
+N Roll right after pouring.
+N Stop once setting.
+H Rolling too late.
+O Plan crew and working time.
+T Fewer bubbles, less repair.
+Q Every screed? | Mainly self levelling.
+Q Length? | By area.
+S Like knocking air from dough.
+de
+U Die Stachelwalze entlüftet Verlaufsmassen.
+N Sauber.
+N Sofort walzen.
+N Aufhören beim Abbinden.
+H Zu spät.
+O Team planen.
+T Weniger Reparatur.
+Q Jeder Estrich? | Vor allem Fließmassen.
+Q Länge? | Nach Fläche.
+S Wie Teig entlüften.
+fr
+U Le rouleau débulleur chasse l’air des chapes fluides.
+N Propre.
+N Passez aussitôt.
+N Stoppez à la prise.
+H Trop tard.
+O Planifiez l’équipe.
+T Moins de reprises.
+Q Toutes les chapes ? | Surtout autonivelantes.
+Q Largeur ? | Selon surface.
+S Comme dégazer une pâte.
+es
+U El rodillo de púas saca el aire de la nivelación.
+N Limpio.
+N Pase enseguida.
+N Pare al fraguar.
+H Demasiado tarde.
+O Planifique equipo.
+T Menos repasos.
+Q ¿Todo mortero? | Sobre todo autonivelante.
+Q ¿Ancho? | Según área.
+S Como sacar aire de la masa.
+ar
+U الأسطوانة المسننة تخرج الهواء من المادة ذاتية التسوية وتوزعها.
+N تأكد من نظافتها.
+N مررها مباشرة بعد الصب.
+N توقف عند بدء التصلب.
+H التأخر.
+O خطط الطاقم والزمن.
+T فقاعات أقل وإصلاح أقل.
+Q لكل لياسة؟ | خاصة ذاتية التسوية.
+Q الطول؟ | حسب المساحة.
+S مثل إخراج هواء العجين.
+ru
+U Игольчатый валик выгоняет воздух из наливной смеси.
+N Чистый.
+N Сразу после заливки.
+N Прекратить при схватывании.
+H Поздно.
+O Спланируйте бригаду.
+T Меньше переделок.
+Q Всем стяжкам? | Наливным.
+Q Ширина? | По площади.
+S Как выгнать воздух из теста.
+@low-e-kaplama
+tr
+U Low-E kaplama, camın iç yüzeyine uygulanan ince metalik tabakadır. Isı ışınımını yansıtarak kışın ısı kaybını azaltır. Kaplamanın yeri ve türü performansı belirler.
+N Cam etiketinden U değeri ve kaplama tipini okuyun.
+N Teslimde çizik ve etiket kontrolü yapın.
+N Üretici yönünü montajda koruyun.
+H Camı ters takmak.
+O Cam föyünü enerji hesabıyla karşılaştırın.
+T Daha az ısı kaybı, yakıt masrafını düşürür.
+Q Gözle görülür mü? | Çoğunlukla çok hafif.
+Q Yazın faydalı mı? | Güneş kontrol kaplamasıyla birlikte değerlendirilir.
+S Termosun içindeki parlak yüzey gibi ısıyı geri verir.
+en
+U Low-E is a thin metallic coating on the inner pane that reflects heat and cuts winter loss; position and type matter.
+N Read U value and type.
+N Check scratches.
+N Keep orientation.
+H Installing it reversed.
+O Compare with energy calculation.
+T Less loss, lower bills.
+Q Visible? | Barely.
+Q Summer? | Combine with solar control.
+S Like a thermos lining.
+de
+U Low-E ist eine Wärmeschutzbeschichtung.
+N U-Wert lesen.
+N Prüfen.
+N Seite beachten.
+H Verkehrt einbauen.
+O Mit Energienachweis.
+T Weniger Heizkosten.
+Q Sichtbar? | Kaum.
+Q Sommer? | Sonnenschutz.
+S Wie Thermoskanne.
+fr
+U La couche Low-E réfléchit la chaleur.
+N Lisez U.
+N Contrôlez.
+N Sens de pose.
+H Poser à l’envers.
+O Comparez au calcul.
+T Moins de chauffage.
+Q Visible ? | Peu.
+Q Été ? | Contrôle solaire.
+S Comme un thermos.
+es
+U La capa bajo emisiva refleja el calor.
+N Lea U.
+N Revise.
+N Oriente bien.
+H Montar al revés.
+O Compare con cálculo.
+T Menos calefacción.
+Q ¿Visible? | Poco.
+Q ¿Verano? | Control solar.
+S Como un termo.
+ar
+U طلاء Low-E معدني رقيق على الزجاج يعكس الحرارة ويقلل الفقد.
+N اقرأ معامل U والنوع.
+N افحص الخدوش.
+N احفظ اتجاه التركيب.
+H تركيبه معكوسًا.
+O قارن بحساب الطاقة.
+T فقد أقل وفاتورة أقل.
+Q مرئي؟ | بالكاد.
+Q في الصيف؟ | مع التحكم الشمسي.
+S مثل بطانة الترمس.
+ru
+U Низкоэмиссионное покрытие отражает тепло.
+N Читайте U.
+N Проверьте.
+N Сторона установки.
+H Наоборот.
+O Сверьте с расчётом.
+T Меньше отопления.
+Q Видно? | Почти нет.
+Q Летом? | Солнцезащита.
+S Как термос.
+@argon-dolgu
+tr
+U Argon, havaya göre ısıyı daha az ileten renksiz bir gazdır. Low-E kaplamayla birlikte çift camın ısı yalıtımını iyileştirir. Gazın yıllar içinde sızmaması için kenar birleşimi önemlidir.
+N Cam etiketinde gaz dolgusunu doğrulayın.
+N Teslimde kenar macununu ve buğuyu kontrol edin.
+N Camı doğru takozla yerleştirin.
+H Buğulanan üniteyi boyayla kapatmaya çalışmak.
+O Garanti belgesini ve etiketleri saklayın.
+T Isı kaybının azalması yıllar boyunca yakıt tasarrufu sağlar.
+Q Gaz zararlı mı? | Argon havada bulunan inert bir gazdır.
+Q İçeride buğu olursa? | Ünitenin sızdırmazlığı bozulmuştur.
+S Yorganın içindeki hava gibi, ama daha az ısı geçiren bir gaz.
+en
+U Argon conducts less heat than air, improving double glazing with Low-E; edge seals keep it in.
+N Verify fill on label.
+N Check seals and fog.
+N Set with proper blocks.
+H Hiding a fogged unit.
+O Keep warranty and labels.
+T Lower heat loss saves fuel.
+Q Harmful? | Inert gas found in air.
+Q Fog inside? | Seal has failed.
+S Like air in a quilt, but better.
+de
+U Argon dämmt besser als Luft.
+N Etikett.
+N Randverbund.
+N Klotzen.
+H Beschlag verdecken.
+O Garantie.
+T Weniger Verlust.
+Q Schädlich? | Inert.
+Q Beschlag innen? | Undicht.
+S Wie Daunen.
+fr
+U L’argon isole mieux que l’air.
+N Étiquette.
+N Joints.
+N Calage.
+H Masquer la buée.
+O Garantie.
+T Moins de pertes.
+Q Nocif ? | Inerte.
+Q Buée ? | Fuite.
+S Comme une couette.
+es
+U El argón aísla mejor que el aire.
+N Etiqueta.
+N Sellado.
+N Calzos.
+H Ocultar vaho.
+O Garantía.
+T Menos pérdidas.
+Q ¿Dañino? | Inerte.
+Q ¿Vaho? | Fallo del sello.
+S Como un edredón.
+ar
+U الأرغون أقل توصيلًا للحرارة من الهواء ويحسن العزل مع Low-E.
+N تحقق من الملصق.
+N افحص الحواف والتكثف.
+N ركّبه بمساند مناسبة.
+H إخفاء التكثف.
+O احفظ الضمان.
+T فقد أقل يوفر الوقود.
+Q هل هو ضار؟ | غاز خامل.
+Q تكثف داخلي؟ | الختم تالف.
+S مثل لحاف أفضل.
+ru
+U Аргон проводит тепло хуже воздуха.
+N Этикетка.
+N Герметик.
+N Подкладки.
+H Прятать запотевание.
+O Гарантия.
+T Меньше потерь.
+Q Вреден? | Инертный.
+Q Запотел внутри? | Разгерметизация.
+S Как одеяло.
+@kupeste
+tr
+U Küpeşte, korkuluk ve merdivende elin tuttuğu üst elemandır. Ahşap, metal ya da kompozit olabilir. Yükseklik ve tutunma kesiti yönetmelik ve projeye uymalıdır.
+N Projedeki yüksekliği ve eğimi işaretleyin.
+N Dikme bağlantılarını sağlam yapın.
+N Keskin köşe ve pürüzleri giderin.
+H Aralıklı kesik küpeşte yapmak.
+O Malzeme listesine bağlantı elemanlarını da ekleyin.
+T Ölçülü imalat sökme ve yeniden montaj masrafını önler.
+Q Yükseklik kaç? | Yönetmelik ve projedeki değeri kullanın.
+Q Ahşap dışarıda olur mu? | Koruyucu işlemle.
+S Merdivende elinizin kaydığı yol gibi.
+en
+U A handrail is the top part gripped on stairs and guards; height and section follow code and design.
+N Mark height and slope.
+N Fix posts firmly.
+N Remove sharp edges.
+H Broken, discontinuous rail.
+O List fixings too.
+T Accurate work avoids rework.
+Q Height? | Code and design.
+Q Timber outside? | Treated.
+S Like a path for your hand.
+de
+U Der Handlauf wird gegriffen; Höhe nach Norm.
+N Höhe.
+N Pfosten.
+N Kanten.
+H Unterbrochen.
+O Befestiger.
+T Genau spart.
+Q Höhe? | Norm.
+Q Holz außen? | Behandelt.
+S Wie ein Weg.
+fr
+U La main courante se saisit ; hauteur selon norme.
+N Hauteur.
+N Potelets.
+N Arêtes.
+H Interrompue.
+O Fixations.
+T Précision, pas de reprise.
+Q Hauteur ? | Norme.
+Q Bois dehors ? | Traité.
+S Comme un guide.
+es
+U El pasamanos se agarra; altura según norma.
+N Altura.
+N Postes.
+N Aristas.
+H Interrumpido.
+O Fijaciones.
+T Precisión ahorra.
+Q ¿Altura? | Norma.
+Q ¿Madera fuera? | Tratada.
+S Como una guía.
+ar
+U الدرابزين العلوي هو ما تمسكه اليد، وارتفاعه حسب الكود والمشروع.
+N علّم الارتفاع والميل.
+N ثبّت القوائم.
+N أزل الحواف الحادة.
+H درابزين متقطع.
+O أضف وسائل التثبيت للقائمة.
+T الدقة تمنع إعادة العمل.
+Q الارتفاع؟ | حسب الكود.
+Q خشب خارجي؟ | بمعالجة.
+S مثل مسار لليد.
+ru
+U Поручень — за что держатся; высота по нормам.
+N Высота.
+N Стойки.
+N Кромки.
+H С разрывами.
+O Крепёж.
+T Точность экономит.
+Q Высота? | По нормам.
+Q Дерево снаружи? | С защитой.
+S Как дорожка для руки.
+@debi
+tr
+U Debi, litre/saniye ya da metreküp/saat gibi birimlerle ölçülür. Boru çapı, hız ve basınç kaybıyla ilişkilidir. Yerden ısıtma ve tesisat ayarında oda ihtiyacına göre belirlenir.
+N Proje debisini okuyun.
+N Devre vanasından ayarlayın.
+N Akış göstergesiyle doğrulayıp kaydedin.
+H Tüm devreleri aynı açıklıkta bırakmak.
+O Ayar değerlerini teslim tutanağına yazın.
+T Dengeli debi, pompa enerjisi ve ısıtma masrafını azaltır.
+Q Debi artarsa? | Gürültü ve basınç kaybı artabilir.
+Q Nasıl ölçülür? | Sayaç ya da akış göstergesiyle.
+S Musluktan kovayı kaç saniyede doldurduğunuz gibi.
+en
+U Flow rate, in litres per second or m³ per hour, links pipe size, speed and pressure loss, set to each circuit’s need.
+N Read design flow.
+N Adjust circuit valves.
+N Verify and record.
+H Leaving all circuits equal.
+O Record settings at handover.
+T Balanced flow saves pump energy.
+Q More flow? | More noise and loss.
+Q Measure? | Meter or flow indicator.
+S Like timing a bucket fill.
+de
+U Der Volumenstrom hängt an Rohr, Geschwindigkeit, Verlust.
+N Planwert.
+N Ventile.
+N Prüfen.
+H Alles gleich.
+O Protokoll.
+T Abgleich spart.
+Q Mehr? | Lauter.
+Q Messen? | Zähler.
+S Wie Eimer füllen.
+fr
+U Le débit lie diamètre, vitesse et perte de charge.
+N Débit prévu.
+N Vannes.
+N Contrôlez.
+H Tout égal.
+O Notez les réglages.
+T Équilibrage économise.
+Q Plus ? | Bruit.
+Q Mesure ? | Débitmètre.
+S Comme remplir un seau.
+es
+U El caudal depende del tubo, velocidad y pérdida.
+N Caudal de diseño.
+N Válvulas.
+N Verifique.
+H Todo igual.
+O Anote ajustes.
+T Equilibrar ahorra.
+Q ¿Más? | Ruido.
+Q ¿Medir? | Caudalímetro.
+S Como llenar un cubo.
+ar
+U التدفق يقاس باللتر/ثانية ويرتبط بقطر الأنبوب والسرعة وفقد الضغط.
+N اقرأ القيمة التصميمية.
+N اضبط صمامات الدوائر.
+N تحقق وسجّل.
+H ترك كل الدوائر متساوية.
+O دوّن الإعدادات عند التسليم.
+T التوازن يوفر طاقة المضخة.
+Q تدفق أكبر؟ | ضجيج وفقد أكبر.
+Q القياس؟ | بمقياس التدفق.
+S مثل ملء دلو.
+ru
+U Расход связан с диаметром, скоростью и потерями.
+N Проектное значение.
+N Вентили.
+N Проверка.
+H Всё одинаково.
+O Записать настройки.
+T Баланс экономит.
+Q Больше? | Шум.
+Q Измерить? | Расходомер.
+S Как наполнить ведро.
+@dirsek
+tr
+U Dirsek, borunun yön değiştirdiği yerde kullanılan bağlantı parçasıdır. 45° ve 90° tipleri yaygındır. Her dirsek bir basınç kaybı yaratır.
+N Güzergâhı en az dönüşle planlayın.
+N Boru ve dirseği aynı sisteme uygun seçin.
+N Kapatmadan sızdırmazlık testi yapın.
+H Keskin 90° dönüşleri art arda koymak.
+O Parça sayısını keşifte ayrı kalem yazın.
+T Az ek parçası, malzeme ve sızıntı riski demektir.
+Q Pis suda ne kullanılır? | Geniş yarıçaplı ya da 45° ikili.
+Q Eğim korunur mu? | Evet, dirsekten sonra da eğim kontrol edilir.
+S Yol viraj sayısı azaldıkça trafik rahatlar.
+en
+U An elbow changes pipe direction, commonly 45° or 90°, adding pressure loss.
+N Plan fewer turns.
+N Match the system.
+N Test before closing.
+H Stacking sharp 90° bends.
+O Count fittings separately.
+T Fewer joints, fewer leaks.
+Q Waste pipes? | Long radius or two 45°.
+Q Keep fall? | Yes, check after.
+S Fewer bends, smoother road.
+de
+U Der Bogen ändert die Richtung und erzeugt Verlust.
+N Wenig Bögen.
+N Systemgerecht.
+N Dichtprobe.
+H Viele 90°.
+O Zählen.
+T Weniger Stellen.
+Q Abwasser? | 2×45°.
+Q Gefälle? | Prüfen.
+S Weniger Kurven.
+fr
+U Le coude change la direction et ajoute des pertes.
+N Peu de coudes.
+N Même système.
+N Essai.
+H Coudes à 90° en série.
+O Métré des raccords.
+T Moins de joints.
+Q Évacuation ? | 2×45°.
+Q Pente ? | Vérifiez.
+S Moins de virages.
+es
+U El codo cambia la dirección y añade pérdidas.
+N Pocos giros.
+N Mismo sistema.
+N Pruebe.
+H 90° seguidos.
+O Cuente piezas.
+T Menos juntas.
+Q ¿Desagüe? | 2×45°.
+Q ¿Pendiente? | Revise.
+S Menos curvas.
+ar
+U الكوع قطعة لتغيير اتجاه الأنبوب بزاوية 45° أو 90° ويضيف فقد ضغط.
+N قلل المنعطفات.
+N وافق النظام.
+N اختبر قبل الإغلاق.
+H أكواع 90° متتالية.
+O احصر القطع منفصلة.
+T وصلات أقل وتسرب أقل.
+Q للصرف؟ | كوعان 45°.
+Q الميل؟ | تحقق منه.
+S طريق أقل منعطفات.
+ru
+U Отвод меняет направление и добавляет потери.
+N Меньше поворотов.
+N Одна система.
+N Испытание.
+H Подряд 90°.
+O Считать фитинги.
+T Меньше стыков.
+Q Канализация? | 2×45°.
+Q Уклон? | Проверить.
+S Меньше поворотов.
+@manometre
+tr
+U Manometre, kapalı sistemdeki basıncı gösterir. Tesisat testinde ve ısıtma sisteminde kullanılır. Ölçüm aralığı beklenen basınca uygun olmalıdır.
+N Göstergenin sıfırını ve kalibrasyonunu kontrol edin.
+N Test basıncını kademeli verin.
+N Süre sonunda değeri kaydedin.
+H Sıcaklık değişimini hesaba katmadan düşüşü kaçak saymak.
+O Test tutanağına saat, basınç ve imza yazın.
+T Erken bulunan kaçak, kapanmış duvarı açma masrafını önler.
+Q Ne kadar beklenir? | Projede ve şartnamede yazar.
+Q Basınç düşerse? | Ekleri kontrol edip testi tekrarlayın.
+S Lastik havası ölçen göstergeye benzer.
+en
+U A pressure gauge shows pressure in a closed system during tests and heating; its range must suit.
+N Check zero and calibration.
+N Raise pressure in steps.
+N Record at end.
+H Treating temperature drop as leak.
+O Record time, pressure and signature.
+T Early leaks avoid opening walls.
+Q How long? | Per specification.
+Q Pressure drop? | Check joints and retest.
+S Like a tyre gauge.
+de
+U Das Manometer zeigt den Druck.
+N Null prüfen.
+N Stufenweise.
+N Ablesen.
+H Temperatur ignorieren.
+O Protokoll.
+T Früh finden spart.
+Q Dauer? | Vorgabe.
+Q Abfall? | Prüfen.
+S Wie Reifendruck.
+fr
+U Le manomètre indique la pression.
+N Zéro.
+N Montée progressive.
+N Relevé.
+H Oublier la température.
+O PV daté.
+T Fuite tôt, moins de casse.
+Q Durée ? | Cahier.
+Q Chute ? | Contrôlez.
+S Comme pour un pneu.
+es
+U El manómetro muestra la presión.
+N Cero.
+N Suba gradual.
+N Anote.
+H Ignorar temperatura.
+O Acta con hora.
+T Fuga pronto ahorra.
+Q ¿Duración? | Pliego.
+Q ¿Cae? | Revise.
+S Como en neumáticos.
+ar
+U مقياس الضغط يبين ضغط النظام المغلق في الاختبار والتدفئة.
+N تحقق من الصفر والمعايرة.
+N ارفع الضغط تدريجيًا.
+N سجّل القيمة.
+H اعتبار تغير الحرارة تسربًا.
+O دوّن الوقت والضغط والتوقيع.
+T الكشف المبكر يمنع كسر الجدار.
+Q المدة؟ | حسب المواصفة.
+Q هبط الضغط؟ | افحص الوصلات.
+S مثل مقياس إطارات.
+ru
+U Манометр показывает давление в системе.
+N Ноль.
+N Подъём ступенями.
+N Запись.
+H Забыть о температуре.
+O Акт со временем.
+T Ранняя утечка экономит.
+Q Сколько? | По ТЗ.
+Q Падает? | Проверить стыки.
+S Как для шин.
+@kor-tapa
+tr
+U Kör tapa, boru ucunu geçici ya da kalıcı olarak kapatır. Basınç testinde ve şantiyede kirlenmeyi önlemek için kullanılır. Sistemin basıncına uygun seçilir.
+N Açık uçları işaretleyin.
+N Tapayı sistem basıncına uygun seçin.
+N Test sonrası kaldırılanları listeden kontrol edin.
+H Geçici tapayı unutmak.
+O Kör tapa listesini kat ve mahal bazında tutun.
+T Kirlenme ve sökme masrafını önler.
+Q Kalıcı tapa olur mu? | Kullanılmayan hatlarda onaylı malzemeyle.
+Q Test sırasında çıkarsa? | Basınç yavaş verilmeli ve uçlar kontrol edilmeli.
+S Şişe kapağı gibi içine toz girmesini önler.
+en
+U A blank plug closes a pipe end, temporarily or permanently, during tests and against dirt; rate it for the pressure.
+N Mark open ends.
+N Choose for pressure.
+N Remove after test by list.
+H Forgetting a temporary plug.
+O Keep a plug list by room.
+T Avoids dirt and opening walls.
+Q Permanent? | With approved parts.
+Q Blows out? | Pressurise slowly and check.
+S Like a bottle cap.
+de
+U Der Blindstopfen verschließt Rohrenden.
+N Markieren.
+N Druckstufe.
+N Entfernen.
+H Vergessen.
+O Liste je Raum.
+T Kein Schmutz.
+Q Dauerhaft? | Zugelassen.
+Q Löst sich? | Langsam drücken.
+S Wie Flaschendeckel.
+fr
+U Le bouchon ferme un bout de tube.
+N Repérez.
+N Tenue en pression.
+N Retirez.
+H L’oublier.
+O Liste par local.
+T Pas de saletés.
+Q Définitif ? | Agréé.
+Q Saute ? | Montée lente.
+S Comme un bouchon.
+es
+U El tapón cierra un extremo de tubo.
+N Marque.
+N Presión adecuada.
+N Retire.
+H Olvidarlo.
+O Lista por local.
+T Sin suciedad.
+Q ¿Fijo? | Homologado.
+Q ¿Salta? | Presurice lento.
+S Como un tapón.
+ar
+U السدادة تغلق طرف الأنبوب مؤقتًا أو دائمًا أثناء الاختبار ولمنع الأوساخ.
+N علّم الأطراف المفتوحة.
+N اختر حسب الضغط.
+N أزلها بعد الاختبار من القائمة.
+H نسيان سدادة مؤقتة.
+O قائمة حسب المكان.
+T تمنع الأوساخ والتكسير.
+Q دائمة؟ | بقطع معتمدة.
+Q تنفلت؟ | ارفع الضغط ببطء.
+S مثل غطاء القارورة.
+ru
+U Заглушка закрывает конец трубы на время испытаний и от грязи.
+N Отметьте концы.
+N По давлению.
+N Снять по списку.
+H Забыть.
+O Список по помещениям.
+T Без засоров.
+Q Постоянно? | Сертифицированной.
+Q Вылетит? | Повышать медленно.
+S Как крышка бутылки.

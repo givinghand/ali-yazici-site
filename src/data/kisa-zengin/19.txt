@@ -1,0 +1,1014 @@
+@nivo-aleti
+tr
+U Nivo, dürbünü yatay bir düzlemde dönen ölçme aletidir. Mira okumaları farkından iki nokta arasındaki kot farkı bulunur. Temel, döşeme, yol ve drenaj kotlarında her gün kullanılır. Ayarı bozuksa hata uzun mesafede büyür.
+N Aleti sağlam zemine sehpayla kurup düzeçleyin.
+N Önce bilinen röperden geri okuma alın.
+N Sonunda tekrar röpere dönüp kontrol edin.
+H Kontrol okuması almadan gün boyu ölçmek. Sehpa oynamış olabilir.
+O Okumaları nivelman karnesine işleyin.
+T Doğru kot, fazla beton ve şap harcamasını önler.
+Q Otomatik nivo ne demek? | Küçük eğimi kendisi dengeleyen dengeleyicisi vardır.
+Q Lazerden farkı? | Nivo okuyan kişi ister, lazer alıcıyla tek kişiye olanak verir.
+S Masaya konan su terazisinin uzaktan çalışan hali.
+en
+U A level is an optical instrument whose line of sight turns in a horizontal plane; differences of staff readings give height differences. Misadjustment errors grow with distance.
+N Set up firmly and level it.
+N Back sight a known benchmark.
+N Close back to it at the end.
+H Measuring all day without a check reading.
+O Enter readings in a level book.
+T Correct levels save concrete and screed.
+Q Automatic level? | A compensator evens small tilt.
+Q Versus laser? | A level needs a reader; a laser allows one person.
+S A spirit level that works from afar.
+de
+U Das Nivellier liefert eine waagerechte Ziellinie; aus Lattenablesungen folgen Höhenunterschiede.
+N Standsicher aufstellen.
+N Rückblick auf Festpunkt.
+N Am Ende schließen.
+H Ohne Kontrolle arbeiten.
+O Feldbuch führen.
+T Richtige Höhen sparen Beton.
+Q Automatisch? | Kompensator gleicht aus.
+Q Laser? | Ein-Mann-Betrieb.
+S Wie eine Wasserwaage auf Distanz.
+fr
+U Le niveau optique donne une visée horizontale ; les lectures de mire donnent les dénivelées.
+N Installez et calez.
+N Visez un repère connu.
+N Refermez sur lui.
+H Travailler sans contrôle.
+O Tenez le carnet.
+T Bons niveaux, moins de béton.
+Q Automatique ? | Compensateur intégré.
+Q Laser ? | Une seule personne.
+S Comme un niveau à bulle à distance.
+es
+U El nivel óptico da una visual horizontal; las lecturas de mira dan desniveles.
+N Instale firme.
+N Lea referencia conocida.
+N Cierre contra ella.
+H Medir sin comprobar.
+O Libreta de nivelación.
+T Buenas cotas ahorran hormigón.
+Q ¿Automático? | Compensador.
+Q ¿Láser? | Una persona.
+S Como un nivel de burbuja a distancia.
+ar
+U جهاز الميزان يعطي خط نظر أفقيًا، ومن قراءات القامة يُحسب فرق المنسوب.
+N ثبّته على أرض متينة.
+N اقرأ نقطة مرجعية معلومة.
+N أغلق عليها في النهاية.
+H القياس دون فحص.
+O سجّل القراءات في دفتر.
+T المنسوب الصحيح يوفر الخرسانة.
+Q ما الأوتوماتيكي؟ | فيه معوّض للميل.
+Q والليزر؟ | يكفيه شخص واحد.
+S مثل ميزان ماء يعمل عن بعد.
+ru
+U Оптический нивелир даёт горизонтальный луч; по отсчётам по рейке находят превышения.
+N Устойчиво установите.
+N Отсчёт на репер.
+N Замкните ход на репер.
+H Мерить без контроля.
+O Ведите журнал.
+T Верные отметки экономят бетон.
+Q Автоматический? | С компенсатором.
+Q Лазер? | Хватит одного человека.
+S Как уровень на расстоянии.
+@mira
+tr
+U Mira, santimetre bölmeli uzun cetveldir. Nivo ile bakılıp okunan değer, noktanın görüş düzlemine uzaklığını verir. Alüminyum teleskopik ya da ahşap olabilir. Ek yerleri tam oturmazsa okuma hatası olur.
+N Teleskopik parçaları sonuna kadar kilitleyin.
+N Noktaya sağlam ve dik tutun.
+N Okumayı iki kez kontrol edin.
+H Parça tam açılmadan okumak.
+O Mira okumalarını hangi noktaya ait olduğuyla kaydedin.
+T Doğru okuma, hatalı kot yüzünden yeniden imalatı önler.
+Q Neden sallanır? | En düşük değer mira dikken okunur.
+Q Lazerle de kullanılır mı? | Alıcı miraya takılabilir.
+S Boy ölçerken duvara dayanan cetvel gibi.
+en
+U A staff is a long graduated rod; the reading through the level gives the point’s distance below the sight line. Loose sections cause errors.
+N Lock sections fully.
+N Hold it plumb on the point.
+N Read twice.
+H Reading with a section not fully out.
+O Record which point each reading belongs to.
+T Accurate readings avoid rework.
+Q Why rock it? | The smallest value is when vertical.
+Q With a laser? | A receiver clips on.
+S Like a height ruler against a wall.
+de
+U Die Nivellierlatte ist eine geteilte Messlatte; die Ablesung ergibt den Abstand zur Ziellinie.
+N Auszüge verriegeln.
+N Lotrecht halten.
+N Zweimal ablesen.
+H Teil nicht ganz ausgezogen.
+O Punkt zur Ablesung notieren.
+T Vermeidet Nacharbeit.
+Q Wiegen? | Kleinster Wert lotrecht.
+Q Laser? | Empfänger.
+S Wie ein Messstab.
+fr
+U La mire est une règle graduée ; la lecture donne la distance sous la visée.
+N Verrouillez les sections.
+N Tenez verticale.
+N Lisez deux fois.
+H Section mal sortie.
+O Notez le point.
+T Évite les reprises.
+Q Pourquoi balancer ? | Lecture mini à la verticale.
+Q Laser ? | Cellule.
+S Comme une toise.
+es
+U La mira es una regla graduada; la lectura da la distancia bajo la visual.
+N Bloquee tramos.
+N Manténgala a plomo.
+N Lea dos veces.
+H Tramo sin extender.
+O Anote el punto.
+T Evita rehacer.
+Q ¿Por qué balancear? | El mínimo es en vertical.
+Q ¿Láser? | Receptor.
+S Como un tallímetro.
+ar
+U القامة مسطرة طويلة مدرجة، وقراءتها تعطي بعد النقطة عن خط النظر.
+N أقفل أجزاءها تمامًا.
+N اجعلها رأسية.
+N اقرأ مرتين.
+H القراءة وجزء غير ممدود.
+O سجّل النقطة مع القراءة.
+T القراءة الدقيقة تمنع الإعادة.
+Q لماذا نميلها؟ | أصغر قراءة عند الرأسية.
+Q مع الليزر؟ | يثبت مستقبِل.
+S مثل مقياس الطول.
+ru
+U Нивелирная рейка — градуированная линейка; отсчёт даёт расстояние под лучом.
+N Зафиксируйте секции.
+N Держите вертикально.
+N Читайте дважды.
+H Секция не выдвинута.
+O Записывайте точку.
+T Избавит от переделок.
+Q Зачем качать? | Минимум при вертикали.
+Q Лазер? | Приёмник.
+S Как ростомер.
+@prizma
+tr
+U Prizma, gelen ışını aynı doğrultuda geri yollayan optik elemandır. Total station mesafe ve açıyla noktanın koordinatını hesaplar. Direk yüksekliği ve prizma sabiti yanlış girilirse sonuç sapar.
+N Cihaza doğru prizma sabitini girin.
+N Direği düzeçle dik tutun.
+N Bilinen bir noktada kontrol ölçüsü alın.
+H Direk yüksekliğini değiştirip cihaza bildirmemek.
+O Ölçü dosyasında kullanılan prizma tipini yazın.
+T Doğru ayar, koordinat hatasından doğan yıkım ve yeniden yapımı önler.
+Q Prizmasız ölçüm olur mu? | Evet, ama yüzeye göre hassasiyet değişir.
+Q 360° prizma ne? | Her yönden ışın alan hedeftir.
+S Bisikletin reflektörü gibi: ışığı geldiği yere döndürür.
+en
+U A prism returns the total station beam so the instrument computes coordinates from distance and angle. Wrong rod height or prism constant shifts results.
+N Enter the correct prism constant.
+N Keep the pole plumb.
+N Check on a known point.
+H Changing pole height without updating.
+O Note the prism type in survey files.
+T Right settings avoid demolish and rebuild.
+Q Reflectorless? | Possible, accuracy varies by surface.
+Q 360° prism? | Accepts the beam from any side.
+S Like a bike reflector sending light back.
+de
+U Das Prisma reflektiert den Strahl der Totalstation zurück; falsche Konstante oder Stabhöhe verfälschen.
+N Konstante eingeben.
+N Stab lotrecht.
+N Kontrollpunkt messen.
+H Höhe ändern ohne Eingabe.
+O Prismentyp notieren.
+T Spart Abbruch.
+Q Ohne Prisma? | Möglich, Genauigkeit variiert.
+Q 360°? | Von allen Seiten.
+S Wie ein Rückstrahler.
+fr
+U Le prisme renvoie le faisceau de la station totale ; constante ou hauteur fausses décalent.
+N Entrez la constante.
+N Canne verticale.
+N Contrôlez un point connu.
+H Changer la hauteur sans la saisir.
+O Notez le type.
+T Évite démolition.
+Q Sans prisme ? | Possible.
+Q 360° ? | Reçoit de tous côtés.
+S Comme un catadioptre.
+es
+U El prisma devuelve el rayo de la estación total; constante o altura erróneas desvían.
+N Introduzca la constante.
+N Bastón a plomo.
+N Compruebe punto conocido.
+H Cambiar altura sin avisar.
+O Anote el tipo.
+T Evita demoler.
+Q ¿Sin prisma? | Posible.
+Q ¿360°? | Recibe por todos lados.
+S Como un reflectante de bici.
+ar
+U العاكس يرد شعاع المحطة الشاملة، وأي خطأ في ثابته أو ارتفاع العصا يحرف النتيجة.
+N أدخل ثابت العاكس الصحيح.
+N أبقِ العصا رأسية.
+N تحقق من نقطة معلومة.
+H تغيير الارتفاع دون إدخاله.
+O دوّن نوع العاكس.
+T يمنع الهدم.
+Q هل القياس دون عاكس؟ | ممكن بدقة متفاوتة.
+Q وعاكس 360°؟ | يستقبل من كل اتجاه.
+S مثل عاكس الدراجة.
+ru
+U Призма отражает луч тахеометра; неверные постоянная или высота вехи смещают результат.
+N Введите постоянную.
+N Веху вертикально.
+N Проверьте на точке.
+H Менять высоту без ввода.
+O Запишите тип.
+T Избавит от сноса.
+Q Без призмы? | Можно, точность разная.
+Q 360°? | Принимает отовсюду.
+S Как катафот.
+@fiyat-endeksi
+tr
+U Fiyat endeksi, bir sepet malzeme ve işçiliğin zaman içindeki fiyat hareketini tek sayıyla gösterir. Uzun süreli sözleşmelerde fiyat farkı hesabında kullanılır. Temel dönem, ağırlıklar ve kaynak yazılmalıdır.
+N Sözleşmede endeks kaynağını ve temel ayı yazın.
+N Her hakedişte güncel değeri resmi kaynaktan alın.
+N Hesabı tabloyla gösterin.
+H Endeks ayını belirsiz bırakmak. Anlaşmazlık çıkar.
+O Fiyat farkı tablosunu hakediş ekine koyun.
+T Açık formül, enflasyon riskini iki taraf için de ölçülür yapar.
+Q Endeks düşerse? | Formül iki yönlü ise bedel azalabilir.
+Q Kaynak hangisi? | Sözleşmede belirtilen resmi yayın.
+S Market fişinin yıllar içinde nasıl büyüdüğünü gösteren çizgi gibi.
+en
+U A price index shows movement of a basket of materials and labour as one number, used for price adjustment; state base, weights and source.
+N Name source and base month.
+N Take values from the official publication.
+N Show the calculation.
+H Leaving the month unclear.
+O Attach the adjustment table to payments.
+T A clear formula makes inflation risk measurable.
+Q If it falls? | With two way formulas the price falls.
+Q Which source? | The one in the contract.
+S Like a line showing how your grocery bill grows.
+de
+U Der Preisindex fasst Preisbewegungen zusammen, für Preisgleitung; Basis und Quelle festlegen.
+N Quelle und Basismonat.
+N Amtliche Werte.
+N Rechnung zeigen.
+H Monat offen lassen.
+O Tabelle beilegen.
+T Klare Formel begrenzt Risiko.
+Q Sinkt er? | Bei beidseitiger Gleitung sinkt der Preis.
+Q Quelle? | Vertraglich.
+S Wie ein Kassenbon über Jahre.
+fr
+U L’indice de prix suit un panier de matériaux et main-d’œuvre pour la révision ; fixez base et source.
+N Source et mois de base.
+N Valeurs officielles.
+N Montrez le calcul.
+H Mois non précisé.
+O Tableau joint.
+T Formule claire, risque mesuré.
+Q S’il baisse ? | Le prix aussi si symétrique.
+Q Source ? | Au contrat.
+S Comme un ticket au fil des ans.
+es
+U El índice de precios resume la evolución de materiales y mano de obra para revisar precios; fije base y fuente.
+N Fuente y mes base.
+N Valores oficiales.
+N Muestre cálculo.
+H Mes ambiguo.
+O Adjunte tabla.
+T Fórmula clara mide el riesgo.
+Q ¿Si baja? | Con fórmula doble baja.
+Q ¿Fuente? | La del contrato.
+S Como tickets a lo largo de años.
+ar
+U مؤشر الأسعار رقم يلخص تغير أسعار مواد وعمالة، ويستخدم لفرق الأسعار، ويجب تحديد الأساس والمصدر.
+N حدد المصدر وشهر الأساس.
+N خذ القيم من النشرة الرسمية.
+N اعرض الحساب.
+H ترك الشهر غامضًا.
+O أرفق جدول الفرق.
+T المعادلة الواضحة تقيس خطر التضخم.
+Q وإن انخفض؟ | ينخفض السعر إن كانت المعادلة باتجاهين.
+Q أي مصدر؟ | المذكور في العقد.
+S مثل فاتورة البقالة عبر السنين.
+ru
+U Индекс цен показывает динамику корзины материалов и труда для пересчёта цен; задайте базу и источник.
+N Источник и базовый месяц.
+N Официальные значения.
+N Покажите расчёт.
+H Неясный месяц.
+O Таблицу к актам.
+T Ясная формула измеряет риск.
+Q Если упал? | При двусторонней формуле цена снижается.
+Q Источник? | Из договора.
+S Как чеки за годы.
+@kerpic
+tr
+U Kerpiç, toprak, su ve lif karışımının kalıplanıp kurutulmasıyla yapılan doğal yapı birimidir. Isıyı yavaş geçirir ve iç ortam nemini dengeler. Sudan korunmazsa dağılır; depreme karşı hatıl ve özel detay ister.
+N Toprağı deneme bloklarıyla sınayın.
+N Temel üstüne taş subasman yapın.
+N Geniş saçakla duvarı yağmurdan koruyun.
+H Kerpiç duvarı çimento sıvayla hapsetmek. Nem içeride kalır.
+O Kerpiç yapıda hatıl ve bağlantı detayını mühendisle çizin.
+T Yerel toprak kullanımı malzeme ve taşıma maliyetini azaltabilir.
+Q Sıcak tutar mı? | Kalın duvar ısı dalgalanmasını yavaşlatır.
+Q Yeni yapıda olur mu? | Mevzuata ve deprem kurallarına uyulursa.
+S Toprak testi gibi: serin tutar ama suya karşı korunmalıdır.
+en
+U Adobe is a sun dried unit of soil, water and fibre. It moderates heat and humidity but collapses if wet, and needs ring beams and details in seismic areas.
+N Test soil with trial blocks.
+N Build a stone plinth.
+N Protect with wide eaves.
+H Sealing adobe with cement render.
+O Draw ring beams and ties with an engineer.
+T Local soil can cut material and transport cost.
+Q Keeps warm? | Thick walls slow temperature swings.
+Q Allowed today? | If codes are met.
+S Like a clay jug: cool but keep it from water.
+de
+U Lehmsteine aus Erde, Wasser, Fasern trocknen an der Sonne; ausgleichend, aber wasserempfindlich; Ringanker nötig.
+N Probesteine testen.
+N Steinsockel.
+N Weiter Dachüberstand.
+H Zementputz.
+O Anschlüsse mit Statiker.
+T Lokale Erde spart.
+Q Warm? | Dicke Wände puffern.
+Q Heute erlaubt? | Nach Regeln.
+S Wie ein Tonkrug.
+fr
+U L’adobe est un bloc de terre, eau et fibres séché au soleil ; il régule mais craint l’eau ; chaînages en zone sismique.
+N Testez la terre.
+N Soubassement en pierre.
+N Large débord.
+H Enduit ciment.
+O Chaînages avec ingénieur.
+T Terre locale, coût réduit.
+Q Chaud ? | Murs épais amortissent.
+Q Autorisé ? | Selon les règles.
+S Comme une jarre.
+es
+U El adobe es un bloque de tierra, agua y fibra secado al sol; regula pero teme al agua; zunchos en zona sísmica.
+N Pruebe la tierra.
+N Zócalo de piedra.
+N Alero amplio.
+H Revoco de cemento.
+O Zunchos con técnico.
+T Tierra local ahorra.
+Q ¿Abriga? | Muros gruesos amortiguan.
+Q ¿Permitido? | Cumpliendo normas.
+S Como un botijo.
+ar
+U اللبن الطيني وحدة من تراب وماء وألياف تجفف بالشمس، تعدل الحرارة والرطوبة لكنها تخشى الماء وتحتاج أربطة زلزالية.
+N اختبر التراب بقوالب تجريبية.
+N اعمل قاعدة حجرية.
+N احمِه بإفريز عريض.
+H تلبيسه بلياسة إسمنتية.
+O ارسم الأربطة مع مهندس.
+T التراب المحلي يوفر.
+Q هل يدفئ؟ | الجدار السميك يبطئ التقلب.
+Q هل يُسمح؟ | وفق الأكواد.
+S مثل الجرة الفخارية.
+ru
+U Саман — блок из глины, воды и волокна, высушенный на солнце; выравнивает тепло, боится воды; в сейсмике нужны пояса.
+N Проверьте грунт пробами.
+N Каменный цоколь.
+N Широкие свесы.
+H Цементная штукатурка.
+O Пояса с инженером.
+T Местный грунт экономит.
+Q Тёплый? | Толстые стены сглаживают.
+Q Разрешён? | По нормам.
+S Как глиняный кувшин.
+@bim
+tr
+U BIM’de yapı üç boyutlu olarak modellenir ve her elemana malzeme, süre, maliyet bilgisi eklenir. Disiplinler aynı modelde çakışmaları görür. Başarı araçtan çok kurallı veri girişine bağlıdır.
+N Modelleme ve adlandırma kurallarını baştan belirleyin.
+N Disiplin modellerini düzenli birleştirip çakışma bakın.
+N Sorunları sorumlu ve tarihle takip edin.
+H Model doğru sanılıp sahadaki değişikliği işlememek.
+O Metrajı model parametrelerinden alıp örnekle kontrol edin.
+T Çakışmaların önceden çözülmesi sahada kırım ve bekleme maliyetini azaltır.
+Q Sadece 3D mi? | Hayır, veri ve süreç yönetimidir.
+Q Küçük işe gerek var mı? | İşin karmaşıklığına göre değer katar.
+S Tek ortak defter gibi: herkes aynı güncel bilgiyi görür.
+en
+U BIM manages geometry and information in a shared model with materials, time and cost. Disciplines detect clashes; success depends on consistent data.
+N Set modelling and naming rules.
+N Federate and clash check regularly.
+N Track issues with owner and date.
+H Trusting the model while site changes are not entered.
+O Extract quantities and spot check.
+T Early clash solving cuts rework.
+Q Just 3D? | No, data and process.
+Q For small jobs? | Depends on complexity.
+S One shared notebook for everyone.
+de
+U BIM verwaltet Geometrie und Daten in einem Modell; Kollisionen werden früh sichtbar; Regeln entscheiden.
+N Regeln festlegen.
+N Regelmäßig prüfen.
+N Punkte nachhalten.
+H Änderungen nicht einpflegen.
+O Mengen stichprobenartig prüfen.
+T Früh lösen spart.
+Q Nur 3D? | Auch Daten.
+Q Kleine Projekte? | Je nach Komplexität.
+S Ein gemeinsames Heft.
+fr
+U Le BIM gère géométrie et informations dans une maquette ; les conflits se voient tôt ; la rigueur compte.
+N Fixez les règles.
+N Détectez les conflits.
+N Suivez les points.
+H Ne pas mettre à jour.
+O Vérifiez les quantités.
+T Résoudre tôt économise.
+Q Seulement 3D ? | Non.
+Q Petits projets ? | Selon complexité.
+S Un cahier commun.
+es
+U BIM gestiona geometría e información en un modelo compartido; los choques se ven pronto.
+N Fije reglas.
+N Detecte choques.
+N Siga incidencias.
+H No actualizar cambios.
+O Verifique mediciones.
+T Resolver antes ahorra.
+Q ¿Solo 3D? | No.
+Q ¿Obras pequeñas? | Según complejidad.
+S Un cuaderno común.
+ar
+U نمذجة معلومات البناء تدير الهندسة والبيانات في نموذج مشترك تظهر فيه التعارضات مبكرًا، ونجاحها بانضباط البيانات.
+N حدد قواعد النمذجة والتسمية.
+N افحص التعارضات دوريًا.
+N تابع المشكلات بمسؤول وتاريخ.
+H عدم إدخال تغييرات الموقع.
+O تحقق من الكميات بعينة.
+T الحل المبكر يقلل الإعادة.
+Q هل هو ثلاثي الأبعاد فقط؟ | لا، بيانات وعمليات.
+Q للمشاريع الصغيرة؟ | حسب التعقيد.
+S مثل دفتر مشترك.
+ru
+U BIM управляет геометрией и данными в общей модели; коллизии видны заранее; важна дисциплина.
+N Задайте правила.
+N Проверяйте коллизии.
+N Ведите замечания.
+H Не вносить изменения.
+O Выборочно проверяйте объёмы.
+T Раннее решение экономит.
+Q Только 3D? | Нет.
+Q Малые объекты? | По сложности.
+S Общая тетрадь.
+@iskele-dikmesi
+tr
+U İskele dikmesi, iskelenin ağırlığını ve üzerindeki yükü zemine aktarır. Altında taban plakası ve sağlam takoz olmalıdır. Aralıklar ve bağlantılar iskele tipine göre belirlenir.
+N Zemini sıkıştırıp sağlam altlık koyun.
+N Dikmeleri şakülünde kurup çaprazları takın.
+N Yapıya projedeki aralıkta ankraj yapın.
+H Dikmeyi gevşek dolgu ya da kırık briket üstüne oturtmak.
+O Kurulum sonrası kontrol formunu imzalayın ve etiketleyin.
+T Doğru kurulum, sök-tak ve gecikme maliyetini önler.
+Q Boru eğri olursa? | Kullanmayın; taşıma gücü düşer.
+Q Kimler kurar? | Eğitimli ve yetkili ekip.
+S Masanın ayakları gibi: biri boşta kalırsa tüm yük diğerine biner.
+en
+U A scaffold standard carries self weight and loads to the ground, on a base plate and sound sole board, at spacings per system.
+N Compact ground and use sole boards.
+N Plumb standards and fit braces.
+N Tie to the building at spacing.
+H Standing on loose fill or broken blocks.
+O Sign and tag after erection.
+T Correct erection avoids rebuild delays.
+Q Bent tube? | Do not use it.
+Q Who erects? | Trained crews.
+S Like table legs: one loose and others overload.
+de
+U Der Gerüststiel trägt Last in den Boden, auf Fußplatte und Bohle; Raster nach System.
+N Boden verdichten.
+N Lotrecht, Diagonalen.
+N Verankern.
+H Auf losem Grund.
+O Freigabeschild.
+T Spart Umbau.
+Q Krumm? | Nicht verwenden.
+Q Wer? | Geschulte.
+S Wie Tischbeine.
+fr
+U Le montant transmet les charges au sol sur platine et madrier ; entraxes selon système.
+N Compactez, posez madriers.
+N Aplomb et diagonales.
+N Ancrez.
+H Sur remblai lâche.
+O Étiquetez après contrôle.
+T Évite remontage.
+Q Tube tordu ? | À rejeter.
+Q Qui monte ? | Équipe formée.
+S Comme des pieds de table.
+es
+U El montante baja cargas al suelo sobre placa y tablón; separación según sistema.
+N Compacte y ponga durmientes.
+N Aplome y arriostre.
+N Ancle.
+H Sobre relleno suelto.
+O Etiquete tras revisión.
+T Evita rehacer.
+Q ¿Torcido? | No usar.
+Q ¿Quién? | Personal formado.
+S Como patas de mesa.
+ar
+U قائم السقالة ينقل الأحمال إلى الأرض على قاعدة ولوح خشبي، وتباعده حسب النظام.
+N ادمك الأرض وضع ألواحًا.
+N اجعله رأسيًا مع التقويات.
+N اربطه بالمبنى.
+H الوقوف على ردم رخو.
+O وقّع وعلّق بطاقة بعد الفحص.
+T التركيب الصحيح يمنع الإعادة.
+Q إن كان معوجًا؟ | لا يستعمل.
+Q من يركبه؟ | فريق مدرب.
+S مثل أرجل الطاولة.
+ru
+U Стойка лесов передаёт нагрузку на грунт через башмак и подкладку; шаг по системе.
+N Уплотните и подложите.
+N Вертикально, со связями.
+N Крепите к зданию.
+H Ставить на рыхлую засыпку.
+O Бирка после проверки.
+T Без пересборки.
+Q Погнута? | Не использовать.
+Q Кто? | Обученная бригада.
+S Как ножки стола.
+@iskele-platformu
+tr
+U Platform, iskelede insanların ve malzemenin durduğu yüzeydir. Boşluksuz olmalı, kenarında korkuluk ve etek tahtası bulunmalıdır. Taşıma sınıfı iskele tipine göre seçilir.
+N Kalasları yerine tam oturtup sabitleyin.
+N Korkuluk, orta korkuluk ve etek tahtasını takın.
+N Yük sınıfı etiketini görünür yere asın.
+H Harç ve tuğla paletini tek noktaya yığmak.
+O Günlük kontrol listesinde platform boşluklarını kaydedin.
+T Doğru platform düzeni malzeme düşmesi ve iş duraklaması kaybını azaltır.
+Q Geçit genişliği? | İskele standardı ve proje belirler.
+Q Kalas değiştirilir mi? | Sistemin parçası kullanılmalı.
+S Mutfak tezgâhı gibi: ağırlığı bir köşeye yığmazsınız.
+en
+U The platform is where people and materials stand; it must be gap free with guards and toe boards, with a load class.
+N Seat and fix boards.
+N Fit guard rails and toe boards.
+N Post the load class.
+H Piling pallets at one spot.
+O Record gaps in daily checks.
+T Good layout reduces falling material and stoppages.
+Q Width? | Per standard and design.
+Q Swap boards? | Use system parts.
+S Like a worktop: do not load one corner.
+de
+U Die Gerüstlage trägt Personen und Material; lückenlos, mit Seitenschutz und Bordbrett, nach Lastklasse.
+N Beläge einsetzen.
+N Seitenschutz.
+N Lastklasse aushängen.
+H Punktlasten stapeln.
+O Tageskontrolle.
+T Ordnung spart Stillstand.
+Q Breite? | Norm.
+Q Tauschen? | Systemteile.
+S Wie eine Arbeitsplatte.
+fr
+U Le plateau porte personnes et matériaux ; sans vide, avec garde-corps et plinthe, selon classe.
+N Posez et fixez.
+N Garde-corps et plinthes.
+N Affichez la classe.
+H Empiler en un point.
+O Contrôle quotidien.
+T Moins de chutes d’objets.
+Q Largeur ? | Norme.
+Q Remplacer ? | Pièces d’origine.
+S Comme un plan de travail.
+es
+U La plataforma soporta personas y material; sin huecos, con barandilla y rodapié, según clase.
+N Asiente tablones.
+N Barandillas y rodapié.
+N Señale la clase.
+H Apilar en un punto.
+O Control diario.
+T Menos caídas.
+Q ¿Ancho? | Según norma.
+Q ¿Cambiar tablones? | Piezas del sistema.
+S Como una encimera.
+ar
+U منصة السقالة سطح وقوف العمال والمواد، دون فراغات مع درابزين ولوح قدم، حسب صنف الحمل.
+N ثبّت الألواح.
+N ركّب الدرابزين ولوح القدم.
+N علّق صنف الحمل.
+H تكديس المنصات في نقطة.
+O سجّل الفراغات في الفحص اليومي.
+T الترتيب يقلل سقوط المواد.
+Q العرض؟ | حسب المعيار.
+Q هل تستبدل الألواح؟ | بقطع النظام.
+S مثل سطح المطبخ.
+ru
+U Настил несёт людей и материал; без щелей, с ограждением и бортовой доской, по классу нагрузки.
+N Уложите и закрепите.
+N Ограждения и борта.
+N Табличка с классом.
+H Складывать всё в одной точке.
+O Ежедневный осмотр.
+T Меньше падений предметов.
+Q Ширина? | По норме.
+Q Заменять доски? | Системными.
+S Как столешница.
+@karsi-agirlik
+tr
+U Karşı ağırlık, kule ya da mobil vincin arka tarafına konan beton ya da çelik bloklardır. Bomun uzandığı tarafın devirme etkisini dengeler. Ağırlık ve yerleşim üretici talimatına göre yapılır.
+N Kurulumda blok sayısını tabloyla kontrol edin.
+N Blokları kilit ve pimleriyle sabitleyin.
+N Konfigürasyon değişince yeniden kontrol edin.
+H Kapasite artsın diye fazla blok koymak. Yapıya ve vince zarar verir.
+O Vinç kurulum raporunda konfigürasyonu yazın.
+T Doğru konfigürasyon, vinç arızası ve duruş maliyetini önler.
+Q Fazlası daha güvenli mi? | Hayır, üretici değerinden sapmak tehlikelidir.
+Q Bloklar değişir mi? | Model ve konfigürasyona özgüdür.
+S Tahterevallide karşı uca oturan kişi gibi.
+en
+U Counterweights are concrete or steel blocks at the rear of a crane balancing the overturning effect of the jib, fitted per maker instructions.
+N Check block count against charts.
+N Lock with pins.
+N Recheck when configuration changes.
+H Adding extra blocks for capacity.
+O State configuration in the erection report.
+T Correct setup avoids breakdown cost.
+Q More is safer? | No.
+Q Interchangeable? | They are model specific.
+S Like a person on the other end of a seesaw.
+de
+U Gegengewichte gleichen am Kranheck das Kippmoment aus; nach Herstellerangaben.
+N Anzahl prüfen.
+N Sichern.
+N Nach Umbau neu prüfen.
+H Zusätzliche Blöcke.
+O Konfiguration im Bericht.
+T Vermeidet Ausfälle.
+Q Mehr sicherer? | Nein.
+Q Tauschbar? | Modellspezifisch.
+S Wie auf der Wippe.
+fr
+U Le contrepoids, à l’arrière de la grue, compense le moment de la flèche, selon le fabricant.
+N Vérifiez le nombre.
+N Verrouillez.
+N Recontrôlez après changement.
+H Ajouter des blocs.
+O Notez la configuration.
+T Évite les pannes.
+Q Plus, mieux ? | Non.
+Q Interchangeable ? | Propre au modèle.
+S Comme sur une balançoire.
+es
+U El contrapeso, en la parte trasera, compensa el vuelco de la pluma, según fabricante.
+N Cuente bloques.
+N Asegure.
+N Revise tras cambios.
+H Añadir de más.
+O Anote configuración.
+T Evita averías.
+Q ¿Más es mejor? | No.
+Q ¿Intercambiable? | Según modelo.
+S Como en un balancín.
+ar
+U ثقل الموازنة كتل في مؤخرة الرافعة توازن عزم الانقلاب من الذراع، وفق المصنع.
+N تحقق من العدد بالجدول.
+N أقفلها بالمسامير.
+N أعد الفحص بعد تغيير التكوين.
+H إضافة كتل لزيادة القدرة.
+O دوّن التكوين في تقرير التركيب.
+T التكوين الصحيح يمنع التوقف.
+Q هل الأكثر أأمن؟ | لا.
+Q هل تتبادل؟ | خاصة بالطراز.
+S مثل الجالس على طرف الأرجوحة.
+ru
+U Противовес в задней части крана уравновешивает опрокидывающий момент стрелы; по инструкции.
+N Проверьте число блоков.
+N Зафиксируйте.
+N Перепроверяйте при переконфигурации.
+H Добавлять сверх нормы.
+O Конфигурацию в акт.
+T Без простоев.
+Q Больше безопаснее? | Нет.
+Q Взаимозаменяемы? | По модели.
+S Как на качелях.
+@vinc-bomu
+tr
+U Vinç bomu, yük kaldırma erişimini sağlayan koldur. Yarıçap arttıkça kaldırılabilecek yük azalır. Rüzgâr ve açı da kapasiteyi etkiler. Kaldırma planı bom erişimine göre yapılır.
+N Kaldırma planında yarıçap ve yük ağırlığını yazın.
+N Yük tablosunu o konfigürasyon için okuyun.
+N Rüzgâr hızı sınırını takip edin.
+H Yükü ağırlık bilmeden bom ucuna taşımak.
+O Ağır kaldırmalar için vaziyet planında erişim çizin.
+T Doğru vinç seçimi kira ve bekleme giderini azaltır.
+Q Yük neden düşer? | Moment uzadıkça artar.
+Q Dolu rüzgârda? | Sınır aşılırsa iş durur.
+S Uzanan kolla ağır bir şişe tutmak gibi: uzaklaştıkça zorlaşır.
+en
+U The jib is the crane arm giving reach; capacity drops as radius grows and is affected by wind and angle.
+N State radius and load in the lift plan.
+N Read the chart for that configuration.
+N Watch wind limits.
+H Moving an unknown weight to the tip.
+O Draw reach on the site plan.
+T Right crane cuts hire and waiting.
+Q Why less at reach? | Moment grows with distance.
+Q Strong wind? | Stop beyond limits.
+S Like holding a bottle at arm’s length.
+de
+U Der Ausleger gibt Reichweite; mit dem Radius sinkt die Tragfähigkeit; Wind zählt.
+N Radius und Last planen.
+N Tabelle lesen.
+N Windgrenzen beachten.
+H Unbekanntes Gewicht zur Spitze.
+O Reichweiten im Plan.
+T Richtiger Kran spart.
+Q Warum weniger? | Größeres Moment.
+Q Wind? | Einstellen.
+S Wie eine Flasche am ausgestreckten Arm.
+fr
+U La flèche donne la portée ; la capacité baisse avec le rayon et le vent.
+N Plan de levage.
+N Lisez la courbe.
+N Respectez le vent.
+H Porter en bout sans connaître le poids.
+O Portées au plan.
+T Bonne grue, moins de frais.
+Q Pourquoi moins ? | Moment plus grand.
+Q Vent fort ? | Arrêt.
+S Comme une bouteille à bout de bras.
+es
+U La pluma da alcance; la capacidad baja con el radio y el viento.
+N Plan de izado.
+N Lea la tabla.
+N Vigile viento.
+H Peso desconocido en punta.
+O Alcances en plano.
+T Grúa adecuada ahorra.
+Q ¿Por qué baja? | Mayor momento.
+Q ¿Viento? | Parar.
+S Como una botella con el brazo extendido.
+ar
+U ذراع الرافعة يعطي المدى، وتقل القدرة كلما زاد نصف القطر، وتتأثر بالرياح.
+N اذكر نصف القطر والوزن في خطة الرفع.
+N اقرأ جدول التكوين.
+N راقب حد الرياح.
+H نقل حمل مجهول الوزن للطرف.
+O ارسم المدى على المخطط.
+T الرافعة المناسبة توفر الإيجار.
+Q لماذا تقل؟ | العزم يكبر.
+Q رياح قوية؟ | يوقف العمل.
+S مثل حمل قارورة بذراع ممدودة.
+ru
+U Стрела даёт вылет; с его ростом грузоподъёмность падает, влияет ветер.
+N Вылет и вес в ППР.
+N Читайте грузовую таблицу.
+N Следите за ветром.
+H Груз неизвестного веса на конце.
+O Зоны на стройгенплане.
+T Верный кран экономит аренду.
+Q Почему меньше? | Больше момент.
+Q Сильный ветер? | Стоп.
+S Как бутылка на вытянутой руке.
+@yuklenici
+tr
+U Yüklenici, sözleşmede tanımlanan kapsamı süre, bedel ve kalite koşullarıyla yerine getirir. Hak ve yükümlülükleri sözleşme ve mevzuat belirler. Bildirim süreleri ve yazışma disiplini hak kaybını önler.
+N Sözleşmeyi madde madde bildirim süreleriyle tabloya dökün.
+N Değişiklik ve gecikme durumunu yazılı bildirin.
+N Günlük saha kaydı tutun.
+H Sözlü talimatla ek iş yapıp yazıya dökmemek.
+O Yazışma kayıt numaralarını tek listede izleyin.
+T Zamanında bildirim ek süre ve bedel talebinin reddini önler.
+Q Müteahhitten farkı? | Günlük kullanımda yakın; yüklenici sözleşmedeki taraf adıdır.
+Q Alt yüklenici? | İşin bir kısmını yükleniciye bağlı yapar.
+S Terziye kumaş verince dikiş sorumluluğunu alması gibi.
+en
+U The contractor performs the scope under time, price and quality terms; notice periods and records protect rights.
+N Table notice periods.
+N Notify changes and delays in writing.
+N Keep a daily record.
+H Doing extra work on verbal orders.
+O Track correspondence numbers in one list.
+T Timely notices protect claims.
+Q Versus builder? | Contractor is the contract party name.
+Q Subcontractor? | Performs part under them.
+S Like a tailor taking responsibility for the suit.
+de
+U Der Auftragnehmer erbringt die Leistung zu Termin, Preis, Qualität; Fristen und Belege sichern Rechte.
+N Fristen listen.
+N Schriftlich melden.
+N Bautagebuch.
+H Mündliche Nachträge.
+O Schriftverkehr nummerieren.
+T Rechtzeitig melden sichert Ansprüche.
+Q Bauunternehmer? | Vertragspartei.
+Q Nachunternehmer? | Teilleistung.
+S Wie ein Schneider.
+fr
+U Le titulaire exécute selon délai, prix, qualité ; notifications et traces protègent ses droits.
+N Tableau des délais.
+N Notifiez par écrit.
+N Journal de chantier.
+H Travaux sur ordre oral.
+O Registre des courriers.
+T Notifier à temps protège.
+Q Entrepreneur ? | Partie au contrat.
+Q Sous-traitant ? | Une partie.
+S Comme un tailleur.
+es
+U El contratista cumple alcance, plazo, precio y calidad; avisos y registros protegen derechos.
+N Tabla de plazos.
+N Avise por escrito.
+N Diario de obra.
+H Extras verbales.
+O Registro de cartas.
+T Avisar a tiempo protege.
+Q ¿Constructor? | Parte del contrato.
+Q ¿Subcontrata? | Una parte.
+S Como un sastre.
+ar
+U المقاول المتعاقد ينفذ النطاق ضمن الزمن والسعر والجودة، والإشعارات والسجلات تحمي حقوقه.
+N جدول مدد الإشعار.
+N أبلغ التغييرات كتابيًا.
+N احتفظ بيومية.
+H تنفيذ أعمال إضافية شفهيًا.
+O سجّل المراسلات بأرقام.
+T الإشعار في وقته يحمي المطالبة.
+Q وما الفرق عن المقاول عمومًا؟ | هو طرف العقد.
+Q ومقاول الباطن؟ | جزء من العمل.
+S مثل الخياط.
+ru
+U Подрядчик выполняет объём в срок, по цене и качеству; уведомления и записи защищают права.
+N Таблица сроков уведомлений.
+N Изменения письменно.
+N Журнал работ.
+H Допработы по устному указанию.
+O Реестр писем.
+T Вовремя — сохраните требования.
+Q Строитель? | Сторона договора.
+Q Субподряд? | Часть работ.
+S Как портной.
+@isveren
+tr
+U İşveren işi tanımlar, onaylar ve bedelini öder. Sözleşmede yetkili temsilci, yazışma adresi ve onay süreleri belirlenir. Geç onay ve geç ödeme takvimi etkiler.
+N Yetkili temsilciyi ve vekilini sözleşmeye yazın.
+N Onay süreleri için gün belirleyin.
+N Talimatları yazılı alın.
+H Sahadaki herkesin sözünü talimat saymak.
+O Onay bekleyen belgeleri haftalık listeyle takip edin.
+T Net yetki yapısı yanlış iş ve yeniden yapım maliyetini önler.
+Q Mühendis/müşavir ile farkı? | İşveren sahiptir; müşavir onun adına denetler.
+Q Geç ödeme? | Sözleşmedeki haklar uygulanır.
+S Siparişi veren müşteri gibi: son sözü o söyler.
+en
+U The employer defines, approves and pays for work; the contract names a representative and approval periods. Late approval and payment affect the programme.
+N Name the representative and deputy.
+N Set approval days.
+N Get instructions in writing.
+H Treating anyone on site as giving orders.
+O Track pending approvals weekly.
+T Clear authority avoids wrong work.
+Q Versus engineer? | The employer owns; the engineer supervises for them.
+Q Late payment? | Contract remedies apply.
+S The customer who orders has the last word.
+de
+U Der Auftraggeber bestellt, genehmigt, bezahlt; Vertreter und Fristen regeln.
+N Vertreter benennen.
+N Fristen setzen.
+N Anweisungen schriftlich.
+H Jedem folgen.
+O Offene Freigaben führen.
+T Klare Befugnis spart.
+Q Bauleiter des AG? | Überwacht für ihn.
+Q Zahlungsverzug? | Vertragsrechte.
+S Der Kunde hat das letzte Wort.
+fr
+U Le maître d’ouvrage commande, approuve et paie ; représentant et délais au contrat.
+N Désignez le représentant.
+N Fixez les délais.
+N Ordres écrits.
+H Obéir à n’importe qui.
+O Suivez les validations.
+T Autorité claire, moins d’erreurs.
+Q Maître d’œuvre ? | Contrôle pour lui.
+Q Retard de paiement ? | Droits au contrat.
+S Comme le client.
+es
+U El promotor encarga, aprueba y paga; representante y plazos en contrato.
+N Nombre representante.
+N Fije plazos.
+N Órdenes por escrito.
+H Obedecer a cualquiera.
+O Siga aprobaciones.
+T Autoridad clara evita errores.
+Q ¿Dirección facultativa? | Supervisa en su nombre.
+Q ¿Impago? | Derechos del contrato.
+S Como el cliente.
+ar
+U صاحب العمل يحدد ويعتمد ويدفع، ويحدد العقد ممثله ومدد الاعتماد.
+N سمِّ الممثل ونائبه.
+N حدد أيام الاعتماد.
+N استلم التعليمات كتابيًا.
+H اعتبار كلام أي شخص أمرًا.
+O تابع الاعتمادات المعلقة أسبوعيًا.
+T وضوح الصلاحيات يمنع الخطأ.
+Q وما الفرق عن الاستشاري؟ | يشرف نيابة عنه.
+Q تأخر الدفع؟ | تطبق حقوق العقد.
+S مثل الزبون صاحب الطلب.
+ru
+U Заказчик ставит задачу, согласует и платит; в договоре — представитель и сроки согласований.
+N Назначьте представителя.
+N Задайте сроки.
+N Указания письменно.
+H Слушать любого.
+O Следите за согласованиями.
+T Ясные полномочия без ошибок.
+Q Технадзор? | Контролирует от его имени.
+Q Просрочка оплаты? | Права по договору.
+S Как клиент.
+@ana-yuklenici
+tr
+U Ana yüklenici, işveren karşısında tüm kapsamın sorumlusudur. İşin bir bölümünü alt yüklenicilere verir ama koordinasyon, kalite ve süre sorumluluğu kendisinde kalır. Alt sözleşmeler ana sözleşmeyle uyumlu olmalıdır.
+N Ana sözleşmedeki yükümlülükleri alt sözleşmelere aktarın.
+N Ara yüz sorumluluklarını matrisle belirleyin.
+N Haftalık koordinasyon toplantısı tutanaklayın.
+H Alt yüklenicilerin birbirinin işini tanımlamadan bırakması.
+O Ara yüz listesini iş programıyla birlikte güncelleyin.
+T Uyumlu alt sözleşmeler sorumluluk boşluğundan doğan maliyeti önler.
+Q Taşeron hata yaparsa? | İşverene karşı ana yüklenici sorumludur.
+Q Ortak girişim farkı? | Birden fazla firma birlikte ana yüklenici olabilir.
+S Bir düğünde organizatörün tüm ekiplerden sorumlu olması gibi.
+en
+U The main contractor is responsible to the employer for the whole scope; subcontracting does not remove coordination, quality or time duties.
+N Flow down main contract duties.
+N Define interfaces in a matrix.
+N Minute weekly coordination.
+H Leaving gaps between subcontractors.
+O Update interface list with the programme.
+T Aligned subcontracts avoid gap costs.
+Q If a sub errs? | The main contractor answers.
+Q Joint venture? | Several firms can be main contractor.
+S Like a wedding planner answering for all teams.
+de
+U Der Generalunternehmer haftet für die Gesamtleistung; Koordination, Qualität, Termin bleiben bei ihm.
+N Pflichten weitergeben.
+N Schnittstellenmatrix.
+N Wochenprotokoll.
+H Lücken zwischen Gewerken.
+O Liste pflegen.
+T Passende Verträge sparen.
+Q Fehler des NU? | GU haftet.
+Q ARGE? | Gemeinsam.
+S Wie ein Hochzeitsplaner.
+fr
+U L’entreprise générale répond de tout auprès du maître d’ouvrage ; la sous-traitance ne l’exonère pas.
+N Répercutez les obligations.
+N Matrice d’interfaces.
+N Compte rendu hebdomadaire.
+H Vides entre lots.
+O Liste à jour.
+T Contrats cohérents, moins de coûts.
+Q Faute du sous-traitant ? | L’EG répond.
+Q Groupement ? | Possible.
+S Comme un organisateur de mariage.
+es
+U El contratista principal responde de todo ante el promotor; subcontratar no le exime.
+N Traslade obligaciones.
+N Matriz de interfaces.
+N Acta semanal.
+H Huecos entre oficios.
+O Lista al día.
+T Contratos alineados ahorran.
+Q ¿Error de subcontrata? | Responde él.
+Q ¿UTE? | Posible.
+S Como un organizador de bodas.
+ar
+U المقاول الرئيسي مسؤول أمام صاحب العمل عن كامل النطاق، والتعاقد من الباطن لا يعفيه من التنسيق والجودة والمدة.
+N انقل التزامات العقد الرئيسي.
+N حدد الواجهات بمصفوفة.
+N وثّق اجتماع التنسيق الأسبوعي.
+H ترك فجوات بين المقاولين.
+O حدّث قائمة الواجهات.
+T العقود المتوافقة تمنع التكاليف.
+Q وإن أخطأ الباطن؟ | المسؤول الرئيسي.
+Q والائتلاف؟ | ممكن.
+S مثل منظم الأعراس.
+ru
+U Генподрядчик отвечает за весь объём перед заказчиком; субподряд не снимает координацию, качество и сроки.
+N Перенесите обязательства.
+N Матрица стыков.
+N Протокол еженедельно.
+H Пробелы между подрядчиками.
+O Обновляйте список.
+T Согласованные договоры экономят.
+Q Ошибка субподрядчика? | Отвечает генподрядчик.
+Q Консорциум? | Возможен.
+S Как организатор свадьбы.

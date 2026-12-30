@@ -39,7 +39,7 @@ import ToolInfo from './ToolInfo.astro';
   <PageStage lang={lang} variant="tool" meta={[[T('Proje', 'Sheet'), 'C-203'], [T('Tür', 'Type'), 'Beta'], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap" style="padding-bottom:28px">
     <Crumbs lang={lang} items={[[T('Araçlar', 'Tools'), href('/araclar', lang)], [T('Kaba yapı', 'Structural frame')]]} />
-    <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Betonarme karkas için ön maliyet', 'Estimate concrete, reinforcement and formwork quantities')}</h1>
+    <h1>{T('Betonarme karkas için ön maliyet', 'Estimate concrete, reinforcement and formwork quantities')}</h1>
     <p class="lede">{T('Toplam alanı ve yapı türünü girin. Araç, seçilen oranlarla beton, donatı ve kalıp miktarlarını tahmin eder. Temeli ayrıca hesaplarsanız oranlarda temel payı kalmadığını kontrol edin.', 'Enter the total area and the building type. The tool estimates concrete, rebar and formwork from the selected ratios. If you price the foundation separately, check that the ratios no longer include it.')}</p>
   </header>
   </PageStage>

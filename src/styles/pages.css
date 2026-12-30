@@ -15,11 +15,13 @@
   animation: ph-scan 9s cubic-bezier(.5, 0, .5, 1) 1.2s infinite }
 .ph-in { position: relative; z-index: 1; flex: 1; display: flex; flex-direction: column; justify-content: center; pointer-events: none }
 .ph-in > * { pointer-events: auto }
-.ph .phead { padding-block: clamp(48px, 8vw, 120px) clamp(28px, 4vw, 44px); width: 100% }
+.ph .phead { padding-block: clamp(32px, min(8vw, 10vh), 120px) clamp(24px, min(4vw, 5vh), 44px); width: 100% }
 .ph .phead h1 { color: #fff; text-shadow: 0 2px 40px rgba(14, 44, 74, .6) }
 /* İç sayfa başlığı ekrana yüksekliğiyle de uyar: kelime ortadan bölünmez, ilk ekran taşmaz */
 .ph .phead h1 { font-size: clamp(34px, min(5.6vw, 10vh), 84px); line-height: .98 }
 @media (max-width: 900px) { .ph .phead h1 { font-size: clamp(30px, 9vw, 64px); line-height: 1 } }
+/* Kısa masaüstü ekranında antet ve kaydırma işareti ilk ekranda kalsın */
+@media (min-width: 901px) and (max-height: 760px) { .ph .phead h1 { font-size: clamp(34px, min(5.6vw, 7.6vh), 84px) } .ph .phead p.lede { font-size: 16px; line-height: 1.5 } }
 .ph .phead h1::after { content: ''; display: block; width: min(100%, 420px); height: 2px; margin-top: clamp(18px, 2.4vw, 28px); background: linear-gradient(90deg, var(--acc-bp), var(--num-bp) 45%, transparent); transform-origin: left; animation: ph-line 1.4s .7s var(--ease) both }
 .ph .phead p.lede { color: #c9d8e8; animation: slip .8s .05s var(--ease) both }
 .ph .phead .kicker { animation: slip .8s var(--ease) both }

@@ -30,7 +30,7 @@ import ToolInfo from './ToolInfo.astro';
   <PageStage lang={lang} variant="tool" meta={[[T('Proje', 'Sheet'), 'C-202'], [T('Tür', 'Type'), T('Canlı veri', 'Live data')], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap" style="padding-bottom:28px">
     <Crumbs lang={lang} items={[[T('Araçlar', 'Tools'), href('/araclar', lang)], [T('Fiyat farkı', 'Price escalation')]]} />
-    <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Hakedişte fiyat farkı hesabı', 'Check price adjustments under a Turkish public works contract')}</h1>
+    <h1>{T('Hakedişte fiyat farkı hesabı', 'Check price adjustments under a Turkish public works contract')}</h1>
     <p class="lede">{T('İhale dokümanındaki yöntemi seçin. Fiyat farkına esas tutarı girin ve iş programındaki uygulama ayını kontrol edin. Gecikme varsa fiilî ayı ayrıca değerlendirin.', 'Select the method stated in the tender documents. Enter the amount subject to adjustment and check the application month in the work programme. If the work was late, assess the actual month as well.')}</p>
   </header>
   </PageStage>
@@ -69,7 +69,7 @@ import ToolInfo from './ToolInfo.astro';
           <div class="wh" role="row"><span role="columnheader">{T('Kalem', 'Item')}</span><span role="columnheader">{T('Katsayı', 'Coef.')}</span><span role="columnheader">{T('Temel (o)', 'Base (o)')}</span><span role="columnheader">{T('Güncel (n)', 'Current (n)')}</span></div>
           {rows.map((r) => (
             <div class="wr" role="row" data-id={r.id} data-codes={r.codes} data-kod={r.kod.join('|')}>
-              <span role="cell" class="wl"><b class="kd">{r.kod[0]}</b> <span class="nm">{r.label}</span>{r.codes !== 'AY' && <select class="code" aria-label={`${r.label}: ${T('endeks kodu', 'index code')}`}></select>}</span>
+              <span role="cell" class="wl"><b class="kd">{r.kod[0]}</b> <span class="nm">{r.label}</span></span>
               <span role="cell" class="in" data-l={T('katsayı', 'coef.')}><input aria-label={`${r.label}: ${T('katsayı', 'coefficient')}`} class="w" type="text" inputmode="decimal" value={!virgul(lang) ? String(r.w) : String(r.w).replace('.', ',')} /></span>
               {r.codes === 'AY' ? <>
                 <span role="cell" class="in ayc" data-l="AYo"><input id="ayo" aria-label={T('Motorin fiyatı, ihale tarihi (AYo)', 'Diesel price at the tender date (AYo)')} type="text" inputmode="decimal" placeholder="AYo" /></span>
@@ -78,6 +78,7 @@ import ToolInfo from './ToolInfo.astro';
                 <span role="cell" class="ix io" data-l={T('temel (o)', 'base (o)')}>—</span>
                 <span role="cell" class="ix inn" data-l={T('güncel (n)', 'current (n)')}>—</span>
               </>}
+              {r.codes !== 'AY' && <span role="cell" class="ksec"><select class="code" aria-label={`${r.label}: ${T('endeks kodu', 'index code')}`}></select></span>}
               <small class="err" hidden></small>
             </div>
           ))}
@@ -156,7 +157,8 @@ import ToolInfo from './ToolInfo.astro';
   .wr .in input { font-size: 14.5px; padding: 0 8px }
   .wr[data-auto] .io, .wr[data-auto] .inn { color: var(--acc-ink) }
   .wh, .wr { grid-template-columns: minmax(0, 1fr) 76px 96px 96px }
-  .wl select { text-overflow: ellipsis; display: block; width: 100%; margin-top: 6px; min-height: 40px; border: 1px solid var(--alan-s); background: var(--alan); color: inherit; border-radius: 6px; font: 500 13px var(--mono); padding: 0 6px; cursor: pointer }
+  .ksec { grid-column: 1 / -1 }
+  .ksec select { text-overflow: ellipsis; display: block; width: 100%; min-height: 40px; border: 1px solid var(--alan-s); background: var(--alan); color: inherit; border-radius: 6px; font: 500 13px var(--mono); padding: 0 6px; cursor: pointer }
   .ix { display: block; text-align: right; font: 500 14px var(--mono); color: var(--acc-ink); padding: 0 4px; overflow-wrap: anywhere }
   .ix.bad { color: var(--bad) }
   .wr[hidden], label[hidden] { display: none }
@@ -177,6 +179,7 @@ import ToolInfo from './ToolInfo.astro';
     .wr .in::before, .wr .ix::before { position: absolute; left: 8px; top: 2px; font: 500 10.5px var(--mono); color: var(--ink-2) }
     .wr .in:nth-child(2)::before { content: attr(data-l) } .wr .ix::before { content: attr(data-l) }
   }
+  #ornek { margin-inline: 0 .55em }
   #wset[hidden] { display: none }
   .lnk { border: 0; background: none; padding: 0; min-height: 32px; color: var(--acc-ink); font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer }
   .in input.txt { text-align: left; color: inherit; font: 500 14.5px var(--body) }

@@ -49,7 +49,7 @@ export function buyutAc(kaynak: { img?: string; w?: number; h?: number; tablo?: 
     cikti.textContent = dil() !== 'tr' ? `${Math.round(z * 100)}%` : `%${Math.round(z * 100)}`;
   };
   // İlk açılış: masaüstünde tamamı görünür, telefonda yazılar okunacak kadar yakın durur
-  const ilk = () => { if (kaynak.tablo) return ayarla(1); const s = sigdir(); ayarla(Math.max(s, Math.min(0.82, (alan.clientHeight - 24) / (aci % 180 ? W : H)))); };
+  const ilk = () => { if (kaynak.tablo) return ayarla(1); const s = sigdir(); if (alan.clientWidth > 700) return ayarla(s); ayarla(Math.max(s, Math.min(0.82, (alan.clientHeight - 24) / (aci % 180 ? W : H)))); };
   const komut = (k: string) => {
     if (k === '+') ayarla(z * 1.25); else if (k === '-') ayarla(z / 1.25);
     else if (k === '0') { ayarla(kaynak.tablo ? 1 : sigdir()); alan.scrollTo(0, 0); }

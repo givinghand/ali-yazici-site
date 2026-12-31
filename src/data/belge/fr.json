@@ -370,7 +370,7 @@
 "k":"C'est la série de guides et codes de la FEM pour le stockage statique en acier. Calcul, séisme, usage sûr et types spéciaux ont leurs numéros.",
 "kp":["Les documents complètent les normes EN sans les remplacer.","Chacun a sa date ; citez numéro et date."],
 "bas":[["10.2.03 et 10.2.04","Prescripteurs et utilisateurs."],["10.2.07","Accumulation."],["10.2.08","Palettiers sous séisme."],["10.2.09","Cantilever."],["10.2.19","Racks à navettes."],["10.2.20","Exemple EN 15512:2020."]],
-"sa":["Le sujet de l'ancien 10.2.02 relève aujourd'hui d'EN 15512.","10.2.10 traite les interfaces entre transstockeur sur rail et rack.","10.2.16 traite les protections.","10.2.18 vise les racks sur bases mobiles."],
+"sa":["10.2.15 est un exemple de palettier non contreventé selon EN 15512.","10.2.10 traite les interfaces entre transstockeur sur rail et rack.","10.2.16 traite les protections.","10.2.18 vise les racks sur bases mobiles."],
 "gu":"À obtenir auprès de la FEM ; liste sur son site.",
 "h":["Croire à un document unique. Chaque type a le sien.","Citer un guide à la place de la norme. Citez les deux.","Citer sans date. L'édition reste floue."],
 "q":[["Pour le séisme ?","10.2.08 avec EN 16681."],["Navettes ?","10.2.19."],["Pour l'utilisateur ?","10.2.04."]],

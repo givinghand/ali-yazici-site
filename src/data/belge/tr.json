@@ -370,7 +370,7 @@
 "k":"Statik çelik raf sistemleri için FEM’in yayımladığı kılavuz ve kurallar dizisidir. Tasarım, deprem, güvenli kullanım ve özel raf tipleri ayrı numaralarla yayımlanır.",
 "kp":["Belgeler EN standartlarını tamamlar, onların yerine geçmez.","Her belgenin baskı tarihi farklıdır; sözleşmeye numara ve tarih yazılır."],
 "bas":[["10.2.03 ve 10.2.04","Şartname yazana ve kullanıcıya rehber."],["10.2.07","Drive-in raf tasarımı."],["10.2.08","Deprem koşullarında palet rafı."],["10.2.09","Konsol raf tasarımı."],["10.2.19","Mekikli raf tasarımı."],["10.2.20","EN 15512:2020 çözümlü örneği."]],
-"sa":["10.2.02 konusu bugün EN 15512 ile karşılanır.","10.2.10 ray üstü istif makinesi ile raf arayüzünü anlatır.","10.2.16 raf koruyucularının tasarımını konu alır.","10.2.18 hareketli taban üstü raflar içindir."],
+"sa":["10.2.15, EN 15512’ye göre çaprazsız palet rafı çözümlü örneğidir.","10.2.10 ray üstü istif makinesi ile raf arayüzünü anlatır.","10.2.16 raf koruyucularının tasarımını konu alır.","10.2.18 hareketli taban üstü raflar içindir."],
 "gu":"Belgeler FEM yayınlarından edinilir; liste FEM sitesinde.",
 "h":["Seriyi tek belge sanmak. Her raf tipinin metni ayrıdır.","Kılavuzu standart yerine yazmak. Sözleşmede EN ile birlikte anılır.","Eski numarayı tarihsiz yazmak. Hangi baskı olduğu anlaşılmaz."],
 "q":[["Deprem için hangisi?","10.2.08; EN 16681 ile birlikte bakılır."],["Mekikli raf?","10.2.19."],["Kullanıcı için hangisi?","10.2.04."]],

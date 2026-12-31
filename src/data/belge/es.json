@@ -370,7 +370,7 @@
 "k":"Es la serie de guías y códigos de FEM para almacenaje estático de acero. Cálculo, sismo, uso seguro y tipos especiales tienen números propios.",
 "kp":["Complementan las normas EN y no las sustituyen.","Cada uno tiene fecha; cite número y fecha."],
 "bas":[["10.2.03 y 10.2.04","Prescriptores y usuarios."],["10.2.07","Compacta drive-in."],["10.2.08","Estanterías en zona sísmica."],["10.2.09","Cantiléver."],["10.2.19","Shuttle."],["10.2.20","Ejemplo EN 15512:2020."]],
-"sa":["El tema del antiguo 10.2.02 lo cubre hoy EN 15512.","10.2.10 trata la interfaz entre transelevador y estantería.","10.2.16 trata las protecciones.","10.2.18 es para bases móviles."],
+"sa":["10.2.15 es un ejemplo de estantería sin arriostrar según EN 15512.","10.2.10 trata la interfaz entre transelevador y estantería.","10.2.16 trata las protecciones.","10.2.18 es para bases móviles."],
 "gu":"Se obtienen de FEM; la lista está en su web.",
 "h":["Creer que es un solo documento. Cada tipo tiene el suyo.","Citar una guía en lugar de la norma. Cite ambas.","Citar sin fecha. La edición queda ambigua."],
 "q":[["¿Para sismo?","10.2.08 con EN 16681."],["¿Shuttle?","10.2.19."],["¿Para el usuario?","10.2.04."]],

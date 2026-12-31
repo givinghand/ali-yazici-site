@@ -370,7 +370,7 @@
 "k":"Es ist die FEM-Reihe von Leitfäden und Regeln für statische Stahlregale. Bemessung, Erdbeben, sichere Nutzung und Sonderbauarten haben eigene Nummern.",
 "kp":["Die Dokumente ergänzen EN-Normen und ersetzen sie nicht.","Jedes hat ein eigenes Datum; im Vertrag Nummer und Datum nennen."],
 "bas":[["10.2.03 und 10.2.04","Für Ausschreibende und Nutzer."],["10.2.07","Einfahrregale."],["10.2.08","Palettenregale bei Erdbeben."],["10.2.09","Kragarmregale."],["10.2.19","Shuttleregale."],["10.2.20","Rechenbeispiel EN 15512:2020."]],
-"sa":["Das Thema des alten 10.2.02 deckt heute EN 15512 ab.","10.2.10 behandelt Schnittstellen zwischen Schienengerät und Regal.","10.2.16 behandelt Anfahrschutz.","10.2.18 gilt für Regale auf Verfahrwagen."],
+"sa":["10.2.15 ist ein Rechenbeispiel für unausgesteifte Palettenregale nach EN 15512.","10.2.10 behandelt Schnittstellen zwischen Schienengerät und Regal.","10.2.16 behandelt Anfahrschutz.","10.2.18 gilt für Regale auf Verfahrwagen."],
 "gu":"Die Dokumente gibt es bei der FEM; Liste auf deren Website.",
 "h":["Die Reihe für ein Dokument halten. Jede Bauart hat ein eigenes.","Leitfaden statt Norm nennen. Beides zitieren.","Nummer ohne Datum nennen. Die Ausgabe bleibt unklar."],
 "q":[["Für Erdbeben?","10.2.08 mit EN 16681."],["Shuttle?","10.2.19."],["Für Nutzer?","10.2.04."]],

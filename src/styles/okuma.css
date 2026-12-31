@@ -190,6 +190,7 @@ a.kk.okundu::after, a.post.okundu::after { content: '✓'; position: absolute; t
 @media (prefers-reduced-motion: reduce) { .bt-cosku { display: none } }
 .dt-bitti { margin-top: clamp(0px, 2vw, 32px) }
 /* Yapışkan yan sütun kendi satırının içinde kalır, kartın üstüne binmez */
-@media (min-width: 961px) { .dt-bitti { grid-column: 1 / -1; grid-row: 2 } .dt-yer { grid-column: 2; grid-row: 1; align-self: stretch } }
+@media (min-width: 961px) { .dt-bitti { grid-column: 1 / -1; grid-row: 2 } .dt-diger { grid-column: 1 / -1; grid-row: 3 } .dt-yer { grid-column: 2; grid-row: 1; align-self: stretch } }
 .dt-bitti .bt-kapi { max-width: 860px }
+.dt-diger { min-width: 0; max-width: 860px } .dt-diger .related { margin-top: 8px }
 @media print { .dt-bitti, .ac-bar, .bt-kapi { display: none !important } .hatalar.isaretli input { display: none } .hatalar.isaretli label { grid-template-columns: 1fr } }

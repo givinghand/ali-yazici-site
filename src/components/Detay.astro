@@ -73,6 +73,7 @@ const toc: Link[] = yazi ? [...yazi.bolum, ...(faq.length ? [['sss', yazi.sss] a
           {faq.length > 0 && <><h2>{T('Sık sorulanlar', 'FAQ')}</h2><Sorular sorular={faq} /></>}
         </article>
         {Astro.slots.has('bitti') && <div class="dt-bitti"><slot name="bitti" /></div>}
+        {Astro.slots.has('diger') && <div class="dt-diger"><slot name="diger" /></div>}
         {yanVar && <div class="dt-yer"><Yan etiket={T('İlgili sayfalar', 'Related pages')} gruplar={yanlar}><slot name="yan" /></Yan></div>}
       </div>
     </>

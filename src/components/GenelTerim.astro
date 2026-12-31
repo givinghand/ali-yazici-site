@@ -1,6 +1,7 @@
 ---
 // Genel inşaat terimi sayfası: çizim, açıklama, örnek, tablo, adımlar, şantiye püf noktası, sık hata, sorular
 import Detay from './Detay.astro';
+import IlgiliYazilar from './IlgiliYazilar.astro';
 import Bitti from './Bitti.astro';
 import Anlati from './Anlati.astro';
 import { anlati } from '../lib/anlati';
@@ -68,4 +69,5 @@ const trAd = GENEL.find((x) => x.id === id)!.ad.replace(/ \([^)]*\)$/, '');
     {sonra ? <a class="link" href={yol(sonra.id)} rel="next">{sonra.ad} →</a> : <a class="link" href={kok}>{T('Tüm terimler', 'All terms')} →</a>}
   </nav>
   <Bitti slot="bitti" lang={lang} tur="terim" ozet={[[t.n.length, T('adım', 'steps')], [t.f.length, T('soru', 'questions')]]} sira={sonra ? { h: yol(sonra.id), ad: sonra.ad } : { h: kok, ad: T('Tüm terimler', 'All terms') }} />
+  <IlgiliYazilar slot="diger" lang={lang} id={t.id} />
 </Detay>

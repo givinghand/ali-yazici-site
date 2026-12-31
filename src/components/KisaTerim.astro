@@ -2,6 +2,7 @@
 // Çizimlerden gelen sözlük maddesi: çizim, açıklama, adımlar, saha notları, sorular; sesli dinleme ve yazı sonu kartı
 import Detay from './Detay.astro';
 import Cizim from './Cizim.astro';
+import IlgiliYazilar from './IlgiliYazilar.astro';
 import Bitti from './Bitti.astro';
 import Anlati from './Anlati.astro';
 import { zengin } from '../lib/kisa-zengin';
@@ -45,4 +46,5 @@ const yan = [{ ad: T('Birlikte okunanlar', 'Related terms'), link: yakin.map((x)
   {liste.length > 0 && <><h2>{gectigi.length ? KISA_YAZI.gectigi[lang] : T('Birlikte okunanlar', 'Related terms')}</h2><ul>{liste.map((x) => <li><a class="link" href={yol(x)}>{adi(x)}</a></li>)}</ul></>}
   <Fragment set:html={not('T', z?.t)} />
   <Bitti slot="bitti" lang={lang} tur="terim" ozet={[[z?.n.length ?? 0, T('adım', 'steps')], [z?.f.length ?? 0, T('soru', 'questions')]]} sira={sonra ? { h: yol(sonra.id), ad: sonra.ad } : { h: kok, ad: T('Tüm terimler', 'All terms') }} />
+  <IlgiliYazilar slot="diger" lang={lang} id={id} />
 </Detay>

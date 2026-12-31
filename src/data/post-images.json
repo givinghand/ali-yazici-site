@@ -1538,5 +1538,62 @@
    "tr": "Rafa tırmanan kutu robotu",
    "en": "Rack-climbing tote robot"
   }
+ ],
+ "otomatik-depo-raf-celigi": [
+  {
+   "f": "raf-dikmesi-capraz-dugumu",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Dikme ve çapraz",
+    "en": "Upright and bracing",
+    "de": "Stütze und Verband",
+    "fr": "Montant et contreventement",
+    "es": "Puntal y arriostrado",
+    "ar": "العمود والتكتيف",
+    "ru": "Стойка и связи"
+   },
+   "sabit": true,
+   "tr": "Dikme ve çapraz",
+   "en": "Upright and bracing"
+  }
+ ],
+ "otomatik-depo-tasima-parcalari": [
+  {
+   "f": "zincirli-palet-konveyoru",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Zincirli konveyör",
+    "en": "Chain conveyor",
+    "de": "Kettenförderer",
+    "fr": "Convoyeur à chaînes",
+    "es": "Transportador de cadenas",
+    "ar": "ناقل السلاسل",
+    "ru": "Цепной конвейер"
+   },
+   "sabit": true,
+   "tr": "Zincirli konveyör",
+   "en": "Chain conveyor"
+  }
+ ],
+ "otomatik-depo-elektrik-emniyet-parcalari": [
+  {
+   "f": "kablo-ve-topraklama-baglantisi",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Kablo ve topraklama",
+    "en": "Cables and earthing",
+    "de": "Kabel und Erdung",
+    "fr": "Câbles et terre",
+    "es": "Cables y tierra",
+    "ar": "الكابلات والتأريض",
+    "ru": "Кабели и заземление"
+   },
+   "sabit": true,
+   "tr": "Kablo ve topraklama",
+   "en": "Cables and earthing"
+  }
  ]
 }

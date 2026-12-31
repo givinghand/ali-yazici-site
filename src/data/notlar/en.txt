@@ -686,3 +686,12 @@ y:otomatik-depo-tasarimi|P|Deciding depth and extra aisles by simulation avoids 
 y:depo-otomasyonunda-yeni-teknolojiler|T|Choose the test items yourself, not the supplier.
 y:depo-otomasyonunda-yeni-teknolojiler|O|Have savings claims written into the bid with the measuring method.
 y:depo-otomasyonunda-yeni-teknolojiler|P|Adding robots in steps with growth lowers the first investment.
+y:otomatik-depo-raf-celigi|T|Track part codes together with erection addresses.
+y:otomatik-depo-raf-celigi|O|Ask for splice and base details as drawings in the bid.
+y:otomatik-depo-raf-celigi|P|Shared back-to-back bracing needs less steel than separate bracing.
+y:otomatik-depo-tasima-parcalari|T|Test conveyors with your worst pallet.
+y:otomatik-depo-tasima-parcalari|O|Keep every drive and sensor location in the as-built list.
+y:otomatik-depo-tasima-parcalari|P|Removing needless buffers by simulation cuts investment.
+y:otomatik-depo-elektrik-emniyet-parcalari|T|Put the first action into every alarm text.
+y:otomatik-depo-elektrik-emniyet-parcalari|O|Keep the signal list current during erection.
+y:otomatik-depo-elektrik-emniyet-parcalari|P|Leaving 20% spare space avoids an extra cabinet later.

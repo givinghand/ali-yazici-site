@@ -686,3 +686,12 @@ y:otomatik-depo-tasarimi|P|Trancher par simulation évite d'acheter des machines
 y:depo-otomasyonunda-yeni-teknolojiler|T|Choisissez vous-même les articles d'essai.
 y:depo-otomasyonunda-yeni-teknolojiler|O|Faites écrire les gains promis avec la méthode de mesure.
 y:depo-otomasyonunda-yeni-teknolojiler|P|Ajouter les robots par paliers réduit l'investissement initial.
+y:otomatik-depo-raf-celigi|T|Suivez les codes avec l'adresse de montage.
+y:otomatik-depo-raf-celigi|O|Demandez les détails d'éclisse et de pied dans l'offre.
+y:otomatik-depo-raf-celigi|P|Un contreventement commun demande moins d'acier.
+y:otomatik-depo-tasima-parcalari|T|Testez avec votre pire palette.
+y:otomatik-depo-tasima-parcalari|O|Tenez la position de chaque moteur et capteur au dossier.
+y:otomatik-depo-tasima-parcalari|P|Supprimer les tampons inutiles par simulation réduit l'investissement.
+y:otomatik-depo-elektrik-emniyet-parcalari|T|Écrivez la première action dans chaque alarme.
+y:otomatik-depo-elektrik-emniyet-parcalari|O|Tenez la liste des signaux à jour pendant le montage.
+y:otomatik-depo-elektrik-emniyet-parcalari|P|20 % de réserve évite une armoire en plus.

@@ -686,3 +686,12 @@ y:otomatik-depo-tasarimi|P|Decidir por simulación evita comprar máquinas de m�
 y:depo-otomasyonunda-yeni-teknolojiler|T|Elija usted los artículos de prueba.
 y:depo-otomasyonunda-yeni-teknolojiler|O|Que las promesas de ahorro figuren en la oferta con su método de medida.
 y:depo-otomasyonunda-yeni-teknolojiler|P|Añadir robots por fases reduce la inversión inicial.
+y:otomatik-depo-raf-celigi|T|Siga los códigos con la dirección de montaje.
+y:otomatik-depo-raf-celigi|O|Pida planos de empalme y base en la oferta.
+y:otomatik-depo-raf-celigi|P|El arriostrado común usa menos acero.
+y:otomatik-depo-tasima-parcalari|T|Pruebe con su peor palé.
+y:otomatik-depo-tasima-parcalari|O|Lleve cada motor y sensor en el as-built.
+y:otomatik-depo-tasima-parcalari|P|Quitar pulmones de más por simulación ahorra.
+y:otomatik-depo-elektrik-emniyet-parcalari|T|Ponga la primera acción en cada alarma.
+y:otomatik-depo-elektrik-emniyet-parcalari|O|Mantenga al día la lista de señales.
+y:otomatik-depo-elektrik-emniyet-parcalari|P|Un 20 % de reserva evita un cuadro extra.

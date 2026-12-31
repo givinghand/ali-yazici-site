@@ -686,3 +686,12 @@ y:otomatik-depo-tasarimi|P|تقرير العمق والممرات بالمحاك
 y:depo-otomasyonunda-yeni-teknolojiler|T|اختر أصناف الاختبار بنفسك لا المورد.
 y:depo-otomasyonunda-yeni-teknolojiler|O|اطلب كتابة وعود التوفير في العرض مع طريقة القياس.
 y:depo-otomasyonunda-yeni-teknolojiler|P|شراء الروبوتات على مراحل مع النمو يخفض الاستثمار الأول.
+y:otomatik-depo-raf-celigi|T|تتبع رموز القطع مع عناوين التركيب.
+y:otomatik-depo-raf-celigi|O|اطلب تفاصيل الوصلة والقاعدة برسومات في العرض.
+y:otomatik-depo-raf-celigi|P|التكتيف المشترك يحتاج فولاذًا أقل.
+y:otomatik-depo-tasima-parcalari|T|اختبر النواقل بأسوأ طبلية.
+y:otomatik-depo-tasima-parcalari|O|احفظ موقع كل محرك وحساس في سجل التنفيذ.
+y:otomatik-depo-tasima-parcalari|P|حذف المخازن الزائدة بالمحاكاة يقلل الاستثمار.
+y:otomatik-depo-elektrik-emniyet-parcalari|T|اكتب أول إجراء في نص كل إنذار.
+y:otomatik-depo-elektrik-emniyet-parcalari|O|حدث قائمة الإشارات أثناء التركيب.
+y:otomatik-depo-elektrik-emniyet-parcalari|P|ترك 20% احتياطًا يمنع لوحة إضافية لاحقًا.

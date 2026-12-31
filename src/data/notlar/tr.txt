@@ -686,3 +686,12 @@ y:otomatik-depo-tasarimi|P|Çift derinlik ve ek koridor kararını simülasyonla
 y:depo-otomasyonunda-yeni-teknolojiler|T|Deneme ürün listesini siz seçin, tedarikçi değil.
 y:depo-otomasyonunda-yeni-teknolojiler|O|Kazanç iddiasını ölçüm yöntemiyle birlikte teklife yazdırın.
 y:depo-otomasyonunda-yeni-teknolojiler|P|Robot sayısını zirveye göre değil, büyüme planıyla kademeli almak ilk yatırımı düşürür.
+y:otomatik-depo-raf-celigi|T|Parça kodlarını montaj aks adresiyle birlikte takip edin.
+y:otomatik-depo-raf-celigi|O|Ek ve taban plakası detaylarını teklifte çizimle isteyin.
+y:otomatik-depo-raf-celigi|P|Sırt sırta ortak çapraz tekil çaprazdan daha az çelik ister.
+y:otomatik-depo-tasima-parcalari|T|Konveyör testini en kötü paletinizle yapın.
+y:otomatik-depo-tasima-parcalari|O|Her sürücü ve sensörün yerini as-built listede tutun.
+y:otomatik-depo-tasima-parcalari|P|Gereksiz tampon hattını simülasyonla elemek ilk yatırımı düşürür.
+y:otomatik-depo-elektrik-emniyet-parcalari|T|Her alarmın metnine yapılacak ilk işi yazdırın.
+y:otomatik-depo-elektrik-emniyet-parcalari|O|Sinyal listesini montajla birlikte güncel tutun.
+y:otomatik-depo-elektrik-emniyet-parcalari|P|Panoda %20 yedek yer bırakmak sonradan ek pano bedelini önler.

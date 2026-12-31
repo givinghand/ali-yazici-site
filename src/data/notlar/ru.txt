@@ -686,3 +686,12 @@ y:otomatik-depo-tasarimi|P|Решения по моделированию не �
 y:depo-otomasyonunda-yeni-teknolojiler|T|Товары для испытаний выбирайте сами.
 y:depo-otomasyonunda-yeni-teknolojiler|O|Обещания экономии вносите в предложение с методом замера.
 y:depo-otomasyonunda-yeni-teknolojiler|P|Добавление роботов по мере роста снижает первые вложения.
+y:otomatik-depo-raf-celigi|T|Ведите артикулы вместе с монтажными адресами.
+y:otomatik-depo-raf-celigi|O|Требуйте узлы стыка и опоры чертежом в предложении.
+y:otomatik-depo-raf-celigi|P|Общие связи требуют меньше стали.
+y:otomatik-depo-tasima-parcalari|T|Испытывайте конвейер на худшей паллете.
+y:otomatik-depo-tasima-parcalari|O|Ведите место каждого привода и датчика в исполнительной ведомости.
+y:otomatik-depo-tasima-parcalari|P|Лишние буферы убирают моделированием.
+y:otomatik-depo-elektrik-emniyet-parcalari|T|В текст каждой тревоги впишите первое действие.
+y:otomatik-depo-elektrik-emniyet-parcalari|O|Ведите актуальный список сигналов на монтаже.
+y:otomatik-depo-elektrik-emniyet-parcalari|P|20 % резерва в шкафу избавит от дополнительного.

@@ -686,3 +686,12 @@ y:otomatik-depo-tasarimi|P|Lagertiefe und Gassen per Simulation entscheiden verm
 y:depo-otomasyonunda-yeni-teknolojiler|T|Die Testartikel selbst wählen, nicht der Lieferant.
 y:depo-otomasyonunda-yeni-teknolojiler|O|Einsparversprechen mit Messmethode ins Angebot schreiben lassen.
 y:depo-otomasyonunda-yeni-teknolojiler|P|Roboter stufenweise mit dem Wachstum zu kaufen senkt die Anfangsinvestition.
+y:otomatik-depo-raf-celigi|T|Teilenummern mit Montageadresse verfolgen.
+y:otomatik-depo-raf-celigi|O|Stoß- und Fußdetails im Angebot als Zeichnung verlangen.
+y:otomatik-depo-raf-celigi|P|Gemeinsame Verbände brauchen weniger Stahl.
+y:otomatik-depo-tasima-parcalari|T|Förderer mit der schlechtesten Palette testen.
+y:otomatik-depo-tasima-parcalari|O|Jeden Antrieb und Sensor in der Bestandsliste führen.
+y:otomatik-depo-tasima-parcalari|P|Unnötige Puffer per Simulation streichen.
+y:otomatik-depo-elektrik-emniyet-parcalari|T|In jeden Meldetext die erste Maßnahme schreiben.
+y:otomatik-depo-elektrik-emniyet-parcalari|O|Signalliste während der Montage aktuell halten.
+y:otomatik-depo-elektrik-emniyet-parcalari|P|20 % Platzreserve spart später einen Zusatzschrank.

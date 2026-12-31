@@ -13,6 +13,7 @@ export const EN_SLUG: Record<string, string> = {
   'otomatik-depo-onculeri': 'automated-storage-pioneers',
   'otomatik-depo-proje-adimlari': 'automated-warehouse-project-stages',
   'otomatik-depo-proje-arsivi': 'warehouse-automation-project-archive',
+  'otomatik-depo-kisaltmalari': 'automated-warehouse-abbreviations',
   'otomatik-depo-tarihi': 'automated-warehouse-history-projects',
   'asrs-nedir': 'what-is-asrs-automated-warehouse',
   'asrs-standartlari-fem-en-rehberi': 'asrs-standards-guide-fem-en-vdi',

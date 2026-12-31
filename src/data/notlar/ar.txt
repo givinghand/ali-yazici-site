@@ -665,3 +665,6 @@ y:otomatik-depo-proje-adimlari|P|اقترح التوفير في التصميم �
 y:otomatik-depo-proje-arsivi|T|اختر 3 مشاريع مشابهة واطرح عليها الأسئلة نفسها وقارن الإجابات في جدول.
 y:otomatik-depo-proje-arsivi|O|أضف عدد طبليات وارتفاع المشاريع المشابهة سندًا لملف الجدوى.
 y:otomatik-depo-proje-arsivi|P|أخذ الوحدة القياسية لمنشأة مشابهة يخفض كلفة التصميم الخاص.
+y:otomatik-depo-kisaltmalari|T|ضع قائمة الاختصارات في أول المواصفات ولا تستعمل اسمين لمفهوم واحد.
+y:otomatik-depo-kisaltmalari|O|اطلب في العروض جدولًا يبين من يتولى WMS وWCS وPLC.
+y:otomatik-depo-kisaltmalari|P|وضوح طبقات البرمجيات يمنع تسعير العمل نفسه مرتين.

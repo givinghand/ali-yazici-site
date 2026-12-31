@@ -1405,5 +1405,24 @@
    "tr": "Raf taşıyıcılı deponun montajı",
    "en": "Erection of a rack-supported warehouse"
   }
+ ],
+ "otomatik-depo-kisaltmalari": [
+  {
+   "f": "istif-makinesi-ust-kilavuz-rayi",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "İstif makinesinin üst kılavuz rayı",
+    "en": "Top guide rail of a stacker crane",
+    "de": "Obere Führungsschiene eines Regalbediengeräts",
+    "fr": "Rail de guidage supérieur d'un transstockeur",
+    "es": "Carril guía superior de un transelevador",
+    "ar": "سكة التوجيه العلوية لرافعة التخزين",
+    "ru": "Верхний направляющий рельс штабелёра"
+   },
+   "sabit": true,
+   "tr": "İstif makinesinin üst kılavuz rayı",
+   "en": "Top guide rail of a stacker crane"
+  }
  ]
 }

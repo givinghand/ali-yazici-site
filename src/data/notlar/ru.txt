@@ -665,3 +665,6 @@ y:otomatik-depo-proje-adimlari|P|Предлагайте экономию на э
 y:otomatik-depo-proje-arsivi|T|Выберите 3 похожих референса, задайте одни вопросы и сравните ответы в таблице.
 y:otomatik-depo-proje-arsivi|O|Добавьте в обоснование паллеты и высоту похожих проектов.
 y:otomatik-depo-proje-arsivi|P|Стандартный модуль похожего объекта снижает стоимость индивидуального проекта.
+y:otomatik-depo-kisaltmalari|T|Поставьте список сокращений в начало ТЗ и не называйте одно понятие двумя именами.
+y:otomatik-depo-kisaltmalari|O|Просите в таблице указать, чей объём WMS, WCS и ПЛК.
+y:otomatik-depo-kisaltmalari|P|Чёткие уровни ПО не дают оценить одну работу дважды.

@@ -665,3 +665,6 @@ y:otomatik-depo-proje-adimlari|P|Einsparungen im Vorentwurf vorschlagen. Nach de
 y:otomatik-depo-proje-arsivi|T|3 ähnliche Referenzen wählen, gleiche Fragen stellen, Antworten in einer Tabelle vergleichen.
 y:otomatik-depo-proje-arsivi|O|Palettenzahl und Höhe ähnlicher Projekte als Beleg in die Machbarkeitsakte legen.
 y:otomatik-depo-proje-arsivi|P|Das Standardmodul einer ähnlichen Anlage senkt Sonderkonstruktionskosten.
+y:otomatik-depo-kisaltmalari|T|Ein Abkürzungsverzeichnis an den Anfang des Lastenhefts stellen; nicht 2 Namen für einen Begriff.
+y:otomatik-depo-kisaltmalari|O|Im Angebot tabellarisch angeben lassen, wer WMS, WCS und SPS liefert.
+y:otomatik-depo-kisaltmalari|P|Klare Softwareebenen verhindern doppelte Bepreisung.

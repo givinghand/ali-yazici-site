@@ -665,3 +665,6 @@ y:otomatik-depo-proje-adimlari|P|Proposez les économies dès l'avant-projet ; a
 y:otomatik-depo-proje-arsivi|T|Choisissez 3 références proches, posez les mêmes questions et comparez dans un tableau.
 y:otomatik-depo-proje-arsivi|O|Joignez palettes et hauteur de projets voisins au dossier de faisabilité.
 y:otomatik-depo-proje-arsivi|P|Reprendre le module standard d'un site proche réduit le coût d'étude sur mesure.
+y:otomatik-depo-kisaltmalari|T|Placez une liste de sigles en tête du cahier des charges, sans 2 noms pour une notion.
+y:otomatik-depo-kisaltmalari|O|Faites préciser en tableau qui porte WMS, WCS et automate.
+y:otomatik-depo-kisaltmalari|P|Des couches logicielles claires évitent de payer deux fois.

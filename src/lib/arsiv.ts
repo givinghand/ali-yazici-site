@@ -44,3 +44,18 @@ export function arsivHtml(lang: Lang) {
   const ulkeler = [...new Set(satir.map((s) => s[2]).filter(Boolean))].map((k) => [k, ulke.of(k)!] as [string, string]).sort((a, b) => a[1].localeCompare(b[1], lang));
   return `<div class="arsiv" data-arsiv data-noix><div class="arsiv-suz"><input type="search" aria-label="${t(YAZI.ara)}" placeholder="${t(YAZI.ara)}"><label>${t(YAZI.tip)} <select name="tip">${secenek(tipler)}</select></label><label>${t(YAZI.ulke)} <select name="cc">${secenek(ulkeler)}</select></label><p aria-live="polite"><b>${satir.length}</b> ${t(YAZI.proje)}</p></div><ul>${li}</ul></div>`;
 }
+
+// <div data-kisaltma></div>: src/data/asrs-kisaltma.txt (kısaltma|açılım|tr|en|de|fr|es|ar|ru), aramalı liste
+export function kisaltmaHtml(lang: Lang) {
+  const i = Math.max(0, DIL.indexOf(lang as (typeof DIL)[number]));
+  const t = (s: string) => s.split('|')[i];
+  const satir = fs.readFileSync('src/data/asrs-kisaltma.txt', 'utf8').trim().split('\n').map((x) => x.split('|'));
+  const li = satir.map(([k, acilim, ...d]) => {
+    // Kısaltma olmayan satırın açılım alanı Türkçedir; yalnız Türkçede gösterilir
+    const ac = lang === 'tr' || !/[çğışÇĞİŞ]|standardı|kuralı|analizi|sertifikası/.test(acilim) ? acilim : '';
+    return `<li data-ara="${kac([k, ac, d[i]].join(' '))}"><strong dir="ltr">${kac(k)}</strong>${ac ? `<span class="arsiv-yil" dir="auto">${kac(ac)}</span>` : ''}<span>${kac(d[i])}</span></li>`;
+  }).join('');
+  const ara = t('Kısaltma ya da terim ara|Search abbreviation or term|Abkürzung oder Begriff suchen|Chercher un sigle ou un terme|Buscar sigla o término|ابحث عن اختصار أو مصطلح|Поиск сокращения или термина');
+  const ad = t('terim|terms|Begriffe|termes|términos|مصطلحًا|терминов');
+  return `<div class="arsiv" data-noix><div class="arsiv-suz"><input type="search" aria-label="${ara}" placeholder="${ara}"><p aria-live="polite"><b>${satir.length}</b> ${ad}</p></div><ul>${li}</ul></div>`;
+}

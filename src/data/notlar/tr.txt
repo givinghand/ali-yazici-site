@@ -665,3 +665,6 @@ y:otomatik-depo-proje-adimlari|P|Tasarruf önerisini kavramsal tasarımda verin.
 y:otomatik-depo-proje-arsivi|T|Referans listesinden 3 benzer proje seçip aynı soruları sorun; yanıtları tek tabloda karşılaştırın.
 y:otomatik-depo-proje-arsivi|O|Fizibilite dosyasına benzer projelerin palet sayısını ve yüksekliğini kaynak olarak ekleyin.
 y:otomatik-depo-proje-arsivi|P|Yakın ölçekte çalışan bir tesisin standart modülünü almak özel tasarım maliyetini düşürür.
+y:otomatik-depo-kisaltmalari|T|Şartnamenin başına kısaltma listesi koyun; aynı kavram için 2 farklı ad kullanılmasın.
+y:otomatik-depo-kisaltmalari|O|Tekliflerde WMS, WCS ve PLC kapsamının kimde olduğunu tabloyla yazdırın.
+y:otomatik-depo-kisaltmalari|P|Yazılım katmanlarını netleştirmek aynı işin 2 kez fiyatlanmasını önler.

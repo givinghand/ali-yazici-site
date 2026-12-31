@@ -8,7 +8,7 @@ if (kok) {
     const q = sade(ara.value.trim());
     let n = 0;
     for (const [e, m] of li) {
-      const uyar = (!q || m.includes(q)) && (!tip.value || e.dataset.tip!.split(' ').includes(tip.value)) && (!cc.value || e.dataset.cc === cc.value);
+      const uyar = (!q || m.includes(q)) && (!tip?.value || e.dataset.tip!.split(' ').includes(tip.value)) && (!cc?.value || e.dataset.cc === cc.value);
       e.hidden = !uyar;
       if (uyar) n++;
     }

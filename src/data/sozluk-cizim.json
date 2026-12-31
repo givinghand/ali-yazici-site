@@ -360,5 +360,8 @@
  "bulon": "Ön gerilme, kayma, eğrilik ve malzeme belgesi",
  "soguk": "Don, buz, yoğuşma ve iklimlendirme",
  "davranis": "Deprem, salınım, çarpık yürüme ve rulman ömrü",
- "malzeme2": "Onay durağı, kalın levha kusuru, sertlik ve aralık"
+ "malzeme2": "Onay durağı, kalın levha kusuru, sertlik ve aralık",
+ "kapsam": "Kimin neyi, hangi sürede yapacağı",
+ "kabul": "Tasarım donmasından işletme testine",
+ "tedarik": "Parça listesi, üretici, teslim zamanı ve kutu robotu"
 }

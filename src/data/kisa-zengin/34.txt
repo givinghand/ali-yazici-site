@@ -1,0 +1,936 @@
+@battery-limit
+tr
+U Enerji, veri, hava ve zemin için sınır noktası ayrı ayrı yazılır: pano klemensi, flanş ya da ağ soketi gibi.
+N Her disiplin için nokta belirleyin.
+N Sorumluyu ve tarihi yazın.
+N Sözleşme ekine koyun.
+H “Gerekli her şey dahil” cümlesine güvenmek.
+O Sınır listesi teklif karşılaştırmasında kullanılır.
+T Net sınır sonradan ek iş pazarlığını azaltır.
+Q Nasıl çizilir? | Koordinat ya da klemens numarasıyla.
+Q Kim belirler? | İşveren ve yüklenici birlikte.
+S Apartmanda su sayacından sonrasının daire sahibine ait olması gibi.
+en
+U Power, data, air and floor each get a handover point such as a terminal, flange or socket.
+N Define a point per discipline.
+N Name owner and date.
+N Attach to the contract.
+H Trusting “all necessary works included”.
+O Use the list to compare bids.
+T A clear limit cuts variations.
+Q How drawn? | By coordinate or terminal number.
+Q Who sets it? | Client and contractor together.
+S Like a flat owner responsible after the water meter.
+de
+U Strom, Daten, Druckluft und Boden erhalten je einen Übergabepunkt wie Klemme, Flansch oder Dose.
+N Punkt je Gewerk.
+N Zuständige und Termin nennen.
+N Als Vertragsanlage.
+H Auf „alles Nötige inklusive“ vertrauen.
+O Liste zum Angebotsvergleich.
+T Klare Grenze senkt Nachträge.
+Q Wie zeichnen? | Koordinate oder Klemme.
+Q Wer legt fest? | Beide gemeinsam.
+S Wie der Wasserzähler bei der Wohnung.
+fr
+U Électricité, données, air et sol ont chacun un point : bornier, bride ou prise.
+N Un point par lot.
+N Responsable et date.
+N Annexe au contrat.
+H Se fier à « tout compris ».
+O Comparer les offres avec la liste.
+T Une limite claire réduit les avenants.
+Q Comment ? | Par coordonnée ou borne.
+Q Qui ? | Client et entreprise.
+S Comme après le compteur d'eau.
+es
+U Electricidad, datos, aire y suelo tienen cada uno un punto: borne, brida o toma.
+N Punto por disciplina.
+N Responsable y fecha.
+N Anexo al contrato.
+H Fiarse de «todo incluido».
+O Comparar ofertas con la lista.
+T Un límite claro reduce adicionales.
+Q ¿Cómo? | Por coordenada o borne.
+Q ¿Quién? | Cliente y contratista.
+S Como lo de después del contador.
+ar
+U لكل من الكهرباء والبيانات والهواء والأرضية نقطة تسليم كطرف توصيل أو شفة أو مقبس.
+N حدد نقطة لكل اختصاص.
+N اذكر المسؤول والتاريخ.
+N ضعه ملحقًا بالعقد.
+H الاعتماد على عبارة «كل ما يلزم مشمول».
+O تستعمل القائمة لمقارنة العروض.
+T الحد الواضح يقلل الأعمال الإضافية.
+Q كيف يرسم؟ | بالإحداثي أو رقم الطرف.
+Q من يحدده؟ | المالك والمقاول معًا.
+S مثل ما بعد عداد الماء في الشقة.
+ru
+U Электрика, данные, воздух и пол имеют свои точки передачи: клеммы, фланец, розетка.
+N Точка по каждому разделу.
+N Ответственный и дата.
+N Приложение к договору.
+H Верить фразе «всё необходимое включено».
+O Списком сравнивают предложения.
+T Чёткая граница уменьшает допработы.
+Q Как обозначают? | Координатой или клеммой.
+Q Кто определяет? | Вместе.
+S Как после водосчётчика в квартире.
+@scope-gap
+tr
+U Boşluk çoğunlukla arayüzlerde çıkar: zemin, kablo kanalı, sprinkler boşluğu, yazılım bağlantısı. Sonradan ek iş olur.
+N Kapsam matrisi hazırlayın.
+N Her kaleme tek sorumlu yazın.
+N Teklif öncesi soru toplantısı yapın.
+H “O zaten dahildir” diye varsaymak.
+O Boşluklar açık madde listesinde izlenir.
+T Erken bulunan boşluk pazarlık gücü yüksekken kapanır.
+Q Nasıl bulunur? | Arayüz listesiyle.
+Q Kim kapatır? | Sözleşme ya da ek sözleşme.
+S Sofrada tuz ve ekmeği herkesin ötekine bırakması gibi.
+en
+U Gaps mostly appear at interfaces: floor, cable trays, sprinkler space, software links. Later they become variations.
+N Build a scope matrix.
+N One owner per item.
+N Hold a question meeting before bids.
+H Assuming it is included.
+O Track gaps on the open item list.
+T A gap found early closes while you still have leverage.
+Q How found? | With the interface list.
+Q Who closes it? | Contract or addendum.
+S Like everyone leaving the bread and salt to someone else.
+de
+U Lücken entstehen an Schnittstellen: Boden, Kabelwege, Sprinklerraum, Software. Später Nachtrag.
+N Leistungsmatrix erstellen.
+N Je Position ein Verantwortlicher.
+N Fragenrunde vor dem Angebot.
+H Annehmen, es sei enthalten.
+O Lücken in der offenen Punkteliste führen.
+T Früh gefunden, günstig geschlossen.
+Q Wie finden? | Mit der Schnittstellenliste.
+Q Wer schließt? | Vertrag oder Nachtrag.
+S Wie Brot und Salz, die jeder dem anderen überlässt.
+fr
+U Les vides apparaissent aux interfaces : sol, chemins de câbles, sprinklers, logiciel. Ils deviennent avenants.
+N Matrice de périmètre.
+N Un responsable par poste.
+N Réunion de questions.
+H Supposer que c'est compris.
+O Suivez-les en liste ouverte.
+T Trouvé tôt, il se ferme à bon prix.
+Q Comment ? | Avec la liste d'interfaces.
+Q Qui ferme ? | Contrat ou avenant.
+S Comme le pain que chacun laisse à l'autre.
+es
+U Surge en interfaces: solera, bandejas, rociadores, software. Luego son adicionales.
+N Matriz de alcance.
+N Un responsable por partida.
+N Reunión de preguntas.
+H Dar por hecho que está incluido.
+O Sígalos en lista abierta.
+T Hallado pronto se cierra con ventaja.
+Q ¿Cómo? | Con la lista de interfaces.
+Q ¿Quién? | Contrato o anexo.
+S Como el pan que cada uno deja al otro.
+ar
+U تظهر غالبًا عند الواجهات: الأرضية ومجاري الكبلات وفراغ الرشاشات وربط البرمجيات، وتصبح أعمالًا إضافية.
+N أعد مصفوفة النطاق.
+N لكل بند مسؤول واحد.
+N اعقد اجتماع أسئلة قبل العروض.
+H افتراض أنه مشمول.
+O تتابع في قائمة البنود المفتوحة.
+T ما يكتشف مبكرًا يغلق بقوة تفاوض.
+Q كيف يكتشف؟ | بقائمة الواجهات.
+Q من يغلقه؟ | العقد أو ملحقه.
+S مثل الخبز الذي يتركه كل واحد للآخر.
+ru
+U Возникает на стыках: пол, лотки, спринклеры, связь ПО. Потом это допработы.
+N Составьте матрицу объёма.
+N Один ответственный на позицию.
+N Встреча вопросов до тендера.
+H Считать, что входит.
+O Ведите в списке открытых пунктов.
+T Найденный рано закрывается выгоднее.
+Q Как найти? | По списку интерфейсов.
+Q Кто закрывает? | Договор или допсоглашение.
+S Как хлеб, который каждый оставляет другому.
+@raci
+tr
+U R yapan, A onaylayan ve hesap veren, C görüş veren, I bilgilendirilendir. Arayüz çatışmalarını azaltır.
+N İş paketlerini satır yapın.
+N Roller isimle eşlensin.
+N Toplantıda birlikte onaylayın.
+H Aynı işe iki A yazmak.
+O Matris aylık güncellenir.
+T Net sahiplik bekleme ve tekrar işi azaltır.
+Q R ve A aynı kişi olabilir mi? | Olabilir.
+Q Kaç C olmalı? | Az tutulursa karar hızlanır.
+S Düğünde herkesin bir işi olması ama sorumluluğun tek kişide toplanması gibi.
+en
+U R does, A approves and answers, C advises, I is told. It reduces interface friction.
+N Make work packages the rows.
+N Link roles to names.
+N Agree it in a meeting.
+H Two As on one task.
+O Update monthly.
+T Clear ownership cuts waiting and rework.
+Q Can R and A be one person? | Yes.
+Q How many C? | Fewer speeds decisions.
+S Like everyone helping at a wedding while one person answers for it.
+de
+U R führt aus, A verantwortet, C berät, I wird informiert. Weniger Reibung an Schnittstellen.
+N Arbeitspakete als Zeilen.
+N Rollen mit Namen.
+N Gemeinsam freigeben.
+H Zwei A je Aufgabe.
+O Monatlich pflegen.
+T Klare Zuständigkeit spart Warten.
+Q R und A identisch? | Möglich.
+Q Wie viele C? | Wenige beschleunigen.
+S Wie bei der Hochzeit: viele helfen, einer verantwortet.
+fr
+U R fait, A approuve, C conseille, I est informé. Moins de friction aux interfaces.
+N Les lots en lignes.
+N Des noms aux rôles.
+N Validez ensemble.
+H Deux A sur une tâche.
+O Mise à jour mensuelle.
+T Une responsabilité claire évite attentes et reprises.
+Q R et A la même personne ? | Possible.
+Q Combien de C ? | Peu pour décider vite.
+S Comme un mariage : beaucoup aident, un seul répond.
+es
+U R ejecuta, A aprueba, C aconseja, I es informado. Menos fricción en interfaces.
+N Paquetes como filas.
+N Roles con nombres.
+N Acuérdela en reunión.
+H Dos A en una tarea.
+O Actualice cada mes.
+T Responsables claros evitan esperas.
+Q ¿R y A la misma? | Puede.
+Q ¿Cuántas C? | Pocas para decidir rápido.
+S Como una boda: muchos ayudan, uno responde.
+ar
+U R ينفذ وA يعتمد ويحاسب وC يبدي الرأي وI يبلغ، وتقلل احتكاك الواجهات.
+N اجعل حزم العمل أسطرًا.
+N اربط الأدوار بأسماء.
+N اعتمدها في اجتماع.
+H وضع اثنين A لمهمة واحدة.
+O تحدث شهريًا.
+T الملكية الواضحة تقلل الانتظار وإعادة العمل.
+Q هل يكون R وA شخصًا واحدًا؟ | ممكن.
+Q كم عدد C؟ | قلته تسرع القرار.
+S مثل العرس: الكل يساعد وواحد مسؤول.
+ru
+U R делает, A утверждает, C советует, I получает информацию. Меньше трений на стыках.
+N Пакеты работ — строками.
+N Роли с именами.
+N Согласуйте на встрече.
+H Две A на задачу.
+O Обновляйте ежемесячно.
+T Ясная ответственность сокращает ожидание.
+Q R и A — один человек? | Можно.
+Q Сколько C? | Меньше — быстрее решения.
+S Как на свадьбе: помогают многие, отвечает один.
+@sla
+tr
+U Uzaktan destek, yerinde müdahale, yedek parça ve raporlama süreleri tanımlanır. Ölçülemeyen madde uygulanamaz.
+N Öncelik seviyelerini tarif edin.
+N Ölçüm kaynağını belirtin.
+N Gecikme cezasını yazın.
+H “En kısa sürede” gibi muğlak ifade kullanmak.
+O Aylık performans raporu istenir.
+T Doğru SLA aşırı hizmet bedelini de eksik hizmet riskini de azaltır.
+Q Kullanılabilirlik ne demek? | Planlı sürede sistemin çalışır olma oranı.
+Q 7/24 gerekir mi? | İşletme saatine göre karar verilir.
+S Kargoda “yarın teslim” sözü gibi, ölçülür.
+en
+U Remote support, on-site attendance, spares and reporting times are defined. What cannot be measured cannot be enforced.
+N Define priority levels.
+N Name the data source.
+N State penalties.
+H Writing “as soon as possible”.
+O Ask for a monthly report.
+T The right SLA avoids overpaying and under-service.
+Q What is availability? | Share of planned time the system runs.
+Q Need 24/7? | Depends on your hours.
+S Like a courier promising next-day delivery, it is measured.
+de
+U Fernsupport, Vor-Ort-Einsatz, Ersatzteile und Berichte. Was nicht messbar ist, ist nicht durchsetzbar.
+N Prioritäten definieren.
+N Datenquelle nennen.
+N Vertragsstrafen.
+H „Schnellstmöglich“ schreiben.
+O Monatsbericht fordern.
+T Passender SLA vermeidet Über- und Unterleistung.
+Q Verfügbarkeit? | Anteil der Planzeit in Betrieb.
+Q 24/7 nötig? | Nach Betriebszeit.
+S Wie „Lieferung morgen“: messbar.
+fr
+U Télémaintenance, sur site, pièces et rapports. Ce qui ne se mesure pas ne s'impose pas.
+N Définissez les priorités.
+N Source de mesure.
+N Pénalités.
+H Écrire « au plus vite ».
+O Rapport mensuel.
+T Un bon SLA évite de surpayer ou d'être mal servi.
+Q Disponibilité ? | Part du temps prévu en marche.
+Q 24/7 ? | Selon les horaires.
+S Comme une livraison « demain », mesurée.
+es
+U Soporte remoto, presencial, repuestos e informes. Lo no medible no se exige.
+N Defina prioridades.
+N Indique la fuente.
+N Penalizaciones.
+H Escribir «lo antes posible».
+O Pida informe mensual.
+T El SLA correcto evita pagar de más.
+Q ¿Disponibilidad? | Parte del tiempo previsto operando.
+Q ¿24/7? | Según horario.
+S Como una entrega «mañana»: se mide.
+ar
+U تعرف أزمنة الدعم عن بعد والحضور والقطع والتقارير، وما لا يقاس لا يطبق.
+N صف مستويات الأولوية.
+N اذكر مصدر القياس.
+N حدد غرامة التأخير.
+H كتابة «بأسرع وقت».
+O اطلب تقريرًا شهريًا.
+T الاتفاقية المناسبة تمنع دفع الزيادة ونقص الخدمة.
+Q ما الإتاحة؟ | نسبة الوقت المخطط الذي يعمل فيه النظام.
+Q هل يلزم 24/7؟ | حسب ساعات التشغيل.
+S مثل وعد التوصيل غدًا، يقاس.
+ru
+U Удалённая поддержка, выезд, запчасти и отчёты. Неизмеримое не взыщешь.
+N Опишите приоритеты.
+N Назовите источник данных.
+N Штрафы.
+H Писать «в кратчайшие сроки».
+O Требуйте ежемесячный отчёт.
+T Верный SLA не даёт переплачивать и недополучать.
+Q Что такое готовность? | Доля планового времени в работе.
+Q Нужно 24/7? | По графику.
+S Как «доставим завтра» — это измеримо.
+@design-freeze
+tr
+U Bu tarihten sonraki değişiklik süre ve maliyet etkisiyle birlikte değerlendirilir. Sipariş ve imalat buna göre başlar.
+N Açık maddeleri önce kapatın.
+N Revizyon numarası verin.
+N Değişiklik formu kullanın.
+H Sözlü talepleri kayıtsız uygulamak.
+O Onay imzaları dosyada tutulur.
+T Erken dondurma imalatta israfı önler.
+Q Sonradan değişebilir mi? | Evet, onaylı değişiklikle.
+Q Kim dondurur? | İşveren ve yüklenici.
+S Terziye kumaşı kestikten sonra model değiştirmek gibi.
+en
+U Later changes are assessed with time and cost. Ordering and fabrication start from it.
+N Close open items first.
+N Give a revision number.
+N Use a change form.
+H Applying verbal requests without record.
+O Keep signed approvals.
+T Early freeze avoids fabrication waste.
+Q Can it change later? | Yes, with approved variation.
+Q Who freezes? | Client and contractor.
+S Like changing the pattern after the tailor has cut the cloth.
+de
+U Spätere Änderungen werden mit Zeit und Kosten bewertet; Bestellung und Fertigung starten.
+N Offene Punkte schließen.
+N Revisionsnummer vergeben.
+N Änderungsformular.
+H Mündliche Wünsche ohne Nachweis umsetzen.
+O Freigaben ablegen.
+T Früher Freeze vermeidet Ausschuss.
+Q Später ändern? | Mit Freigabe.
+Q Wer friert ein? | Beide.
+S Wie den Schnitt ändern, nachdem der Stoff geschnitten ist.
+fr
+U Ensuite chaque modification est chiffrée ; commandes et fabrication partent.
+N Soldez les points ouverts.
+N Numéro de révision.
+N Fiche de modification.
+H Appliquer des demandes orales.
+O Archivez les accords.
+T Geler tôt évite les rebuts.
+Q Modifiable ensuite ? | Avec avenant.
+Q Qui gèle ? | Client et entreprise.
+S Comme changer le modèle après la coupe du tissu.
+es
+U Después se evalúan plazo y coste; empiezan pedidos y fabricación.
+N Cierre puntos abiertos.
+N Número de revisión.
+N Formulario de cambio.
+H Aplicar peticiones verbales.
+O Guarde aprobaciones.
+T Congelar pronto evita desperdicio.
+Q ¿Se cambia luego? | Con orden aprobada.
+Q ¿Quién? | Cliente y contratista.
+S Como cambiar el patrón tras cortar la tela.
+ar
+U تقيم التغييرات اللاحقة مع أثر الزمن والكلفة، ويبدأ الطلب والتصنيع.
+N أغلق البنود المفتوحة.
+N أعط رقم مراجعة.
+N استعمل نموذج تغيير.
+H تنفيذ طلبات شفهية دون تسجيل.
+O تحفظ الاعتمادات.
+T التجميد المبكر يمنع هدر التصنيع.
+Q هل يتغير لاحقًا؟ | بتغيير معتمد.
+Q من يجمده؟ | المالك والمقاول.
+S مثل تغيير التفصيل بعد قص القماش.
+ru
+U Дальше изменения оценивают по сроку и цене; начинаются заказы и производство.
+N Закройте открытые пункты.
+N Номер редакции.
+N Бланк изменений.
+H Делать по устной просьбе.
+O Храните согласования.
+T Ранняя заморозка без брака в производстве.
+Q Можно менять позже? | По утверждённому изменению.
+Q Кто замораживает? | Стороны вместе.
+S Как менять фасон после раскроя.
+@iq-oq-pq
+tr
+U IQ kurulum ve belge, OQ fonksiyon ve alarm, PQ gerçek işletme koşulunda performans kanıtıdır. İlaç ve gıdada yaygındır.
+N Kabul ölçütünü protokole yazın.
+N Sapmaları kayıtla kapatın.
+N Ölçüm cihazı kalibrasyonunu kontrol edin.
+H Test sonrası protokol yazmak.
+O İmzalı raporlar denetime sunulur.
+T Belgeli doğrulama tekrar testi ve gecikmeyi önler.
+Q FAT ile farkı? | FAT üreticide, IQ sahada yapılır.
+Q Her depoda gerekir mi? | Regüle sektörde genelde evet.
+S Yeni fırını önce bağlamak, sonra yakmak, en son pasta pişirmek gibi.
+en
+U IQ checks installation and documents, OQ functions and alarms, PQ performance in real operation. Common in pharma and food.
+N Write acceptance criteria.
+N Close deviations on record.
+N Check instrument calibration.
+H Writing the protocol after the test.
+O Signed reports go to audit.
+T Documented proof avoids retesting and delay.
+Q Versus FAT? | FAT is at the maker, IQ on site.
+Q Needed everywhere? | Usually in regulated industry.
+S Like plugging in a new oven, lighting it, then baking a cake.
+de
+U IQ Einbau und Unterlagen, OQ Funktionen und Alarme, PQ Leistung im echten Betrieb.
+N Kriterien festlegen.
+N Abweichungen dokumentiert schließen.
+N Kalibrierung prüfen.
+H Protokoll nach dem Test schreiben.
+O Unterschriebene Berichte zum Audit.
+T Saubere Nachweise ersparen Wiederholungen.
+Q Zum FAT? | FAT beim Hersteller.
+Q Immer nötig? | In regulierten Branchen.
+S Wie neuer Ofen: anschließen, heizen, backen.
+fr
+U QI installation et documents, QO fonctions et alarmes, QP performance réelle. Courant en pharma.
+N Critères écrits.
+N Écarts soldés.
+N Instruments étalonnés.
+H Rédiger le protocole après.
+O Rapports signés pour l'audit.
+T La preuve évite de refaire les essais.
+Q Et le FAT ? | FAT chez le fabricant.
+Q Partout ? | Surtout en secteur réglementé.
+S Comme brancher un four, l'allumer, puis cuire.
+es
+U IQ instalación y documentos, OQ funciones y alarmas, PQ rendimiento real. Común en farma.
+N Criterios escritos.
+N Cierre desviaciones.
+N Revise calibración.
+H Redactar el protocolo después.
+O Informes firmados para auditoría.
+T La evidencia evita repetir.
+Q ¿Frente a FAT? | FAT en fábrica.
+Q ¿Siempre? | En sectores regulados.
+S Como enchufar un horno, encenderlo y hornear.
+ar
+U IQ للتركيب والوثائق وOQ للوظائف والإنذارات وPQ للأداء في التشغيل الفعلي، وهو شائع في الأدوية والغذاء.
+N اكتب معيار القبول.
+N أغلق الانحرافات بسجل.
+N تحقق من معايرة الأجهزة.
+H كتابة البروتوكول بعد الاختبار.
+O تقدم التقارير الموقعة للتدقيق.
+T الإثبات الموثق يمنع إعادة الاختبار.
+Q ما الفرق عن FAT؟ | ذاك عند المصنع.
+Q هل يلزم كل مستودع؟ | في القطاعات المنظمة غالبًا.
+S مثل توصيل فرن جديد ثم تشغيله ثم الخبز فيه.
+ru
+U IQ — монтаж и документы, OQ — функции и тревоги, PQ — производительность в реальной работе.
+N Критерии — письменно.
+N Отклонения закрывают записью.
+N Проверьте поверку приборов.
+H Писать протокол после.
+O Подписанные отчёты — для аудита.
+T Доказательства избавляют от повторов.
+Q А FAT? | FAT — у изготовителя.
+Q Везде нужно? | Обычно в регулируемых отраслях.
+S Как новая печь: подключить, включить, испечь.
+@oat
+tr
+U Gerçek sipariş profili, vardiya değişimi, arıza toparlama ve yedekleme senaryoları denenir.
+N Senaryoları önceden yazın.
+N Eğitim tamamlanmadan başlamayın.
+N Açık hataları listeleyin.
+H OAT’yi performans testiyle aynı saymak.
+O Devir tutanağı OAT sonucuna bağlanır.
+T Hazır ekip ilk ayların duruş maliyetini düşürür.
+Q SAT ile farkı? | SAT sahada teknik kabul, OAT işletmenin hazır oluşu.
+Q Ne kadar sürer? | Senaryoya göre günler sürer.
+S Yeni arabayı satıcıda değil kendi yolunda denemek gibi.
+en
+U Real order profiles, shift change, fault recovery and backup scenarios are tried.
+N Write scenarios beforehand.
+N Do not start before training ends.
+N List open defects.
+H Treating OAT as a performance test.
+O Link handover to OAT results.
+T A ready team lowers early downtime cost.
+Q Versus SAT? | SAT is technical acceptance on site; OAT is operational readiness.
+Q How long? | Several days by scenario.
+S Like test driving a car on your own route.
+de
+U Echte Auftragsprofile, Schichtwechsel, Störbehebung und Datensicherung.
+N Szenarien vorab.
+N Erst nach Schulung.
+N Offene Mängel listen.
+H Mit Leistungstest verwechseln.
+O Übergabe an Ergebnisse binden.
+T Bereites Team senkt Anlaufkosten.
+Q Zum SAT? | SAT technisch, OAT betrieblich.
+Q Dauer? | Mehrere Tage.
+S Wie Probefahrt auf der eigenen Strecke.
+fr
+U Profils réels, changement de poste, reprise sur panne, sauvegardes.
+N Scénarios écrits.
+N Après la formation.
+N Listez les réserves.
+H La confondre avec l'essai de performance.
+O Lier la remise à ses résultats.
+T Une équipe prête réduit les arrêts du début.
+Q Et le SAT ? | Technique ; l'OAT, exploitation.
+Q Durée ? | Plusieurs jours.
+S Comme essayer une voiture sur son trajet.
+es
+U Perfiles reales, cambio de turno, recuperación de fallos, copias.
+N Escenarios previos.
+N Tras la formación.
+N Liste pendientes.
+H Confundirla con prueba de rendimiento.
+O Ligue la entrega a su resultado.
+T Un equipo listo reduce paradas iniciales.
+Q ¿Frente a SAT? | SAT técnico, OAT operativo.
+Q ¿Duración? | Varios días.
+S Como probar un coche en su propia ruta.
+ar
+U تجرب ملفات الطلبات الحقيقية وتبديل الوردية والتعافي من الأعطال والنسخ الاحتياطي.
+N اكتب السيناريوهات مسبقًا.
+N لا تبدأ قبل اكتمال التدريب.
+N اذكر العيوب المفتوحة.
+H عده اختبار أداء.
+O يربط محضر التسليم بنتيجته.
+T الفريق الجاهز يخفض توقف الأشهر الأولى.
+Q ما الفرق عن SAT؟ | SAT قبول تقني وOAT جاهزية تشغيلية.
+Q كم يستغرق؟ | أيامًا حسب السيناريو.
+S مثل تجربة السيارة على طريقك أنت.
+ru
+U Реальные профили заказов, смена, восстановление после отказов, резервные копии.
+N Сценарии заранее.
+N После обучения.
+N Перечень замечаний.
+H Путать с тестом производительности.
+O Передачу привязывают к результату.
+T Готовая команда снижает простои на старте.
+Q А SAT? | SAT — технический, OAT — эксплуатация.
+Q Сколько? | Несколько дней.
+S Как тест-драйв по своему маршруту.
+@gmp
+tr
+U Depoda sıcaklık kaydı, erişim kontrolü, lot takibi, temizlik ve elektronik kayıt denetlenir.
+N Sıcaklık haritalaması yapın.
+N Elektronik kayıt izlerini koruyun.
+N Değişiklik kontrolü uygulayın.
+H Yazılımı doğrulamadan canlıya almak.
+O Denetim dosyası güncel tutulur.
+T Baştan uyumlu sistem sonradan pahalı düzeltmeyi önler.
+Q Kim denetler? | Sağlık otoritesi ve müşteri.
+Q Raf sistemini etkiler mi? | Temizlenebilir yüzey ve erişim ister.
+S Hastanede ilaç dolabının kilitli ve kayıtlı olması gibi.
+en
+U In a warehouse temperature records, access control, lot tracking, cleaning and electronic records are audited.
+N Do temperature mapping.
+N Protect audit trails.
+N Apply change control.
+H Going live with unvalidated software.
+O Keep the audit file current.
+T Compliance from the start avoids costly fixes.
+Q Who audits? | Health authority and customers.
+Q Affects racking? | It asks for cleanable surfaces and access.
+S Like a hospital drug cabinet being locked and logged.
+de
+U Geprüft werden Temperatur, Zugriff, Chargen, Reinigung und elektronische Aufzeichnungen.
+N Temperaturmapping.
+N Audit-Trails schützen.
+N Änderungskontrolle.
+H Unvalidiert produktiv gehen.
+O Auditakte aktuell halten.
+T Von Anfang an konform spart Nachrüsten.
+Q Wer prüft? | Behörde und Kunden.
+Q Regale? | Reinigbare Oberflächen und Zugang.
+S Wie der verschlossene, protokollierte Medikamentenschrank.
+fr
+U Températures, accès, lots, nettoyage et enregistrements sont audités.
+N Cartographie thermique.
+N Protégez les pistes d'audit.
+N Maîtrise des changements.
+H Mettre en production sans validation.
+O Dossier d'audit à jour.
+T Conforme dès le départ, moins de reprises.
+Q Qui audite ? | L'autorité et les clients.
+Q Racks ? | Surfaces nettoyables.
+S Comme une armoire à pharmacie verrouillée et tracée.
+es
+U Se auditan temperatura, acceso, lotes, limpieza y registros electrónicos.
+N Mapeo térmico.
+N Proteja el rastro de auditoría.
+N Control de cambios.
+H Arrancar sin validar.
+O Expediente al día.
+T Cumplir desde el inicio ahorra arreglos.
+Q ¿Quién audita? | Autoridad y clientes.
+Q ¿Estantería? | Superficies limpiables.
+S Como el armario de medicinas cerrado y registrado.
+ar
+U تدقق سجلات الحرارة وضبط الدخول وتتبع اللوت والنظافة والسجلات الإلكترونية.
+N أجر خريطة حرارية.
+N احم سجل التدقيق.
+N طبق ضبط التغيير.
+H التشغيل دون تحقق من البرمجيات.
+O يحدث ملف التدقيق.
+T الامتثال من البداية يمنع إصلاحًا مكلفًا.
+Q من يدقق؟ | السلطة الصحية والعملاء.
+Q هل تمس الرفوف؟ | تطلب أسطحًا قابلة للتنظيف.
+S مثل خزانة دواء في المستشفى مقفلة ومسجلة.
+ru
+U Проверяют температуру, доступ, партии, уборку и электронные записи.
+N Температурное картирование.
+N Защищайте журналы аудита.
+N Управление изменениями.
+H Запуск без валидации ПО.
+O Досье аудита — актуальным.
+T Соответствие с начала избавляет от переделок.
+Q Кто проверяет? | Орган здравоохранения и клиенты.
+Q Стеллажи? | Нужны моющиеся поверхности.
+S Как запертый аптечный шкаф с журналом.
+@bom
+tr
+U BOM satın alma, imalat ve montajın ortak kaynağıdır. Resim revizyonu değişince liste de güncellenir.
+N Parça kodlarını tekil tutun.
+N Resimle eşleştirin.
+N Yedek parça sütunu ekleyin.
+H Excel kopyalarını ayrı ayrı güncellemek.
+O Değişiklik tarihi ve onaylayan tutulur.
+T Ortak parçaları birleştirmek stok çeşidini azaltır.
+Q Kim hazırlar? | Tasarım ekibi.
+Q Yedek parça listesi ayrı mı? | Kritik yedekler işaretlenir.
+S Yemek tarifindeki malzeme listesi gibi: biri eksikse yemek çıkmaz.
+en
+U It is the shared source for purchasing, fabrication and erection and follows drawing revisions.
+N Keep codes unique.
+N Match to drawings.
+N Add a spares column.
+H Updating separate spreadsheet copies.
+O Keep change date and approver.
+T Merging common parts cuts stock variety.
+Q Who prepares it? | The design team.
+Q Separate spares list? | Critical spares are flagged.
+S Like a recipe’s ingredients: miss one and the dish fails.
+de
+U Gemeinsame Quelle für Einkauf, Fertigung und Montage; folgt der Zeichnungsrevision.
+N Nummern eindeutig.
+N Mit Zeichnungen abgleichen.
+N Ersatzteilspalte.
+H Kopien einzeln pflegen.
+O Datum und Freigeber festhalten.
+T Gleichteile senken Lagervielfalt.
+Q Wer erstellt? | Die Konstruktion.
+Q Ersatzteile separat? | Kritische markieren.
+S Wie die Zutatenliste.
+fr
+U Source commune aux achats, à la fabrication et au montage.
+N Codes uniques.
+N Reliez aux plans.
+N Colonne rechanges.
+H Mettre à jour des copies séparées.
+O Date et approbateur.
+T Des pièces communes réduisent le stock.
+Q Qui ? | Le bureau d'études.
+Q Rechanges à part ? | On marque les critiques.
+S Comme la liste d'ingrédients.
+es
+U Fuente común de compras, fabricación y montaje.
+N Códigos únicos.
+N Cruce con planos.
+N Columna de repuestos.
+H Actualizar copias sueltas.
+O Fecha y aprobador.
+T Piezas comunes reducen variedad.
+Q ¿Quién? | Diseño.
+Q ¿Repuestos aparte? | Marque los críticos.
+S Como los ingredientes de una receta.
+ar
+U المصدر المشترك للشراء والتصنيع والتركيب، وتحدث مع مراجعة الرسم.
+N اجعل الرموز فريدة.
+N طابقها مع الرسومات.
+N أضف عمود قطع الغيار.
+H تحديث نسخ منفصلة كل على حدة.
+O يحفظ تاريخ التغيير والمعتمد.
+T دمج القطع المشتركة يقلل تنوع المخزون.
+Q من يعدها؟ | فريق التصميم.
+Q هل قطع الغيار منفصلة؟ | تعلم الحرجة.
+S مثل قائمة مكونات الطبخ.
+ru
+U Общий источник для закупки, производства и монтажа.
+N Коды уникальны.
+N Сверяйте с чертежами.
+N Колонка запчастей.
+H Обновлять копии порознь.
+O Дата и утвердивший.
+T Унификация снижает разнообразие склада.
+Q Кто готовит? | Конструкторы.
+Q Запчасти отдельно? | Критичные помечают.
+S Как список продуктов в рецепте.
+@oem
+tr
+U Depoda motor, sensör, sürücü ve rulmanların çoğu OEM parçasıdır. Aynı parça farklı markayla satılabilir.
+N Parça listesine OEM kodunu yazın.
+N Muadili testle onaylayın.
+N Garanti şartını okuyun.
+H Yalnız entegratör koduyla yedek almak.
+O Kod eşleme listesi tutulur.
+T Doğrudan OEM’den almak yedek parça bedelini düşürebilir.
+Q Muadil garantiyi bozar mı? | Sözleşmeye bağlıdır.
+Q OEM kimdir? | Parçanın asıl üreticisi.
+S Arabada “orijinal parça” ile aynı parçanın yan sanayisi gibi.
+en
+U Most motors, sensors, drives and bearings are OEM parts; the same item may carry another label.
+N Put OEM codes in the list.
+N Approve equivalents by test.
+N Read warranty terms.
+H Buying spares only by integrator codes.
+O Keep a cross-reference list.
+T Buying direct may lower spare cost.
+Q Does an equivalent void warranty? | Depends on the contract.
+Q Who is the OEM? | The real maker of the part.
+S Like genuine car parts versus the same part from another box.
+de
+U Motoren, Sensoren, Umrichter und Lager sind meist OEM-Teile.
+N OEM-Code in die Liste.
+N Alternativen testen.
+N Garantie lesen.
+H Nur nach Integratornummern bestellen.
+O Vergleichsliste führen.
+T Direktbezug spart oft.
+Q Garantie weg? | Laut Vertrag.
+Q Wer ist OEM? | Der eigentliche Hersteller.
+S Wie Originalteil und Zubehör beim Auto.
+fr
+U Moteurs, capteurs, variateurs et roulements sont souvent OEM.
+N Codes OEM à la liste.
+N Validez par essai.
+N Lisez la garantie.
+H Ne commander qu'avec le code de l'intégrateur.
+O Tableau de correspondance.
+T Acheter direct peut coûter moins.
+Q Garantie annulée ? | Selon le contrat.
+Q Qui est l'OEM ? | Le vrai fabricant.
+S Comme la pièce d'origine et l'adaptable.
+es
+U Motores, sensores, variadores y rodamientos suelen ser OEM.
+N Códigos en la lista.
+N Pruebe equivalentes.
+N Lea la garantía.
+H Pedir solo con código del integrador.
+O Tabla de equivalencias.
+T Comprar directo puede ahorrar.
+Q ¿Pierde garantía? | Según contrato.
+Q ¿Quién es? | El fabricante real.
+S Como pieza original o compatible.
+ar
+U معظم المحركات والحساسات والمغيرات والمحامل قطع أصلية قد تباع بأسماء مختلفة.
+N اكتب الرمز في القائمة.
+N اعتمد البديل بالاختبار.
+N اقرأ شروط الضمان.
+H طلب قطع الغيار برمز المتكامل فقط.
+O تحفظ قائمة مطابقة الرموز.
+T الشراء المباشر قد يخفض السعر.
+Q هل يلغي البديل الضمان؟ | حسب العقد.
+Q من هو OEM؟ | صانع القطعة الحقيقي.
+S مثل قطعة السيارة الأصلية ونظيرتها.
+ru
+U Двигатели, датчики, приводы и подшипники чаще всего OEM.
+N Коды OEM — в перечень.
+N Аналог утверждают испытанием.
+N Читайте гарантию.
+H Заказывать только по кодам интегратора.
+O Таблица соответствий.
+T Прямая покупка дешевле.
+Q Снимает ли гарантию? | По договору.
+Q Кто OEM? | Настоящий изготовитель.
+S Как оригинал и аналог в автомобиле.
+@jit
+tr
+U JIT stok alanını ve bağlanan parayı azaltır ama tedarik gecikmesi montajı durdurur.
+N Teslim tarihlerini haftalık teyit edin.
+N Gümrük süresini hesaba katın.
+N Kritik kalemlere yedek tarih koyun.
+H Uzun temin süreli parçayı JIT saymak.
+O Sevkiyat takvimi programa bağlanır.
+T Az stok şantiye alanı ve nakit kazandırır.
+Q Her projeye uyar mı? | Güvenilir tedarikte.
+Q Riski? | Tek gecikme zinciri durdurur.
+S Akşam yemeği için sebzeyi o gün almak gibi: pazar kapalıysa aç kalınır.
+en
+U It reduces storage area and tied cash, but a supply delay stops erection.
+N Confirm dates weekly.
+N Allow for customs.
+N Give critical items a backup date.
+H Treating long-lead parts as JIT.
+O Tie shipping to the programme.
+T Less stock saves yard space and cash.
+Q Fit for every project? | With reliable supply.
+Q Risk? | One delay stops the chain.
+S Like buying vegetables on the day of dinner: if the market is shut, you go hungry.
+de
+U Spart Fläche und Kapital, aber Verzug stoppt die Montage.
+N Termine wöchentlich bestätigen.
+N Zoll einrechnen.
+N Ersatztermin für Kritisches.
+H Langläufer als JIT behandeln.
+O Lieferplan an Terminplan binden.
+T Wenig Bestand spart Fläche und Geld.
+Q Immer passend? | Bei verlässlicher Lieferung.
+Q Risiko? | Ein Verzug stoppt die Kette.
+S Wie Gemüse erst am Essenstag kaufen.
+fr
+U Moins de surface et de trésorerie, mais un retard arrête le montage.
+N Confirmez les dates.
+N Comptez la douane.
+N Date de secours.
+H Traiter le long délai en JAT.
+O Lier les livraisons au planning.
+T Moins de stock, moins de coûts.
+Q Pour tout projet ? | Avec une chaîne fiable.
+Q Risque ? | Un retard bloque tout.
+S Comme acheter les légumes le jour même.
+es
+U Ahorra espacio y dinero, pero un retraso para el montaje.
+N Confirme fechas cada semana.
+N Cuente la aduana.
+N Fecha alternativa.
+H Tratar plazos largos como JIT.
+O Ligue envíos al programa.
+T Menos stock ahorra campo y caja.
+Q ¿Siempre? | Con suministro fiable.
+Q ¿Riesgo? | Un retraso para la cadena.
+S Como comprar verduras el mismo día.
+ar
+U يقلل المساحة والمال المجمد لكن تأخر التوريد يوقف التركيب.
+N أكد المواعيد أسبوعيًا.
+N احسب زمن الجمارك.
+N ضع موعدًا بديلًا للحرج.
+H معاملة القطع طويلة التوريد كأنها JIT.
+O يربط جدول الشحن بالبرنامج.
+T قلة المخزون توفر الساحة والسيولة.
+Q هل يناسب كل مشروع؟ | مع توريد موثوق.
+Q ما الخطر؟ | تأخير واحد يوقف السلسلة.
+S مثل شراء الخضار يوم الطبخ.
+ru
+U Экономит площадь и деньги, но задержка останавливает монтаж.
+N Подтверждайте даты еженедельно.
+N Учитывайте таможню.
+N Резервная дата для критичного.
+H Считать долгие поставки JIT.
+O Отгрузки привязывают к графику.
+T Меньше запаса — меньше площадки и денег.
+Q Для любого проекта? | При надёжных поставках.
+Q Риск? | Одна задержка рвёт цепь.
+S Как покупать овощи в день ужина.
+@acr
+tr
+U Robot üzerindeki birden çok yuvaya kutu toplar ve istasyona tek seferde taşır. Mevcut rafa uygulanabilenleri vardır.
+N Zemin ve raf toleransını kontrol edin.
+N Şarj planı yapın.
+N Trafik kurallarını yazılımda test edin.
+H Ağır ya da biçimsiz yükü robota vermek.
+O Robot kayıtları WES’e gider.
+T Aşamalı robot ekleme ilk yatırımı böler.
+Q AMR ile farkı? | ACR kutu seviyesinde raftan alır.
+Q Ne zaman uygun? | Kutulu, küçük parçalı siparişte.
+S Kütüphanede kitabı raftan alıp masanıza getiren görevli gibi.
+en
+U It collects several totes on board and delivers them in one trip. Some work with existing racks.
+N Check floor and rack tolerances.
+N Plan charging.
+N Test traffic rules in software.
+H Giving it heavy or odd loads.
+O Robot logs feed the WES.
+T Adding robots in stages spreads cost.
+Q Versus AMR? | An ACR picks totes from the rack.
+Q When suitable? | Tote-based small-part orders.
+S Like a librarian fetching books to your desk.
+de
+U Er sammelt mehrere Behälter und liefert in einer Fahrt; manche nutzen vorhandene Regale.
+N Boden- und Regaltoleranz prüfen.
+N Laden planen.
+N Verkehrsregeln testen.
+H Schwere oder sperrige Güter geben.
+O Protokolle an das WES.
+T Stufenweise Ausbau verteilt Kosten.
+Q Zum AMR? | ACR greift aus dem Regal.
+Q Wann? | Behälterbasierte Kleinteile.
+S Wie der Bibliothekar, der Bücher holt.
+fr
+U Il en collecte plusieurs par trajet ; certains utilisent des racks existants.
+N Tolérances sol et rack.
+N Planifiez la charge.
+N Testez le trafic.
+H Charges lourdes ou irrégulières.
+O Journaux vers le WES.
+T Ajouter par étapes étale l'investissement.
+Q Et l'AMR ? | L'ACR prélève en rack.
+Q Quand ? | Petites pièces en bacs.
+S Comme un bibliothécaire qui apporte le livre.
+es
+U Recoge varias en un viaje; algunos usan estanterías existentes.
+N Tolerancias de suelo y estantería.
+N Planifique la carga.
+N Pruebe el tráfico.
+H Darle cargas pesadas o raras.
+O Registros al WES.
+T Añadir por fases reparte el coste.
+Q ¿Frente a AMR? | El ACR coge del estante.
+Q ¿Cuándo? | Piezas pequeñas en cajas.
+S Como el bibliotecario que trae el libro.
+ar
+U يجمع عدة صناديق ويوصلها في رحلة، وبعضها يعمل مع رفوف قائمة.
+N تحقق من تفاوت الأرضية والرف.
+N خطط للشحن.
+N اختبر قواعد المرور برمجيًا.
+H إعطاؤه أحمالًا ثقيلة أو غير منتظمة.
+O تذهب سجلاته إلى WES.
+T إضافته على مراحل توزع الكلفة.
+Q ما الفرق عن AMR؟ | يأخذ الصندوق من الرف.
+Q متى يناسب؟ | طلبات القطع الصغيرة في صناديق.
+S مثل أمين المكتبة يحضر الكتاب إلى طاولتك.
+ru
+U Собирает несколько ящиков за рейс; некоторые работают с имеющимися стеллажами.
+N Проверьте допуски пола и стеллажа.
+N Планируйте зарядку.
+N Проверьте правила движения.
+H Давать тяжёлые и неудобные грузы.
+O Журналы идут в WES.
+T Поэтапное добавление растягивает затраты.
+Q А AMR? | ACR берёт из стеллажа.
+Q Когда подходит? | Мелкие позиции в ящиках.
+S Как библиотекарь, приносящий книгу.

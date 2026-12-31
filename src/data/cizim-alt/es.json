@@ -360,5 +360,8 @@
  "bulon": "Uniones de acero y calidad: DTI, Arandela que indica pretensado, Sin deslizamiento, Unión que no debe resbalar, Contraflecha, Curvatura longitudinal del perfil, 3.1, Certificado de material del fabricante",
  "soguk": "Términos de cámara fría: Traza calefactora, Cable contra la congelación, Puente de hielo, El hielo une piezas, HVAC, Calefacción, ventilación y aire, TR34, Guía de planitud de soleras",
  "davranis": "Comportamiento de estructura y máquina: TBDY 2018, Código sísmico turco, Balanceo, El mástil oscila al parar, Marcha cruzada, El puente avanza torcido, L10h, Vida nominal del rodamiento",
- "malzeme2": "Puntos de control en fabricación: Punto de parada, No se pasa sin aprobación, Desgarro laminar, Rotura en capas de chapa gruesa, Shore A, Escala de dureza del caucho, Paso, Separación de agujeros o rodillos"
+ "malzeme2": "Puntos de control en fabricación: Punto de parada, No se pasa sin aprobación, Desgarro laminar, Rotura en capas de chapa gruesa, Shore A, Escala de dureza del caucho, Paso, Separación de agujeros o rodillos",
+ "kapsam": "Alcance y responsabilidad: Límite de batería, Borde del alcance del contratista, Hueco de alcance, Trabajo que nadie asumió, RACI, Matriz de funciones, SLA, Tiempo de respuesta y nivel de servicio",
+ "kabul": "Recepción y cualificación: Congelación de diseño, Se cierran los cambios, IQ/OQ/PQ, Prueba de instalación, operación y rendimiento, OAT, Prueba de aceptación por operación, GMP, Normas de fabricación farma y alimentaria",
+ "tedarik": "Términos de compra: BOM, Lista de materiales y piezas, OEM, Fabricante original, JIT, La pieza llega cuando se necesita, ACR, Robot autónomo de cajas"
 }

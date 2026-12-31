@@ -1,0 +1,96 @@
+@battery-limit asrs/sistem battery-limit
+tr|Battery limit (kapsam sınırı)|Yüklenicinin işi ile işverenin ya da başka yüklenicinin işinin ayrıldığı fiziksel sınırdır.|Sınırı resim üzerinde çizdirin.
+en|Battery limit|The physical line where the contractor’s work ends and others’ begins.|Have the limit drawn on a plan.
+de|Liefergrenze|Physische Grenze zwischen Leistung des Auftragnehmers und anderer.|Grenze im Plan zeichnen lassen.
+fr|Limite de fourniture|Frontière physique entre le travail de l'entreprise et celui des autres.|Faites-la dessiner au plan.
+es|Límite de batería|Frontera física entre el trabajo del contratista y el de otros.|Que se dibuje en plano.
+ar|حد التوريد|الخط الفعلي الذي ينتهي عنده عمل المقاول ويبدأ عمل غيره.|اطلب رسم الحد على المخطط.
+ru|Граница поставки|Физическая черта между работой подрядчика и других.|Пусть границу начертят на плане.
+@scope-gap asrs/sistem scope-gap
+tr|Scope gap (kapsam boşluğu)|Hiçbir sözleşmede ya da yüklenicide görünmeyen ama yapılması gereken iştir.|Teklifleri aynı kalem listesinde karşılaştırın.
+en|Scope gap|Necessary work that appears in no contract or contractor’s scope.|Compare bids on one item list.
+de|Leistungslücke|Nötige Arbeit, die in keinem Vertrag steht.|Angebote auf einer Positionsliste vergleichen.
+fr|Vide de périmètre|Travail nécessaire absent de tout contrat.|Comparez les offres sur une même liste.
+es|Hueco de alcance|Trabajo necesario que no figura en ningún contrato.|Compare ofertas con una lista común.
+ar|ثغرة النطاق|عمل لازم لا يظهر في أي عقد أو نطاق.|قارن العروض على قائمة بنود واحدة.
+ru|Пробел в объёме|Нужная работа, не попавшая ни в один договор.|Сравнивайте предложения по одному перечню.
+@raci asrs/sistem raci-matrix
+tr|RACI (görev ve sorumluluk matrisi)|Her işte kimin yaptığını, kimin hesap verdiğini, kime danışıldığını ve kimin bilgilendirildiğini gösteren tablodur.|Her satırda tek bir A olsun.
+en|RACI|A table showing who does, who is accountable, who is consulted and who is informed.|Only one A per row.
+de|RACI|Tabelle: wer macht, verantwortet, berät und informiert wird.|Nur ein A je Zeile.
+fr|RACI|Tableau : qui réalise, qui répond, qui est consulté, qui est informé.|Un seul A par ligne.
+es|RACI|Tabla de quién hace, responde, es consultado e informado.|Una sola A por fila.
+ar|RACI (مصفوفة المسؤوليات)|جدول يبين من ينفذ ومن يحاسب ومن يستشار ومن يبلغ.|حرف A واحد في كل سطر.
+ru|RACI (матрица ответственности)|Таблица: кто делает, отвечает, консультирует и информируется.|Одна A на строку.
+@sla asrs/sistem service-level-agreement
+tr|SLA (hizmet seviyesi anlaşması)|Arızaya kaç saatte yanıt ve müdahale edileceğini, sistemin ne kadar kullanılabilir olacağını yazan anlaşmadır.|Süreleri arıza önceliğine göre yazın.
+en|SLA (service level agreement)|An agreement stating response and repair times and required availability.|Write times by fault priority.
+de|SLA (Service-Level-Vereinbarung)|Regelt Reaktions- und Reparaturzeiten und geforderte Verfügbarkeit.|Zeiten nach Priorität festlegen.
+fr|SLA (accord de niveau de service)|Accord sur les délais d'intervention et la disponibilité.|Délais selon priorité.
+es|SLA (acuerdo de nivel de servicio)|Acuerdo de tiempos de respuesta, reparación y disponibilidad.|Plazos según prioridad.
+ar|SLA (اتفاقية مستوى الخدمة)|اتفاقية تحدد زمن الاستجابة والإصلاح ونسبة الإتاحة المطلوبة.|اكتب الأزمنة حسب أولوية العطل.
+ru|SLA (соглашение об уровне сервиса)|Соглашение о сроках реакции и ремонта и требуемой готовности.|Сроки — по приоритету отказа.
+@design-freeze asrs/sistem design-freeze
+tr|Design freeze (tasarım donması)|Tasarımın onaylanıp değişikliğe resmi onayla açık bırakıldığı tarihtir.|Donma tarihini programa ve sözleşmeye yazın.
+en|Design freeze|The date the design is approved and changes need formal approval.|Put the freeze date in the programme and contract.
+de|Design Freeze|Zeitpunkt, ab dem Änderungen nur mit formaler Freigabe möglich sind.|Termin in Plan und Vertrag.
+fr|Gel de conception|Date à partir de laquelle tout changement exige un accord formel.|Inscrivez la date au planning et au contrat.
+es|Congelación de diseño|Fecha desde la que todo cambio requiere aprobación formal.|Ponga la fecha en plan y contrato.
+ar|تجميد التصميم|تاريخ لا يتغير بعده التصميم إلا بموافقة رسمية.|اكتب التاريخ في البرنامج والعقد.
+ru|Заморозка проекта|Дата, после которой изменения возможны только по официальному согласованию.|Впишите дату в график и договор.
+@iq-oq-pq asrs/sistem iq-oq-pq-qualification
+tr|IQ/OQ/PQ (kurulum, işletme ve performans yeterliliği)|Sistemin doğru kurulduğunu, çalıştığını ve gerçek yükte performans verdiğini belgeleyen üç aşamalı doğrulamadır.|Protokolü testten önce onaylatın.
+en|IQ/OQ/PQ|Three-stage proof that a system is installed, operates and performs under real load.|Approve the protocol before testing.
+de|IQ/OQ/PQ (Qualifizierung)|Dreistufiger Nachweis: richtig installiert, funktionsfähig, leistungsfähig unter Last.|Protokoll vor dem Test freigeben.
+fr|QI/QO/QP|Preuve en trois temps : installé, fonctionnel, performant en charge réelle.|Protocole approuvé avant essai.
+es|IQ/OQ/PQ|Prueba en tres etapas: instalado, opera y rinde con carga real.|Apruebe el protocolo antes.
+ar|IQ/OQ/PQ (تأهيل التركيب والتشغيل والأداء)|إثبات على 3 مراحل أن النظام ركب صحيحًا ويعمل ويؤدي تحت الحمل الفعلي.|اعتمد البروتوكول قبل الاختبار.
+ru|IQ/OQ/PQ (квалификация)|Трёхэтапное подтверждение: смонтировано, работает, выдаёт производительность под нагрузкой.|Протокол утверждают до испытаний.
+@oat asrs/sistem operational-acceptance-test
+tr|OAT (işletme kabul testi)|İşletme ekibinin sistemi kendi günlük işleriyle deneyip devralmaya hazır olduğunu onayladığı testtir.|Testi operatörlerinize yaptırın, yükleniciye değil.
+en|OAT (operational acceptance test)|A test where the operating team tries the system with daily work and confirms readiness to take over.|Let your operators run it, not the contractor.
+de|OAT (betrieblicher Abnahmetest)|Der Betrieb prüft die Anlage mit Alltagsarbeit und bestätigt die Übernahmebereitschaft.|Durch eigene Bediener ausführen.
+fr|OAT (recette d'exploitation)|L'équipe d'exploitation essaie le système avec son travail quotidien.|Faites-la mener par vos opérateurs.
+es|OAT (prueba de aceptación operativa)|El equipo de operación prueba el sistema con su trabajo diario.|Que la ejecuten sus operarios.
+ar|OAT (اختبار القبول التشغيلي)|يجرب فريق التشغيل النظام بأعماله اليومية ويؤكد جاهزيته للاستلام.|ليجره مشغلوك لا المقاول.
+ru|OAT (эксплуатационная приёмка)|Служба эксплуатации проверяет систему в повседневной работе и подтверждает готовность принять.|Пусть проводят ваши операторы.
+@gmp asrs/sistem good-manufacturing-practice
+tr|GMP (iyi üretim uygulamaları)|İlaç, gıda ve benzeri ürünlerde kalitenin belgeli ve izlenebilir süreçle sağlanmasını isteyen kurallardır.|Depo sistemini doğrulama kapsamına alın.
+en|GMP (good manufacturing practice)|Rules requiring documented, traceable processes to secure quality in pharma, food and similar.|Include the warehouse system in validation.
+de|GMP (Gute Herstellungspraxis)|Regeln für dokumentierte, rückverfolgbare Prozesse bei Pharma und Lebensmitteln.|Lagersystem in die Validierung nehmen.
+fr|BPF / GMP|Règles imposant des processus documentés et traçables en pharma et agroalimentaire.|Incluez l'entrepôt dans la validation.
+es|GMP (buenas prácticas de fabricación)|Normas de procesos documentados y trazables en farma y alimentos.|Incluya el almacén en la validación.
+ar|GMP (ممارسات التصنيع الجيد)|قواعد تشترط عمليات موثقة قابلة للتتبع لضمان الجودة في الأدوية والغذاء.|أدخل نظام المستودع في التحقق.
+ru|GMP (надлежащая производственная практика)|Правила документированных и прослеживаемых процессов для фармы и пищи.|Включите склад в валидацию.
+@bom asrs/sistem bill-of-materials
+tr|BOM (malzeme listesi)|Bir ürün ya da sistemi oluşturan tüm parçaların kod, adet ve özellikleriyle listesidir.|Revizyon numarası olmayan BOM ile sipariş vermeyin.
+en|BOM (bill of materials)|The list of all parts of a product or system with code, quantity and properties.|Do not order from a BOM without a revision number.
+de|BOM (Stückliste)|Liste aller Teile mit Nummer, Menge und Eigenschaften.|Nie nach Liste ohne Revisionsstand bestellen.
+fr|BOM (nomenclature)|Liste de toutes les pièces avec code, quantité et caractéristiques.|Pas de commande sans indice de révision.
+es|BOM (lista de materiales)|Lista de todas las piezas con código, cantidad y propiedades.|No pida sin número de revisión.
+ar|BOM (قائمة المواد)|قائمة كل أجزاء المنتج أو النظام برموزها وأعدادها وخواصها.|لا تطلب من قائمة دون رقم مراجعة.
+ru|BOM (спецификация)|Перечень всех деталей с кодом, количеством и свойствами.|Не заказывайте по списку без номера редакции.
+@oem asrs/sistem original-equipment-manufacturer
+tr|OEM (orijinal ekipman üreticisi)|Ekipmanı ya da parçayı tasarlayıp kendi adıyla ya da başka markaya veren asıl üreticidir.|Muadil parça almadan önce OEM kodunu kaydedin.
+en|OEM (original equipment manufacturer)|The original maker that designs equipment or parts and supplies them under its own or another brand.|Record the OEM code before buying equivalents.
+de|OEM (Originalhersteller)|Hersteller, der Geräte oder Teile entwickelt und unter eigener oder fremder Marke liefert.|OEM-Nummer vor Ersatzkauf notieren.
+fr|OEM (fabricant d'origine)|Fabricant d'origine qui conçoit et fournit sous sa marque ou une autre.|Notez le code OEM avant un équivalent.
+es|OEM (fabricante original)|Fabricante que diseña y suministra bajo su marca u otra.|Anote el código OEM antes de equivalentes.
+ar|OEM (المصنع الأصلي)|المصنع الذي يصمم المعدة أو القطعة ويوردها باسمه أو باسم غيره.|سجل رمز OEM قبل شراء البديل.
+ru|OEM (изготовитель оригинального оборудования)|Производитель, который разрабатывает и поставляет под своей или чужой маркой.|Запишите код OEM до покупки аналога.
+@jit asrs/sistem just-in-time
+tr|JIT (tam zamanında)|Parça ya da malzemenin stokta beklemeden tam ihtiyaç anında gelmesi yaklaşımıdır.|Kritik parçada güvenlik stoğunu sıfırlamayın.
+en|JIT (just in time)|Parts or materials arriving exactly when needed, without waiting in stock.|Do not zero safety stock for critical parts.
+de|JIT (Just in Time)|Teile kommen genau bei Bedarf, ohne Lagerung.|Sicherheitsbestand kritischer Teile behalten.
+fr|JAT (juste-à-temps)|Les pièces arrivent au moment du besoin, sans stock.|Gardez un stock de sécurité pour le critique.
+es|JIT (justo a tiempo)|Las piezas llegan cuando se necesitan, sin almacenar.|No anule el stock de seguridad de lo crítico.
+ar|JIT (في الوقت المحدد)|وصول القطع عند الحاجة تمامًا دون تخزين.|لا تلغ مخزون الأمان للقطع الحرجة.
+ru|JIT (точно в срок)|Детали приходят ровно к нужде, без складирования.|Не обнуляйте страховой запас критичного.
+@acr asrs/sistem autonomous-case-handling-robot
+tr|ACR (kutu taşıyan otonom robot)|Raflar arasında dolaşıp kutu ya da kolileri tek tek alıp istasyona getiren otonom robottur.|Kutu ölçüsünü robot sepetine göre standartlayın.
+en|ACR (autonomous case-handling robot)|A robot that moves among racks, picks totes or cases and brings them to a station.|Standardise tote size to the robot basket.
+de|ACR (autonomer Behälterroboter)|Roboter, der zwischen Regalen Behälter greift und zum Platz bringt.|Behältermaß nach Roboterfach normen.
+fr|ACR (robot autonome de bacs)|Robot qui prend les bacs dans les racks et les apporte au poste.|Normalisez le bac sur le panier.
+es|ACR (robot autónomo de cajas)|Robot que coge cajas de la estantería y las lleva al puesto.|Estandarice la caja según la cesta.
+ar|ACR (روبوت مناولة الصناديق)|روبوت يتنقل بين الرفوف ويأخذ الصناديق ويحضرها إلى المحطة.|وحد قياس الصندوق حسب سلة الروبوت.
+ru|ACR (автономный робот для коробов)|Робот, берущий ящики со стеллажей и везущий к станции.|Размер ящика стандартизируют под корзину.

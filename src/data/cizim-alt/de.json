@@ -360,5 +360,8 @@
  "bulon": "Stahlverbindungen und Qualität: DTI, Scheibe zeigt Vorspannung, Gleitfest, Verbindung ohne Schlupf, Überhöhung, Längskrümmung eines Profils, 3.1, Werkszeugnis des Herstellers",
  "soguk": "Kühlhausbegriffe: Begleitheizung, Heizkabel gegen Einfrieren, Eisbrücke, Eis verbindet Bauteile, HLK, Heizung, Lüftung, Klima, TR34, Richtlinie zur Bodenebenheit",
  "davranis": "Bauwerk und Maschine: TBDY 2018, Türkische Erdbebenvorschrift, Schwingen, Mast pendelt nach dem Halt, Schräglauf, Brücke läuft schief, L10h, Nominelle Lagerlebensdauer",
- "malzeme2": "Prüfpunkte der Fertigung: Haltepunkt, Nicht ohne Freigabe weiter, Terrassenbruch, Schichtriss im Dickblech, Shore A, Härteskala für Gummi, Teilung, Abstand von Löchern oder Rollen"
+ "malzeme2": "Prüfpunkte der Fertigung: Haltepunkt, Nicht ohne Freigabe weiter, Terrassenbruch, Schichtriss im Dickblech, Shore A, Härteskala für Gummi, Teilung, Abstand von Löchern oder Rollen",
+ "kapsam": "Umfang und Verantwortung: Liefergrenze, Rand des Lieferumfangs, Schnittstellenlücke, Arbeit ohne Zuständigen, RACI, Aufgaben- und Rollenmatrix, SLA, Reaktionszeit und Servicegrad",
+ "kabul": "Abnahme und Qualifizierung: Design Freeze, Entwurf für Änderungen zu, IQ/OQ/PQ, Nachweis Einbau, Funktion, Leistung, OAT, Abnahmetest durch den Betrieb, GMP, Herstellregeln für Pharma und Lebensmittel",
+ "tedarik": "Beschaffungsbegriffe: BOM, Liste der Teile und Werkstoffe, OEM, Ursprünglicher Hersteller, JIT, Teil kommt genau bei Bedarf, ACR, Autonomer Behälterroboter"
 }

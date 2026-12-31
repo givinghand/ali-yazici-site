@@ -360,5 +360,8 @@
  "bulon": "Steel joints and quality: DTI, Washer showing preload, Slip-critical, Joint that must not slip, Camber, Lengthwise bow of a section, 3.1, Maker's material test certificate",
  "soguk": "Cold store terms: Heat trace, Cable that prevents freezing, Ice bridging, Ice joining parts together, HVAC, Heating, ventilation, air conditioning, TR34, Floor flatness guide",
  "davranis": "Structure and machine behaviour: TBDY 2018, Turkish seismic code, Sway, Mast swinging after stopping, Skewing, Bridge running crooked, L10h, Bearing rating life",
- "malzeme2": "Fabrication checkpoints: Hold point, Stop not passed without approval, Lamellar tearing, Layer tear in thick plate, Shore A, Rubber hardness scale, Pitch, Spacing of holes or rollers"
+ "malzeme2": "Fabrication checkpoints: Hold point, Stop not passed without approval, Lamellar tearing, Layer tear in thick plate, Shore A, Rubber hardness scale, Pitch, Spacing of holes or rollers",
+ "kapsam": "Scope and responsibility: Battery limit, Edge of the contractor's scope, Scope gap, Work nobody has taken, RACI, Matrix of duties, SLA, Response time and service level",
+ "kabul": "Acceptance and qualification: Design freeze, Design closes to change, IQ/OQ/PQ, Proof of install, operation, performance, OAT, Acceptance test by operators, GMP, Production rules for pharma and food",
+ "tedarik": "Procurement terms: BOM, List of materials and parts, OEM, Original maker of the product, JIT, Part arrives exactly when needed, ACR, Autonomous robot carrying cases"
 }

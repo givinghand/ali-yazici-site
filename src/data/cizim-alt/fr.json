@@ -360,5 +360,8 @@
  "bulon": "Assemblages acier et qualité: DTI, Rondelle indicatrice de précharge, Sans glissement, Assemblage qui ne doit pas glisser, Contreflèche, Courbure longitudinale d'un profil, 3.1, Certificat matière du fabricant",
  "soguk": "Termes du froid: Traçage chauffant, Câble contre le gel, Pont de glace, La glace relie des pièces, CVC, Chauffage, ventilation, climatisation, TR34, Guide de planéité des sols",
  "davranis": "Comportement de structure et machine: TBDY 2018, Code sismique turc, Oscillation, Le mât bouge après l'arrêt, Marche en crabe, Le pont roule de travers, L10h, Durée de vie nominale",
- "malzeme2": "Points de contrôle en fabrication: Point d'arrêt, Non franchi sans accord, Arrachement lamellaire, Déchirure en couches de tôle épaisse, Shore A, Échelle de dureté du caoutchouc, Pas, Entraxe de trous ou rouleaux"
+ "malzeme2": "Points de contrôle en fabrication: Point d'arrêt, Non franchi sans accord, Arrachement lamellaire, Déchirure en couches de tôle épaisse, Shore A, Échelle de dureté du caoutchouc, Pas, Entraxe de trous ou rouleaux",
+ "kapsam": "Périmètre et responsabilités: Limite de fourniture, Bord du périmètre de l'entreprise, Vide de périmètre, Travail que personne n'a pris, RACI, Matrice des rôles, SLA, Délai d'intervention et niveau de service",
+ "kabul": "Réception et qualification: Gel de conception, La conception se ferme, IQ/OQ/PQ, Preuve d'installation, marche, performance, OAT, Essai par l'exploitant, BPF, Règles de fabrication pharma et alimentaire",
+ "tedarik": "Termes d'achat: BOM, Liste des matières et pièces, OEM, Fabricant d'origine, JIT, La pièce arrive au bon moment, ACR, Robot autonome porteur de bacs"
 }

@@ -369,3 +369,6 @@ bulon: dti slip-critical camber en-10204-3-1
 soguk: heat-trace ice-bridging hvac tr34
 davranis: tbdy-2018 sway skewing l10h
 malzeme2: hold-point lamellar-tearing shore-a pitch
+kapsam: battery-limit scope-gap raci sla
+kabul: design-freeze iq-oq-pq oat gmp
+tedarik: bom oem jit acr

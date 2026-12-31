@@ -7,13 +7,13 @@ import { konuAd } from '../lib/konu';
 import { readMins } from '../data/site';
 import { tt, href, type Lang } from '../i18n';
 import type { MevzuatYazi } from '../data/mevzuat-yazi';
-interface Props { lang: Lang; veri: MevzuatYazi; once?: [string, string]; sonra?: [string, string] }
-const { lang, veri, once, sonra } = Astro.props;
+interface Props { lang: Lang; veri: Pick<MevzuatYazi, 'terim' | 'yazi'> & { etiket?: MevzuatYazi['etiket'] }; etiketler?: string[]; once?: [string, string]; sonra?: [string, string] }
+const { lang, veri, etiketler, once, sonra } = Astro.props;
 const T = tt(lang);
 const liste = await yaziListe(lang);
 const ilgili = veri.yazi.map((id) => liste.find((p) => adi(p.id) === id)!).filter(Boolean);
 ---
-<ul class="chips">{veri.etiket.map((e) => <li>#{T(e[0], e[1])}</li>)}</ul>
+<ul class="chips">{(etiketler || veri.etiket!.map((e) => T(e[0], e[1]))).map((e) => <li>#{e}</li>)}</ul>
 <p class="pguide"><a class="link" href={href('/mevzuat', lang)}>{T('Yönetmelik, standart ve şartnamelerin tamamı', 'All codes, standards and specifications')}</a> · <a class="link" href={href('/sozluk', lang)}>{T('İnşaat sözlüğü', 'Construction management glossary')}</a></p>
 <section class="related">
   <p class="kicker">{T('Bu sayfayla ilgili sözlük terimleri', 'Glossary terms for this page')}</p>

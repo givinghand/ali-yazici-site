@@ -77,6 +77,15 @@ const PAIRS: [string, string][] = [
   ['/mevzuat', '/en/codes'],
   ['/mevzuat/ornek-kaba-yapi-sartnamesi', '/en/codes/sample-structural-works-specification'],
   ['/mevzuat/ornek-celik-yapi-sartnamesi', '/en/codes/sample-steel-works-specification'],
+  ['/mevzuat/tbdy-2018-deprem-yonetmeligi', '/en/codes/tbdy-2018-earthquake-code'],
+  ['/mevzuat/ts-500-betonarme-standardi', '/en/codes/ts-500-concrete-standard'],
+  ['/mevzuat/celik-yapilar-yonetmeligi', '/en/codes/steel-structures-regulation'],
+  ['/mevzuat/fem-9221-istif-makinesi', '/en/codes/fem-9221-stacker-crane'],
+  ['/mevzuat/yangin-yonetmeligi', '/en/codes/fire-protection-regulation'],
+  ['/mevzuat/su-yalitimi-yonetmeligi', '/en/codes/waterproofing-regulation'],
+  ['/mevzuat/planli-alanlar-imar-yonetmeligi', '/en/codes/zoning-regulation'],
+  ['/mevzuat/yapi-denetimi-yonetmeligi', '/en/codes/building-inspection-regulation'],
+  ['/mevzuat/yapim-isleri-genel-sartnamesi', '/en/codes/general-conditions-construction'],
 ];
 const PREFIX: [string, string][] = [['/projeler/', '/en/projects/'], ['/yazilar/', '/en/posts/'], ['/yayinlar/', '/en/publications/'], ['/insaat-maliyet-endeksi/', '/en/construction-cost-index/']];
 // Terim, şablon, maliyet ve yazı kategorisi sayfaları: Türkçe adres ↔ İngilizce adres (src/data/adresler.ts)

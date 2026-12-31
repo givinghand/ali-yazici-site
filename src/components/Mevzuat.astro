@@ -11,12 +11,15 @@ import { terimKart } from '../lib/acilir';
 import { E } from '../lib/cumle';
 import { BOLUMLER, KONTROL_TARIHI, type Kayit } from '../data/mevzuat';
 import { SARTNAMELER, sartnameDosya, sartnameYol } from '../data/sartname';
+import { BELGELER, MEVZUAT_KONU, TUR, belgeMetin, belgeYol } from '../data/belge';
+import { kapak } from '../lib/acilir';
 import { fmtDate, PUBLIC_SITE, PERSON_ID } from '../data/site';
 import { tt, href, locale, type Lang } from '../i18n';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
 const T = tt(lang), tr = lang === 'tr';
 const DUGME: Record<Kayit['tur'], string> = { pdf: T('PDF indir ↓', 'Download PDF ↓'), doc: T('Word indir ↓', 'Download Word ↓'), sayfa: T('Resmî sayfa ↗', 'Official page ↗'), ucretli: T('Satın alma ↗', 'How to buy ↗') };
+const yazisi = (ad: string) => BELGELER.find((b) => b.kayit === ad);
 const say = BOLUMLER.flatMap((b) => b.gruplar.flatMap((g) => g.kayit)).length;
 const url = PUBLIC_SITE + href('/mevzuat', lang) + '/';
 const title = T('İnşaat Yönetmelikleri, Standartlar ve Şartnameler', 'Construction Codes, Standards and Specifications');
@@ -32,13 +35,29 @@ const hatalar = acilirlar(`<h2>${hataAd}</h2><ul>${veri.hatalar.map((h) => `<li>
 const ARA = [not(0) + figur(veri.gorsel, 0, lang), not(1) + figur(veri.gorsel, 1, lang), not(2) + figur(veri.gorsel, 2, lang)];
 const metinSay = [...veri.hatalar, ...veri.sorular.flat(), veri.cevap, ...BOLUMLER.flatMap((b) => b.gruplar.flatMap((g) => g.kayit.map((k) => k.acik)))].map((m) => T(m[0], m[1])).join(' ').split(/\s+/).length;
 const dk = Math.max(1, Math.round(metinSay / 180));
-const bolum: [string, string][] = [['ornek', T('Örnekler', 'Samples')], ...BOLUMLER.map((b) => [b.id, T(b.ad[0], b.ad[1])] as [string, string]), ['hatalar', T('Hatalar', 'Mistakes')]];
+const bolum: [string, string][] = [['yazilar', T('Yazılar', 'Posts')], ['ornek', T('Örnekler', 'Samples')], ...BOLUMLER.map((b) => [b.id, T(b.ad[0], b.ad[1])] as [string, string]), ['hatalar', T('Hatalar', 'Mistakes')]];
 ---
 <Detay lang={lang} variant="posts" title={title} description={description} h1={T('Yönetmelikler, standartlar ve şartnameler', 'Codes, standards and specifications')}
   lede={T('Betonarme, çelik ve otomatik depo işlerinde başvurulan belgeler tek sayfada. Bağlantılar belgeyi yayımlayan kurumun adresine gider.', 'The documents used in concrete, steel and automated warehouse works, on one page. Links go to the publisher of each document.')}
   crumbs={[[T('Mevzuat', 'Codes')]]} meta={[[T('Proje', 'Sheet'), 'F-100'], [T('Bağlantı', 'Links'), String(say)], [T('Örnek şartname', 'Sample specifications'), String(SARTNAMELER.length)], [T('Derleme', 'Updated'), fmtDate(new Date(KONTROL_TARIHI), lang)]]}
   faq={sorular} ld={[ld]} kisa={T(veri.cevap[0], veri.cevap[1])} tarih={fmtDate(new Date(KONTROL_TARIHI), lang)} yazi={{ dk, bolum, sss: T('Sorular', 'Questions') }}
   yan={[{ ad: T('Örnek şartnameler', 'Sample specifications'), link: SARTNAMELER.map((x) => [T(x.ad[0], x.ad[1]), href(sartnameYol(x), lang)] as [string, string]) }, { ad: T('Sözlükten', 'From the glossary'), link: veri.terim.map((t) => [terimKart(t, lang).ad, terimKart(t, lang).h] as [string, string]) }]}>
+    <h2 id="yazilar">{T('Konulara göre yazılar', 'Posts by topic')}</h2>
+    {MEVZUAT_KONU.map((konu) => (
+      <section class="mv-g">
+        <h3 id={`k-${konu.id}`}>{T(konu.ad[0], konu.ad[1])}</h3>
+        <ul class="mv-or">
+          {BELGELER.filter((x) => x.konu === konu.id).map((x) => { const m = belgeMetin(x, lang), g = kapak(x.gorsel, lang)!; return (
+            <li>
+              <img src={g.img} width={g.w} height={g.hh} alt="" loading="lazy" decoding="async" />
+              <small>{T(TUR[x.tur][0], TUR[x.tur][1])}</small>
+              <h4><a href={href(belgeYol(x), lang)}>{m.b}</a></h4>
+              <p>{m.s}</p>
+            </li>
+          ); })}
+        </ul>
+      </section>
+    ))}
     <h2 id="ornek">{T('Örnek şartnameler', 'Sample specifications')}</h2>
     <p class="mv-not">{T('Kendi işinize göre düzenleyebileceğiniz Word dosyaları. Sitede okuyabilir ya da indirebilirsiniz.', 'Word files you can adapt to your own job. Read them here or download them.')}</p>
     <ul class="mv-or">
@@ -68,7 +87,10 @@ const bolum: [string, string][] = [['ornek', T('Örnekler', 'Samples')], ...BOLU
                     <p>{T(k.acik[0], k.acik[1])}</p>
                     <small>{T(k.kurum[0], k.kurum[1])} · {k.tur === 'ucretli' ? T('Ücretli', 'Paid') : T('Ücretsiz', 'Free')}</small>
                   </div>
-                  <a class="btn" href={k.h} target="_blank" rel="noopener" aria-label={`${T(k.ad[0], k.ad[1])}: ${DUGME[k.tur]}`}>{DUGME[k.tur]}</a>
+                  <span class="mv-d">
+                    {yazisi(k.ad[0]) && <a class="btn red" href={href(belgeYol(yazisi(k.ad[0])!), lang)} aria-label={`${T(k.ad[0], k.ad[1])}: ${T('Yazıyı oku', 'Read the post')}`}>{T('Yazıyı oku', 'Read the post')}</a>}
+                    <a class="btn" href={k.h} target="_blank" rel="noopener" aria-label={`${T(k.ad[0], k.ad[1])}: ${DUGME[k.tur]}`}>{DUGME[k.tur]}</a>
+                  </span>
                 </li>
               ))}
             </ul>
@@ -89,7 +111,9 @@ const bolum: [string, string][] = [['ornek', T('Örnekler', 'Samples')], ...BOLU
   .mv-or, .mv-l { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px }
   .mv-or { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .mv-or li { display: grid; align-content: start; gap: 10px; padding: 16px; border: 1px solid var(--rule); border-radius: var(--kose); background: var(--paper-2) }
-  .mv-or img { width: 100%; height: auto; border-radius: var(--kose) }
+  .mv-or img { width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: cover; border-radius: var(--kose) }
+  .mv-or small { font-size: 12.5px; font-weight: 600; color: var(--ink-2) }
+  .mv-or h4 { margin: 0; font: 800 18px/1.25 var(--display) }
   .mv-or h3 { margin: 0; font-size: 20px }
   .mv-or p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--ink-2) }
   .mv-d { display: flex; flex-wrap: wrap; gap: 8px }

@@ -1,0 +1,57 @@
+---
+// Tek bir yönetmelik, standart ya da şartnameyi anlatan yazı (yazı sayfalarındaki bütün özelliklerle)
+import Detay from './Detay.astro';
+import Bitti from './Bitti.astro';
+import MevzuatSon from './MevzuatSon.astro';
+import { BELGELER, MEVZUAT_KONU, TUR, belgeKayit, belgeMetin, belgeYol } from '../data/belge';
+import { KONTROL_TARIHI } from '../data/mevzuat';
+import { SARTNAMELER, sartnameYol } from '../data/sartname';
+import { notHtml } from '../lib/saha-not';
+import { acilirlar } from '../lib/govde';
+import { figur } from '../data/post-images';
+import { terimKart } from '../lib/acilir';
+import { fmtDate, PUBLIC_SITE, PERSON_ID } from '../data/site';
+import { tt, href, locale, type Lang } from '../i18n';
+interface Props { lang: Lang; id: string }
+const { lang, id } = Astro.props;
+const T = tt(lang);
+const i = BELGELER.findIndex((x) => x.id === id), b = BELGELER[i];
+const m = belgeMetin(b, lang), k = belgeKayit(b);
+const konu = MEVZUAT_KONU.find((x) => x.id === b.konu)!, konuAdi = T(konu.ad[0], konu.ad[1]), turAdi = T(TUR[b.tur][0], TUR[b.tur][1]);
+const kod = `F-${201 + i}`;
+const DUGME = { pdf: T('PDF indir ↓', 'Download PDF ↓'), doc: T('Word indir ↓', 'Download Word ↓'), sayfa: T('Resmî sayfa ↗', 'Official page ↗'), ucretli: T('Satın alma ↗', 'How to buy ↗') };
+const basHtml = `<ul>${m.bas.map(([a, s]) => `<li><strong>${a}.</strong> ${s}</li>`).join('')}</ul>`;
+const not = (n: number, t: 'O' | 'T' | 'P') => notHtml(t, m.n[n], lang);
+const hataAd = T('Sık yapılan hatalar', 'Common mistakes');
+const hatalar = acilirlar(`<h2>${hataAd}</h2><ul>${m.h.map((h) => `<li>${h}</li>`).join('')}</ul>`).replace('<h2>', '<h2 id="hatalar">');
+const metin = [...m.kp, ...m.bas.flat(), ...m.sa, m.gu, ...m.h, ...m.q.flat(), ...m.n].join(' ');
+const dk = Math.max(2, Math.round(metin.split(/\s+/).length / 180));
+const url = PUBLIC_SITE + href(belgeYol(b), lang) + '/';
+const ld = [{ '@type': 'Article', '@id': url + '#yazi', headline: m.b, description: m.s, url, inLanguage: locale(lang), datePublished: `${KONTROL_TARIHI}T00:00:00+03:00`, dateModified: `${KONTROL_TARIHI}T00:00:00+03:00`, articleSection: konuAdi, keywords: m.e.join(', '), author: { '@id': PERSON_ID } }];
+const bag = (x: (typeof BELGELER)[number]) => [belgeMetin(x, lang).b, href(belgeYol(x), lang)] as [string, string];
+const ayni = BELGELER.filter((x) => x.konu === b.konu && x.id !== b.id);
+const ornek = SARTNAMELER.filter((s) => (s.id === 'kaba' && b.konu === 'betonarme') || (s.id === 'celik' && b.konu === 'celik'));
+const diger = BELGELER.filter((x) => x.konu !== b.konu).slice(0, 4);
+const once = BELGELER[i - 1], sonra = BELGELER[i + 1] || BELGELER[0];
+const veri = { gorsel: b.gorsel, terim: b.terim, yazi: b.yazi };
+---
+<Detay lang={lang} variant="posts" title={m.b} h1={m.b} description={m.s} lede={m.s}
+  crumbs={[[T('Mevzuat', 'Codes'), href('/mevzuat', lang)], [konuAdi, `${href('/mevzuat', lang)}#k-${konu.id}`], [turAdi]]} meta={[[T('Proje', 'Sheet'), kod], [T('Kategori', 'Category'), konuAdi], [T('Tür', 'Type'), turAdi], [T('Okuma', 'Reading'), `${dk} ${T('dk', 'min')}`]]}
+  ld={ld} faq={m.q as [string, string][]} kisa={m.k} tarih={fmtDate(new Date(KONTROL_TARIHI), lang)}
+  yazi={{ dk, bolum: [['kapsam', T('Kapsam', 'Scope')], ['basliklar', T('Başlıklar', 'Headings')], ['sahada', T('Saha', 'On site')], ['guncellik', T('Güncellik', 'Currency')], ['hatalar', T('Hatalar', 'Mistakes')]], sss: T('Sorular', 'Questions') }}
+  yan={[{ ad: konuAdi, link: [...ayni.map(bag), ...ornek.map((s) => [T(s.ad[0], s.ad[1]), href(sartnameYol(s), lang)] as [string, string])] }, { ad: T('Mevzuat', 'Codes'), link: [...diger.map(bag), [T('Yönetmelikler ve standartlar', 'Codes and standards'), href('/mevzuat', lang)]] }, { ad: T('Sözlükten', 'From the glossary'), link: b.terim.map((t) => [terimKart(t, lang).ad, terimKart(t, lang).h] as [string, string]) }]}>
+  <h2 id="kapsam">{T('Neyi kapsar', 'What it covers')}</h2>
+  {m.kp.map((p) => <p>{p}</p>)}
+  <p class="dt-ind"><a class="btn red" href={k.h} target="_blank" rel="noopener">{DUGME[k.tur]}</a><small class="dt-not">{T(k.kurum[0], k.kurum[1])} · {k.tur === 'ucretli' ? T('Ücretli', 'Paid') : T('Ücretsiz', 'Free')}</small></p>
+  <Fragment set:html={not(0, 'O')} />
+  <h2 id="basliklar">{T('Ana başlıklar', 'Main headings')}</h2>
+  <Fragment set:html={basHtml + figur(b.gorsel, 0, lang)} />
+  <h2 id="sahada">{T('Sahada ne demek', 'What it means on site')}</h2>
+  <ul>{m.sa.map((x) => <li>{x}</li>)}</ul>
+  <Fragment set:html={not(1, 'T') + figur(b.gorsel, 1, lang)} />
+  <h2 id="guncellik">{T('Güncellik ve indirme', 'Currency and download')}</h2>
+  <p>{m.gu}</p>
+  <Fragment set:html={not(2, 'P') + figur(b.gorsel, 2, lang) + hatalar} />
+  <Bitti slot="bitti" lang={lang} kod={kod} ozet={[[6, T('bölüm', 'sections')], [dk, T('dk okuma', 'min read')]]} kopru={[{ h: k.h, tur: turAdi, ad: DUGME[k.tur] }]} sira={{ h: href(belgeYol(sonra), lang), ad: belgeMetin(sonra, lang).b }} />
+  <MevzuatSon slot="son" lang={lang} veri={veri} etiketler={m.e} once={once && bag(once)} sonra={bag(sonra)} />
+</Detay>

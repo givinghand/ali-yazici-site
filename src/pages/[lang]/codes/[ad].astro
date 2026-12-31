@@ -1,7 +1,9 @@
 ---
 import SartnameSayfa from '../../../components/SartnameSayfa.astro';
+import BelgeSayfa from '../../../components/BelgeSayfa.astro';
 import { SARTNAMELER } from '../../../data/sartname';
+import { BELGELER } from '../../../data/belge';
 import { XLANGS, type XLang } from '../../../i18n';
-export const getStaticPaths = () => XLANGS.flatMap((lang) => SARTNAMELER.map((s) => ({ params: { lang, ad: s.slug[1] }, props: { id: s.id } })));
+export const getStaticPaths = () => XLANGS.flatMap((lang) => [...SARTNAMELER.map((s) => ({ params: { lang, ad: s.slug[1] }, props: { id: s.id, belge: false } })), ...BELGELER.map((b) => ({ params: { lang, ad: b.slug[1] }, props: { id: b.id, belge: true } }))]);
 ---
-<SartnameSayfa lang={Astro.params.lang as XLang} id={Astro.props.id} />
+{Astro.props.belge ? <BelgeSayfa lang={Astro.params.lang as XLang} id={Astro.props.id} /> : <SartnameSayfa lang={Astro.params.lang as XLang} id={Astro.props.id} />}

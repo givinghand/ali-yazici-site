@@ -10,7 +10,7 @@ import { readMins } from '../data/site';
 import { cizimKisa, cizimYol } from './cizim';
 import { HEPSI, dizin, icinde, konuAd, konuYol, metin, yerler } from './konu';
 import { SABLONLAR, sablonDosya, sablonText } from '../data/sablonlar';
-import { BOLUMLER } from '../data/mevzuat';
+import { BELGELER, MEVZUAT_KONU, TUR, belgeMetin, belgeYol } from '../data/belge';
 import { SARTNAMELER, sartnameYol } from '../data/sartname';
 import GORSEL from '../data/sablon-gorsel.json';
 import { adi } from './yazi';
@@ -61,15 +61,16 @@ function sablonKonu(lang: Lang): AcilirKonu {
     ] };
 }
 
-// Mevzuat yazılar sayfasında 4. başlıktır; adresleri /mevzuat altında kalır
+// Mevzuat, yazılar sayfasının ana başlıklarındandır: altında konular, konularda her belgenin ayrı yazısı; adresleri /mevzuat altında
 function mevzuatKonu(lang: Lang): AcilirKonu {
   const T = tt(lang), kok = href('/mevzuat', lang);
-  const kart = (h: string, gorsel: string, ad: string, ust: string, soz: string): KartVeri => ({ h, img: `/mevzuat/${gorsel}.svg`, w: 800, hh: 500, alt: ad, ad, ust, soz, ara: `${ad} ${soz}`, araAd: ad });
-  const bolum = BOLUMLER.map((b) => kart(`${kok}#${b.id}`, b.id, T(b.ad[0], b.ad[1]), T('Resmî bağlantılar', 'Official links'), b.gruplar.map((g) => T(g.ad[0], g.ad[1])).join(' · ')));
-  const ornek = SARTNAMELER.map((s) => kart(href(sartnameYol(s), lang), s.id, T(s.ad[0], s.ad[1]), T('Word dosyası', 'Word file'), T(s.ozet[0], s.ozet[1])));
+  const kart = (h: string, gorsel: string, ad: string, ust: string, soz: string): KartVeri => ({ h, ...kapak(gorsel, lang)!, alt: ad, ad, ust, soz, ara: `${ad} ${soz}`, araAd: ad });
+  const alt = MEVZUAT_KONU.map((k) => ({ id: k.id, ad: T(k.ad[0], k.ad[1]), kart: [
+    ...BELGELER.filter((b) => b.konu === k.id).map((b) => { const m = belgeMetin(b, lang); return kart(href(belgeYol(b), lang), b.gorsel, m.b, T(TUR[b.tur][0], TUR[b.tur][1]), m.s); }),
+    ...SARTNAMELER.filter((s) => (s.id === 'kaba' ? 'betonarme' : 'celik') === k.id).map((s) => kart(href(sartnameYol(s), lang), s.id === 'kaba' ? 'beton-dokumu-oncesi-kontrol-listesi' : 'montaj-teklifi-karsilastirma', T(s.ad[0], s.ad[1]), T('Word dosyası', 'Word file'), T(s.ozet[0], s.ozet[1]))),
+  ] }));
   return { id: 'mevzuat', ad: T('Mevzuat', 'Codes'), soz: T('Yönetmelikler, standartlar, şartnameler ve düzenlenebilir örnek şartnameler.', 'Codes, standards, specifications and editable sample specifications.'),
-    h: [kok, T('Konunun sayfası', 'Topic page')], n: bolum.length + ornek.length, birim: [T('başlık', 'item'), T('başlık', 'items')],
-    alt: [{ id: 'belgeler', ad: T('Belgeler', 'Documents'), kart: bolum }, { id: 'ornek', ad: T('Örnek şartnameler', 'Sample specifications'), kart: ornek }] };
+    h: [kok, T('Konunun sayfası', 'Topic page')], n: alt.reduce((t, a) => t + a.kart.length, 0), alt };
 }
 
 // ── Sözlük ──

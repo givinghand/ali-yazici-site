@@ -38,6 +38,7 @@ import { SOZLUK } from '../data/sozluk-konu';
 import { MALZEME_YOL, yerAd } from '../lib/acilir';
 import { semaTarih } from '../lib/tarih';
 import { BOLUMLER } from '../data/mevzuat';
+import { BELGELER, MEVZUAT_KONU } from '../data/belge';
 import { SARTNAMELER, sartnameYol } from '../data/sartname';
 import seoEk from '../data/seo-ek.json';
 import SeoEk from '../components/SeoEk.astro';
@@ -92,7 +93,7 @@ const ddPosts = (await yaziListe(lang)).slice(0, 3)
 const haber = await gundemListe(lang);
 const ddKonu = [...(haber.length ? [{ h: href('/gundem', lang), ad: T('Gündem', 'News'), n: haber.length }] : []), ...dizin(HEPSI, await yaziListe(lang), lang), { h: href('/sablonlar', lang), ad: T('Şablonlar', 'Templates'), n: SABLONLAR.length }, { h: href('/mevzuat', lang), ad: T('Mevzuat', 'Codes'), n: BOLUMLER.flatMap((b) => b.gruplar.flatMap((g) => g.kayit)).length }];
 const ddSozluk = SOZLUK.map((k) => ({ h: k.id === 'malzeme' ? href(`/sozluk/${MALZEME_YOL}`, lang) : `${href('/sozluk', lang)}#k-${k.id}`, n: yerAd(k, lang), g: String(new Set(k.alt.flatMap((a) => a.t)).size) }));
-const ddMevzuat = [...BOLUMLER.map((b) => ({ h: `${href('/mevzuat', lang)}#${b.id}`, n: T(b.ad[0], b.ad[1]), g: String(b.gruplar.reduce((t, g) => t + g.kayit.length, 0)) })), ...SARTNAMELER.map((s) => ({ h: href(sartnameYol(s), lang), n: T(s.ad[0], s.ad[1]), g: 'Word' }))];
+const ddMevzuat = [...MEVZUAT_KONU.map((k) => ({ h: `${href('/mevzuat', lang)}#k-${k.id}`, n: T(k.ad[0], k.ad[1]), g: String(BELGELER.filter((b) => b.konu === k.id).length) })), ...BOLUMLER.map((b) => ({ h: `${href('/mevzuat', lang)}#${b.id}`, n: T(b.ad[0], b.ad[1]), g: String(b.gruplar.reduce((t, g) => t + g.kayit.length, 0)) })), ...SARTNAMELER.map((s) => ({ h: href(sartnameYol(s), lang), n: T(s.ad[0], s.ad[1]), g: 'Word' }))];
 const dfmt = new Intl.DateTimeFormat(info.locale, { day: 'numeric', month: 'short', year: 'numeric' });
 // Gündem, Yazılar'ın bir konusudur: o sayfada da menüde Yazılar işaretli kalır
 const cur = (k: string) => (k === hm ? path === k : path === k || path.startsWith(k + '/') || (k === href('/yazilar', lang) && path === href('/gundem', lang)));

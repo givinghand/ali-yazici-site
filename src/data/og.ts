@@ -11,6 +11,7 @@ import { TUM } from './genel';
 import { SABLONLAR, sablonText } from './sablonlar';
 import { FULL_NAME } from './person';
 import { SARTNAMELER, sartnameYol } from './sartname';
+import { BELGELER, belgeMetin, belgeYol } from './belge';
 import media from './media.json';
 import { LANGS, href, about, projRoot, tt, type Lang } from '../i18n';
 
@@ -30,6 +31,7 @@ export async function ogCards(): Promise<OgCard[]> {
     ekle(href('/yazilar', lang), T('Yazılar', 'Posts'), T('Saha notları ve maliyet analizleri.', 'Site notes and cost analysis.'), T('Planlama, hakediş, ihale ve kalite üzerine', 'On planning, progress payments, tendering and quality'));
     ekle(href('/mevzuat', lang), T('Mevzuat', 'Codes'), T('Yönetmelikler ve şartnameler.', 'Codes and specifications.'), T('Resmî indirme bağlantıları ve örnek şartnameler', 'Official download links and sample specifications'));
     for (const s of SARTNAMELER) ekle(href(sartnameYol(s), lang), T('Mevzuat', 'Codes'), T(s.ad[0], s.ad[1]), T(s.ozet[0], s.ozet[1]));
+    for (const b of BELGELER) ekle(href(belgeYol(b), lang), T('Mevzuat', 'Codes'), belgeMetin(b, lang).b, belgeMetin(b, lang).s);
     ekle(href('/gundem', lang), T('Gündem', 'News'), T('İnşaat gündemi.', 'Construction news.'), T('Resmî veriler, duyurular ve kıyaslamalar', 'Official data, announcements and comparisons'));
     ekle(href('/sozluk', lang), T('Sözlük', 'Glossary'), T('İnşaat sözlüğü.', 'Construction glossary.'), T(`Temelden iskâna ${TUM.length} terim: tanım, çizim, örnek ve şantiye püf noktası`, E`${TUM.length} terms from foundation to occupancy permit: meaning, drawing, example and site tip`));
     ekle(href('/sablonlar', lang), T('Şablonlar', 'Templates'), T('Ücretsiz inşaat Excel şablonları.', 'Free construction Excel templates.'), T('Hakediş, günlük rapor, döküm kontrolü, nakit akışı, EVM, ek iş, RFI', 'Payments, daily report, pre-pour checks, cash flow, EVM, variations, RFIs'));

@@ -1,0 +1,17 @@
+---
+// Sözlük maddesi sonu: yazı sayfalarındaki “İlgili yazılar” kartlarının aynısı
+import { ilgiliYazilar } from '../lib/ilgili-yazi';
+import { terimKonum } from '../lib/acilir';
+import { konuAd } from '../lib/konu';
+import { adi } from '../lib/yazi';
+import { readMins } from '../data/site';
+import { tt, href, type Lang } from '../i18n';
+interface Props { lang: Lang; id: string }
+const { lang, id } = Astro.props;
+const T = tt(lang);
+const yazilar = await ilgiliYazilar(id, terimKonum(id, lang).konu.id, lang);
+---
+<section class="related">
+  <p class="kicker">{T('İlgili yazılar', 'Related posts')}</p>
+  <div class="rel-grid">{yazilar.map((p) => <a class="post" href={href(`/yazilar/${adi(p.id)}`, lang)}><span class="meta"><b>{konuAd(p.id, lang)}</b><span>{readMins(p.body)} {T('dk', 'min')}</span></span><h3>{p.data.title}</h3></a>)}</div>
+</section>

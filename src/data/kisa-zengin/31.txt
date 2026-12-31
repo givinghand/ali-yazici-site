@@ -79,79 +79,79 @@ S Как правила игры, открытые обеим сторонам.
 @en-15620
 tr
 U Sınıf, makine tipine göre seçilir; otomatik istif makinesi en sıkı toleransı ister. Zemin, raf ve makine toleransı birlikte düşünülür.
-N Sınıfı yerleşimle birlikte seçin.
+N Sınıf, taşıma ekipmanına göre seçilir: 100 ve 200 istif makineli, 300 dar koridor araçlı, 400 geniş koridorlu raflardır.
 N Montajda ölçüm raporu isteyin.
 N Zemin sınıfıyla uyumu kontrol edin.
 H Forklift sınıfı rafı otomatik depoda kullanmak.
 O Ölçüm kayıtları teslim dosyasına girer.
 T Doğru sınıf sonradan ayar masrafını önler.
-Q Sınıf 100 nedir? | Yüksek raflı otomatik depo için en sıkı sınıf.
+Q Sınıf 100 ve 200 farkı nedir? | İkisi de istif makineli raftır; 100’de makinenin gözde hassas konumlaması yoktur, 200’de vardır.
 Q Ölçümü kim yapar? | Montaj ekibi, işveren doğrular.
 S Kapı menteşesinin şakulde olması gibi: milimetre kayarsa kapı sürter.
 en
 U The class follows the machine type; automated cranes need the tightest. Floor, rack and machine tolerances are considered together.
-N Choose class with the layout.
+N The class follows the handling equipment: 100 and 200 are crane racking, 300 very narrow aisle, 400 wide aisle.
 N Require a survey report.
 N Check against the floor class.
 H Using a forklift-class rack in an automated store.
 O Survey records go in the handover file.
 T The right class avoids later adjustment cost.
-Q What is class 100? | The tightest, for high-bay automated stores.
+Q Class 100 versus 200? | Both are crane racking; in 100 the crane has no fine positioning at the location, in 200 it has.
 Q Who measures? | Erector, client verifies.
 S Like a door hinge: a few millimetres off and the door drags.
 de
 U Die Klasse richtet sich nach dem Gerät; RBG brauchen die engste. Boden, Regal und Gerät gemeinsam betrachten.
-N Klasse mit dem Layout wählen.
+N Die Klasse folgt dem Fördermittel: 100 und 200 mit RBG, 300 Schmalgang, 400 Breitgang.
 N Messprotokoll fordern.
 N Mit Bodenklasse abgleichen.
 H Staplerklasse im Automatiklager verwenden.
 O Messungen zur Übergabe.
 T Richtige Klasse spart Nacharbeit.
-Q Was ist Klasse 100? | Die engste, für Hochregallager.
+Q Klasse 100 oder 200? | Beide sind RBG-Regale; bei 100 ohne Feinpositionierung am Fach, bei 200 mit.
 Q Wer misst? | Monteur, Bauherr prüft.
 S Wie eine Türangel: wenige Millimeter, und die Tür schleift.
 fr
 U La classe suit la machine ; les transstockeurs exigent la plus stricte. Sol, rack et machine ensemble.
-N Choisir avec le plan.
+N La classe suit l'engin : 100 et 200 à transstockeur, 300 allées très étroites, 400 allées larges.
 N Exigez un relevé.
 N Vérifiez avec la classe du sol.
 H Mettre un rack classe chariot en automatique.
 O Relevés au dossier.
 T La bonne classe évite les réglages.
-Q La classe 100 ? | La plus serrée, grande hauteur.
+Q Classe 100 ou 200 ? | Toutes deux à transstockeur ; en 100 sans positionnement fin à l'alvéole, en 200 avec.
 Q Qui mesure ? | Le monteur, le client contrôle.
 S Comme une charnière : quelques millimètres et la porte frotte.
 es
 U La clase depende de la máquina; el transelevador exige la más estricta. Suelo, estantería y máquina juntos.
-N Elija con el plano.
+N La clase depende del equipo: 100 y 200 con transelevador, 300 pasillo muy estrecho, 400 pasillo ancho.
 N Exija informe de medición.
 N Compruebe con la clase del suelo.
 H Usar clase de carretilla en automático.
 O Mediciones al expediente.
 T La clase correcta evita ajustes.
-Q ¿Clase 100? | La más estricta, gran altura.
+Q ¿Clase 100 o 200? | Ambas con transelevador; en la 100 sin posicionamiento fino en el hueco, en la 200 con él.
 Q ¿Quién mide? | El montador; el cliente verifica.
 S Como una bisagra: milímetros fuera y la puerta roza.
 ar
 U تختار الفئة حسب الآلة، ورافعة التخزين الآلية تحتاج الأشد. تدرس الأرضية والرف والآلة معًا.
-N اختر الفئة مع المخطط.
+N تتبع الفئة معدة المناولة: 100 و200 برافعة التخزين، و300 للممرات الضيقة جدًا، و400 للممرات العريضة.
 N اطلب تقرير قياس.
 N طابقها مع فئة الأرضية.
 H استعمال فئة الرافعة الشوكية في مخزن آلي.
 O تحفظ القياسات في ملف التسليم.
 T الفئة الصحيحة تمنع كلفة الضبط لاحقًا.
-Q ما الفئة 100؟ | الأشد للمستودعات العالية الآلية.
+Q ما الفرق بين الفئتين 100 و200؟ | كلتاهما برافعة تخزين؛ في 100 لا يوجد تموضع دقيق عند الموقع وفي 200 يوجد.
 Q من يقيس؟ | المركب ويتحقق المالك.
 S مثل مفصلة الباب: ميليمترات خطأ فيحتك الباب.
 ru
 U Класс зависит от машины; штабелёру нужен самый строгий. Пол, стеллаж и машину рассматривают вместе.
-N Класс выбирают с планировкой.
+N Класс зависит от техники: 100 и 200 — штабелёры, 300 — узкие проходы, 400 — широкие.
 N Требуйте протокол замеров.
 N Сверьте с классом пола.
 H Ставить класс для погрузчиков в автоматику.
 O Замеры — в сдаточное досье.
 T Верный класс избавляет от переделок.
-Q Класс 100? | Самый строгий, для высотных.
+Q Чем отличаются классы 100 и 200? | Оба — под штабелёр; в 100 нет точного позиционирования у ячейки, в 200 есть.
 Q Кто измеряет? | Монтажник, заказчик проверяет.
 S Как дверная петля: пара миллимеров — и дверь трёт.
 @din-15185

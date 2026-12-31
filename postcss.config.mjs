@@ -14,7 +14,8 @@ const toRem = {
       if (Math.abs(v) < 2) return m;
       const r = `${+(v / 16).toFixed(5)}rem`;
       // Büyük başlıklar (22px üstü) zaten okunur; çarpan yalnız gövde ve etiket boyutlarına
-      return font && v <= 22 ? `calc(${r} * var(--fz, 1))` : r;
+      // En küçük yazı 10px (7.5pt; rem'e çevrilmez): küçük ekranda etiketler okunaksız olmasın
+      return font && v <= 22 ? `max(7.5pt, calc(${r} * var(--fz, 1)))` : r;
     });
   },
 };

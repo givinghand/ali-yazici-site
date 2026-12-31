@@ -1,6 +1,15 @@
 ---
 // Örnek şartname sayfası: metnin tamamı sitede okunur, Word dosyası iner
 import Detay from './Detay.astro';
+import Bitti from './Bitti.astro';
+import MevzuatSon from './MevzuatSon.astro';
+import { MEVZUAT_YAZI } from '../data/mevzuat-yazi';
+import { notHtml } from '../lib/saha-not';
+import { acilirlar } from '../lib/govde';
+import { figur } from '../data/post-images';
+import { fmtDate } from '../data/site';
+import { KONTROL_TARIHI } from '../data/mevzuat';
+import { terimKart } from '../lib/acilir';
 import { SARTNAMELER, sartnameDosya, sartnameYol } from '../data/sartname';
 import { PUBLIC_SITE, PERSON_ID } from '../data/site';
 import { tt, href, type Lang } from '../i18n';
@@ -13,6 +22,18 @@ const metin = s.bolum.map((b) => ({ id: b.id, ad: T(b.ad[0], b.ad[1]), m: b.m.ma
 const dk = Math.max(1, Math.round(metin.flatMap((b) => b.m).join(' ').split(/\s+/).length / 180));
 const url = PUBLIC_SITE + href(sartnameYol(s), lang) + '/';
 const ld = [{ '@type': 'DigitalDocument', '@id': url + '#dosya', name: ad, description: ozet, url, encodingFormat: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', encoding: { '@type': 'MediaObject', contentUrl: PUBLIC_SITE + dosya }, inLanguage: lang === 'tr' ? 'tr-TR' : 'en-GB', isAccessibleForFree: true, author: { '@id': PERSON_ID } }];
+const veri = MEVZUAT_YAZI[s.id as 'kaba' | 'celik'];
+const sorular = veri.sorular.map(([q, a]) => [T(q[0], q[1]), T(a[0], a[1])] as [string, string]);
+const not = (i: number) => notHtml(veri.notlar[i][0], T(veri.notlar[i][1][0], veri.notlar[i][1][1]), lang);
+// Bölümlerin arasına girenler: görsel, saha notu, kısa örnek (iki not yan yana gelmez)
+const AD_ORNEK = T('Kısa örnek', 'Short example');
+const ARA: Record<number, string> = {
+  1: figur(veri.gorsel, 0, lang), 2: not(0), 3: `<aside class="anlati" aria-label="${AD_ORNEK}"><p>${T(veri.ornek[0], veri.ornek[1])}</p></aside>`, 4: figur(veri.gorsel, 1, lang), 5: not(1), 7: not(2), 8: figur(veri.gorsel, 2, lang),
+};
+const hataAd = T('Sık yapılan hatalar', 'Common mistakes');
+const hatalar = acilirlar(`<h2>${hataAd}</h2><ul>${veri.hatalar.map((h) => `<li>${T(h[0], h[1])}</li>`).join('')}</ul>`).replace('<h2>', '<h2 id="hatalar">');
+const onceki = SARTNAMELER[SARTNAMELER.indexOf(s) - 1], sonraki = SARTNAMELER[SARTNAMELER.indexOf(s) + 1];
+const bag = (x: typeof s) => [T(x.ad[0], x.ad[1]), href(sartnameYol(x), lang)] as [string, string];
 const ILGILI: Record<string, [string, string][]> = {
   kaba: [[T('Beton, donatı ve kalıp maliyeti aracı', 'Structural frame cost tool'), href('/araclar/kaba-yapi-maliyet', lang)], [T('Beton döküm onay formu', 'Concrete pour approval form'), href('/sablonlar/beton-dokum-onay-formu', lang)], [T('Eksik ve kusur listesi', 'Snag list'), href('/sablonlar/eksik-kusur-listesi', lang)]],
   celik: [[T('Montaj teklifi karşılaştırma', 'Comparing erection bids'), href('/yazilar/montaj-teklifi-karsilastirma', lang)], [T('Hakediş icmal şablonu', 'Payment summary template'), href('/sablonlar/hakedis-icmal-sablonu', lang)]],
@@ -20,9 +41,13 @@ const ILGILI: Record<string, [string, string][]> = {
 ---
 <Detay lang={lang} variant="posts" title={ad} h1={ad} description={`${ozet} ${T('Ücretsiz Word dosyası.', 'Free Word file.')}`} lede={ozet}
   crumbs={[[T('Mevzuat', 'Codes'), href('/mevzuat', lang)], [ad]]} meta={[[T('Proje', 'Sheet'), `F-${s.id === 'kaba' ? 101 : 102}`], [T('Tür', 'Type'), 'Word (.docx)'], [T('Bölüm', 'Sections'), String(metin.length)], [T('Dil', 'Language'), T('Türkçe', 'English')]]}
-  ld={ld} yazi={{ dk, bolum: metin.map((b) => [b.id, b.ad] as [string, string]), sss: T('Sorular', 'Questions') }}
-  yan={[{ ad: T('Mevzuat', 'Codes'), link: [...diger.map((x) => [T(x.ad[0], x.ad[1]), href(sartnameYol(x), lang)] as [string, string]), [T('Yönetmelikler ve standartlar', 'Codes and standards'), href('/mevzuat', lang)]] }, { ad: T('Birlikte okunanlar', 'Read together'), link: ILGILI[s.id] }]}>
+  ld={ld} faq={sorular} kisa={T(veri.cevap[0], veri.cevap[1])} tarih={fmtDate(new Date(KONTROL_TARIHI), lang)}
+  yazi={{ dk, bolum: [...metin.map((b) => [b.id, b.ad] as [string, string]), ['hatalar', T('Hatalar', 'Mistakes')]], sss: T('Sorular', 'Questions') }}
+  yan={[{ ad: T('Mevzuat', 'Codes'), link: [...diger.map((x) => [T(x.ad[0], x.ad[1]), href(sartnameYol(x), lang)] as [string, string]), [T('Yönetmelikler ve standartlar', 'Codes and standards'), href('/mevzuat', lang)]] }, { ad: T('Birlikte okunanlar', 'Read together'), link: ILGILI[s.id] }, { ad: T('Sözlükten', 'From the glossary'), link: veri.terim.map((t) => [terimKart(t, lang).ad, terimKart(t, lang).h] as [string, string]) }]}>
   <p>{T('Köşeli parantezli alanları kendi işinize göre doldurun. Metin örnektir; imzalamadan önce projenize ve sözleşmenize göre kontrol ettirin.', 'Fill in the fields in square brackets. This is a sample; have it checked against your design and contract before signing.')}</p>
   <p class="dt-ind"><a class="btn red" href={dosya} download>{T('Word indir ↓', 'Download Word ↓')}</a><small class="dt-not">{T('Ücretsizdir. İndirilen dosya Türkçedir.', 'Free. The downloaded file is in English.')}</small></p>
-  {metin.map((b, i) => <Fragment><h2 id={b.id}>{b.ad}</h2><ol start={1}>{b.m.map((m) => <li>{m}</li>)}</ol></Fragment>)}
+  {metin.map((b, i) => <Fragment><h2 id={b.id}>{b.ad}</h2><ol>{b.m.map((m) => <li>{m}</li>)}</ol><Fragment set:html={ARA[i] || ''} /></Fragment>)}
+  <Fragment set:html={hatalar} />
+  <Bitti slot="bitti" lang={lang} kod={`F-${s.id === 'kaba' ? 101 : 102}`} ozet={[[metin.length, T('bölüm', 'sections')], [dk, T('dk okuma', 'min read')]]} kopru={[{ h: dosya, tur: T('Şartname', 'Specification'), ad: T('Word indir', 'Download Word'), indir: true }]} sira={sonraki ? { h: href(sartnameYol(sonraki), lang), ad: T(sonraki.ad[0], sonraki.ad[1]) } : { h: href('/mevzuat', lang), ad: T('Yönetmelikler ve standartlar', 'Codes and standards') }} />
+  <MevzuatSon slot="son" lang={lang} veri={veri} once={onceki && bag(onceki)} sonra={sonraki && bag(sonraki)} />
 </Detay>

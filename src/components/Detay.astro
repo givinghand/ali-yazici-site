@@ -11,10 +11,10 @@ import { seyrelt } from '../lib/sayfa-sirasi';
 import { ekBul, ekBolum, ekSoru, ekBag } from '../lib/ek';
 import Author from './Author.astro';
 import { PUBLIC_SITE, PERSON_ID } from '../data/site';
-import { tt, locale, type Lang } from '../i18n';
+import { tt, locale, href, type Lang } from '../i18n';
 type Link = [string, string];
-interface Props { lang: Lang; title: string; description: string; h1: string; lede: string; crumbs: [string, string?][]; meta: [string, string][]; variant?: 'posts' | 'post' | 'tools' | 'tool' | 'pubs' | 'pub'; faq?: [string, string][]; dinle?: boolean; ld?: object[]; yan?: { ad: string; link: Link[] }[]; image?: string; yazi?: { dk: number; bolum: [string, string][]; sss: string } }
-const { lang, title, description, h1, lede, crumbs, meta, variant = 'post', faq: kendiSorulari = [], ld = [], yan = [], image, dinle = false, yazi } = Astro.props;
+interface Props { lang: Lang; title: string; description: string; h1: string; lede: string; crumbs: [string, string?][]; meta: [string, string][]; variant?: 'posts' | 'post' | 'tools' | 'tool' | 'pubs' | 'pub'; faq?: [string, string][]; dinle?: boolean; ld?: object[]; yan?: { ad: string; link: Link[] }[]; image?: string; yazi?: { dk: number; bolum: [string, string][]; sss: string }; kisa?: string; tarih?: string }
+const { lang, title, description, h1, lede, crumbs, meta, variant = 'post', faq: kendiSorulari = [], ld = [], yan = [], image, dinle = false, yazi, kisa, tarih } = Astro.props;
 const T = tt(lang);
 const ek = ekBul(Astro.url.pathname), faq = [...kendiSorulari, ...ekSoru(ek)];
 const url = PUBLIC_SITE + Astro.url.pathname.replace(/\/?$/, '/');
@@ -38,14 +38,16 @@ const toc: Link[] = yazi ? [...yazi.bolum, ...(faq.length ? [['sss', yazi.sss] a
     <Crumbs lang={lang} items={crumbs} />
     <h1 style="font-size:clamp(34px,5.4vw,72px)">{hece(h1, lang)}</h1>
     <p class="lede">{lede}</p>
-    {yazi && <div class="meta dt-meta"><span>{yazi.dk} {T('dk okuma', 'min read')}</span><button type="button" class="ls-go" data-listen-go hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>{T('Sesli dinle', 'Listen')}</button></div>}
+    {yazi && <div class="meta dt-meta">{tarih && <span>{tarih}</span>}<span>{yazi.dk} {T('dk okuma', 'min read')}</span><button type="button" class="ls-go" data-listen-go hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>{T('Sesli dinle', 'Listen')}</button></div>}
+    {yazi && <div class="dimline" style="margin-top:32px"><span><a href={href('/hakkimda', lang)} rel="author">Ali K. Yazıcı</a> · {T('İnşaat Mühendisi', 'Civil Engineer')}</span></div>}
     <slot name="ust" />
   </header>
   </PageStage>
   {yazi ? (
     <div class:list={['wrap dt yazi', !yanVar && 'tek']}>
       <article>
-        <Listen lang={lang} mins={yazi.dk} read=".phead h1|.phead .lede|.dt-m" />
+        <Listen lang={lang} mins={yazi.dk} read=".phead h1|.phead .lede|.qa p|.dt-m" />
+        {kisa && <aside class="article qa" aria-label={T('Kısa cevap', 'Short answer')}><p class="kicker">{T('Kısa cevap', 'Short answer')}</p><p>{kisa}</p></aside>}
         <nav class="article ptoc" aria-label={T('İçindekiler', 'Contents')}>
           <p class="kicker">{T('İçindekiler', 'Contents')}</p>
           <ol>{toc.map(([id, ad]) => <li><a href={`#${id}`}><span>{ad}</span></a></li>)}</ol>

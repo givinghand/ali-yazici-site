@@ -1,0 +1,29 @@
+---
+// Mevzuat sayfalarının yazı sonu: etiketler, sözlük terimleri, ilgili yazılar ve önceki / sıradaki sayfa (yazı sayfalarındaki düzen)
+import Kart from './Kart.astro';
+import { terimKart } from '../lib/acilir';
+import { yaziListe, adi } from '../lib/yazi';
+import { konuAd } from '../lib/konu';
+import { readMins } from '../data/site';
+import { tt, href, type Lang } from '../i18n';
+import type { MevzuatYazi } from '../data/mevzuat-yazi';
+interface Props { lang: Lang; veri: MevzuatYazi; once?: [string, string]; sonra?: [string, string] }
+const { lang, veri, once, sonra } = Astro.props;
+const T = tt(lang);
+const liste = await yaziListe(lang);
+const ilgili = veri.yazi.map((id) => liste.find((p) => adi(p.id) === id)!).filter(Boolean);
+---
+<ul class="chips">{veri.etiket.map((e) => <li>#{T(e[0], e[1])}</li>)}</ul>
+<p class="pguide"><a class="link" href={href('/mevzuat', lang)}>{T('Yönetmelik, standart ve şartnamelerin tamamı', 'All codes, standards and specifications')}</a> · <a class="link" href={href('/sozluk', lang)}>{T('İnşaat sözlüğü', 'Construction management glossary')}</a></p>
+<section class="related">
+  <p class="kicker">{T('Bu sayfayla ilgili sözlük terimleri', 'Glossary terms for this page')}</p>
+  <div class="kk-liste yazi">{veri.terim.map((id) => <Kart {...terimKart(id, lang)} />)}</div>
+</section>
+<section class="related">
+  <p class="kicker">{T('İlgili yazılar', 'Related posts')}</p>
+  <div class="rel-grid">{ilgili.map((p) => <a class="post" href={href(`/yazilar/${p.id}`, lang)}><span class="meta"><b>{konuAd(p.id, lang)}</b><span>{readMins(p.body!)} {T('dk', 'min')}</span></span><h3>{p.data.title}</h3></a>)}</div>
+</section>
+<div style="display:flex;justify-content:space-between;gap:24px;margin-top:40px;padding-top:24px;border-top:1.5px solid var(--ink);flex-wrap:wrap">
+  {once ? <a class="more geri" href={once[1]}>← {once[0]}</a> : <span></span>}
+  {sonra ? <a class="more" href={sonra[1]}>{sonra[0]}</a> : <a class="more" href={href('/yazilar', lang)}>{T('Tüm yazılar', 'All posts')}</a>}
+</div>

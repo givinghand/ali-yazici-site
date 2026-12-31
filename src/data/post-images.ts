@@ -24,6 +24,12 @@ export function postImageList(id: string, lang: Lang) {
   return imgs.map((im) => ({ url: `${dosya(im, lang)}.webp`, alt: altMetin(im, lang), w: im.w, h: im.h }));
 }
 
+// Tek bir görseli yazılardaki çerçeveyle verir (mevzuat sayfaları, yazıların fotoğraflarını kullanır)
+export function figur(id: string, i: number, lang: Lang) {
+  const im = (data[adi(id)] || []).filter((x) => !x.sabit)[i];
+  return im ? `<figure class="pimg" data-fx="${FX[(hash(id) + i) % FX.length]}" data-noix><div class="pimg-f"><img src="${dosya(im, lang)}.webp" srcset="${dosya(im, lang)}-800.webp 800w, ${dosya(im, lang)}.webp 1600w" sizes="(max-width: 860px) 100vw, 820px" alt="${esc(altMetin(im, lang))}" width="${im.w}" height="${im.h}" loading="lazy" decoding="async"></div></figure>` : '';
+}
+
 export function withPostImages(html: string, id: string, lang: Lang) {
   const slug = adi(id);
   const imgs = (data[slug] || []).filter((im) => !im.sabit);

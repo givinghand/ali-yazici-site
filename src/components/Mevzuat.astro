@@ -1,8 +1,13 @@
 ---
 // Mevzuat ana sayfası: yönetmelikler, standartlar, şartnameler ve örnek şartname dosyaları
-import Base from '../layouts/Base.astro';
-import PageStage from './PageStage.astro';
-import Crumbs from './Crumbs.astro';
+import Detay from './Detay.astro';
+import Bitti from './Bitti.astro';
+import MevzuatSon from './MevzuatSon.astro';
+import { MEVZUAT_YAZI } from '../data/mevzuat-yazi';
+import { notHtml } from '../lib/saha-not';
+import { acilirlar } from '../lib/govde';
+import { figur } from '../data/post-images';
+import { terimKart } from '../lib/acilir';
 import { E } from '../lib/cumle';
 import { BOLUMLER, KONTROL_TARIHI, type Kayit } from '../data/mevzuat';
 import { SARTNAMELER, sartnameDosya, sartnameYol } from '../data/sartname';
@@ -18,20 +23,22 @@ const title = T('İnşaat Yönetmelikleri, Standartlar ve Şartnameler', 'Constr
 const description = T('TBDY 2018, çelik ve yangın yönetmelikleri, TS ve FEM standartları, bakanlık ve İLBANK şartnameleri: resmî indirme bağlantıları ve örnek şartnameler.', 'Turkish building codes, TS and FEM standards, ministry and agency specifications with official download links and sample specifications.');
 const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': url, url, name: title, description, inLanguage: locale(lang), author: { '@id': PERSON_ID },
   hasPart: SARTNAMELER.map((s) => ({ '@type': 'DigitalDocument', name: T(s.ad[0], s.ad[1]), url: PUBLIC_SITE + href(sartnameYol(s), lang) + '/', isAccessibleForFree: true })) };
+const veri = MEVZUAT_YAZI.mevzuat;
+const sorular = veri.sorular.map(([q, a]) => [T(q[0], q[1]), T(a[0], a[1])] as [string, string]);
+const not = (i: number) => notHtml(veri.notlar[i][0], T(veri.notlar[i][1][0], veri.notlar[i][1][1]), lang);
+const ornek = `<aside class="anlati" aria-label="${T('Kısa örnek', 'Short example')}"><p>${T(veri.ornek[0], veri.ornek[1])}</p></aside>`;
+const hataAd = T('Sık yapılan hatalar', 'Common mistakes');
+const hatalar = acilirlar(`<h2>${hataAd}</h2><ul>${veri.hatalar.map((h) => `<li>${T(h[0], h[1])}</li>`).join('')}</ul>`).replace('<h2>', '<h2 id="hatalar">');
+const ARA = [not(0) + figur(veri.gorsel, 0, lang), not(1) + figur(veri.gorsel, 1, lang), not(2) + figur(veri.gorsel, 2, lang)];
+const metinSay = [...veri.hatalar, ...veri.sorular.flat(), veri.cevap, ...BOLUMLER.flatMap((b) => b.gruplar.flatMap((g) => g.kayit.map((k) => k.acik)))].map((m) => T(m[0], m[1])).join(' ').split(/\s+/).length;
+const dk = Math.max(1, Math.round(metinSay / 180));
+const bolum: [string, string][] = [['ornek', T('Örnekler', 'Samples')], ...BOLUMLER.map((b) => [b.id, T(b.ad[0], b.ad[1])] as [string, string]), ['hatalar', T('Hatalar', 'Mistakes')]];
 ---
-<Base lang={lang} title={title} description={description} darkTop>
-  <PageStage lang={lang} variant="posts" meta={[[T('Proje', 'Sheet'), 'F-100'], [T('Bağlantı', 'Links'), String(say)], [T('Örnek şartname', 'Sample specifications'), String(SARTNAMELER.length)], [T('Derleme', 'Updated'), fmtDate(new Date(KONTROL_TARIHI), lang)]]}>
-  <header class="phead wrap">
-    <Crumbs lang={lang} items={[[T('Mevzuat', 'Codes')]]} />
-    <h1>{T('Yönetmelikler, standartlar ve şartnameler', 'Codes, standards and specifications')}</h1>
-    <p class="lede">{T('Betonarme, çelik ve otomatik depo işlerinde başvurulan belgeler tek sayfada. Bağlantılar belgeyi yayımlayan kurumun adresine gider.', 'The documents used in concrete, steel and automated warehouse works, on one page. Links go to the publisher of each document.')}</p>
-  </header>
-  </PageStage>
-  <section class="wrap mv">
-    <nav class="mv-ic" aria-label={T('İçindekiler', 'Contents')}>
-      {BOLUMLER.map((b) => <a href={`#${b.id}`}>{T(b.ad[0], b.ad[1])}</a>)}
-      <a href="#ornek">{T('Örnek şartnameler', 'Sample specifications')}</a>
-    </nav>
+<Detay lang={lang} variant="posts" title={title} description={description} h1={T('Yönetmelikler, standartlar ve şartnameler', 'Codes, standards and specifications')}
+  lede={T('Betonarme, çelik ve otomatik depo işlerinde başvurulan belgeler tek sayfada. Bağlantılar belgeyi yayımlayan kurumun adresine gider.', 'The documents used in concrete, steel and automated warehouse works, on one page. Links go to the publisher of each document.')}
+  crumbs={[[T('Mevzuat', 'Codes')]]} meta={[[T('Proje', 'Sheet'), 'F-100'], [T('Bağlantı', 'Links'), String(say)], [T('Örnek şartname', 'Sample specifications'), String(SARTNAMELER.length)], [T('Derleme', 'Updated'), fmtDate(new Date(KONTROL_TARIHI), lang)]]}
+  faq={sorular} ld={[ld]} kisa={T(veri.cevap[0], veri.cevap[1])} tarih={fmtDate(new Date(KONTROL_TARIHI), lang)} yazi={{ dk, bolum, sss: T('Sorular', 'Questions') }}
+  yan={[{ ad: T('Örnek şartnameler', 'Sample specifications'), link: SARTNAMELER.map((x) => [T(x.ad[0], x.ad[1]), href(sartnameYol(x), lang)] as [string, string]) }, { ad: T('Sözlükten', 'From the glossary'), link: veri.terim.map((t) => [terimKart(t, lang).ad, terimKart(t, lang).h] as [string, string]) }]}>
     <h2 id="ornek">{T('Örnek şartnameler', 'Sample specifications')}</h2>
     <p class="mv-not">{T('Kendi işinize göre düzenleyebileceğiniz Word dosyaları. Sitede okuyabilir ya da indirebilirsiniz.', 'Word files you can adapt to your own job. Read them here or download them.')}</p>
     <ul class="mv-or">
@@ -44,7 +51,8 @@ const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id':
         </li>
       ))}
     </ul>
-    {BOLUMLER.map((b) => (
+    <Fragment set:html={ornek} />
+    {BOLUMLER.map((b, i) => (
       <Fragment>
         <h2 id={b.id}>{T(b.ad[0], b.ad[1])}</h2>
         {b.gruplar.map((g) => (
@@ -66,20 +74,17 @@ const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id':
             </ul>
           </section>
         ))}
+        <Fragment set:html={ARA[i]} />
       </Fragment>
     ))}
-    <p class="gd-end"><a class="more" href={href('/yazilar', lang)}>{T('Yazılar: metraj, hakediş, iş programı ve maliyet', 'Posts on take-off, payments, scheduling and cost')}</a></p>
-  </section>
-  <p class="fine wrap">{T(`Bağlantılar ${fmtDate(new Date(KONTROL_TARIHI), lang)} tarihinde derlendi. Sözleşme ve hesapta belgenin yürürlükteki son halini esas alın.`, E`Links were compiled on ${fmtDate(new Date(KONTROL_TARIHI), lang)}. For contracts and design, rely on the latest version in force.`)}</p>
-  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
-</Base>
+    <p class="dt-not">{T(`Bağlantılar ${fmtDate(new Date(KONTROL_TARIHI), lang)} tarihinde derlendi. Sözleşme ve hesapta belgenin yürürlükteki son halini esas alın.`, E`Links were compiled on ${fmtDate(new Date(KONTROL_TARIHI), lang)}. For contracts and design, rely on the latest version in force.`)}</p>
+    <Fragment set:html={hatalar} />
+  <Bitti slot="bitti" lang={lang} kod="F-100" ozet={[[bolum.length, T('bölüm', 'sections')], [dk, T('dk okuma', 'min read')]]} sira={{ h: href(sartnameYol(SARTNAMELER[0]), lang), ad: T(SARTNAMELER[0].ad[0], SARTNAMELER[0].ad[1]) }} />
+  <MevzuatSon slot="son" lang={lang} veri={veri} sonra={[T(SARTNAMELER[0].ad[0], SARTNAMELER[0].ad[1]), href(sartnameYol(SARTNAMELER[0]), lang)]} />
+</Detay>
 
 <style>
-  .mv { padding-bottom: clamp(48px, 7vw, 96px) }
-  .mv-ic { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px }
-  .mv-ic a { padding: 8px 16px; border: 1.5px solid var(--acc-ink); border-radius: var(--kose); background: var(--paper); text-decoration: none; font-weight: 700; font-size: 15px }
-  .mv h2 { font-size: clamp(26px, 3.2vw, 40px); margin: 48px 0 12px; scroll-margin-top: 96px }
-  .mv-g h3 { font-size: clamp(19px, 2vw, 24px); margin: 28px 0 12px; scroll-margin-top: 96px }
+  .mv-g h3 { margin-top: 28px }
   .mv-not { margin: 0 0 14px; font-size: 14.5px; line-height: 1.5; color: var(--ink-2); max-width: 80ch }
   .mv-or, .mv-l { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px }
   .mv-or { grid-template-columns: repeat(2, minmax(0, 1fr)) }

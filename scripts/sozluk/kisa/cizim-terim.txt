@@ -353,3 +353,6 @@ fat: fat sat kullanilabilirlik
 mtbf: mtbf mttr oee kpi
 urs: urs fds icd itp
 tco: capex opex tco roi
+sku: sku lot-numarasi sscc asn
+abc-xyz: abc-analizi xyz-analizi fefo
+gtp: goods-to-person pick-to-light put-to-light batch-picking

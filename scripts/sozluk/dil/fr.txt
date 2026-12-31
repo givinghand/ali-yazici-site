@@ -304,3 +304,6 @@ fat: FAT ; En usine ; SAT ; Sur site ; Disponibilité ; En exploitation ; Chaque
 mtbf: MTBF ; Temps moyen entre deux pannes ; MTTR ; Temps moyen de réparation ; TRS ; Disponibilité × cadence × qualité ; KPI ; Principal indicateur suivi ; Définir d'abord, mesurer ensuite ; Indicateurs de maintenance
 urs: URS ; Ce que veut l'utilisateur ; FDS ; Comment le système fonctionne ; ICD ; Interfaces entre systèmes ; ITP ; Quoi contrôler et quand ; Chaque document s'appuie sur le précédent ; Documents de projet
 tco: CAPEX ; Investissement initial ; OPEX ; Coût d'exploitation annuel ; TCO ; Coût total sur la durée de vie ; ROI ; Retour sur investissement ; Décider sur le coût global ; Termes de coût
+sku: SKU ; Référence suivie en stock ; Lot ; Même série de fabrication ; SSCC ; Numéro d'une palette ou d'un colis ; ASN ; Avis d'expédition ; Bonne identité, bon emplacement ; Identités de stock
+abc-xyz: ABC ; Classe selon la rotation ; XYZ ; Classe selon la régularité ; FEFO ; La date la plus proche sort d'abord ; AX ; Rapide et régulier : près de la sortie ; Actualisez avec les données ; Classement du stock
+gtp: GTP ; La marchandise vient au préparateur ; Pick-to-light ; Un voyant montre où prendre ; Put-to-light ; Un voyant montre où déposer ; Lot ; Plusieurs commandes ensemble ; Moins de marche, moins d'erreurs ; Préparation de commandes

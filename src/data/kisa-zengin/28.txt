@@ -1,0 +1,858 @@
+@lot-numarasi
+tr
+U Lot numarası geri çağırma ve kalite takibinde hangi ürünlerin etkilendiğini gösterir. WMS stoku ürün koduyla birlikte lota göre de tutar.
+N Lotu etikete yazdırın.
+N Karışık lot kuralını belirleyin.
+N Son tarihi lotla bağlayın.
+H Farklı lotları aynı göze işaretsiz koymak.
+O Lot hareketleri kayıtta kalır.
+T Lot takibi, bozuk ürünü tüm stok yerine dar grupta aramayı sağlar.
+Q SKU ile farkı? | SKU ürünü, lot partiyi gösterir.
+Q Ne zaman şart? | Gıda, ilaç ve kimyada.
+S Aynı fırından çıkan ekmeklerin saati gibi.
+en
+U It shows which goods are affected in recalls and quality checks. The WMS keeps stock by lot as well as SKU.
+N Print the lot on the label.
+N Set a rule for mixed lots.
+N Link expiry to the lot.
+H Putting different lots unmarked in one slot.
+O Keep lot movements on record.
+T Lot tracking limits a defect search to a small group.
+Q Difference from SKU? | SKU names the product, lot the batch.
+Q When is it essential? | Food, drugs and chemicals.
+S Like the bake time of loaves from one oven.
+de
+U Sie zeigt bei Rückrufen die betroffene Ware. Das WMS führt Bestand nach Artikel und Charge.
+N Charge aufs Etikett drucken.
+N Regel für Mischchargen festlegen.
+N Verfallsdatum an die Charge binden.
+H Chargen ungekennzeichnet mischen.
+O Chargenbewegungen protokollieren.
+T Rückverfolgung grenzt die Suche auf wenige Teile ein.
+Q Unterschied zur SKU? | SKU ist das Produkt, Charge die Serie.
+Q Wann Pflicht? | Lebensmittel, Pharma, Chemie.
+S Wie die Backzeit der Brote aus einem Ofen.
+fr
+U Il indique les produits touchés lors d'un rappel. Le WMS gère le stock par référence et par lot.
+N Imprimez le lot sur l'étiquette.
+N Fixez la règle des lots mélangés.
+N Liez la date limite au lot.
+H Mélanger des lots sans repère.
+O Gardez la trace des mouvements.
+T La traçabilité limite la recherche d'un défaut.
+Q Différence avec la SKU ? | La SKU désigne le produit, le lot la série.
+Q Quand est-il obligatoire ? | Alimentaire, pharma, chimie.
+S Comme l'heure de cuisson des pains d'une même fournée.
+es
+U Muestra qué mercancía afecta una retirada. El SGA lleva el stock por referencia y lote.
+N Imprima el lote en la etiqueta.
+N Fije regla para lotes mezclados.
+N Vincule la caducidad al lote.
+H Mezclar lotes sin marcar.
+O Registre los movimientos.
+T La trazabilidad acota la búsqueda de un defecto.
+Q ¿Diferencia con SKU? | SKU es el producto, lote la serie.
+Q ¿Cuándo es imprescindible? | Alimentos, fármacos y químicos.
+S Como la hora de horneado de una misma hornada.
+ar
+U يبين البضاعة المتأثرة عند السحب، ويحفظ WMS المخزون بالرمز واللوت معًا.
+N اطبع اللوت على الملصق.
+N ضع قاعدة لخلط اللوتات.
+N اربط الصلاحية باللوت.
+H خلط لوتات مختلفة دون تمييز.
+O سجل حركات اللوت.
+T التتبع يحصر البحث عن العيب في مجموعة صغيرة.
+Q ما الفرق عن SKU؟ | الأول للمنتج واللوت للدفعة.
+Q متى يلزم؟ | الغذاء والدواء والكيمياء.
+S مثل ساعة خبز أرغفة من فرن واحد.
+ru
+U Показывает затронутый товар при отзыве. WMS учитывает запас по артикулу и партии.
+N Печатайте партию на этикетке.
+N Задайте правило смешанных партий.
+N Свяжите срок годности с партией.
+H Смешивать партии без пометки.
+O Сохраняйте историю движений.
+T Прослеживаемость сужает поиск брака.
+Q Отличие от SKU? | SKU — товар, партия — серия.
+Q Когда обязательна? | Пища, лекарства, химия.
+S Как время выпечки хлеба из одной закладки.
+@sscc
+tr
+U SSCC, GS1 sisteminde lojistik birimi tanımlar. Depo ve nakliyeci aynı numarayı okuyarak paleti izler.
+N Numarayı tekrar kullanmayın.
+N Barkod baskı kalitesini kontrol edin.
+N ASN ile eşleştirin.
+H Her firmanın kendi iç numarasını kullanması.
+O Okunamayan etiket girişte ayrılır.
+T Tek etiketle yeniden etiketleme işi ortadan kalkar.
+Q Kaç hane? | 18.
+Q İçinde ne yazar? | Yalnız birimin kimliği; içerik sistemdedir.
+S Kargo takip numarası gibi: kutuda ne olduğu değil hangi kutu olduğu yazar.
+en
+U In the GS1 system it identifies a logistic unit. Warehouse and carrier track the pallet by the same number.
+N Never reuse a number.
+N Check print quality.
+N Match it with the ASN.
+H Each firm using its own internal number.
+O Unreadable labels are set aside at inbound.
+T One label removes relabelling work.
+Q How many digits? | 18.
+Q What is in it? | Only identity; contents sit in the system.
+S Like a parcel tracking number: it says which box, not what is inside.
+de
+U Im GS1-System kennzeichnet sie eine Logistikeinheit. Lager und Spedition verfolgen dieselbe Nummer.
+N Nummern nie wiederverwenden.
+N Druckqualität prüfen.
+N Mit dem Lieferavis abgleichen.
+H Jede Firma nutzt eigene Nummern.
+O Unlesbare Etiketten im Eingang aussondern.
+T Ein Etikett erspart Umetikettieren.
+Q Wie viele Stellen? | 18.
+Q Was steht darin? | Nur die Identität; Inhalt liegt im System.
+S Wie eine Paketnummer: welche Kiste, nicht was drin ist.
+fr
+U Dans GS1, il identifie une unité logistique. Entrepôt et transporteur suivent le même numéro.
+N Ne réutilisez pas un numéro.
+N Contrôlez l'impression.
+N Rapprochez-le de l'ASN.
+H Chaque entreprise garde son numéro interne.
+O Les étiquettes illisibles sont écartées à l'entrée.
+T Une seule étiquette évite le réétiquetage.
+Q Combien de chiffres ? | 18.
+Q Que contient-il ? | Seulement l'identité ; le contenu est dans le système.
+S Comme un numéro de suivi : quel colis, pas son contenu.
+es
+U En GS1 identifica una unidad logística. Almacén y transportista siguen el mismo número.
+N No reutilice números.
+N Revise la impresión.
+N Cruce con el ASN.
+H Cada empresa con su número interno.
+O Las etiquetas ilegibles se apartan en recepción.
+T Una sola etiqueta evita reetiquetar.
+Q ¿Cuántas cifras? | 18.
+Q ¿Qué contiene? | Solo la identidad; el contenido está en el sistema.
+S Como un número de seguimiento: qué caja, no qué lleva.
+ar
+U يعرف الوحدة اللوجستية في نظام GS1، ويتتبعها المستودع والناقل بالرقم نفسه.
+N لا تعد استخدام الرقم.
+N افحص جودة الطباعة.
+N طابقه مع ASN.
+H استخدام كل شركة رقمها الداخلي.
+O تعزل الملصقات غير المقروءة عند الاستلام.
+T ملصق واحد يلغي إعادة اللصق.
+Q كم خانة؟ | 18.
+Q ماذا يحوي؟ | الهوية فقط والمحتوى في النظام.
+S مثل رقم تتبع الطرد: أي صندوق لا ما فيه.
+ru
+U В системе GS1 обозначает логистическую единицу. Склад и перевозчик отслеживают один номер.
+N Не используйте номер повторно.
+N Проверяйте качество печати.
+N Сверяйте с ASN.
+H Каждая фирма ведёт свой номер.
+O Нечитаемые этикетки отделяют на приёмке.
+T Одна этикетка избавляет от переклейки.
+Q Сколько знаков? | 18.
+Q Что внутри? | Только идентификатор, состав — в системе.
+S Как трек-номер: какая коробка, а не что в ней.
+@asn
+tr
+U ASN hangi paletin hangi ürünü ve lotu taşıdığını önceden bildirir. WMS kabulü hazırlar ve rampada okuma yeterli olur.
+N SSCC ile eşleştirin.
+N Tedarikçiyle biçimi sözleşmeye yazın.
+N Farkları aynı gün kapatın.
+H Kâğıt irsaliyeyi elle girmek.
+O Sapma kayıt altına alınır.
+T Ön bildirim rampa süresini ve sayım hatasını azaltır.
+Q İrsaliyeden farkı? | Elektroniktir ve mal gelmeden ulaşır.
+Q Zorunlu mu? | Sözleşmeyle istenebilir.
+S Misafir geleceğini haber verirse sofrayı önceden kurarsınız.
+en
+U It tells which pallet carries which product and lot. The WMS prepares receipt and a scan at the dock is enough.
+N Match with SSCC.
+N Fix the format with suppliers.
+N Close differences the same day.
+H Typing paper notes by hand.
+O Deviations are logged.
+T Advance notice cuts dock time and counting errors.
+Q Difference from a delivery note? | It is electronic and arrives before the goods.
+Q Mandatory? | Can be required by contract.
+S When guests phone ahead, the table is ready.
+de
+U Es nennt Palette, Artikel und Charge. Das WMS bereitet den Eingang vor, an der Rampe reicht ein Scan.
+N Mit SSCC verknüpfen.
+N Format mit Lieferanten vereinbaren.
+N Abweichungen am selben Tag klären.
+H Lieferscheine abtippen.
+O Abweichungen protokollieren.
+T Das Avis verkürzt die Rampenzeit und senkt Zählfehler.
+Q Unterschied zum Lieferschein? | Elektronisch und vor der Ware da.
+Q Pflicht? | Vertraglich vereinbar.
+S Meldet sich der Gast an, ist der Tisch gedeckt.
+fr
+U Il indique palette, produit et lot. Le WMS prépare la réception, un scan à quai suffit.
+N Reliez au SSCC.
+N Fixez le format avec le fournisseur.
+N Soldez les écarts le jour même.
+H Ressaisir le bon papier.
+O Les écarts sont consignés.
+T L'avis réduit le temps à quai et les erreurs.
+Q Différence avec le bon de livraison ? | Électronique et reçu avant la marchandise.
+Q Obligatoire ? | Peut l'être par contrat.
+S Quand l'invité prévient, la table est prête.
+es
+U Indica palé, producto y lote. El SGA prepara la recepción y basta leer en el muelle.
+N Cruce con SSCC.
+N Fije el formato con proveedores.
+N Cierre diferencias el mismo día.
+H Teclear el albarán en papel.
+O Las desviaciones quedan registradas.
+T El aviso acorta el muelle y reduce errores.
+Q ¿Diferencia con el albarán? | Es electrónico y llega antes.
+Q ¿Obligatorio? | Puede exigirse en contrato.
+S Si el invitado avisa, la mesa ya está puesta.
+ar
+U يبين أي طبلية تحمل أي منتج ولوت، فيجهز WMS الاستلام ويكفي مسح على الرصيف.
+N اربطه بـ SSCC.
+N اتفق على الصيغة مع المورد.
+N أغلق الفروق في اليوم نفسه.
+H إدخال سند الورق يدويًا.
+O تسجل الانحرافات.
+T الإشعار يقصر وقت الرصيف ويقلل أخطاء العد.
+Q ما الفرق عن سند التسليم؟ | إلكتروني ويصل قبل البضاعة.
+Q هل هو إلزامي؟ | يمكن فرضه بالعقد.
+S حين يخبرك الضيف تجهز المائدة.
+ru
+U Сообщает, какая паллета везёт какой товар и партию. WMS готовит приёмку, на доке достаточно сканирования.
+N Свяжите с SSCC.
+N Согласуйте формат с поставщиком.
+N Расхождения закрывайте в тот же день.
+H Перепечатывать накладную вручную.
+O Отклонения фиксируют.
+T Уведомление сокращает время на доке и ошибки.
+Q Отличие от накладной? | Электронно и приходит раньше груза.
+Q Обязательно? | Можно требовать договором.
+S Если гость предупредил, стол уже накрыт.
+@abc-analizi
+tr
+U A sınıfı az çeşit ama çok harekettir ve çıkışa yakın raflara konur. Otomatik depoda çevrim süresini bu yerleşim belirler.
+N Son 6–12 ay verisini alın.
+N Mevsimselliği ayırın.
+N Sonucu yerleşim kuralına yazın.
+H Ciroya bakıp hareket sıklığını unutmak.
+O Sınıf sınırı proje dosyasında yazılır.
+T Doğru yerleşim aynı makineyle daha çok çevrim sağlar.
+Q A sınıfı yüzde kaç? | Çoğu depoda çeşidin yaklaşık %20’si hareketin %80’ini yapar.
+Q Tek seferlik mi? | Hayır.
+S Mutfakta her gün kullanılan tuzun tezgâhta durması gibi.
+en
+U Class A is few items with most movement, placed near the outfeed. This sets cycle time in an automated warehouse.
+N Use 6–12 months of data.
+N Separate seasonality.
+N Write the result into slotting rules.
+H Using turnover value and ignoring pick frequency.
+O Record class limits in the project file.
+T Good slotting gives more cycles from the same machine.
+Q How big is A? | Often about 20% of items make 80% of moves.
+Q One-off? | No.
+S Like keeping the salt you use daily on the counter.
+de
+U A sind wenige Artikel mit den meisten Bewegungen, nahe der Auslagerung. Das bestimmt die Spielzeit.
+N 6–12 Monate Daten nehmen.
+N Saison trennen.
+N Ergebnis in die Lagerplatzregel schreiben.
+H Nur den Umsatzwert betrachten.
+O Klassengrenzen dokumentieren.
+T Richtige Plätze bringen mehr Spiele mit derselben Maschine.
+Q Wie groß ist A? | Oft bringen rund 20 % der Artikel 80 % der Bewegungen.
+Q Einmalig? | Nein.
+S Wie das Salz, das man täglich griffbereit stehen hat.
+fr
+U La classe A, peu d'articles et beaucoup de mouvements, se place près de la sortie. Le temps de cycle en dépend.
+N Prenez 6 à 12 mois de données.
+N Isolez la saisonnalité.
+N Inscrivez le résultat dans les règles de rangement.
+H Se fier au chiffre d'affaires seul.
+O Consignez les seuils.
+T Un bon placement donne plus de cycles avec la même machine.
+Q Quelle part pour A ? | Souvent 20 % des articles font 80 % des mouvements.
+Q Une fois pour toutes ? | Non.
+S Comme le sel qu'on garde à portée de main.
+es
+U La clase A, pocos artículos con mucho movimiento, va junto a la salida. Fija el tiempo de ciclo.
+N Use 6–12 meses de datos.
+N Separe la estacionalidad.
+N Lleve el resultado a las reglas de ubicación.
+H Mirar solo la facturación.
+O Anote los límites de clase.
+T Ubicar bien da más ciclos con la misma máquina.
+Q ¿Cuánto es A? | A menudo el 20 % hace el 80 % de los movimientos.
+Q ¿Una sola vez? | No.
+S Como la sal que se deja a mano.
+ar
+U الفئة A أصناف قليلة وحركة كثيرة وتوضع قرب المخرج، وهي تحدد زمن الدورة.
+N خذ بيانات 6 إلى 12 شهرًا.
+N افصل الموسمية.
+N اكتب النتيجة في قواعد التوزيع.
+H الاكتفاء بقيمة المبيعات.
+O سجل حدود الفئات.
+T التوزيع الصحيح يعطي دورات أكثر بالآلة نفسها.
+Q كم حجم الفئة A؟ | غالبًا 20% من الأصناف تصنع 80% من الحركة.
+Q هل هو مرة واحدة؟ | لا.
+S مثل وضع الملح اليومي في متناول اليد.
+ru
+U Класс A — немного позиций и большинство движений, их ставят ближе к выдаче. От этого зависит время цикла.
+N Берите данные за 6–12 месяцев.
+N Отделяйте сезонность.
+N Внесите итог в правила размещения.
+H Смотреть только на выручку.
+O Запишите границы классов.
+T Верное размещение даёт больше циклов той же машиной.
+Q Сколько в A? | Часто 20 % позиций дают 80 % движений.
+Q Разовый ли? | Нет.
+S Как соль, которую держат под рукой.
+@xyz-analizi
+tr
+U X talebi düzenli, Y dalgalı, Z tahmin edilemez üründür. ABC ile birlikte stok ve yerleşim kararı verir.
+N Haftalık talebi inceleyin.
+N Değişim katsayısını hesaplayın.
+N ABC matrisine yerleştirin.
+H Ortalamaya bakıp dalgayı görmemek.
+O Sınır değerleri yazılır.
+T Düzensiz ürünü az stoklayıp yakın rafa koymamak alan kazandırır.
+Q AX ne demek? | Hızlı ve düzenli.
+Q ABC yetmez mi? | Dalgalanmayı göstermez.
+S Her sabah alınan ekmek X, düğün için alınan tepsi Z sayılır.
+en
+U X is steady, Y fluctuating, Z unpredictable. With ABC it guides stock and slotting.
+N Study weekly demand.
+N Compute the coefficient of variation.
+N Place it in an ABC matrix.
+H Reading the average and missing the swings.
+O Write down class limits.
+T Stocking erratic goods low and away from prime slots saves space.
+Q What is AX? | Fast and steady.
+Q Is ABC not enough? | It does not show variability.
+S Daily bread is X, the tray bought for a wedding is Z.
+de
+U X ist stetig, Y schwankend, Z unvorhersehbar. Mit ABC zusammen bestimmt sie Bestand und Platz.
+N Wochenbedarf betrachten.
+N Variationskoeffizient berechnen.
+N In die ABC-Matrix eintragen.
+H Nur den Mittelwert lesen.
+O Grenzen festhalten.
+T Unstete Ware knapp und abseits lagern spart Platz.
+Q Was ist AX? | Schnell und stetig.
+Q Reicht ABC nicht? | Es zeigt keine Schwankung.
+S Das tägliche Brot ist X, das Blech zur Hochzeit Z.
+fr
+U X régulier, Y fluctuant, Z imprévisible. Avec l'ABC, elle guide stock et placement.
+N Étudiez la demande hebdomadaire.
+N Calculez le coefficient de variation.
+N Croisez avec l'ABC.
+H Ne voir que la moyenne.
+O Notez les seuils.
+T Peu de stock et loin des bonnes places pour l'erratique gagne de l'espace.
+Q Que signifie AX ? | Rapide et régulier.
+Q L'ABC ne suffit pas ? | Elle ignore la variabilité.
+S Le pain quotidien est X, le plateau d'un mariage est Z.
+es
+U X es estable, Y fluctuante, Z imprevisible. Con ABC guía stock y ubicación.
+N Estudie la demanda semanal.
+N Calcule el coeficiente de variación.
+N Crúcelo con ABC.
+H Mirar la media y no las oscilaciones.
+O Anote los límites.
+T Poco stock y lejos de lo mejor para lo errático ahorra espacio.
+Q ¿Qué es AX? | Rápido y estable.
+Q ¿No basta ABC? | No muestra la variabilidad.
+S El pan diario es X; la bandeja de una boda, Z.
+ar
+U X طلبه منتظم وY متذبذب وZ لا يتوقع، ومع ABC يوجه المخزون والتوزيع.
+N ادرس الطلب الأسبوعي.
+N احسب معامل الاختلاف.
+N ضعه في مصفوفة ABC.
+H قراءة المتوسط وإهمال التذبذب.
+O اكتب حدود الفئات.
+T تقليل مخزون المتقلب وإبعاده عن أفضل المواقع يوفر المساحة.
+Q ما معنى AX؟ | سريع ومنتظم.
+Q ألا يكفي ABC؟ | لا يبين التذبذب.
+S الخبز اليومي X وصينية العرس Z.
+ru
+U X — ровный спрос, Y — колеблющийся, Z — непредсказуемый. Вместе с ABC задаёт запас и место.
+N Изучайте недельный спрос.
+N Считайте коэффициент вариации.
+N Совмещайте с ABC.
+H Смотреть на среднее и не видеть колебаний.
+O Запишите границы.
+T Малый запас нерегулярных товаров вдали от лучших мест экономит площадь.
+Q Что такое AX? | Быстрый и ровный.
+Q Мало ли ABC? | Не показывает колебаний.
+S Ежедневный хлеб — X, поднос на свадьбу — Z.
+@fefo
+tr
+U FIFO giriş sırasına, FEFO son kullanma tarihine bakar. Gıda ve ilaçta WMS çıkış emrini bu tarihe göre üretir.
+N Tarihi barkoddan alın.
+N Sevk için asgari kalan süreyi yazın.
+N Süresi yaklaşanları raporlayın.
+H Tarihleri elle ve sonradan girmek.
+O Bloke stok ayrı durumda tutulur.
+T Süresi geçen ürünün imha bedeli azalır.
+Q FIFO yetmez mi? | Sonradan gelen parti daha kısa ömürlü olabilir.
+Q Hangi rafta? | Her rafa uygulanır ama derin raflarda plan ister.
+S Buzdolabında tarihi yakın yoğurdu öne almak gibi.
+en
+U FIFO follows arrival, FEFO follows expiry. In food and pharma the WMS orders retrieval by date.
+N Read the date from the barcode.
+N Set a minimum remaining shelf life for shipping.
+N Report goods near expiry.
+H Entering dates later by hand.
+O Blocked stock has its own status.
+T Less expired stock means less disposal cost.
+Q Is FIFO not enough? | A later batch may expire sooner.
+Q Which rack? | Any, but deep lanes need planning.
+S Like moving the yoghurt that expires first to the front of the fridge.
+de
+U FIFO folgt dem Eingang, FEFO dem Verfall. Bei Lebensmitteln und Pharma steuert das WMS danach.
+N Datum aus dem Barcode lesen.
+N Mindestrestlaufzeit festlegen.
+N Bald ablaufende Ware melden.
+H Daten nachträglich tippen.
+O Gesperrter Bestand hat eigenen Status.
+T Weniger Verfall spart Entsorgungskosten.
+Q Reicht FIFO nicht? | Eine spätere Charge kann früher ablaufen.
+Q Welches Regal? | Jedes, tiefe Kanäle brauchen Planung.
+S Wie den ältesten Joghurt im Kühlschrank nach vorn stellen.
+fr
+U FIFO suit l'arrivée, FEFO la péremption. En alimentaire et pharma, le WMS trie ainsi.
+N Lisez la date au code-barres.
+N Fixez la durée de vie résiduelle minimale.
+N Signalez les produits proches.
+H Saisir les dates après coup.
+O Le stock bloqué a son statut.
+T Moins de périmés, moins de destruction.
+Q FIFO ne suffit pas ? | Un lot plus récent peut périmer plus tôt.
+Q Quel rack ? | Tous, les couloirs profonds demandent un plan.
+S Comme avancer au réfrigérateur le yaourt qui périme en premier.
+es
+U FIFO sigue la entrada, FEFO la caducidad. En alimentos y fármacos el SGA ordena así.
+N Lea la fecha del código.
+N Fije vida útil mínima para enviar.
+N Avise de lo próximo a caducar.
+H Teclear fechas después.
+O El stock bloqueado tiene estado propio.
+T Menos caducados, menos destrucción.
+Q ¿No basta FIFO? | Un lote posterior puede caducar antes.
+Q ¿Qué estantería? | Cualquiera; en canales profundos se planifica.
+S Como poner delante en la nevera el yogur que caduca antes.
+ar
+U FIFO يتبع الدخول وFEFO يتبع الصلاحية، ويرتب WMS الإخراج به في الغذاء والدواء.
+N اقرأ التاريخ من الباركود.
+N حدد أدنى عمر متبق للشحن.
+N بلغ عن القريب من الانتهاء.
+H إدخال التواريخ لاحقًا يدويًا.
+O للمخزون المحجوز حالة مستقلة.
+T قلة المنتهي تقلل كلفة الإتلاف.
+Q ألا يكفي FIFO؟ | قد تنتهي دفعة لاحقة أولًا.
+Q أي رف؟ | كلها، والممرات العميقة تحتاج تخطيطًا.
+S مثل تقديم اللبن الأقرب انتهاءً في الثلاجة.
+ru
+U FIFO смотрит на приход, FEFO — на срок. В пищевой и фармацевтике WMS строит выдачу по нему.
+N Берите дату из штрихкода.
+N Задайте минимальный остаток срока.
+N Сообщайте о близких к окончанию.
+H Вводить даты позже вручную.
+O Заблокированный запас имеет свой статус.
+T Меньше просрочки — меньше утилизации.
+Q Мало ли FIFO? | Поздняя партия может истечь раньше.
+Q Какой стеллаж? | Любой, в глубоких каналах нужен план.
+S Как передвинуть вперёд в холодильнике йогурт с ближним сроком.
+@goods-to-person
+tr
+U GTP sisteminde mini-load, shuttle ya da robot kutuyu istasyona getirir. Yürüme süresi neredeyse sıfıra iner.
+N İstasyon yüksekliğini ayarlanabilir seçin.
+N Tampon sırası koyun.
+N Ekranda ürün fotoğrafı gösterin.
+H Makine kapasitesi kadar toplayıcı hızını hesaplamamak.
+O İstasyon başı satır hızı kabul testine yazılır.
+T Aynı işi daha az kişi ve alanla yapar.
+Q Hangi sistemler GTP? | Mini-load, shuttle, küp depo, AMR.
+Q Her depoya uygun mu? | Çok satırlı küçük parçada daha kazançlıdır.
+S Döner sushi bandı gibi: siz oturursunuz, tabak gelir.
+en
+U A mini-load, shuttle or robot brings the tote to the station. Walking nearly disappears.
+N Use adjustable station height.
+N Add a buffer queue.
+N Show a product photo on screen.
+H Sizing machines but not the picker’s pace.
+O Write lines per station hour into acceptance.
+T Same work with fewer people and less space.
+Q Which systems are GTP? | Mini-load, shuttle, cube storage, AMR.
+Q Fit for every warehouse? | Pays most with many small-part lines.
+S Like a sushi conveyor: you sit, the plate comes.
+de
+U Mini-Load, Shuttle oder Roboter bringen den Behälter. Wege entfallen fast.
+N Höhenverstellbare Plätze wählen.
+N Puffer vorsehen.
+N Produktbild am Bildschirm zeigen.
+H Nur die Maschine auslegen.
+O Positionen je Platzstunde in die Abnahme schreiben.
+T Gleiche Arbeit mit weniger Personal und Fläche.
+Q Welche Systeme? | Mini-Load, Shuttle, Würfellager, AMR.
+Q Für jedes Lager? | Lohnt am meisten bei vielen Kleinteilpositionen.
+S Wie das Laufband beim Sushi: man sitzt, der Teller kommt.
+fr
+U Mini-load, navette ou robot amène le bac. La marche disparaît presque.
+N Poste réglable en hauteur.
+N Prévoyez un tampon.
+N Affichez la photo du produit.
+H Ne dimensionner que la machine.
+O Inscrivez les lignes par heure à la réception.
+T Même travail avec moins de personnes et de surface.
+Q Quels systèmes ? | Mini-load, navette, stockage cubique, AMR.
+Q Pour tout entrepôt ? | Surtout avec beaucoup de petites pièces.
+S Comme le tapis à sushis : on est assis, l'assiette arrive.
+es
+U Miniload, shuttle o robot traen la caja. Caminar casi desaparece.
+N Puesto de altura regulable.
+N Añada cola de espera.
+N Muestre foto del producto.
+H Dimensionar solo la máquina.
+O Fije líneas por hora en la aceptación.
+T Mismo trabajo con menos gente y espacio.
+Q ¿Qué sistemas? | Miniload, shuttle, almacén cúbico, AMR.
+Q ¿Para todo almacén? | Rinde más con muchas líneas pequeñas.
+S Como la cinta de sushi: usted sentado, el plato llega.
+ar
+U يأتي الميني لود أو الشاتل أو الروبوت بالصندوق، فيكاد المشي يختفي.
+N اختر محطة قابلة لضبط الارتفاع.
+N أضف طابورًا احتياطيًا.
+N اعرض صورة المنتج على الشاشة.
+H تصميم الآلة دون سرعة العامل.
+O اكتب عدد الأسطر بالساعة في القبول.
+T العمل نفسه بعمالة ومساحة أقل.
+Q ما الأنظمة؟ | ميني لود وشاتل وتخزين مكعب وAMR.
+Q هل يناسب كل مستودع؟ | يربح أكثر مع القطع الصغيرة الكثيرة.
+S مثل شريط السوشي: تجلس والطبق يأتيك.
+ru
+U Mini-load, шаттл или робот подают ящик. Ходьба почти исчезает.
+N Станция с регулируемой высотой.
+N Предусмотрите буфер.
+N Показывайте фото товара.
+H Рассчитывать только машину.
+O Строки в час впишите в приёмку.
+T Та же работа меньшим числом людей и на меньшей площади.
+Q Какие системы? | Mini-load, шаттл, кубическое хранение, AMR.
+Q Для любого склада? | Выгоднее при многих мелких позициях.
+S Как конвейер с суши: сидите, тарелка подъезжает.
+@pick-to-light
+tr
+U Raf gözündeki lamba yanar, ekran adedi gösterir, toplayıcı alıp onaylar. Kâğıt ve ekran okuma azalır.
+N Lambayı gözün hemen altına koyun.
+N Aynı bölgeye tek renk atayın.
+N Arızalı lamba için yedek yöntem yazın.
+H Çok yoğun gözlerde hangi lambanın hangisine ait olduğunu belirsiz bırakmak.
+O Onay kayıtları hata analizinde kullanılır.
+T Hatalı sevkin geri dönüş maliyeti düşer.
+Q Nerede kullanılır? | Hızlı dönen küçük parçalarda.
+Q Tartıyla birlikte olur mu? | Evet, adet doğrulanır.
+S Asansörde basılan katın ışığı gibi: nereye bakacağınızı gösterir.
+en
+U A lamp on the slot lights up, a display shows the quantity, the picker takes and confirms. Less paper and screen reading.
+N Mount the lamp just below the slot.
+N Give one colour per zone.
+N Write a fallback for a failed lamp.
+H Unclear lamp-to-slot match on dense shelving.
+O Confirmation logs feed error analysis.
+T Fewer wrong shipments cut return cost.
+Q Where used? | Fast-moving small parts.
+Q With a scale? | Yes, it verifies the count.
+S Like the lit floor button in a lift: it shows where to look.
+de
+U Am Fach leuchtet eine Lampe, die Anzeige nennt die Menge, der Mitarbeiter entnimmt und quittiert.
+N Lampe direkt unter dem Fach.
+N Je Zone eine Farbe.
+N Ersatzablauf bei Lampenausfall festlegen.
+H Bei dichten Fächern unklare Zuordnung.
+O Quittungen für Fehleranalyse nutzen.
+T Weniger Falschlieferungen sparen Rücksendekosten.
+Q Wo eingesetzt? | Bei schnell drehenden Kleinteilen.
+Q Mit Waage? | Ja, sie prüft die Menge.
+S Wie der leuchtende Knopf im Aufzug: er zeigt, wohin man schaut.
+fr
+U Un voyant s'allume, l'afficheur donne la quantité, l'opérateur prélève et valide.
+N Voyant juste sous la case.
+N Une couleur par zone.
+N Prévoir le mode dégradé.
+H Association floue sur étagères denses.
+O Les validations servent à analyser les erreurs.
+T Moins d'erreurs, moins de retours.
+Q Où ? | Petites pièces à forte rotation.
+Q Avec balance ? | Oui, elle vérifie la quantité.
+S Comme le bouton d'étage allumé : il montre où regarder.
+es
+U Se enciende la luz del hueco, el visor muestra la cantidad, el operario coge y confirma.
+N Luz justo bajo el hueco.
+N Un color por zona.
+N Prevea el modo alternativo.
+H Relación confusa en estantes densos.
+O Las confirmaciones sirven para analizar errores.
+T Menos envíos erróneos, menos devoluciones.
+Q ¿Dónde? | Piezas pequeñas de alta rotación.
+Q ¿Con báscula? | Sí, verifica la cantidad.
+S Como el botón de piso encendido: indica dónde mirar.
+ar
+U يضيء مصباح الخانة وتعرض الشاشة الكمية فيأخذ العامل ويؤكد.
+N ضع المصباح تحت الخانة مباشرة.
+N لون واحد لكل منطقة.
+N اكتب طريقة بديلة عند عطل المصباح.
+H غموض الربط في الرفوف المزدحمة.
+O سجلات التأكيد تفيد تحليل الأخطاء.
+T قلة الشحنات الخاطئة تقلل كلفة الإرجاع.
+Q أين يستخدم؟ | القطع الصغيرة سريعة الدوران.
+Q مع ميزان؟ | نعم، يتحقق من العدد.
+S مثل ضوء زر الطابق في المصعد: يدلك أين تنظر.
+ru
+U Загорается лампа ячейки, дисплей даёт количество, отборщик берёт и подтверждает.
+N Лампу — прямо под ячейкой.
+N Один цвет на зону.
+N Пропишите порядок при отказе лампы.
+H Неясное соответствие на плотных полках.
+O Подтверждения идут в анализ ошибок.
+T Меньше ошибочных отгрузок — меньше возвратов.
+Q Где применяют? | Быстрые мелкие детали.
+Q С весами? | Да, проверяют количество.
+S Как горящая кнопка этажа: показывает, куда смотреть.
+@put-to-light
+tr
+U Toplayıcı ürünü okutur, ilgili sipariş kutularının lambası yanar ve adet gösterilir. Toplu toplamanın ayrıştırmasında kullanılır.
+N Önce ürün barkodu okutulsun.
+N Dolan kutu için sinyal koyun.
+N Kutu yönünü işaretleyin.
+H Kutuları vardiya ortasında yer değiştirmek.
+O Eksik adet ekranda açık kalır.
+T Birden çok siparişi tek turda dağıtmak süreyi kısaltır.
+Q Pick-to-light’tan farkı? | Alma yerine koymayı yönetir.
+Q Kimler kullanır? | E-ticaret ve perakende depoları.
+S Postacının mektupları doğru posta kutusuna atması gibi.
+en
+U The operator scans the item, the lamps of the order boxes light and show quantities. Used to split batch picks.
+N Scan the item first.
+N Signal full boxes.
+N Mark box orientation.
+H Swapping boxes mid-shift.
+O Missing quantity stays on screen.
+T Splitting several orders in one round saves time.
+Q Difference from pick-to-light? | It guides putting, not taking.
+Q Who uses it? | E-commerce and retail warehouses.
+S Like a postman dropping letters into the right mailbox.
+de
+U Der Mitarbeiter scannt den Artikel, die Lampen der Kisten leuchten mit Menge. Dient zum Verteilen von Sammelentnahmen.
+N Erst den Artikel scannen.
+N Volle Kisten signalisieren.
+N Kistenrichtung markieren.
+H Kisten während der Schicht tauschen.
+O Fehlmengen bleiben sichtbar.
+T Mehrere Aufträge in einem Gang verteilen spart Zeit.
+Q Unterschied zu Pick-to-Light? | Es führt das Ablegen.
+Q Wer nutzt es? | Onlinehandel und Einzelhandel.
+S Wie der Postbote, der Briefe in die richtigen Kästen wirft.
+fr
+U On scanne l'article, les voyants des bacs concernés s'allument avec la quantité. Sert à éclater un prélèvement groupé.
+N Scanner l'article d'abord.
+N Signaler les bacs pleins.
+N Marquer le sens du bac.
+H Déplacer les bacs en cours de poste.
+O Les manquants restent affichés.
+T Répartir plusieurs commandes en un passage gagne du temps.
+Q Différence avec pick-to-light ? | Il guide la dépose.
+Q Qui l'utilise ? | E-commerce et distribution.
+S Comme le facteur qui met les lettres dans la bonne boîte.
+es
+U Se lee el artículo y se encienden las cajas con su cantidad. Sirve para repartir un lote.
+N Leer primero el artículo.
+N Avisar caja llena.
+N Marcar la orientación.
+H Cambiar cajas a mitad de turno.
+O Los faltantes quedan visibles.
+T Repartir varios pedidos en una vuelta ahorra tiempo.
+Q ¿Diferencia con pick-to-light? | Guía el depósito.
+Q ¿Quién lo usa? | Comercio electrónico y minorista.
+S Como el cartero que echa cada carta en su buzón.
+ar
+U يمسح العامل الصنف فتضيء صناديق الطلبات المعنية بالكمية، ويستخدم لتفريق التحضير الدفعي.
+N امسح الصنف أولًا.
+N أشر إلى الصندوق الممتلئ.
+N علم اتجاه الصندوق.
+H تبديل أماكن الصناديق وسط الوردية.
+O يبقى النقص ظاهرًا على الشاشة.
+T توزيع عدة طلبات في جولة يوفر الوقت.
+Q ما الفرق عن pick-to-light؟ | يوجه الوضع لا الأخذ.
+Q من يستخدمه؟ | مستودعات التجارة الإلكترونية والتجزئة.
+S مثل ساعي البريد يضع كل رسالة في صندوقها.
+ru
+U Отборщик сканирует товар, загораются нужные коробы с количеством. Так разбирают пакетный отбор.
+N Сначала сканируют товар.
+N Сигнализируйте полный короб.
+N Обозначьте ориентацию.
+H Менять коробы местами среди смены.
+O Недостача остаётся на экране.
+T Разнос нескольких заказов за один проход экономит время.
+Q Отличие от pick-to-light? | Ведёт укладку, а не взятие.
+Q Где применяют? | Интернет-торговля и розница.
+S Как почтальон, кладущий письма в нужные ящики.
+@batch-picking
+tr
+U Toplayıcı ürüne bir kez gider, toplam adedi alır; dağıtım put-to-light ya da sorter ile yapılır. Küçük siparişlerde yol kısalır.
+N Benzer siparişleri gruplayın.
+N Grup büyüklüğünü istasyon hızına göre seçin.
+N Acil siparişe ayrı yol bırakın.
+H Ayrıştırma hatasını hesaba katmamak.
+O Grup numarası her adımda okunur.
+T Aynı göze 10 kez gitmek yerine 1 kez gitmek işçilik kazandırır.
+Q Dalga toplamadan farkı? | Dalga zaman dilimine, batch ürün grubuna bakar.
+Q Her siparişe uyar mı? | Az satırlı siparişte en verimlidir.
+S Pazardan 3 komşunun domatesini tek gidişte almak gibi.
+en
+U The picker visits each item once; splitting is done with put-to-light or a sorter. Small orders get shorter routes.
+N Group similar orders.
+N Size the batch to station speed.
+N Keep a path for urgent orders.
+H Ignoring sorting errors.
+O The batch number is scanned at every step.
+T One visit instead of ten saves labour.
+Q Difference from wave picking? | Wave groups by time, batch by items.
+Q Good for every order? | Best with few-line orders.
+S Like buying tomatoes for three neighbours in one trip to the market.
+de
+U Jeder Artikel wird einmal angefahren; verteilt wird mit Put-to-Light oder Sorter.
+N Ähnliche Aufträge bündeln.
+N Losgröße an die Platzleistung anpassen.
+N Weg für Eilaufträge offenhalten.
+H Sortierfehler nicht einplanen.
+O Losnummer bei jedem Schritt scannen.
+T Einmal statt zehnmal hingehen spart Arbeit.
+Q Unterschied zur Welle? | Welle nach Zeit, Batch nach Artikeln.
+Q Für jeden Auftrag? | Am besten bei wenigen Positionen.
+S Wie für drei Nachbarn in einem Gang Tomaten holen.
+fr
+U On visite chaque article une fois ; la répartition se fait par put-to-light ou trieur.
+N Grouper les commandes proches.
+N Taille du lot selon le poste.
+N Garder une voie pour l'urgent.
+H Oublier les erreurs de tri.
+O Le numéro de lot est scanné à chaque étape.
+T Une visite au lieu de dix économise du travail.
+Q Différence avec la vague ? | La vague suit l'heure, le lot les articles.
+Q Pour toute commande ? | Surtout à peu de lignes.
+S Comme acheter les tomates de trois voisins en un seul marché.
+es
+U Se visita cada artículo una vez; se reparte con put-to-light o clasificador.
+N Agrupe pedidos parecidos.
+N Tamaño del lote según el puesto.
+N Deje vía para urgentes.
+H Olvidar errores de clasificación.
+O Lea el número de lote en cada paso.
+T Una visita en vez de diez ahorra trabajo.
+Q ¿Diferencia con oleada? | La oleada agrupa por hora, el lote por artículo.
+Q ¿Para todo pedido? | Mejor con pocas líneas.
+S Como comprar los tomates de tres vecinos en un viaje.
+ar
+U يزور المحضر كل صنف مرة، ويتم التفريق بـ put-to-light أو الفارز.
+N اجمع الطلبات المتشابهة.
+N حدد حجم الدفعة بسرعة المحطة.
+N اترك مسارًا للطلبات العاجلة.
+H إهمال أخطاء الفرز.
+O يمسح رقم الدفعة في كل خطوة.
+T زيارة واحدة بدل 10 توفر العمل.
+Q ما الفرق عن الموجة؟ | الموجة بالوقت والدفعة بالأصناف.
+Q هل تناسب كل طلب؟ | أفضل للطلبات قليلة الأسطر.
+S مثل شراء طماطم 3 جيران في جولة واحدة.
+ru
+U Отборщик подходит к товару один раз; разносят через put-to-light или сортер.
+N Группируйте похожие заказы.
+N Размер пакета — по темпу станции.
+N Оставьте путь срочным.
+H Не учитывать ошибки сортировки.
+O Номер пакета сканируют на каждом шаге.
+T Один подход вместо десяти экономит труд.
+Q Отличие от волнового? | Волна — по времени, пакет — по товарам.
+Q Для любого заказа? | Лучше при немногих строках.
+S Как купить помидоры трём соседям за один поход на рынок.
+@sku
+tr
+U SKU, ürünün stoktaki kimliğidir. Raf yerleşimi, sayım ve sipariş bu koda göre yapılır.
+N Kod kuralını baştan belirleyin.
+N Barkodla eşleştirin.
+N Kullanılmayan kodları kapatın.
+H Aynı ürüne 2 kod açmak.
+O Kod kartında ölçü ve ağırlık da tutulur.
+T Temiz ürün listesi fazla stoku ve yanlış toplamayı azaltır.
+Q SKU ile barkod aynı mı? | Hayır; SKU firmanın kodu, barkod onun okunabilir ya da üretici numarasıdır.
+Q SKU sayısı neden önemli? | Raf gözü ve sistem seçimini belirler.
+S Aynı tişörtün S ve M bedeni rafta ayrı iki ürün sayılır.
+en
+U It is the identity of a product in stock. Slotting, counting and orders use it.
+N Set the coding rule early.
+N Link it to the barcode.
+N Close unused codes.
+H Opening 2 codes for one product.
+O Keep size and weight on the item record.
+T A clean item list cuts surplus stock and wrong picks.
+Q Is SKU the barcode? | No; SKU is your code, the barcode is a readable or maker number.
+Q Why count SKUs? | It drives slot count and system choice.
+S The S and M of one T-shirt are two products on the shelf.
+de
+U Sie ist die Identität des Artikels im Bestand. Platzvergabe, Inventur und Aufträge laufen darüber.
+N Codierregel früh festlegen.
+N Mit dem Barcode verknüpfen.
+N Ungenutzte Codes schließen.
+H 2 Codes für einen Artikel.
+O Maße und Gewicht im Stammsatz führen.
+T Saubere Stammdaten senken Überbestand und Fehlgriffe.
+Q Ist SKU der Barcode? | Nein; SKU ist Ihr Code, der Barcode eine lesbare oder Herstellernummer.
+Q Warum die Zahl zählt? | Sie bestimmt Fächer und Systemwahl.
+S S und M eines T-Shirts sind im Regal zwei Artikel.
+fr
+U C'est l'identité du produit en stock. Rangement, inventaire et commandes s'y réfèrent.
+N Fixez la règle de codification.
+N Reliez au code-barres.
+N Fermez les codes inutilisés.
+H Créer 2 codes pour un produit.
+O Gardez dimensions et poids sur la fiche.
+T Un référentiel propre réduit le surstock et les erreurs.
+Q SKU et code-barres ? | Non ; la SKU est votre code.
+Q Pourquoi le nombre compte ? | Il fixe les emplacements et le système.
+S Le S et le M d'un tee-shirt sont deux produits en rayon.
+es
+U Es la identidad del producto en stock. Ubicación, recuento y pedidos se hacen con él.
+N Fije la regla de códigos.
+N Vincúlelo al código de barras.
+N Cierre códigos sin uso.
+H Abrir 2 códigos para un producto.
+O Guarde medidas y peso en la ficha.
+T Una lista limpia reduce sobrestock y errores.
+Q ¿SKU es el código de barras? | No; SKU es su código.
+Q ¿Por qué importa cuántos hay? | Define huecos y sistema.
+S La S y la M de una camiseta son dos productos en el estante.
+ar
+U هو هوية المنتج في المخزون، وعليه يتم التوزيع والجرد والطلب.
+N ضع قاعدة الترميز من البداية.
+N اربطه بالباركود.
+N أغلق الرموز غير المستعملة.
+H فتح رمزين لمنتج واحد.
+O احفظ القياس والوزن في بطاقة الصنف.
+T القائمة النظيفة تقلل المخزون الزائد وأخطاء التحضير.
+Q هل SKU هو الباركود؟ | لا، هو رمز الشركة.
+Q لماذا يهم عدده؟ | يحدد عدد المواقع ونوع النظام.
+S مقاسا S وM للقميص نفسه صنفان على الرف.
+ru
+U Это идентификатор товара в учёте: по нему размещают, считают и заказывают.
+N Задайте правило кодов заранее.
+N Свяжите со штрихкодом.
+N Закрывайте неиспользуемые коды.
+H Заводить 2 кода на один товар.
+O Храните в карточке размеры и вес.
+T Чистый справочник уменьшает излишки и ошибки отбора.
+Q SKU и штрихкод одно? | Нет; SKU — ваш код.
+Q Почему важно число SKU? | Оно определяет ячейки и выбор системы.
+S Футболки S и M на полке — два разных товара.

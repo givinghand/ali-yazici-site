@@ -344,5 +344,8 @@
  "fat": "Fabrikada FAT, sahada SAT ve işletmede kullanılabilirlik testi sırası",
  "mtbf": "Arıza aralığı, onarım süresi, ekipman etkinliği ve performans göstergesi",
  "urs": "Gereksinimden muayeneye belge sırası",
- "tco": "İlk yatırım, işletme gideri, toplam sahip olma maliyeti ve geri dönüş"
+ "tco": "İlk yatırım, işletme gideri, toplam sahip olma maliyeti ve geri dönüş",
+ "sku": "Ürün, koli ve palet nasıl ayırt edilir",
+ "abc-xyz": "Hareket, talep düzeni ve son kullanma tarihine göre sıralama",
+ "gtp": "Malın kişiye gelmesinden cep telefonuyla gelen emre"
 }

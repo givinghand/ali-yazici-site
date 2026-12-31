@@ -344,5 +344,8 @@
  "fat": "Acceptance tests: FAT, At the factory, SAT, On site, Availability, In operation, Each test is recorded separately",
  "mtbf": "Maintenance measures: MTBF, Average time between two failures, MTTR, Average repair time, OEE, Availability × speed × quality, KPI, Main indicator tracked",
  "urs": "Project documents: URS, What the user needs, FDS, How the system will behave, ICD, Interfaces between systems, ITP, What is checked and when",
- "tco": "Cost terms: CAPEX, Initial investment, OPEX, Yearly running cost, TCO, Total cost over the life, ROI, Return on investment"
+ "tco": "Cost terms: CAPEX, Initial investment, OPEX, Yearly running cost, TCO, Total cost over the life, ROI, Return on investment",
+ "sku": "Stock identities: SKU, Product code tracked in stock, Lot, Same production batch, SSCC, Number of one pallet or carton, ASN, Advance notice of a shipment",
+ "abc-xyz": "Stock classification: ABC, Class by movement rate, XYZ, Class by demand steadiness, FEFO, Earliest expiry leaves first, AX, Fast and steady: slot near the outfeed",
+ "gtp": "Order picking: GTP, Goods come to the picker, Pick-to-light, A light shows which slot to take from, Put-to-light, A light shows which box to fill, Batch, Several orders picked together"
 }

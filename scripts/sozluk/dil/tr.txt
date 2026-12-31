@@ -304,3 +304,6 @@ fat: FAT ; Fabrikada ; SAT ; Sahada ; Kullanılabilirlik ; İşletmede ; Testler
 mtbf: MTBF ; İki arıza arasındaki ortalama süre ; MTTR ; Ortalama onarım süresi ; OEE ; Kullanım × hız × kalite ; KPI ; İzlenen ana gösterge ; Önce tanım, sonra ölçüm ; Bakım ölçütleri
 urs: URS ; Kullanıcının istedikleri ; FDS ; Sistemin nasıl çalışacağı ; ICD ; Sistemler arası arayüz ; ITP ; Neyin ne zaman denetleneceği ; Her belge bir öncekine dayanır ; Proje belgeleri
 tco: CAPEX ; İlk yatırım ; OPEX ; Yıllık işletme gideri ; TCO ; Ömür boyu toplam maliyet ; ROI ; Yatırımın geri dönüşü ; Karar ömür maliyetiyle verilir ; Maliyet terimleri
+sku: SKU ; Stokta izlenen ürün kodu ; Lot ; Aynı üretim partisi ; SSCC ; Tek bir paletin ya da kolinin numarası ; ASN ; Gelecek sevkiyatın ön bildirimi ; Doğru kimlik, doğru raf ; Stok kimlikleri
+abc-xyz: ABC ; Hareket hızına göre sınıf ; XYZ ; Talebin düzenliliğine göre sınıf ; FEFO ; Son tarihi yakın olan önce çıkar ; AX ; Hızlı ve düzenli: ağza yakın raf ; Sınıfı veriyle yenileyin ; Stok sınıflandırma
+gtp: GTP ; Mal toplayıcıya gelir ; Pick-to-light ; Işık hangi gözden alınacağını gösterir ; Put-to-light ; Işık hangi kutuya konacağını gösterir ; Batch ; Birden çok sipariş birlikte toplanır ; Yürüme azalır, hata düşer ; Sipariş toplama

@@ -344,5 +344,8 @@
  "fat": "Abnahmeprüfungen: FAT, Im Werk, SAT, Auf der Baustelle, Verfügbarkeit, Im Betrieb, Jeder Test wird getrennt protokolliert",
  "mtbf": "Instandhaltungskennzahlen: MTBF, Mittlere Zeit zwischen zwei Ausfällen, MTTR, Mittlere Reparaturzeit, OEE, Verfügbarkeit × Leistung × Qualität, KPI, Verfolgte Hauptkennzahl",
  "urs": "Projektdokumente: URS, Was der Nutzer braucht, FDS, Wie die Anlage arbeitet, ICD, Schnittstellen zwischen Systemen, ITP, Was wann geprüft wird",
- "tco": "Kostenbegriffe: CAPEX, Anfangsinvestition, OPEX, Jährliche Betriebskosten, TCO, Kosten über die Lebensdauer, ROI, Kapitalrendite"
+ "tco": "Kostenbegriffe: CAPEX, Anfangsinvestition, OPEX, Jährliche Betriebskosten, TCO, Kosten über die Lebensdauer, ROI, Kapitalrendite",
+ "sku": "Bestandskennungen: SKU, Artikelnummer im Bestand, Charge, Gleiche Fertigungsmenge, SSCC, Nummer einer Palette oder eines Kartons, ASN, Lieferavis",
+ "abc-xyz": "Bestandsklassen: ABC, Klasse nach Umschlaghäufigkeit, XYZ, Klasse nach Bedarfsstetigkeit, FEFO, Frühestes Verfallsdatum zuerst, AX, Schnell und stetig: Fach nahe Ausgabe",
+ "gtp": "Kommissionierung: GTP, Ware kommt zum Kommissionierer, Pick-to-Light, Licht zeigt das Entnahmefach, Put-to-Light, Licht zeigt die Zielkiste, Batch, Mehrere Aufträge zusammen"
 }

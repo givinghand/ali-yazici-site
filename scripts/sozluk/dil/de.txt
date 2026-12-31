@@ -304,3 +304,6 @@ fat: FAT ; Im Werk ; SAT ; Auf der Baustelle ; Verfügbarkeit ; Im Betrieb ; Jed
 mtbf: MTBF ; Mittlere Zeit zwischen zwei Ausfällen ; MTTR ; Mittlere Reparaturzeit ; OEE ; Verfügbarkeit × Leistung × Qualität ; KPI ; Verfolgte Hauptkennzahl ; Erst definieren, dann messen ; Instandhaltungskennzahlen
 urs: URS ; Was der Nutzer braucht ; FDS ; Wie die Anlage arbeitet ; ICD ; Schnittstellen zwischen Systemen ; ITP ; Was wann geprüft wird ; Jedes Dokument baut auf dem vorigen auf ; Projektdokumente
 tco: CAPEX ; Anfangsinvestition ; OPEX ; Jährliche Betriebskosten ; TCO ; Kosten über die Lebensdauer ; ROI ; Kapitalrendite ; Nach Lebenszykluskosten entscheiden ; Kostenbegriffe
+sku: SKU ; Artikelnummer im Bestand ; Charge ; Gleiche Fertigungsmenge ; SSCC ; Nummer einer Palette oder eines Kartons ; ASN ; Lieferavis ; Richtige Kennung, richtiges Fach ; Bestandskennungen
+abc-xyz: ABC ; Klasse nach Umschlaghäufigkeit ; XYZ ; Klasse nach Bedarfsstetigkeit ; FEFO ; Frühestes Verfallsdatum zuerst ; AX ; Schnell und stetig: Fach nahe Ausgabe ; Klassen mit Daten aktualisieren ; Bestandsklassen
+gtp: GTP ; Ware kommt zum Kommissionierer ; Pick-to-Light ; Licht zeigt das Entnahmefach ; Put-to-Light ; Licht zeigt die Zielkiste ; Batch ; Mehrere Aufträge zusammen ; Weniger Wege, weniger Fehler ; Kommissionierung

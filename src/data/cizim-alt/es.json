@@ -344,5 +344,8 @@
  "fat": "Pruebas de recepción: FAT, En fábrica, SAT, En obra, Disponibilidad, En operación, Cada prueba se registra aparte",
  "mtbf": "Medidas de mantenimiento: MTBF, Tiempo medio entre dos fallos, MTTR, Tiempo medio de reparación, OEE, Disponibilidad × velocidad × calidad, KPI, Indicador principal seguido",
  "urs": "Documentos del proyecto: URS, Lo que necesita el usuario, FDS, Cómo funcionará el sistema, ICD, Interfaces entre sistemas, ITP, Qué se inspecciona y cuándo",
- "tco": "Términos de coste: CAPEX, Inversión inicial, OPEX, Gasto operativo anual, TCO, Coste total de vida, ROI, Retorno de la inversión"
+ "tco": "Términos de coste: CAPEX, Inversión inicial, OPEX, Gasto operativo anual, TCO, Coste total de vida, ROI, Retorno de la inversión",
+ "sku": "Identidades de stock: SKU, Código de producto en stock, Lote, Misma serie de fabricación, SSCC, Número de un palé o caja, ASN, Aviso de envío",
+ "abc-xyz": "Clasificación de stock: ABC, Clase por rotación, XYZ, Clase por regularidad, FEFO, Sale primero lo que antes caduca, AX, Rápido y estable: junto a la salida",
+ "gtp": "Preparación de pedidos: GTP, La mercancía llega al operario, Pick-to-light, Una luz indica de dónde coger, Put-to-light, Una luz indica dónde poner, Lote, Varios pedidos a la vez"
 }

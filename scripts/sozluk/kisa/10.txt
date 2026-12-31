@@ -1,0 +1,88 @@
+@lot-numarasi asrs/sistem lot-number
+tr|Lot numarası|Aynı koşullarda üretilmiş ürün grubunu tanımlayan numaradır.|Girişte lot okunmadan paleti rafa almayın.
+en|Lot number|A number identifying goods made under the same conditions.|Do not store a pallet before reading its lot.
+de|Chargennummer|Nummer für unter gleichen Bedingungen gefertigte Ware.|Keine Palette ohne gelesene Charge einlagern.
+fr|Numéro de lot|Numéro désignant des produits fabriqués dans les mêmes conditions.|Pas de palette rangée sans lecture du lot.
+es|Número de lote|Número de la mercancía fabricada en las mismas condiciones.|No ubique un palé sin leer el lote.
+ar|رقم اللوت|رقم يحدد بضاعة أنتجت في الظروف نفسها.|لا تخزن طبلية قبل قراءة اللوت.
+ru|Номер партии|Номер товара, выпущенного в одинаковых условиях.|Не размещайте паллету без считывания партии.
+@sscc asrs/sistem sscc
+tr|SSCC (seri nakliye koli kodu)|Tek bir palet ya da kolinin dünya genelinde benzersiz 18 haneli numarasıdır.|Etiketi iki komşu yüze yapıştırın.
+en|SSCC (serial shipping container code)|The unique 18-digit number of one pallet or carton.|Label two adjacent faces.
+de|SSCC (Nummer der Versandeinheit)|Eindeutige 18-stellige Nummer einer Palette oder eines Kartons.|Etikett auf zwei benachbarte Seiten kleben.
+fr|SSCC (code série d'unité logistique)|Numéro unique à 18 chiffres d'une palette ou d'un colis.|Étiquetez deux faces voisines.
+es|SSCC (código seriado de envío)|Número único de 18 cifras de un palé o caja.|Etiquete dos caras contiguas.
+ar|SSCC (رمز وحدة الشحن)|رقم فريد من 18 خانة لطبلية أو كرتون.|ألصق الملصق على وجهين متجاورين.
+ru|SSCC (серийный код грузовой единицы)|Уникальный 18-значный номер паллеты или короба.|Наклейте этикетку на две соседние грани.
+@asn asrs/sistem advance-shipping-notice
+tr|ASN (ön sevk bildirimi)|Mal yola çıkarken alıcıya gönderilen elektronik içerik listesidir.|ASN gelmeden kamyon gelirse girişin yavaşlayacağını bilin.
+en|ASN (advance shipping notice)|An electronic content list sent to the receiver when goods leave.|Expect slower receiving when a truck arrives without one.
+de|ASN (Lieferavis)|Elektronische Inhaltsliste, die beim Versand an den Empfänger geht.|Ohne Avis wird die Annahme langsamer.
+fr|ASN (avis d'expédition)|Liste électronique du contenu envoyée au départ des marchandises.|Sans avis, la réception ralentit.
+es|ASN (aviso de envío)|Lista electrónica del contenido enviada al salir la mercancía.|Sin aviso, la recepción se frena.
+ar|ASN (إشعار الشحن المسبق)|قائمة إلكترونية بالمحتوى ترسل إلى المستلم عند خروج البضاعة.|دون الإشعار يتباطأ الاستلام.
+ru|ASN (уведомление об отгрузке)|Электронный перечень груза, отправляемый получателю при выезде товара.|Без него приёмка замедляется.
+@abc-analizi asrs/sistem abc-analysis
+tr|ABC analizi|Ürünleri hareket sıklığı ya da değerine göre A, B, C diye üç sınıfa ayırma yöntemidir.|Sınıflamayı yılda en az iki kez yenileyin.
+en|ABC analysis|Sorting products into classes A, B and C by movement or value.|Refresh classes at least twice a year.
+de|ABC-Analyse|Einteilung der Artikel nach Bewegung oder Wert in A, B und C.|Klassen mindestens zweimal jährlich aktualisieren.
+fr|Analyse ABC|Classement des articles en A, B et C selon les mouvements ou la valeur.|Actualisez au moins deux fois par an.
+es|Análisis ABC|Clasificación de artículos en A, B y C por movimiento o valor.|Actualice al menos dos veces al año.
+ar|تحليل ABC|تقسيم المنتجات إلى A وB وC حسب الحركة أو القيمة.|جدد التصنيف مرتين في السنة على الأقل.
+ru|ABC-анализ|Деление товаров на классы A, B и C по частоте движения или стоимости.|Обновляйте не реже двух раз в год.
+@xyz-analizi asrs/sistem xyz-analysis
+tr|XYZ analizi|Ürünleri talebin ne kadar düzenli olduğuna göre X, Y, Z diye ayırma yöntemidir.|Z sınıfını hızlı raflara koymadan önce veriye tekrar bakın.
+en|XYZ analysis|Sorting products into X, Y and Z by how regular demand is.|Recheck the data before putting Z goods in fast slots.
+de|XYZ-Analyse|Einteilung nach der Regelmäßigkeit des Bedarfs in X, Y und Z.|Vor schnellen Plätzen für Z-Ware die Daten prüfen.
+fr|Analyse XYZ|Classement X, Y, Z selon la régularité de la demande.|Revérifiez avant de placer des Z en emplacement rapide.
+es|Análisis XYZ|Clasificación X, Y, Z según la regularidad de la demanda.|Revise datos antes de poner Z en huecos rápidos.
+ar|تحليل XYZ|تقسيم المنتجات إلى X وY وZ حسب انتظام الطلب.|راجع البيانات قبل وضع فئة Z في المواقع السريعة.
+ru|XYZ-анализ|Деление товаров на X, Y и Z по регулярности спроса.|Перед размещением Z в быстрых ячейках перепроверьте данные.
+@fefo asrs/sistem fefo
+tr|FEFO (tarihi yakın olan önce çıkar)|Son kullanma tarihi en yakın stokun önce sevk edilmesi kuralıdır.|Girişte son tarih okunmazsa FEFO çalışmaz.
+en|FEFO (first expired, first out)|Shipping the stock with the nearest expiry date first.|FEFO fails if expiry is not read at inbound.
+de|FEFO (zuerst verfallend, zuerst raus)|Ware mit dem nächsten Verfallsdatum zuerst versenden.|Ohne Datumserfassung im Eingang funktioniert FEFO nicht.
+fr|FEFO (premier périmé, premier sorti)|Expédier d'abord le stock à la date limite la plus proche.|Sans date lue à l'entrée, FEFO ne marche pas.
+es|FEFO (primero en caducar, primero en salir)|Expedir primero el stock con caducidad más próxima.|Sin fecha leída en recepción no funciona.
+ar|FEFO (الأقرب انتهاءً يخرج أولًا)|شحن المخزون ذي تاريخ الصلاحية الأقرب أولًا.|لا يعمل إن لم يقرأ التاريخ عند الاستلام.
+ru|FEFO (первым истекает — первым уходит)|Отгружают запас с ближайшим сроком годности.|Без считывания срока на приёмке не работает.
+@goods-to-person asrs/sistem goods-to-person
+tr|GTP (mal toplayıcıya gelir)|Toplayıcının raf arasında yürümek yerine istasyonda beklediği, malın makineyle önüne geldiği yöntemdir.|İstasyon hızını makine hızıyla birlikte hesaplayın.
+en|GTP (goods-to-person)|A method where the picker waits at a station and machines bring the goods.|Size station rate together with machine rate.
+de|GTP (Ware-zur-Person)|Der Kommissionierer bleibt am Platz, die Technik bringt die Ware.|Platzleistung mit der Maschinenleistung zusammen rechnen.
+fr|GTP (produit vers l'opérateur)|Le préparateur reste au poste, la machine apporte la marchandise.|Dimensionnez le poste avec la machine.
+es|GTP (mercancía a persona)|El preparador espera en un puesto y la máquina le trae la mercancía.|Calcule el ritmo del puesto junto al de la máquina.
+ar|GTP (البضاعة إلى العامل)|يبقى المحضر في محطته وتأتيه البضاعة بالآلة.|احسب سرعة المحطة مع سرعة الآلة.
+ru|GTP (товар к человеку)|Отборщик стоит на станции, а товар подвозит машина.|Считайте темп станции вместе с темпом машины.
+@pick-to-light asrs/sistem pick-to-light
+tr|Pick-to-light|Alınacak gözü ve adedi ışıklı göstergeyle işaret eden toplama sistemidir.|Onay düğmesine bakmadan basma alışkanlığını denetleyin.
+en|Pick-to-light|A picking system that shows the slot and quantity with lights.|Watch for confirm buttons pressed without looking.
+de|Pick-to-Light|Kommissionierung, bei der Lampen Fach und Menge anzeigen.|Auf blindes Quittieren achten.
+fr|Pick-to-light|Préparation guidée par des voyants indiquant case et quantité.|Surveillez les validations faites sans regarder.
+es|Pick-to-light|Preparación que señala hueco y cantidad con luces.|Vigile las confirmaciones sin mirar.
+ar|Pick-to-light|نظام تحضير يدل على الخانة والكمية بالأضواء.|راقب ضغط زر التأكيد دون نظر.
+ru|Pick-to-light|Отбор, где лампы показывают ячейку и количество.|Следите, чтобы подтверждали, не глядя, реже.
+@put-to-light asrs/sistem put-to-light
+tr|Put-to-light|Alınan ürünün hangi sipariş kutusuna konacağını ışıkla gösteren dağıtım sistemidir.|Her kutunun yerini sabit tutun.
+en|Put-to-light|A sorting system that lights the order box the picked item goes into.|Keep each box in a fixed place.
+de|Put-to-Light|Lampen zeigen, in welche Auftragskiste die Ware gehört.|Jeder Kiste einen festen Platz geben.
+fr|Put-to-light|Des voyants indiquent dans quel bac de commande déposer l'article.|Gardez chaque bac à sa place.
+es|Put-to-light|Luces que indican en qué caja de pedido dejar el artículo.|Cada caja en un sitio fijo.
+ar|Put-to-light|نظام توزيع يدل بالضوء على صندوق الطلب الذي يوضع فيه الصنف.|ثبت مكان كل صندوق.
+ru|Put-to-light|Лампы показывают, в какой короб заказа положить товар.|Закрепите место за каждым коробом.
+@batch-picking asrs/sistem batch-picking
+tr|Batch picking (toplu toplama)|Birden çok siparişteki aynı ürünlerin tek seferde toplanıp sonra ayrılmasıdır.|Ayrıştırma alanı olmadan toplu toplamaya geçmeyin.
+en|Batch picking|Collecting the same items of several orders at once and splitting them later.|Do not start without a sorting area.
+de|Batch-Kommissionierung|Gleiche Artikel mehrerer Aufträge gemeinsam entnehmen und später verteilen.|Ohne Sortierfläche nicht einführen.
+fr|Prélèvement par lot|Prélever en une fois les articles communs à plusieurs commandes puis les répartir.|Pas sans zone de tri.
+es|Preparación por lotes|Recoger de una vez los artículos comunes de varios pedidos y repartirlos después.|No la implante sin zona de clasificación.
+ar|التحضير الدفعي|جمع الأصناف المشتركة بين عدة طلبات مرة واحدة ثم تفريقها.|لا تبدأ دون منطقة فرز.
+ru|Пакетный отбор|Общие товары нескольких заказов берут за раз и потом разносят.|Не вводите без зоны сортировки.
+@sku asrs/sistem stock-keeping-unit
+tr|SKU (stok tutma birimi)|Stokta ayrı izlenen her ürün çeşidine verilen koddur.|Beden ya da ambalaj farkı olan ürüne aynı kodu vermeyin.
+en|SKU (stock keeping unit)|The code given to each product variant tracked separately in stock.|Do not give one code to different sizes or packs.
+de|SKU (Artikelnummer im Bestand)|Code für jede im Bestand getrennt geführte Artikelvariante.|Unterschiedliche Größen oder Verpackungen nicht gleich codieren.
+fr|SKU (référence de stock)|Code donné à chaque variante suivie séparément en stock.|Pas le même code pour des tailles ou emballages différents.
+es|SKU (unidad de mantenimiento de stock)|Código de cada variante controlada por separado en el stock.|No use el mismo código para tallas o envases distintos.
+ar|SKU (وحدة حفظ المخزون)|رمز يعطى لكل صنف يتابع منفصلًا في المخزون.|لا تعط الرمز نفسه لمقاسات أو عبوات مختلفة.
+ru|SKU (единица учёта запаса)|Код каждого варианта товара, учитываемого отдельно.|Разные размеры и упаковки не кодируют одинаково.

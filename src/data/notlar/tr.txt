@@ -653,3 +653,9 @@ y:otomatik-depo-tarihi|P|Referans ziyaretini vardiya yoğunken yapın; boş saat
 y:turkiye-otomatik-depo-projeleri|T|Teklifte raf, makine, konveyör, yazılım ve yangın kalemlerini ayrı isteyin. Tek götürü bedelde tasarruf noktası görünmez.
 y:turkiye-otomatik-depo-projeleri|O|Proje başında ürün ölçüsü ve ağırlık dökümünü sahadan ölçtürün. Katalog değeriyle kurulan göz ölçüsü sahada taşma yapar.
 y:turkiye-otomatik-depo-projeleri|P|Referans firmaya yalnız tedarikçiyle değil, işletmeciyle de gidin. Arıza süresini ve yedek parça bekleme süresini işletmeci söyler.
+y:otomatik-depo-firmalari|T|Firma seçmeden önce yük ölçüsü, ağırlık, adres sayısı ve saatlik debiyi tek sayfada sabitleyin. Herkes aynı sayfaya fiyat versin.
+y:otomatik-depo-firmalari|O|Teklif karşılaştırma tablosuna 10 yıllık bakım, yazılım lisansı ve yedek parçayı ayrı satır olarak yazın.
+y:otomatik-depo-firmalari|P|İlk fiyatı en düşük teklif 5. yılda en pahalı olabilir. Batarya ve lisans yenilemeyi baştan sorun.
+y:otomatik-depo-onculeri|T|Bir tedarikçiyi kişiyle değil, ekibin teslim ettiği son 3 projeyle değerlendirin.
+y:otomatik-depo-onculeri|O|Sektör yayınlarını ve akademik çalışmaları fizibilite dosyasına dayanak olarak ekleyin.
+y:otomatik-depo-onculeri|P|Akademik rota ve yerleşim yöntemleri ek yatırım istemeden yürüme ve çevrim süresini düşürebilir.

@@ -653,3 +653,9 @@ y:otomatik-depo-tarihi|P|Visit reference sites during a busy shift; a warehouse 
 y:turkiye-otomatik-depo-projeleri|T|Ask for rack, cranes, conveyor, software and fire protection as separate lines. A single lump sum hides where you can save.
 y:turkiye-otomatik-depo-projeleri|O|Measure product size and weight on site at the start. A location sized from catalogue values overflows in practice.
 y:turkiye-otomatik-depo-projeleri|P|Visit the reference with the operator, not only the supplier. The operator tells you downtime and spare part waiting time.
+y:otomatik-depo-firmalari|T|Before choosing, fix load size, weight, location count and throughput on one page and let everyone price that page.
+y:otomatik-depo-firmalari|O|Show 10-year maintenance, software licence and spares as separate rows in the bid comparison.
+y:otomatik-depo-firmalari|P|The cheapest first price can be the dearest by year 5. Ask about battery and licence renewal up front.
+y:otomatik-depo-onculeri|T|Judge a supplier by the last 3 projects its team delivered, not by one person.
+y:otomatik-depo-onculeri|O|Add industry and academic sources to the feasibility file as support.
+y:otomatik-depo-onculeri|P|Academic routing and layout methods can cut travel and cycle time with no extra investment.

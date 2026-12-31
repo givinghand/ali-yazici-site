@@ -653,3 +653,9 @@ y:otomatik-depo-tarihi|P|Visite las referencias en turno cargado; en horas tranq
 y:turkiye-otomatik-depo-projeleri|T|Pida estantería, máquinas, transportadores, software e incendio por separado. Un precio cerrado oculta el ahorro.
 y:turkiye-otomatik-depo-projeleri|O|Mida dimensiones y pesos del producto en obra al inicio. Un hueco calculado por catálogo se desborda.
 y:turkiye-otomatik-depo-projeleri|P|Visite la referencia con el operador, no solo con el proveedor. Él le dirá las paradas y la espera de repuestos.
+y:otomatik-depo-firmalari|T|Antes de elegir, fije en una página medidas, peso, huecos y caudal; que todos coticen esa página.
+y:otomatik-depo-firmalari|O|En la comparación ponga mantenimiento a 10 años, licencias y repuestos en filas aparte.
+y:otomatik-depo-firmalari|P|La oferta inicial más barata puede ser la más cara al año 5. Pregunte por baterías y licencias.
+y:otomatik-depo-onculeri|T|Valore a un proveedor por los últimos 3 proyectos de su equipo, no por una persona.
+y:otomatik-depo-onculeri|O|Añada fuentes del sector y académicas al expediente de viabilidad.
+y:otomatik-depo-onculeri|P|Los métodos de rutas y distribución reducen recorridos sin inversión extra.

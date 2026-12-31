@@ -1329,5 +1329,43 @@
    "tr": "Raf taşıyıcılı deponun montajı",
    "en": "Erection of a rack-supported warehouse"
   }
+ ],
+ "otomatik-depo-firmalari": [
+  {
+   "f": "kup-depolama-izgarasi",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Küp depolama ızgarası",
+    "en": "Cube storage grid",
+    "de": "Raster eines Würfellagers",
+    "fr": "Grille de stockage en cube",
+    "es": "Rejilla de almacén en cubo",
+    "ar": "شبكة التخزين المكعبي",
+    "ru": "Решётка кубического хранения"
+   },
+   "sabit": true,
+   "tr": "Küp depolama ızgarası",
+   "en": "Cube storage grid"
+  }
+ ],
+ "otomatik-depo-onculeri": [
+  {
+   "f": "kup-depolama-robotu-izgara",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Küp depolama robotu",
+    "en": "Cube storage robot",
+    "de": "Würfellagerroboter",
+    "fr": "Robot de stockage en cube",
+    "es": "Robot de almacén en cubo",
+    "ar": "روبوت التخزين المكعبي",
+    "ru": "Робот кубического хранения"
+   },
+   "sabit": true,
+   "tr": "Küp depolama robotu",
+   "en": "Cube storage robot"
+  }
  ]
 }

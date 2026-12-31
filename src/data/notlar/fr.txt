@@ -653,3 +653,9 @@ y:otomatik-depo-tarihi|P|Visitez les références en pleine activité ; en heure
 y:turkiye-otomatik-depo-projeleri|T|Demandez rayonnage, machines, convoyeurs, logiciel et incendie en lignes séparées. Un forfait unique cache les économies.
 y:turkiye-otomatik-depo-projeleri|O|Mesurez dimensions et poids des produits sur place au début. Un alvéole calculé sur catalogue déborde en pratique.
 y:turkiye-otomatik-depo-projeleri|P|Visitez la référence avec l'exploitant, pas seulement avec le fournisseur. Lui connaît les arrêts et les délais de pièces.
+y:otomatik-depo-firmalari|T|Avant de choisir, fixez sur une page dimensions, poids, emplacements et débit ; chacun chiffre cette page.
+y:otomatik-depo-firmalari|O|Dans le comparatif, mettez maintenance 10 ans, licences et pièces sur des lignes séparées.
+y:otomatik-depo-firmalari|P|L'offre la moins chère au départ peut être la plus chère en année 5. Demandez batteries et licences.
+y:otomatik-depo-onculeri|T|Jugez un fournisseur sur les 3 derniers projets livrés par son équipe, pas sur une personne.
+y:otomatik-depo-onculeri|O|Joignez sources professionnelles et universitaires au dossier de faisabilité.
+y:otomatik-depo-onculeri|P|Les méthodes de routage et d'implantation réduisent les trajets sans investissement.

@@ -653,3 +653,9 @@ y:otomatik-depo-tarihi|P|Referenzen in der Spitzenschicht besuchen; in ruhigen S
 y:turkiye-otomatik-depo-projeleri|T|Regal, Geräte, Fördertechnik, Software und Brandschutz getrennt anbieten lassen. Eine Pauschale verdeckt das Sparpotenzial.
 y:turkiye-otomatik-depo-projeleri|O|Maße und Gewichte der Ware zu Beginn vor Ort messen. Nach Katalog bemessene Fächer laufen in der Praxis über.
 y:turkiye-otomatik-depo-projeleri|P|Referenzen mit dem Betreiber besuchen, nicht nur mit dem Lieferanten. Stillstand und Ersatzteilzeiten nennt der Betreiber.
+y:otomatik-depo-firmalari|T|Vor der Wahl Lastmaße, Gewicht, Platzzahl und Durchsatz auf einer Seite festlegen; alle bieten darauf.
+y:otomatik-depo-firmalari|O|Im Angebotsvergleich 10 Jahre Wartung, Lizenzen und Ersatzteile als eigene Zeilen führen.
+y:otomatik-depo-firmalari|P|Das billigste Erstangebot kann im 5. Jahr das teuerste sein. Batterie- und Lizenzkosten früh erfragen.
+y:otomatik-depo-onculeri|T|Einen Anbieter nach den letzten 3 Projekten seines Teams beurteilen, nicht nach einer Person.
+y:otomatik-depo-onculeri|O|Fach- und Forschungsquellen als Grundlage in die Machbarkeitsakte legen.
+y:otomatik-depo-onculeri|P|Forschungsmethoden zu Wegen und Layout senken Spielzeiten ohne Zusatzinvestition.

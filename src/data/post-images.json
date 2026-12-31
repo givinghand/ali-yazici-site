@@ -1291,5 +1291,24 @@
    "tr": "Dikey karusel: raflar kapalı döngüde birlikte döner",
    "en": "Vertical carousel: shelves rotate together in a closed loop"
   }
+ ],
+ "otomatik-depo-tarihi": [
+  {
+   "f": "rafi-operatore-getiren-mobil-robot",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Rafı taşıyan mobil robot",
+    "en": "Mobile robot carrying a rack",
+    "de": "Mobiler Roboter trägt ein Regal",
+    "fr": "Robot mobile portant une étagère",
+    "es": "Robot móvil que lleva una estantería",
+    "ar": "روبوت متنقل يحمل رفًا",
+    "ru": "Мобильный робот везёт стеллаж"
+   },
+   "sabit": true,
+   "tr": "Rafı taşıyan mobil robot",
+   "en": "Mobile robot carrying a rack"
+  }
  ]
 }

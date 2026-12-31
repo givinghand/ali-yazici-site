@@ -647,3 +647,6 @@ y:robotlu-kutu-depolama|P|Have the robot count simulated for the busiest hour, n
 y:dikey-depolama-asansoru|T|Group the most requested parts on the same trays. Tray cycles drop and the need for another module is delayed.
 y:dikey-depolama-asansoru|O|Have the floor load approved by structural calculation before placing the module and attach the report to the bid file.
 y:dikey-depolama-asansoru|P|Lay out trays with real part heights; one tall part sets the height of the whole tray.
+y:otomatik-depo-tarihi|T|Ask for year, system type, pallet or tote count and measured throughput in the reference list. A company name alone is not a reference.
+y:otomatik-depo-tarihi|O|Choose a proven standard module. The development risk of a world first usually stays with the investor.
+y:otomatik-depo-tarihi|P|Visit reference sites during a busy shift; a warehouse seen in a quiet hour hides its problems.

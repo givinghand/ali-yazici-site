@@ -647,3 +647,6 @@ y:robotlu-kutu-depolama|P|Die Roboterzahl für die stärkste Stunde simulieren l
 y:dikey-depolama-asansoru|T|Häufig verlangte Teile auf gemeinsamen Tablaren bündeln. Weniger Zyklen, das nächste Modul kommt später.
 y:dikey-depolama-asansoru|O|Bodenlast vor Aufstellung statisch freigeben lassen und den Nachweis der Angebotsakte beilegen.
 y:dikey-depolama-asansoru|P|Tablare mit echten Teilehöhen planen; ein hohes Teil bestimmt die Höhe des ganzen Tablars.
+y:otomatik-depo-tarihi|T|In der Referenzliste Jahr, Systemtyp, Paletten- oder Behälterzahl und gemessenen Durchsatz verlangen. Ein Firmenname allein ist keine Referenz.
+y:otomatik-depo-tarihi|O|Erprobte Standardmodule wählen. Das Entwicklungsrisiko einer Weltneuheit bleibt meist beim Investor.
+y:otomatik-depo-tarihi|P|Referenzen in der Spitzenschicht besuchen; in ruhigen Stunden zeigt das Lager seine Probleme nicht.

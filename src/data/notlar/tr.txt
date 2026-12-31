@@ -647,3 +647,6 @@ y:robotlu-kutu-depolama|P|Robot sayısını ortalamaya değil en yoğun saate g�
 y:dikey-depolama-asansoru|T|En sık istenen parçaları aynı tepsi grubunda toplayın. Tepsi çevrimi azalır, ek modül ihtiyacı gecikir.
 y:dikey-depolama-asansoru|O|Modülü koymadan önce döşeme yükünü statik hesapla onaylatın ve raporu teklif dosyasına ekleyin.
 y:dikey-depolama-asansoru|P|Tepsi yerleşimini gerçek parça yükseklikleriyle yapın; tek bir uzun parça bütün tepsinin yüksekliğini belirler.
+y:otomatik-depo-tarihi|T|Referans listesinde yıl, sistem tipi, palet ya da kutu sayısı ve ölçülmüş debi isteyin. Yalnız firma adı referans sayılmaz.
+y:otomatik-depo-tarihi|O|Denenmiş standart modülü seçin. Dünyada ilk olacak bir çözümün geliştirme riski çoğu zaman yatırımcıya kalır.
+y:otomatik-depo-tarihi|P|Referans ziyaretini vardiya yoğunken yapın; boş saatte gezilen depo sorunlarını göstermez.

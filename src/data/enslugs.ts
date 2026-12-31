@@ -8,6 +8,7 @@ export const EN_SLUG: Record<string, string> = {
   'dikey-depolama-asansoru': 'vertical-lift-module-and-carousel',
   'istif-makinesi-parcalari': 'stacker-crane-parts',
   'robotlu-kutu-depolama': 'robotic-tote-storage-cube-climbing-robots',
+  'otomatik-depo-tarihi': 'automated-warehouse-history-projects',
   'asrs-nedir': 'what-is-asrs-automated-warehouse',
   'asrs-standartlari-fem-en-rehberi': 'asrs-standards-guide-fem-en-vdi',
   'bim-ile-metraj-ve-5d-maliyet': 'bim-quantity-takeoff-and-5d-cost',

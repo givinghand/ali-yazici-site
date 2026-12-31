@@ -90,6 +90,7 @@ export const YERLER: Record<string, string[]> = {
   'istif-makinesi-parcalari': ['santiye/asrs'],
   'robotlu-kutu-depolama': ['santiye/asrs'],
   'dikey-depolama-asansoru': ['santiye/asrs'],
+  'otomatik-depo-tarihi': ['santiye/asrs'],
   'asrs-nedir': ['santiye/asrs'],
   'depo-raf-sistemleri-cesitleri': ['santiye/asrs'],
   'asrs-palet-istif-makineli': ['santiye/asrs'],

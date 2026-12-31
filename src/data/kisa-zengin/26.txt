@@ -1,0 +1,468 @@
+@ust-kilavuz-rayi
+tr
+U Üst kılavuz rayı yük taşımaz; direğin tepedeki yanal hareketini sınırlar ve kuvveti rafa aktarır. Bu yüzden raf hesabı ile makine hesabı burada buluşur.
+N Makine tedarikçisinden yanal kuvvetleri yazılı alın.
+N Ek yerlerinde basamak bırakmayın.
+N Rayı ölçtükten sonra cıvata tork kaydını kapatın.
+H Kuvvetleri raf tasarımından sonra istemek. Bağlantı takviyesi sahada yapılır.
+O Ray ve konsol sorumluluğunun kimde olduğu kapsam cetveline yazılır.
+T Konsolu fabrikada hazırlatmak sahada kaynak ve vinç saatini azaltır.
+Q Üst ray yükü taşır mı? | Düşey yükü alt ray taşır; üst ray yanal tutar.
+Q Ne sıklıkla kontrol edilir? | Devreye almada ölçülür, sonra bakım planındaki periyotla ve her çarpmadan sonra.
+S Perde kornişi gibi: perdeyi yer taşımaz ama korniş eğriyse perde takılır.
+en
+U The top guide rail carries no weight; it limits sideways movement of the mast head and passes the force to the rack. Rack and crane calculations meet here.
+N Get lateral forces from the crane supplier in writing.
+N Leave no step at joints.
+N Close bolt torque records after surveying.
+H Asking for forces after rack design: bracing is then added on site.
+O State in the scope sheet who owns rail and brackets.
+T Factory-made brackets cut site welding and crane hours.
+Q Does the top rail carry the load? | The floor rail carries vertical load; the top rail holds sideways.
+Q How often is it checked? | At commissioning, then per the service plan and after any impact.
+S Like a curtain track: it does not carry the floor, but if crooked the curtain snags.
+de
+U Die obere Schiene trägt kein Gewicht; sie begrenzt die Seitenbewegung des Mastkopfs und leitet die Kraft ins Regal. Hier treffen sich beide Berechnungen.
+N Seitenkräfte schriftlich vom Gerätelieferanten holen.
+N Keine Stufe an Stößen.
+N Nach dem Vermessen Drehmomentprotokoll schließen.
+H Kräfte erst nach der Regalplanung anfragen: Verstärkung auf der Baustelle.
+O Verantwortung für Schiene und Konsolen festschreiben.
+T Vorgefertigte Konsolen sparen Schweißen und Kranstunden.
+Q Trägt die obere Schiene? | Die Last trägt die Bodenschiene, oben wird seitlich geführt.
+Q Wie oft prüfen? | Bei Inbetriebnahme, dann nach Wartungsplan und nach Anfahrschäden.
+S Wie eine Gardinenschiene: sie trägt den Boden nicht, aber krumm klemmt der Vorhang.
+fr
+U Le rail haut ne porte pas de poids ; il limite le mouvement latéral de la tête du mât et transmet l'effort au rack. Les deux calculs s'y rejoignent.
+N Obtenez par écrit les efforts latéraux.
+N Aucune marche aux joints.
+N Clôturez les couples après relevé.
+H Demander les efforts après l'étude du rack : renforts posés sur site.
+O Écrivez qui fournit rail et consoles.
+T Des consoles préfabriquées économisent soudure et grue.
+Q Le rail haut porte-t-il ? | Le rail au sol porte, le rail haut guide.
+Q Fréquence de contrôle ? | À la mise en service, puis selon le plan et après tout choc.
+S Comme une tringle à rideau : elle ne porte pas le sol, mais tordue, le rideau accroche.
+es
+U El carril superior no soporta peso; limita el movimiento lateral de la cabeza del mástil y pasa la fuerza a la estantería. Aquí se cruzan ambos cálculos.
+N Pida por escrito las fuerzas laterales.
+N Sin escalones en juntas.
+N Cierre los pares tras la medición.
+H Pedir las fuerzas después del cálculo de estantería: refuerzos en obra.
+O Defina quién aporta carril y ménsulas.
+T Ménsulas de taller ahorran soldadura y grúa.
+Q ¿Soporta carga? | La carga va al carril inferior; el superior guía.
+Q ¿Cada cuánto se revisa? | En la puesta en marcha, según plan y tras cualquier golpe.
+S Como un riel de cortina: no sostiene el suelo, pero torcido la engancha.
+ar
+U السكة العلوية لا تحمل وزنًا بل تحد حركة رأس الصاري جانبيًا وتنقل القوة إلى الرف، وفيها يلتقي الحسابان.
+N خذ القوى الجانبية من المورد كتابة.
+N لا تترك درجة في الوصلات.
+N أغلق سجل الشد بعد المسح.
+H طلب القوى بعد تصميم الرف، فيضاف التقوية في الموقع.
+O اكتب من يورد السكة والحوامل.
+T الحوامل الجاهزة من المصنع توفر اللحام وساعات الرافعة.
+Q هل تحمل السكة العلوية؟ | الحمل على السكة السفلى والعلوية للتوجيه.
+Q متى تفحص؟ | عند التشغيل ثم حسب خطة الصيانة وبعد أي صدمة.
+S مثل سكة الستارة: لا تحمل الأرض، لكن إن اعوجت علقت الستارة.
+ru
+U Верхняя направляющая не несёт вес: она ограничивает боковое смещение верха мачты и передаёт силу стеллажу. Здесь сходятся оба расчёта.
+N Получите боковые усилия письменно.
+N Без ступеней на стыках.
+N После съёмки закройте записи затяжки.
+H Запрашивать усилия после расчёта стеллажа: усиление придётся ставить на месте.
+O Пропишите, чей рельс и кронштейны.
+T Заводские кронштейны экономят сварку и часы крана.
+Q Несёт ли верхний рельс груз? | Вес несёт нижний, верхний удерживает сбоку.
+Q Как часто проверять? | При пуске, затем по плану и после любого удара.
+S Как карниз: пол он не держит, но кривой цепляет штору.
+@koridor-tamponu
+tr
+U Tampon, fren ve konum kontrolü çalışmazsa makinenin yapıya çarpmasını sınırlar. Enerji kapasitesi makinenin ağırlığı ve kalan hızına göre seçilir.
+N Tampon hesabını makine belgesinde isteyin.
+N Ankraj ve ray ucu bağlantısını kontrol edin.
+N Çarpma olduysa tampon ve rayı birlikte inceleyin.
+H Ezilmiş tamponu yerinde bırakmak. İkinci çarpmada sönümleme kalmaz.
+O Tampon testi devreye alma tutanağına girer.
+T Koridor sonunda bırakılan güvenlik mesafesi proje aşamasında netleşirse sonradan uzatma işi çıkmaz.
+Q Tampon hangi hızda test edilir? | Üretici ve standart belirtir; sözleşmeye yazılır.
+Q Her koridorda gerekir mi? | Evet, koridorun iki ucunda bulunur.
+S Otoparkta lastik stoper gibi: frene güvenirsiniz ama duvarın önünde yine de durur.
+en
+U The buffer limits impact on the structure if brake and position control fail. Its energy capacity follows crane weight and residual speed.
+N Ask for the buffer calculation in the crane file.
+N Check anchoring and rail end fixing.
+N After a hit inspect buffer and rail together.
+H Leaving a crushed buffer in place: no damping on the next hit.
+O Record the buffer test at commissioning.
+T Fixing the end clearance in design avoids later extensions.
+Q At what speed is it tested? | As maker and standard state; write it in the contract.
+Q Needed in every aisle? | Yes, at both ends.
+S Like a rubber stop in a car park: you trust the brake, but it still guards the wall.
+de
+U Der Puffer begrenzt den Aufprall, wenn Bremse und Positionsregelung versagen. Die Energieaufnahme richtet sich nach Gewicht und Restgeschwindigkeit.
+N Pufferberechnung in der Geräteakte verlangen.
+N Verankerung und Schienenende prüfen.
+N Nach Anprall Puffer und Schiene gemeinsam prüfen.
+H Einen gestauchten Puffer belassen: beim nächsten Mal keine Dämpfung.
+O Pufferprüfung ins Inbetriebnahmeprotokoll.
+T Endabstand früh festlegen erspart spätere Verlängerung.
+Q Bei welcher Geschwindigkeit geprüft? | Nach Hersteller und Norm; im Vertrag festhalten.
+Q In jeder Gasse? | Ja, an beiden Enden.
+S Wie der Gummistopper im Parkhaus: man traut der Bremse, er schützt trotzdem die Wand.
+fr
+U Le butoir limite le choc si frein et positionnement lâchent. Sa capacité dépend du poids et de la vitesse résiduelle.
+N Demandez la note de calcul du butoir.
+N Vérifiez ancrage et extrémité de rail.
+N Après un choc, contrôlez butoir et rail ensemble.
+H Laisser un butoir écrasé : plus d'amortissement au choc suivant.
+O Consignez l'essai à la mise en service.
+T Fixer la garde d'extrémité en conception évite des rallonges.
+Q À quelle vitesse l'essayer ? | Selon constructeur et norme ; au contrat.
+Q Dans chaque allée ? | Oui, aux deux bouts.
+S Comme la butée d'un parking : on compte sur le frein, mais elle protège le mur.
+es
+U El tope limita el impacto si fallan freno y control de posición. Su capacidad depende del peso y la velocidad residual.
+N Pida el cálculo del tope.
+N Revise anclaje y final de carril.
+N Tras un golpe inspeccione tope y carril.
+H Dejar un tope aplastado: sin amortiguación la próxima vez.
+O Anote la prueba en la puesta en marcha.
+T Fijar la holgura final en proyecto evita alargar después.
+Q ¿A qué velocidad se prueba? | Según fabricante y norma; en contrato.
+Q ¿En cada pasillo? | Sí, en los dos extremos.
+S Como el tope de un aparcamiento: confía en el freno, pero protege la pared.
+ar
+U يحد المصد من الصدمة إذا تعطل المكبح والتحكم بالموقع، وتختار سعته حسب وزن الرافعة وسرعتها المتبقية.
+N اطلب حساب المصد في ملف الرافعة.
+N افحص التثبيت ونهاية السكة.
+N بعد الصدمة افحص المصد والسكة معًا.
+H ترك المصد المنضغط، فلا تخميد في الصدمة التالية.
+O سجل اختباره عند التشغيل.
+T تحديد المسافة الطرفية في التصميم يمنع التمديد لاحقًا.
+Q بأي سرعة يختبر؟ | حسب المصنع والمعيار ويكتب في العقد.
+Q هل يلزم كل ممر؟ | نعم، في الطرفين.
+S مثل مصد الموقف: تثق بالمكبح ومع ذلك يحمي الجدار.
+ru
+U Буфер ограничивает удар, если откажут тормоз и позиционирование. Его энергоёмкость подбирают по массе и остаточной скорости.
+N Запросите расчёт буфера.
+N Проверьте анкеровку и конец рельса.
+N После удара осмотрите буфер и рельс вместе.
+H Оставить смятый буфер: в следующий раз демпфирования не будет.
+O Испытание занесите в пусковой акт.
+T Концевой запас, заданный в проекте, избавляет от удлинений.
+Q На какой скорости испытывают? | Как указано изготовителем и стандартом; пишут в договор.
+Q Нужен в каждом проходе? | Да, на обоих концах.
+S Как стопор на парковке: тормозу доверяют, а стену он всё равно бережёт.
+@emniyet-tertibati
+tr
+U Emniyet tertibatı normalde hiç çalışmaz; çalışması gereken tek anda kusursuz olmalıdır. EN 528 istif makinelerinde bu donanımın denenmesini ister.
+N Tip test belgesini ve seri numarasını alın.
+N Devreye alma testini tanık eşliğinde yaptırın.
+N Devreye girdiyse sebebi bulunmadan makineyi açmayın.
+H Sürekli devreye girdiği için ayarını gevşetmek. Arıza gizlenir, koruma kaybolur.
+O Bakım kartında periyot ve yetkili kişi yazılır.
+T Test donanımı sözleşmeye dahil edilirse sonradan ayrı servis çağrısı gerekmez.
+Q Frenle aynı şey mi? | Hayır; fren normal duruşu sağlar, emniyet tertibatı kontrolsüz düşmeyi tutar.
+Q Kim dokunabilir? | Yalnız yetkili servis personeli.
+S Emniyet kemeri gibi: her gün boşta durur, işe yaradığı gün bir tanedir.
+en
+U Safety gear normally never operates; the one time it must, it has to work. EN 528 requires it to be tested on stacker cranes.
+N Obtain the type test certificate and serial number.
+N Witness the commissioning test.
+N If it trips, do not restart before finding the cause.
+H Loosening it because it trips often hides the fault and removes protection.
+O The service card names interval and authorised person.
+T Including test equipment in the contract avoids extra call-outs.
+Q Is it the same as a brake? | No; the brake stops normally, safety gear holds an uncontrolled fall.
+Q Who may touch it? | Only authorised service staff.
+S Like a seat belt: idle every day, and one day it matters.
+de
+U Die Fangvorrichtung greift im Normalfall nie; wenn sie muss, muss sie funktionieren. EN 528 verlangt die Prüfung.
+N Baumusterprüfbescheinigung und Seriennummer holen.
+N Inbetriebnahmeprüfung mit Zeugen.
+N Nach Auslösung erst Ursache finden.
+H Wegen häufigen Auslösens lockern: Fehler verdeckt, Schutz weg.
+O Wartungskarte nennt Intervall und Befugte.
+T Prüfmittel im Vertrag sparen Sondereinsätze.
+Q Ist das die Bremse? | Nein; die Bremse hält normal, die Fangvorrichtung stoppt den Absturz.
+Q Wer darf daran? | Nur befugter Service.
+S Wie der Sicherheitsgurt: jeden Tag untätig, an einem Tag entscheidend.
+fr
+U Le parachute n'agit normalement jamais ; le jour où il doit, il doit fonctionner. EN 528 en exige l'essai.
+N Obtenez certificat d'examen de type et numéro.
+N Assistez à l'essai de mise en service.
+N Après déclenchement, trouvez la cause avant de relancer.
+H Le desserrer parce qu'il déclenche : le défaut est masqué.
+O La fiche d'entretien nomme périodicité et personne habilitée.
+T Inclure le matériel d'essai évite des déplacements.
+Q Est-ce le frein ? | Non ; le frein arrête, le parachute retient la chute.
+Q Qui peut y toucher ? | Seul le service habilité.
+S Comme la ceinture : inutile chaque jour, décisive un jour.
+es
+U El paracaídas normalmente no actúa; cuando debe, tiene que funcionar. EN 528 exige ensayarlo.
+N Pida certificado de tipo y número de serie.
+N Presencie la prueba inicial.
+N Si salta, no arranque sin hallar la causa.
+H Aflojarlo porque salta a menudo oculta la avería.
+O La ficha de mantenimiento fija periodo y persona autorizada.
+T Incluir el útil de prueba evita visitas extra.
+Q ¿Es el freno? | No; el freno para, el paracaídas detiene la caída.
+Q ¿Quién puede tocarlo? | Solo servicio autorizado.
+S Como el cinturón: ocioso cada día, decisivo uno.
+ar
+U لا يعمل جهاز الإيقاف عادة، وحين يلزم يجب أن يعمل. يشترط EN 528 اختباره في رافعات التخزين.
+N خذ شهادة اختبار الطراز والرقم التسلسلي.
+N احضر اختبار التشغيل.
+N إذا عمل فلا تشغل قبل معرفة السبب.
+H إرخاؤه لكثرة عمله يخفي العطل ويزيل الحماية.
+O تحدد بطاقة الصيانة الفترة والشخص المخول.
+T إدراج عدة الاختبار في العقد يمنع زيارات إضافية.
+Q هل هو المكبح؟ | لا؛ المكبح للتوقف العادي وهذا يمسك السقوط.
+Q من يلمسه؟ | الخدمة المخولة فقط.
+S مثل حزام الأمان: خامل كل يوم وحاسم في يوم.
+ru
+U Ловители обычно не срабатывают; когда нужно, они обязаны сработать. EN 528 требует их испытывать.
+N Получите сертификат типовых испытаний и номер.
+N Присутствуйте на пусковом испытании.
+N После срабатывания не включайте без причины.
+H Ослаблять из-за частых срабатываний: дефект скрыт, защиты нет.
+O В карте обслуживания — интервал и уполномоченный.
+T Оснастка для испытаний в договоре избавляет от выездов.
+Q Это тормоз? | Нет; тормоз останавливает, ловители держат при падении.
+Q Кто может трогать? | Только уполномоченный сервис.
+S Как ремень безопасности: каждый день без дела, а однажды решает.
+@enkoder
+tr
+U Enkoder dönüşü darbeye ya da sayısal konuma çevirir; sürücü ve PLC bununla hızı ve yeri bilir. Teker kayarsa tek başına yanılır, bu yüzden lazer ya da referans işaretiyle doğrulanır.
+N Parça numarasını ve çıkış tipini varlık listesine yazın.
+N Kritik eksenler için yedek bulundurun.
+N Değişimden sonra referanslama yapın.
+H Ardışık konum hatasını sıfırlayıp geçmek. Gevşek kaplin büyür.
+O Alarm kaydında eksen, konum ve saat tutulur.
+T Aynı tip enkoder kullanmak yedek stoğunu küçültür.
+Q Mutlak ve artımlı farkı nedir? | Mutlak olan enerji kesilse de konumu bilir; artımlı olan referans noktası ister.
+Q Arızası nasıl anlaşılır? | Konum sapması ve sürücü hatası alarmlarıyla.
+S Adım sayar gibi: ayağınız kayarsa sayı tutar ama kapıya varamazsınız.
+en
+U An encoder turns rotation into pulses or digital position so drive and PLC know speed and place. A slipping wheel fools it, so it is checked against laser or reference marks.
+N Record part number and output type in the asset list.
+N Stock spares for critical axes.
+N Re-reference after replacement.
+H Resetting repeated position errors lets a loose coupling worsen.
+O Log axis, position and time with alarms.
+T Using one encoder type shrinks spare stock.
+Q Absolute or incremental? | Absolute keeps position without power; incremental needs a reference.
+Q How does failure show? | Position deviation and drive fault alarms.
+S Like counting steps: if your foot slips the count is right but you miss the door.
+de
+U Der Geber wandelt Drehung in Impulse oder Position; Antrieb und SPS kennen so Tempo und Ort. Schlupf täuscht ihn, daher Abgleich mit Laser oder Referenzmarken.
+N Teilenummer und Signalart in die Anlagenliste.
+N Ersatz für kritische Achsen lagern.
+N Nach Tausch referenzieren.
+H Wiederholte Positionsfehler quittieren: lose Kupplung wird schlimmer.
+O Achse, Position, Zeit je Meldung erfassen.
+T Ein Gebertyp verkleinert das Lager.
+Q Absolut oder inkremental? | Absolut kennt die Lage ohne Strom, inkremental braucht Referenz.
+Q Woran erkennt man Ausfall? | Positionsabweichung und Antriebsfehler.
+S Wie Schritte zählen: rutscht man, stimmt die Zahl, aber die Tür nicht.
+fr
+U Le codeur transforme la rotation en impulsions ou position ; variateur et automate connaissent vitesse et lieu. Un glissement le trompe, d'où le recalage par laser ou repères.
+N Notez référence et type de sortie.
+N Gardez un rechange pour les axes critiques.
+N Refaites la prise d'origine après échange.
+H Acquitter les erreurs répétées laisse un accouplement lâche empirer.
+O Notez axe, position et heure des alarmes.
+T Un seul type réduit le stock.
+Q Absolu ou incrémental ? | L'absolu garde la position sans courant ; l'incrémental demande une origine.
+Q Comment voit-on la panne ? | Écarts de position et défauts variateur.
+S Comme compter ses pas : si l'on glisse, le compte est bon mais on manque la porte.
+es
+U El encoder convierte el giro en impulsos o posición; variador y PLC saben velocidad y lugar. Un patinazo lo engaña, así que se coteja con láser o marcas.
+N Anote referencia y tipo de salida.
+N Guarde repuesto para ejes críticos.
+N Referencie tras cambiarlo.
+H Rearmar errores repetidos deja empeorar un acoplamiento flojo.
+O Registre eje, posición y hora.
+T Un solo tipo reduce el stock.
+Q ¿Absoluto o incremental? | El absoluto conserva la posición sin energía; el incremental pide referencia.
+Q ¿Cómo se nota el fallo? | Desvío de posición y fallos del variador.
+S Como contar pasos: si resbala, la cuenta cuadra pero no llega a la puerta.
+ar
+U يحول المشفر الدوران إلى نبضات أو موقع، فيعرف المشغل وPLC السرعة والمكان. ويخدعه انزلاق العجلة فيدقق بالليزر أو العلامات المرجعية.
+N سجل رقم القطعة ونوع الخرج.
+N احتفظ ببديل للمحاور الحرجة.
+N أعد المرجعية بعد التبديل.
+H تصفير أخطاء الموقع المتكررة يترك الوصلة المرتخية تسوء.
+O سجل المحور والموقع والوقت مع الإنذار.
+T توحيد النوع يصغر مخزون البدائل.
+Q مطلق أم تزايدي؟ | المطلق يحفظ الموقع دون كهرباء والتزايدي يحتاج مرجعًا.
+Q كيف يظهر عطله؟ | بانحراف الموقع وإنذارات المشغل.
+S مثل عد الخطوات: إن انزلقت قدمك صح العدد ولم تبلغ الباب.
+ru
+U Энкодер превращает вращение в импульсы или позицию: привод и ПЛК знают скорость и место. Проскальзывание его обманывает, поэтому сверяют с лазером или метками.
+N Запишите артикул и тип выхода.
+N Держите запас для критических осей.
+N После замены выполните привязку.
+H Сбрасывать повторные ошибки: ослабшая муфта разболтается.
+O Фиксируйте ось, позицию и время.
+T Один тип сокращает склад запчастей.
+Q Абсолютный или инкрементный? | Абсолютный помнит положение без питания, инкрементному нужна опорная точка.
+Q Как виден отказ? | По расхождению позиции и ошибкам привода.
+S Как считать шаги: поскользнулся — счёт верный, а до двери не дошёл.
+@scada
+tr
+U SCADA makineleri sürmez gibi görünse de sinyalleri toplar, alarm verir ve geçmişi saklar; bazı sistemlerde komut da verilebilir. Arıza analizinin verisi buradan çıkar.
+N Alarm önceliklerini üç seviyede tanımlayın.
+N Kayıt saklama süresini yazın.
+N Kullanıcı yetkilerini ayırın.
+H Yüzlerce uyarıyı aynı renkte göstermek. Operatör hepsini kapatır.
+O Aylık en sık alarm listesi bakım toplantısına girer.
+T Var olan ekranları kullanmak ek lisans bedelini azaltır.
+Q WCS ile farkı nedir? | WCS taşıma işini yönetir, SCADA durumu izletir; bazı ürünlerde birleşiktir.
+Q Uzaktan erişim olur mu? | Olur; yetki, kayıt ve güvenli bağlantı şartıyla.
+S Arabanın gösterge paneli gibi: motoru çevirmez, ama sıcaklık yükselince ilk o söyler.
+en
+U SCADA collects signals, raises alarms and keeps history; some systems also allow commands. Fault analysis data comes from here.
+N Define alarm priority in three levels.
+N State how long records are kept.
+N Separate user rights.
+H Showing hundreds of warnings in one colour: operators dismiss them all.
+O Take the monthly top alarms to the maintenance meeting.
+T Using existing screens reduces extra licences.
+Q How does it differ from WCS? | WCS manages transport, SCADA shows status; some products combine them.
+Q Is remote access possible? | Yes, with rights, logging and a secure link.
+S Like a car dashboard: it does not turn the engine, but it warns first.
+de
+U SCADA sammelt Signale, meldet Alarme und speichert den Verlauf; teils sind auch Befehle möglich. Daraus stammen die Störungsdaten.
+N Alarmprioritäten in drei Stufen.
+N Aufbewahrungsdauer festlegen.
+N Benutzerrechte trennen.
+H Hunderte Meldungen in einer Farbe: alle werden weggeklickt.
+O Monatliche Top-Meldungen in die Wartungsrunde.
+T Vorhandene Bildschirme sparen Lizenzen.
+Q Unterschied zum WCS? | WCS steuert Transporte, SCADA zeigt Zustände; teils in einem Produkt.
+Q Fernzugriff? | Ja, mit Rechten, Protokoll und sicherer Verbindung.
+S Wie das Armaturenbrett: dreht den Motor nicht, warnt aber zuerst.
+fr
+U La supervision collecte les signaux, alerte et garde l'historique ; certaines permettent des commandes. Les données de panne en viennent.
+N Trois niveaux de priorité.
+N Fixez la durée de conservation.
+N Séparez les droits.
+H Des centaines d'alertes d'une même couleur : tout est acquitté.
+O Les alarmes les plus fréquentes du mois vont en réunion.
+T Réutiliser les écrans limite les licences.
+Q Différence avec le WCS ? | Le WCS gère les transports, la SCADA montre l'état ; parfois réunis.
+Q Accès distant ? | Oui, avec droits, traces et liaison sûre.
+S Comme le tableau de bord : il ne fait pas tourner le moteur mais prévient le premier.
+es
+U SCADA recoge señales, avisa y guarda histórico; algunos permiten órdenes. De ahí salen los datos de averías.
+N Tres niveles de prioridad.
+N Fije cuánto se conservan los registros.
+N Separe permisos.
+H Cientos de avisos del mismo color: el operario los borra todos.
+O Las alarmas más frecuentes del mes van a la reunión.
+T Reutilizar pantallas ahorra licencias.
+Q ¿Diferencia con el WCS? | El WCS gestiona transportes, SCADA muestra estados; a veces juntos.
+Q ¿Acceso remoto? | Sí, con permisos, registro y conexión segura.
+S Como el cuadro del coche: no mueve el motor, pero avisa primero.
+ar
+U يجمع SCADA الإشارات ويطلق الإنذارات ويحفظ السجل، وتسمح بعض الأنظمة بالأوامر، ومنه تؤخذ بيانات الأعطال.
+N عرف أولوية الإنذار بثلاثة مستويات.
+N حدد مدة حفظ السجلات.
+N افصل صلاحيات المستخدمين.
+H عرض مئات التنبيهات بلون واحد، فيغلقها المشغل جميعًا.
+O ترفع أكثر إنذارات الشهر إلى اجتماع الصيانة.
+T استعمال الشاشات الموجودة يوفر التراخيص.
+Q ما الفرق عن WCS؟ | الأول يدير النقل وهذا يعرض الحالة، وقد يجتمعان.
+Q هل يمكن الوصول عن بعد؟ | نعم بصلاحيات وسجل واتصال آمن.
+S مثل لوحة عدادات السيارة: لا تدير المحرك لكنها تنذر أولًا.
+ru
+U SCADA собирает сигналы, выдаёт тревоги и хранит историю; иногда позволяет и команды. Отсюда берут данные об отказах.
+N Три уровня приоритета тревог.
+N Задайте срок хранения записей.
+N Разделите права.
+H Сотни предупреждений одним цветом — оператор гасит все.
+O Самые частые тревоги месяца — на планёрку по обслуживанию.
+T Использование имеющихся экранов экономит лицензии.
+Q Чем отличается от WCS? | WCS управляет перемещениями, SCADA показывает состояние; бывают в одном продукте.
+Q Можно ли удалённо? | Да, с правами, журналом и защищённой связью.
+S Как приборная панель: мотор не крутит, но предупреждает первой.
+@hmi
+tr
+U HMI makinenin yanında ya da panoda durur; mod seçme, referanslama ve arıza onayı buradan yapılır. Kötü tasarlanmış ekran duruş süresini uzatır.
+N Ekran dilini ve yetki seviyelerini şartnameye yazın.
+N Her alarma çözüm adımı ekletin.
+N Ekran yazılımının yedeğini alın.
+H Herkese servis şifresi vermek. Ayarlar kayıtsız değişir.
+O Parametre değişiklikleri kim, ne zaman diye kaydedilir.
+T Anlaşılır ekran dışarıdan servis çağrısını azaltır.
+Q HMI arızalanırsa makine durur mu? | Çoğu sistemde güvenli duruşa geçilir ya da mevcut iş biter; davranış testte denenir.
+Q Emniyet butonu ekranda olur mu? | Hayır, acil durdurma donanımsal butondur.
+S Çamaşır makinesinin ön paneli gibi: hata kodu yazar, ne yapacağınızı da yazıyorsa servisi aramazsınız.
+en
+U The HMI sits at the machine or cabinet; mode selection, homing and fault acknowledgement are done there. A poor screen lengthens stops.
+N Specify screen language and access levels.
+N Add a remedy step to each alarm.
+N Back up the screen software.
+H Giving everyone the service password lets settings change unrecorded.
+O Log who changed which parameter and when.
+T A clear screen reduces outside service calls.
+Q Does the machine stop if the HMI fails? | Most go to a safe stop or finish the job; test the behaviour.
+Q Can the emergency stop be on screen? | No, it is a hardware button.
+S Like a washing machine panel: if it says what to do, you do not call service.
+de
+U Das HMI sitzt an Gerät oder Schrank; Betriebsart, Referenzfahrt und Quittierung laufen dort. Ein schlechtes Bild verlängert Stillstände.
+N Sprache und Rechte im Lastenheft.
+N Je Meldung einen Lösungsschritt verlangen.
+N Bildschirmsoftware sichern.
+H Allen das Servicepasswort geben: Werte ändern sich unprotokolliert.
+O Parameteränderungen mit Person und Zeit erfassen.
+T Klare Bilder sparen Serviceeinsätze.
+Q Stoppt die Anlage bei HMI-Ausfall? | Meist sicherer Halt oder Auftragsende; im Test prüfen.
+Q Not-Halt am Bildschirm? | Nein, Hardwaretaster.
+S Wie bei der Waschmaschine: steht da, was zu tun ist, ruft niemand den Dienst.
+fr
+U L'IHM est à la machine ou à l'armoire ; modes, prise d'origine et acquittement s'y font. Un écran mal conçu allonge les arrêts.
+N Spécifiez langue et niveaux d'accès.
+N Ajoutez une action à chaque alarme.
+N Sauvegardez le logiciel d'écran.
+H Donner à tous le mot de passe service : réglages modifiés sans trace.
+O Tracez qui change quoi et quand.
+T Un écran clair réduit les appels au service.
+Q La machine s'arrête-t-elle si l'IHM tombe ? | Souvent arrêt sûr ou fin de tâche ; testez.
+Q Arrêt d'urgence à l'écran ? | Non, bouton matériel.
+S Comme un lave-linge : s'il dit quoi faire, on n'appelle pas.
+es
+U El HMI está en la máquina o el cuadro; modo, referencia y rearme se hacen allí. Una mala pantalla alarga las paradas.
+N Fije idioma y niveles de acceso.
+N Añada un paso de solución a cada alarma.
+N Copie el software de pantalla.
+H Dar a todos la clave de servicio: ajustes sin registro.
+O Registre quién cambia qué y cuándo.
+T Una pantalla clara reduce llamadas.
+Q ¿Se para si falla el HMI? | Suele ir a parada segura o terminar la tarea; pruébelo.
+Q ¿Seta de emergencia en pantalla? | No, es un botón físico.
+S Como la lavadora: si dice qué hacer, no llama al técnico.
+ar
+U توجد HMI عند الآلة أو اللوحة، ومنها اختيار النمط والمرجعية وتأكيد الأعطال، والشاشة السيئة تطيل التوقف.
+N حدد لغة الشاشة ومستويات الصلاحية.
+N أضف خطوة حل لكل إنذار.
+N انسخ برنامج الشاشة احتياطيًا.
+H إعطاء كلمة سر الخدمة للجميع، فتتغير الإعدادات دون سجل.
+O سجل من غير ماذا ومتى.
+T الشاشة الواضحة تقلل استدعاء الخدمة.
+Q هل تقف الآلة إذا تعطلت HMI؟ | غالبًا توقف آمن أو إتمام المهمة، ويجرب ذلك.
+Q هل زر الطوارئ على الشاشة؟ | لا، هو زر مادي.
+S مثل لوحة الغسالة: إن قالت ما تفعل لم تتصل بالصيانة.
+ru
+U HMI стоит у машины или шкафа: там выбирают режим, выполняют привязку и квитируют ошибки. Плохой экран удлиняет простои.
+N Задайте язык и уровни доступа.
+N К каждой тревоге — шаг решения.
+N Сохраняйте копию ПО панели.
+H Сервисный пароль у всех: настройки меняются без следа.
+O Фиксируйте, кто и когда менял параметры.
+T Понятный экран сокращает вызовы сервиса.
+Q Встанет ли машина при отказе панели? | Обычно безопасный останов или завершение задания; проверяют.
+Q Может ли аварийный стоп быть на экране? | Нет, это физическая кнопка.
+S Как у стиральной машины: если пишет, что делать, мастера не зовут.

@@ -1,0 +1,48 @@
+@ust-kilavuz-rayi asrs/sistem top-guide-rail
+tr|Üst kılavuz rayı|İstif makinesinin direğini tepede yanal olarak tutan, rafa bağlı raydır.|Ray eksenini rafın en üstünde ölçmeden makineyi yüksek hızda çalıştırmayın.
+en|Top guide rail|A rail fixed to the rack that holds the top of the stacker crane mast sideways.|Do not run the crane at speed before surveying the rail at the top of the rack.
+de|Obere Führungsschiene|Am Regal befestigte Schiene, die den Mastkopf seitlich führt.|Vor schneller Fahrt die Schiene oben am Regal vermessen.
+fr|Rail de guidage supérieur|Rail fixé au rack qui maintient latéralement la tête du mât.|Ne roulez pas vite avant d'avoir relevé le rail en tête de rack.
+es|Carril guía superior|Carril fijado a la estantería que sujeta lateralmente la cabeza del mástil.|No circule rápido sin haber medido el carril en lo alto.
+ar|سكة التوجيه العلوية|سكة مثبتة على الرف تسند رأس الصاري جانبيًا.|لا تشغل الرافعة بسرعة قبل مسح السكة أعلى الرف.
+ru|Верхняя направляющая|Рельс на стеллаже, удерживающий верх мачты от бокового отклонения.|Не разгоняйте кран, пока не снят рельс наверху стеллажа.
+@koridor-tamponu asrs/sistem aisle-end-buffer
+tr|Koridor tamponu|Koridor sonunda, durmayan istif makinesinin çarpma enerjisini sönümleyen emniyet elemanıdır.|Tamponu yazılım durdurmasının yerine saymayın; ikisi ayrı kontrol edilir.
+en|Aisle end buffer|A safety element at the aisle end that absorbs the impact of a crane that fails to stop.|Do not treat the buffer as a substitute for the software stop; check both.
+de|Gassenendpuffer|Sicherheitselement am Gassenende, das den Aufprall eines nicht haltenden Geräts aufnimmt.|Der Puffer ersetzt den Software-Halt nicht; beide prüfen.
+fr|Butoir de fin d'allée|Élément de sécurité qui absorbe le choc d'une machine qui ne s'arrête pas.|Le butoir ne remplace pas l'arrêt logiciel ; vérifiez les deux.
+es|Tope de fin de pasillo|Elemento de seguridad que absorbe el impacto de una máquina que no frena.|El tope no sustituye a la parada por software; revise ambos.
+ar|مصد نهاية الممر|عنصر أمان يمتص صدمة الرافعة إذا لم تتوقف.|المصد لا يغني عن الإيقاف البرمجي؛ افحص الاثنين.
+ru|Концевой буфер прохода|Защитный элемент, гасящий удар не остановившегося штабелёра.|Буфер не заменяет программный останов; проверяют оба.
+@emniyet-tertibati asrs/sistem safety-gear
+tr|Emniyet tertibatı (düşme emniyeti)|Kayış ya da halat koptuğunda veya hız aşıldığında yük arabasını direkte kilitleyen mekanizmadır.|Devreye alma testini tutanağa bağlayın; her müdahaleden sonra yeniden kontrol ettirin.
+en|Safety gear (fall arrest)|A mechanism that locks the carriage on the mast if a rope or belt breaks or overspeed occurs.|Record the commissioning test and recheck after every intervention.
+de|Fangvorrichtung|Mechanik, die den Hubwagen am Mast festsetzt, wenn Tragmittel reißen oder Übergeschwindigkeit auftritt.|Inbetriebnahmeprüfung protokollieren und nach jedem Eingriff kontrollieren.
+fr|Parachute (dispositif antichute)|Mécanisme qui bloque le chariot sur le mât en cas de rupture ou de survitesse.|Consignez l'essai de mise en service et recontrôlez après toute intervention.
+es|Paracaídas (anticaída)|Mecanismo que bloquea el carro en el mástil si se rompe la correa o hay exceso de velocidad.|Registre la prueba inicial y revise tras cada intervención.
+ar|جهاز الإيقاف الآمن (منع السقوط)|آلية تقفل العربة على الصاري عند انقطاع الحبل أو تجاوز السرعة.|وثق اختبار التشغيل وأعد الفحص بعد كل تدخل.
+ru|Ловители (защита от падения)|Механизм, фиксирующий каретку на мачте при обрыве или превышении скорости.|Оформите пусковое испытание и проверяйте после каждого вмешательства.
+@enkoder asrs/sistem encoder
+tr|Enkoder|Tekerin ya da motor milinin dönüşünü sayarak konum ve hız bilgisi veren sensördür.|Yedek enkoderin çıkış tipini ve bağlantısını eskisiyle karşılaştırmadan sipariş vermeyin.
+en|Encoder|A sensor that counts shaft or wheel rotation and reports position and speed.|Compare output type and connector before ordering a spare encoder.
+de|Drehgeber (Encoder)|Sensor, der Wellen- oder Raddrehungen zählt und Position und Geschwindigkeit liefert.|Vor Ersatzbestellung Ausgangssignal und Stecker vergleichen.
+fr|Codeur|Capteur qui compte les rotations d'un arbre ou d'un galet et donne position et vitesse.|Comparez type de sortie et connecteur avant de commander un rechange.
+es|Encoder|Sensor que cuenta el giro de un eje o rueda y da posición y velocidad.|Compare tipo de salida y conector antes de pedir repuesto.
+ar|المشفر (Encoder)|حساس يعد دوران المحور أو العجلة ويعطي الموقع والسرعة.|قارن نوع الخرج والموصل قبل طلب بديل.
+ru|Энкодер|Датчик, считающий обороты вала или колеса и выдающий положение и скорость.|Перед заказом запасного сравните тип выхода и разъём.
+@scada asrs/sistem scada
+tr|SCADA|Sahadaki ekipmanın durumunu, alarmlarını ve geçmiş verisini tek ekranda izleten yazılımdır.|Alarm listesini sadeleştirin; her uyarı alarm olursa gerçek arıza gözden kaçar.
+en|SCADA|Software that shows equipment status, alarms and history on one screen.|Keep the alarm list lean; if every warning is an alarm the real fault is missed.
+de|SCADA (Leitsystem)|Software, die Zustand, Alarme und Verlauf der Anlage auf einem Bildschirm zeigt.|Alarmliste schlank halten, sonst geht die echte Störung unter.
+fr|SCADA (supervision)|Logiciel qui affiche état, alarmes et historique des équipements sur un écran.|Allégez la liste d'alarmes, sinon la vraie panne se perd.
+es|SCADA (supervisión)|Software que muestra estado, alarmas e histórico de los equipos en una pantalla.|Depure la lista de alarmas o la avería real se pierde.
+ar|SCADA (الإشراف والمراقبة)|برنامج يعرض حالة المعدات وإنذاراتها وسجلها على شاشة واحدة.|اختصر قائمة الإنذارات وإلا ضاع العطل الحقيقي.
+ru|SCADA (диспетчеризация)|ПО, показывающее состояние, тревоги и историю оборудования на одном экране.|Не перегружайте список тревог, иначе настоящая поломка затеряется.
+@hmi asrs/sistem hmi
+tr|HMI (operatör paneli)|Operatörün makineyi gördüğü, komut verdiği ve alarm okuduğu dokunmatik ekrandır.|Alarm metinleri operatörün dilinde ve ne yapılacağını söyleyecek biçimde olsun.
+en|HMI (operator panel)|The touch screen where the operator sees the machine, gives commands and reads alarms.|Write alarm texts in the operator’s language and say what to do.
+de|HMI (Bedienpanel)|Touchscreen, auf dem der Bediener die Anlage sieht, bedient und Meldungen liest.|Meldetexte in der Bedienersprache mit Handlungsanweisung verlangen.
+fr|IHM (pupitre opérateur)|Écran tactile où l'opérateur voit la machine, commande et lit les alarmes.|Exigez des alarmes dans la langue de l'opérateur, avec la marche à suivre.
+es|HMI (panel de operador)|Pantalla táctil donde el operario ve la máquina, da órdenes y lee alarmas.|Alarmas en el idioma del operario y con indicación de qué hacer.
+ar|HMI (لوحة المشغل)|شاشة لمس يرى المشغل فيها الآلة ويعطي الأوامر ويقرأ الإنذارات.|اطلب نصوص الإنذار بلغة المشغل ومعها ما يجب فعله.
+ru|HMI (панель оператора)|Сенсорный экран, где оператор видит машину, даёт команды и читает тревоги.|Тексты тревог — на языке оператора и с указанием действий.

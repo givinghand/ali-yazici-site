@@ -659,3 +659,6 @@ y:otomatik-depo-firmalari|P|Das billigste Erstangebot kann im 5. Jahr das teuers
 y:otomatik-depo-onculeri|T|Einen Anbieter nach den letzten 3 Projekten seines Teams beurteilen, nicht nach einer Person.
 y:otomatik-depo-onculeri|O|Fach- und Forschungsquellen als Grundlage in die Machbarkeitsakte legen.
 y:otomatik-depo-onculeri|P|Forschungsmethoden zu Wegen und Layout senken Spielzeiten ohne Zusatzinvestition.
+y:otomatik-depo-proje-adimlari|T|Torkriterien zum Vertragsanhang machen; keine Abschlagszahlung ohne unterschriebenes Aufmaß.
+y:otomatik-depo-proje-adimlari|O|Prüfen, dass Fundament- und Regallasten eine gemeinsame Revisionsnummer tragen.
+y:otomatik-depo-proje-adimlari|P|Einsparungen im Vorentwurf vorschlagen. Nach der Vergabe bringt dieselbe Änderung weniger.

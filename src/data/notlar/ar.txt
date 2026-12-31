@@ -659,3 +659,6 @@ y:otomatik-depo-firmalari|P|قد يصبح أرخص عرض ابتدائي أغل�
 y:otomatik-depo-onculeri|T|قيّم المورد بآخر 3 مشاريع سلّمها فريقه لا بشخص واحد.
 y:otomatik-depo-onculeri|O|أضف مصادر القطاع والبحوث الأكاديمية سندًا لملف الجدوى.
 y:otomatik-depo-onculeri|P|طرق المسارات والتخطيط البحثية تقلل المسافة وزمن الدورة دون استثمار إضافي.
+y:otomatik-depo-proje-adimlari|T|ألحق معايير البوابات بالعقد، ولا دفعة دون محضر قياس موقّع.
+y:otomatik-depo-proje-adimlari|O|تأكد أن أحمال الأساس والرفوف تحمل رقم مراجعة واحدًا.
+y:otomatik-depo-proje-adimlari|P|اقترح التوفير في التصميم المبدئي، فالتغيير بعد المناقصة لا يحقق المكسب نفسه.

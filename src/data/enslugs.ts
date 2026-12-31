@@ -11,6 +11,7 @@ export const EN_SLUG: Record<string, string> = {
   'turkiye-otomatik-depo-projeleri': 'automated-warehouse-projects-turkey',
   'otomatik-depo-firmalari': 'automated-warehouse-companies',
   'otomatik-depo-onculeri': 'automated-storage-pioneers',
+  'otomatik-depo-proje-adimlari': 'automated-warehouse-project-stages',
   'otomatik-depo-tarihi': 'automated-warehouse-history-projects',
   'asrs-nedir': 'what-is-asrs-automated-warehouse',
   'asrs-standartlari-fem-en-rehberi': 'asrs-standards-guide-fem-en-vdi',

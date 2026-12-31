@@ -659,3 +659,6 @@ y:otomatik-depo-firmalari|P|İlk fiyatı en düşük teklif 5. yılda en pahalı
 y:otomatik-depo-onculeri|T|Bir tedarikçiyi kişiyle değil, ekibin teslim ettiği son 3 projeyle değerlendirin.
 y:otomatik-depo-onculeri|O|Sektör yayınlarını ve akademik çalışmaları fizibilite dosyasına dayanak olarak ekleyin.
 y:otomatik-depo-onculeri|P|Akademik rota ve yerleşim yöntemleri ek yatırım istemeden yürüme ve çevrim süresini düşürebilir.
+y:otomatik-depo-proje-adimlari|T|Kapı kriterlerini sözleşmeye ek yapın; her kapıda ölçü tutanağı imzalanmadan hakediş açılmasın.
+y:otomatik-depo-proje-adimlari|O|Temel ve raf yük verisinin tek revizyon numarasıyla paylaşıldığını kontrol edin.
+y:otomatik-depo-proje-adimlari|P|Tasarruf önerisini kavramsal tasarımda verin. İhaleden sonraki değişiklik aynı kazancı sağlamaz.

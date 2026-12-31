@@ -659,3 +659,6 @@ y:otomatik-depo-firmalari|P|L'offre la moins chère au départ peut être la plu
 y:otomatik-depo-onculeri|T|Jugez un fournisseur sur les 3 derniers projets livrés par son équipe, pas sur une personne.
 y:otomatik-depo-onculeri|O|Joignez sources professionnelles et universitaires au dossier de faisabilité.
 y:otomatik-depo-onculeri|P|Les méthodes de routage et d'implantation réduisent les trajets sans investissement.
+y:otomatik-depo-proje-adimlari|T|Annexez les critères de jalon au contrat ; pas de paiement sans relevé signé.
+y:otomatik-depo-proje-adimlari|O|Vérifiez que charges de fondation et de rayonnage portent le même indice.
+y:otomatik-depo-proje-adimlari|P|Proposez les économies dès l'avant-projet ; après l'appel d'offres le gain baisse.

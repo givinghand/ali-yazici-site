@@ -1367,5 +1367,24 @@
    "tr": "Küp depolama robotu",
    "en": "Cube storage robot"
   }
+ ],
+ "otomatik-depo-proje-adimlari": [
+  {
+   "f": "giydirme-raf-deposu-insaati",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Raf taşıyıcılı deponun montajı",
+    "en": "Erection of a rack-supported warehouse",
+    "de": "Montage eines regalgetragenen Lagers",
+    "fr": "Montage d'un entrepôt autoportant",
+    "es": "Montaje de un almacén autoportante",
+    "ar": "تركيب مستودع محمول على الأرفف",
+    "ru": "Монтаж самонесущего склада"
+   },
+   "sabit": true,
+   "tr": "Raf taşıyıcılı deponun montajı",
+   "en": "Erection of a rack-supported warehouse"
+  }
  ]
 }

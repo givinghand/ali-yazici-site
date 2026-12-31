@@ -659,3 +659,6 @@ y:otomatik-depo-firmalari|P|La oferta inicial más barata puede ser la más cara
 y:otomatik-depo-onculeri|T|Valore a un proveedor por los últimos 3 proyectos de su equipo, no por una persona.
 y:otomatik-depo-onculeri|O|Añada fuentes del sector y académicas al expediente de viabilidad.
 y:otomatik-depo-onculeri|P|Los métodos de rutas y distribución reducen recorridos sin inversión extra.
+y:otomatik-depo-proje-adimlari|T|Anexe al contrato los criterios de cada puerta; sin medición firmada no se certifica.
+y:otomatik-depo-proje-adimlari|O|Compruebe que cargas de cimentación y estantería lleven la misma revisión.
+y:otomatik-depo-proje-adimlari|P|Proponga el ahorro en el anteproyecto; tras la licitación rinde menos.

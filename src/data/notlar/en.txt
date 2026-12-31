@@ -659,3 +659,6 @@ y:otomatik-depo-firmalari|P|The cheapest first price can be the dearest by year 
 y:otomatik-depo-onculeri|T|Judge a supplier by the last 3 projects its team delivered, not by one person.
 y:otomatik-depo-onculeri|O|Add industry and academic sources to the feasibility file as support.
 y:otomatik-depo-onculeri|P|Academic routing and layout methods can cut travel and cycle time with no extra investment.
+y:otomatik-depo-proje-adimlari|T|Attach gate criteria to the contract and open no payment without a signed measurement record.
+y:otomatik-depo-proje-adimlari|O|Check that foundation and rack load data carry one shared revision number.
+y:otomatik-depo-proje-adimlari|P|Propose savings at concept design. Changes after tender do not deliver the same gain.

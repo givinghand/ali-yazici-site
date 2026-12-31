@@ -695,3 +695,6 @@ y:otomatik-depo-tasima-parcalari|P|Supprimer les tampons inutiles par simulation
 y:otomatik-depo-elektrik-emniyet-parcalari|T|Écrivez la première action dans chaque alarme.
 y:otomatik-depo-elektrik-emniyet-parcalari|O|Tenez la liste des signaux à jour pendant le montage.
 y:otomatik-depo-elektrik-emniyet-parcalari|P|20 % de réserve évite une armoire en plus.
+y:otomatik-depo-birlesim-ve-kabuk|T|Faites des détails une liste photo avant montage.
+y:otomatik-depo-birlesim-ve-kabuk|O|Nommez le responsable de chaque détail.
+y:otomatik-depo-birlesim-ve-kabuk|P|Souder en atelier, boulonner sur site raccourcit le montage.

@@ -695,3 +695,6 @@ y:otomatik-depo-tasima-parcalari|P|Quitar pulmones de más por simulación ahorr
 y:otomatik-depo-elektrik-emniyet-parcalari|T|Ponga la primera acción en cada alarma.
 y:otomatik-depo-elektrik-emniyet-parcalari|O|Mantenga al día la lista de señales.
 y:otomatik-depo-elektrik-emniyet-parcalari|P|Un 20 % de reserva evita un cuadro extra.
+y:otomatik-depo-birlesim-ve-kabuk|T|Convierta los detalles en lista con fotos.
+y:otomatik-depo-birlesim-ve-kabuk|O|Nombre responsable de cada detalle.
+y:otomatik-depo-birlesim-ve-kabuk|P|Soldar en taller y atornillar en obra acorta.

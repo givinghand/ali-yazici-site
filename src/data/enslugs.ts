@@ -23,6 +23,7 @@ export const EN_SLUG: Record<string, string> = {
   'otomatik-depo-raf-celigi': 'automated-warehouse-rack-steel',
   'otomatik-depo-tasima-parcalari': 'automated-warehouse-transport-parts',
   'otomatik-depo-elektrik-emniyet-parcalari': 'automated-warehouse-electrical-safety-parts',
+  'otomatik-depo-birlesim-ve-kabuk': 'automated-warehouse-connections-envelope',
   'otomatik-depo-tarihi': 'automated-warehouse-history-projects',
   'asrs-nedir': 'what-is-asrs-automated-warehouse',
   'asrs-standartlari-fem-en-rehberi': 'asrs-standards-guide-fem-en-vdi',

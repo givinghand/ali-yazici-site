@@ -695,3 +695,6 @@ y:otomatik-depo-tasima-parcalari|P|حذف المخازن الزائدة بالم
 y:otomatik-depo-elektrik-emniyet-parcalari|T|اكتب أول إجراء في نص كل إنذار.
 y:otomatik-depo-elektrik-emniyet-parcalari|O|حدث قائمة الإشارات أثناء التركيب.
 y:otomatik-depo-elektrik-emniyet-parcalari|P|ترك 20% احتياطًا يمنع لوحة إضافية لاحقًا.
+y:otomatik-depo-birlesim-ve-kabuk|T|حول التفاصيل إلى قائمة فحص مصورة قبل التركيب.
+y:otomatik-depo-birlesim-ve-kabuk|O|سم المسؤول عن كل تفصيل.
+y:otomatik-depo-birlesim-ve-kabuk|P|اللحام في الورشة والبراغي في الموقع يقصران المدة.

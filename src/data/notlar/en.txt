@@ -695,3 +695,6 @@ y:otomatik-depo-tasima-parcalari|P|Removing needless buffers by simulation cuts 
 y:otomatik-depo-elektrik-emniyet-parcalari|T|Put the first action into every alarm text.
 y:otomatik-depo-elektrik-emniyet-parcalari|O|Keep the signal list current during erection.
 y:otomatik-depo-elektrik-emniyet-parcalari|P|Leaving 20% spare space avoids an extra cabinet later.
+y:otomatik-depo-birlesim-ve-kabuk|T|Turn joint details into a photo checklist before erection.
+y:otomatik-depo-birlesim-ve-kabuk|O|Name who owns load path and tightness for each detail.
+y:otomatik-depo-birlesim-ve-kabuk|P|Shop welding with site bolting shortens erection.

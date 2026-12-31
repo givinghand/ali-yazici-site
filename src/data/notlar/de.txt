@@ -695,3 +695,6 @@ y:otomatik-depo-tasima-parcalari|P|Unnötige Puffer per Simulation streichen.
 y:otomatik-depo-elektrik-emniyet-parcalari|T|In jeden Meldetext die erste Maßnahme schreiben.
 y:otomatik-depo-elektrik-emniyet-parcalari|O|Signalliste während der Montage aktuell halten.
 y:otomatik-depo-elektrik-emniyet-parcalari|P|20 % Platzreserve spart später einen Zusatzschrank.
+y:otomatik-depo-birlesim-ve-kabuk|T|Details vor der Montage als Fotocheckliste führen.
+y:otomatik-depo-birlesim-ve-kabuk|O|Je Detail Verantwortung für Lastpfad und Dichtheit nennen.
+y:otomatik-depo-birlesim-ve-kabuk|P|Werkstattschweißen und Schrauben vor Ort verkürzen die Montage.

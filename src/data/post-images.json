@@ -1595,5 +1595,24 @@
    "tr": "Kablo ve topraklama",
    "en": "Cables and earthing"
   }
+ ],
+ "otomatik-depo-birlesim-ve-kabuk": [
+  {
+   "f": "celik-kiris-kolon-bulonlu-birlesim",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Bulonlu birleşim",
+    "en": "Bolted connection",
+    "de": "Schraubanschluss",
+    "fr": "Assemblage boulonné",
+    "es": "Unión atornillada",
+    "ar": "وصلة بالبراغي",
+    "ru": "Болтовое соединение"
+   },
+   "sabit": true,
+   "tr": "Bulonlu birleşim",
+   "en": "Bolted connection"
+  }
  ]
 }

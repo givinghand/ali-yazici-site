@@ -695,3 +695,6 @@ y:otomatik-depo-tasima-parcalari|P|Лишние буферы убирают мо
 y:otomatik-depo-elektrik-emniyet-parcalari|T|В текст каждой тревоги впишите первое действие.
 y:otomatik-depo-elektrik-emniyet-parcalari|O|Ведите актуальный список сигналов на монтаже.
 y:otomatik-depo-elektrik-emniyet-parcalari|P|20 % резерва в шкафу избавит от дополнительного.
+y:otomatik-depo-birlesim-ve-kabuk|T|Сделайте из узлов фотоконтрольный список.
+y:otomatik-depo-birlesim-ve-kabuk|O|Назначьте ответственного за каждый узел.
+y:otomatik-depo-birlesim-ve-kabuk|P|Сварка в цехе и болты на площадке ускоряют монтаж.

@@ -335,5 +335,8 @@
  "gecikme-cezasi": "Wie entsteht eine Verzugsstrafe?: Fertigstellungstermin laut Vertrag, Arbeit nicht rechtzeitig fertig, Anspruch auf Fristverlängerung?, Verschuldete Verzugstage zählen, Strafe wird laut Vertrag abgezogen",
  "esasli-tadilat": "Ablauf eines wesentlichen Umbaus: Bestandsplanung prüfen, Genehmigung nötig? Bei der Gemeinde fragen, Umbauplanung und Zustimmungen, Umbaugenehmigung, Ausführung nach Plan",
  "basit-tadilat": "Arbeitsablauf bei einfacher Renovierung: Arbeitsliste erstellen, Eingriffe ins Tragwerk aussondern, Genehmigung und Zustimmung klären, Leitungen orten, Arbeiten ausführen, Prüfen und abnehmen",
- "yuksek-rafli-depo": "Bauablauf eines Hochregallagers: Bedarf und Palettendaten, Baugrunduntersuchung und Gründung, Ebene Bodenplatte aus Beton, Montage von Regalen und Maschinen, Lasttest und Abnahme"
+ "yuksek-rafli-depo": "Bauablauf eines Hochregallagers: Bedarf und Palettendaten, Baugrunduntersuchung und Gründung, Ebene Bodenplatte aus Beton, Montage von Regalen und Maschinen, Lasttest und Abnahme",
+ "agv": "AGV und AMR: AGV, AMR, Hindernis, Das AGV wartet am Hindernis, der AMR fährt herum",
+ "fifo": "FIFO und LIFO: FIFO, LIFO, Eingang, Ausgang, Ware mit Verfallsdatum braucht FIFO",
+ "mini-load": "Mini-Load: Behälter, Trägt Behälter statt Paletten und versorgt Kommissionierplätze"
 }

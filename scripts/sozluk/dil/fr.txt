@@ -295,3 +295,6 @@ rogar: Tampon ; Entrée ; Sortie plus basse ; Cunette ; 1 par virage ; Regard de
 enerji-kimlik-belgesi: Consomme le moins ; Consomme le plus ; Classe du bâtiment ; Certificat énergétique
 avan-proje: Avant-projet ; Définitif ; Exécution ; Volumes, plan ; Cotes, matériaux ; Détails, chantier ; Une modification coûte le moins à l’avant-projet ; Avant-projet
 is-bitirme-belgesi: ATTESTATION DE FIN DE TRAVAUX ; Objet ; Entreprise ; Montant du marché ; Date de réception ; Secteur privé ; contrat, factures, permis ; Marché public ; après la réception ; À quoi sert-elle ? ; expérience en appel d’offres ; Les 15 dernières années comptent ; Attestation de fin de travaux
+agv: AGV ; AMR ; Obstacle ; L’AGV attend devant l’obstacle, l’AMR le contourne ; AGV et AMR
+fifo: FIFO ; LIFO ; Entrée ; Sortie ; Un produit à date limite exige le FIFO ; FIFO et LIFO
+mini-load: Bac ; Porte des bacs au lieu de palettes et alimente la préparation ; Mini-load

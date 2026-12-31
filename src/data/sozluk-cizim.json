@@ -335,5 +335,8 @@
  "gecikme-cezasi": "Gecikme cezası nasıl doğar?: Sözleşmedeki bitiş tarihi, İş zamanında bitmedi, Süre uzatımı hakkı var mı?, Kusurlu gecikme günleri sayılır, Sözleşmeye göre ceza kesilir",
  "esasli-tadilat": "Esaslı tadilat süreci: Mevcut projeyi incele, Ruhsat gerekiyor mu, belediyeye sor, Tadilat projesi ve onaylar, Tadilat ruhsatı, Projeye uygun uygulama",
  "basit-tadilat": "Basit tadilatta iş sırası: İş listesini çıkar, Taşıyıcıya dokunuyor mu, ayır, İzin ve onayları sor, Tesisatı bul, işi yap, Kontrol et, teslim al",
- "yuksek-rafli-depo": "Yüksek raflı depo kurulum sırası: İhtiyaç ve palet verisi, Zemin etüdü ve temel, Düzgün döşeme betonu, Raf ve makine montajı, Yüklü deneme ve teslim"
+ "yuksek-rafli-depo": "Yüksek raflı depo kurulum sırası: İhtiyaç ve palet verisi, Zemin etüdü ve temel, Düzgün döşeme betonu, Raf ve makine montajı, Yüklü deneme ve teslim",
+ "agv": "AGV yerdeki sabit hattı izler, AMR engelin çevresinden kendi yolunu bulur",
+ "fifo": "FIFO kanalında ilk giren ilk çıkar, LIFO kanalında son giren ilk çıkar",
+ "mini-load": "Küçük kutu ve kolileri taşıyan hafif istif makinesiyle otomatik depo"
 }

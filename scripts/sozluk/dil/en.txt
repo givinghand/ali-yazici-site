@@ -295,3 +295,6 @@ rogar: Cover ; Inlet ; Outlet is lower ; Flow channel ; 1 at each turn ; Inspect
 enerji-kimlik-belgesi: Uses least ; Uses most ; Building’s class ; Energy performance certificate
 avan-proje: Preliminary ; Final design ; Construction ; Massing, layout ; Sizes, materials ; Details, build ; Changes are cheapest at the preliminary stage ; Preliminary design
 is-bitirme-belgesi: COMPLETION CERTIFICATE ; Name of work ; Contractor ; Contract value ; Acceptance date ; Private sector ; contract, invoice, permit ; Public works ; after the acceptance record ; Where is it used? ; experience in tenders ; Jobs of the last 15 years count ; Work completion certificate
+agv: AGV ; AMR ; Obstacle ; The AGV waits at an obstacle, the AMR goes around it ; AGV and AMR
+fifo: FIFO ; LIFO ; Inbound ; Outbound ; Goods with an expiry date need FIFO ; FIFO and LIFO
+mini-load: Tote ; Carries totes instead of pallets and feeds picking stations ; Mini-load

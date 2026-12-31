@@ -295,3 +295,6 @@ rogar: Kapak ; Giriş ; Çıkış daha alçakta ; Akış kanalı ; Dönüşlerde
 enerji-kimlik-belgesi: En az tüketen ; En çok tüketen ; Binanın sınıfı ; Enerji kimlik belgesi
 avan-proje: Avan proje ; Kesin proje ; Uygulama ; Kütle, yerleşim ; Ölçü, malzeme ; Detay, imalat ; Değişiklik en ucuz avan proje aşamasında yapılır ; Avan proje
 is-bitirme-belgesi: İŞ BİTİRME BELGESİ ; İşin adı ; Yüklenici ; Sözleşme bedeli ; Kabul tarihi ; Özel sektörde ; sözleşme, fatura, iskân ; Kamu işinde ; kabul tutanağından sonra ; Nerede kullanılır? ; ihalede iş deneyimi ; Son 15 yılın işleri sayılır ; İş bitirme belgesi
+agv: AGV ; AMR ; Engel ; AGV engelde bekler, AMR etrafından dolanır ; AGV ve AMR
+fifo: FIFO ; LIFO ; Giriş ; Çıkış ; Son kullanma tarihi olan ürün FIFO ister ; FIFO ve LIFO
+mini-load: Kutu ; Palet yerine kutu taşır, toplama istasyonunu besler ; Mini-load

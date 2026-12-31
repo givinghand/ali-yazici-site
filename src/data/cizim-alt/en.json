@@ -335,5 +335,8 @@
  "gecikme-cezasi": "How does a delay penalty arise?: Completion date in the contract, Work not finished on time, Entitled to an extension of time?, Days of culpable delay are counted, Penalty deducted as per contract",
  "esasli-tadilat": "Major alteration process: Review the existing drawings, Ask the municipality if a permit is needed, Alteration design and consents, Alteration permit, Work carried out to the design",
  "basit-tadilat": "Work sequence for a minor renovation: Make a list of jobs, Separate anything touching the structure, Ask about permits and consents, Locate services, do the work, Check and accept the work",
- "yuksek-rafli-depo": "High-bay warehouse construction sequence: Requirements and pallet data, Soil investigation and foundation, Flat floor slab concrete, Rack and machine installation, Loaded trials and handover"
+ "yuksek-rafli-depo": "High-bay warehouse construction sequence: Requirements and pallet data, Soil investigation and foundation, Flat floor slab concrete, Rack and machine installation, Loaded trials and handover",
+ "agv": "AGV and AMR: AGV, AMR, Obstacle, The AGV waits at an obstacle, the AMR goes around it",
+ "fifo": "FIFO and LIFO: FIFO, LIFO, Inbound, Outbound, Goods with an expiry date need FIFO",
+ "mini-load": "Mini-load: Tote, Carries totes instead of pallets and feeds picking stations"
 }

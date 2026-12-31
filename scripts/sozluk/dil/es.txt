@@ -295,3 +295,6 @@ rogar: Tapa ; Entrada ; Salida más baja ; Canal ; 1 en cada giro ; Arqueta de r
 enerji-kimlik-belgesi: Gasta menos ; Gasta más ; Clase del edificio ; Certificado energético
 avan-proje: Anteproyecto ; Definitivo ; Ejecución ; Volumen, planta ; Medidas, material ; Detalles, obra ; Cambiar cuesta menos en el anteproyecto ; Anteproyecto
 is-bitirme-belgesi: CERTIFICADO DE FIN DE OBRA ; Obra ; Contratista ; Importe del contrato ; Fecha de recepción ; Obra privada ; contrato, facturas, licencia ; Obra pública ; tras el acta de recepción ; ¿Para qué sirve? ; experiencia en licitaciones ; Cuentan los últimos 15 años ; Certificado de fin de obra
+agv: AGV ; AMR ; Obstáculo ; El AGV espera ante el obstáculo, el AMR lo rodea ; AGV y AMR
+fifo: FIFO ; LIFO ; Entrada ; Salida ; El producto con caducidad exige FIFO ; FIFO y LIFO
+mini-load: Caja ; Lleva cajas en vez de palés y abastece el picking ; Mini-load

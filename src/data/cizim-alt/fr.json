@@ -335,5 +335,8 @@
  "gecikme-cezasi": "Comment naît une pénalité de retard ?: Date d'achèvement au contrat, Travaux non terminés à temps, Droit à une prolongation de délai ?, Les jours de retard imputables comptent, Pénalité retenue selon le contrat",
  "esasli-tadilat": "Étapes d'une transformation lourde: Examiner les plans existants, Permis requis ? Demander à la commune, Projet de transformation et accords, Permis de transformation, Travaux conformes au projet",
  "basit-tadilat": "Ordre des travaux en rénovation simple: Dresser la liste des travaux, Isoler ce qui touche à la structure, Demander permis et accords, Repérer les réseaux, faire les travaux, Contrôler et réceptionner",
- "yuksek-rafli-depo": "Ordre de montage d'un entrepôt grande hauteur: Besoins et données palettes, Étude de sol et fondations, Dallage béton bien plan, Montage des rayonnages et machines, Essais en charge et réception"
+ "yuksek-rafli-depo": "Ordre de montage d'un entrepôt grande hauteur: Besoins et données palettes, Étude de sol et fondations, Dallage béton bien plan, Montage des rayonnages et machines, Essais en charge et réception",
+ "agv": "AGV et AMR: AGV, AMR, Obstacle, L’AGV attend devant l’obstacle, l’AMR le contourne",
+ "fifo": "FIFO et LIFO: FIFO, LIFO, Entrée, Sortie, Un produit à date limite exige le FIFO",
+ "mini-load": "Mini-load: Bac, Porte des bacs au lieu de palettes et alimente la préparation"
 }

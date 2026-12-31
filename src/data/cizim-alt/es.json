@@ -335,5 +335,8 @@
  "gecikme-cezasi": "¿Cómo surge la penalización por retraso?: Fecha de finalización del contrato, La obra no terminó a tiempo, ¿Hay derecho a ampliación de plazo?, Se cuentan los días de retraso imputables, Se descuenta la multa según contrato",
  "esasli-tadilat": "Proceso de una reforma sustancial: Revisar el proyecto existente, ¿Requiere licencia? Consultar al municipio, Proyecto de reforma y aprobaciones, Licencia de reforma, Ejecución conforme al proyecto",
  "basit-tadilat": "Orden de trabajo en una reforma menor: Hacer la lista de trabajos, Separar lo que toque la estructura, Consultar permisos y aprobaciones, Localizar instalaciones y ejecutar, Revisar y recibir la obra",
- "yuksek-rafli-depo": "Secuencia de montaje del almacén en altura: Necesidades y datos del palé, Estudio del terreno y cimentación, Solera de hormigón bien plana, Montaje de estanterías y máquinas, Prueba con carga y entrega"
+ "yuksek-rafli-depo": "Secuencia de montaje del almacén en altura: Necesidades y datos del palé, Estudio del terreno y cimentación, Solera de hormigón bien plana, Montaje de estanterías y máquinas, Prueba con carga y entrega",
+ "agv": "AGV y AMR: AGV, AMR, Obstáculo, El AGV espera ante el obstáculo, el AMR lo rodea",
+ "fifo": "FIFO y LIFO: FIFO, LIFO, Entrada, Salida, El producto con caducidad exige FIFO",
+ "mini-load": "Mini-load: Caja, Lleva cajas en vez de palés y abastece el picking"
 }

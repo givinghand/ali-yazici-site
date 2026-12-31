@@ -285,7 +285,7 @@ basit-tadilat: tadilat-izni
 yuksek-rafli-depo: palet-rafi zemin-etudu
 raf-tasiyicili: kar-yuku ruzgar-yuku palet-rafi temel
 selektif-raf: raf-koridoru palet-rafi
-shuttle: palet-rafi
+shuttle: palet-rafi cift-derinlik
 en-15512: sehim yapi-yuku aciklik
 fem-9851: stacker-crane konveyor
 agrega: kum cimento karma-suyu
@@ -344,3 +344,6 @@ rogar: pis-su-tesisati
 enerji-kimlik-belgesi:
 avan-proje: uygulama-ve-kesin-proje
 is-bitirme-belgesi: yuklenici gecici-kabul iskan
+agv: agv amr
+fifo: fifo lifo
+mini-load: mini-load

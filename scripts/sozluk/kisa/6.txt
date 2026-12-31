@@ -1,0 +1,48 @@
+@agv asrs/sistem automated-guided-vehicle
+tr|AGV (otomatik yönlendirmeli araç)|Yerdeki şerit, manyetik bant ya da reflektörle belirlenen sabit güzergâhta sürücüsüz giden taşıma aracıdır.|Güzergâh üstüne palet bırakılırsa araç durur ve bekler; yolu boyayla ayırın ve boş tutun.
+en|AGV (automated guided vehicle)|A driverless transport vehicle that follows a fixed route marked by a line, magnetic tape or reflectors.|A pallet left on the route stops the vehicle; mark the path on the floor and keep it clear.
+de|FTF (fahrerloses Transportfahrzeug)|Fahrerloses Fahrzeug auf festem Kurs, markiert durch Linie, Magnetband oder Reflektoren.|Eine abgestellte Palette stoppt das Fahrzeug; Weg markieren und freihalten.
+fr|AGV (véhicule à guidage automatique)|Véhicule sans conducteur suivant un trajet fixe marqué par une ligne, une bande magnétique ou des réflecteurs.|Une palette posée sur le trajet arrête le véhicule ; tracez la voie et laissez-la libre.
+es|AGV (vehículo de guiado automático)|Vehículo sin conductor que sigue una ruta fija marcada con línea, cinta magnética o reflectores.|Un palé en la ruta detiene el vehículo; pinte el recorrido y manténgalo libre.
+ar|AGV (مركبة موجهة آليًا)|مركبة نقل دون سائق تسير على مسار ثابت يحدده خط أو شريط مغناطيسي أو عاكسات.|طبلية متروكة على المسار توقف المركبة؛ ارسم الطريق على الأرض وأبقه خاليًا.
+ru|AGV (автоматически управляемая тележка)|Беспилотная тележка, идущая по постоянному маршруту по линии, магнитной ленте или отражателям.|Паллета на маршруте останавливает тележку; разметьте путь и держите его свободным.
+@amr asrs/sistem autonomous-mobile-robot
+tr|AMR (otonom mobil robot)|Haritasını ve sensörlerini kullanarak yolunu kendi seçen, engelin çevresinden dolanabilen taşıma robotudur.|Kablosuz ağın depo genelinde kesintisiz olduğunu robot gelmeden ölçün.
+en|AMR (autonomous mobile robot)|A transport robot that picks its own route with a map and sensors and can drive around obstacles.|Measure wireless coverage across the whole warehouse before the robots arrive.
+de|AMR (autonomer mobiler Roboter)|Transportroboter, der mit Karte und Sensoren seinen Weg selbst wählt und Hindernisse umfährt.|Die WLAN-Abdeckung in der ganzen Halle vor Lieferung messen.
+fr|AMR (robot mobile autonome)|Robot de transport qui choisit son chemin avec une carte et des capteurs et contourne les obstacles.|Mesurez la couverture Wi-Fi de tout l'entrepôt avant l'arrivée des robots.
+es|AMR (robot móvil autónomo)|Robot de transporte que elige su camino con mapa y sensores y rodea obstáculos.|Mida la cobertura inalámbrica de toda la nave antes de que lleguen los robots.
+ar|AMR (روبوت متنقل ذاتي)|روبوت نقل يختار طريقه بخريطة ومستشعرات ويلتف حول العوائق.|قس تغطية الشبكة اللاسلكية في المستودع كله قبل وصول الروبوتات.
+ru|AMR (автономный мобильный робот)|Транспортный робот, сам выбирающий путь по карте и датчикам и объезжающий препятствия.|Измерьте покрытие Wi-Fi по всему складу до поставки роботов.
+@mini-load asrs/sistem mini-load
+tr|Mini-load|Palet yerine kutu, koli ve tepsi taşıyan hafif istif makineli otomatik depodur.|Kutu ölçüsünü tek aileye indirin; her yeni ölçü raf ve çatal tasarımını değiştirir.
+en|Mini-load|An automated store with a light stacker crane that handles totes, cartons and trays instead of pallets.|Reduce totes to one size family; each new size changes rack and fork design.
+de|Mini-Load (AKL)|Automatisches Kleinteilelager mit leichtem Regalbediengerät für Behälter, Kartons und Tablare.|Behälter auf eine Maßfamilie begrenzen; jedes neue Maß ändert Regal und Lastaufnahme.
+fr|Mini-load|Magasin automatique à transstockeur léger pour bacs, cartons et plateaux.|Limitez les bacs à une famille de tailles ; chaque taille change rayonnage et fourche.
+es|Mini-load|Almacén automático con transelevador ligero para cajas, cartones y bandejas.|Reduzca las cajas a una familia de medidas; cada medida cambia estantería y horquilla.
+ar|ميني لود|مستودع آلي برافعة خفيفة تنقل الصناديق والكراتين والصواني بدل الطبليات.|اختصر الصناديق في عائلة قياسات واحدة؛ كل قياس جديد يغير الرف والشوكة.
+ru|Mini-load|Автоматический склад с лёгким штабелёром для лотков, коробок и поддонов-лотков.|Сведите лотки к одному типоряду: каждый новый размер меняет стеллаж и захват.
+@fifo asrs/sistem first-in-first-out
+tr|FIFO (ilk giren ilk çıkar)|Depoya önce giren malın önce sevk edildiği stok kuralıdır.|Raf tipini seçmeden hangi ürünlerin FIFO istediğini listeleyin; tek girişli kanal bunu sağlamaz.
+en|FIFO (first in, first out)|The stock rule in which goods that arrived first are shipped first.|List which products need FIFO before choosing racks; a single-entry channel cannot do it.
+de|FIFO (first in, first out)|Lagerregel: Was zuerst eingelagert wurde, wird zuerst ausgelagert.|Vor der Regalwahl FIFO-Artikel auflisten; ein Kanal mit einer Öffnung kann das nicht.
+fr|FIFO (premier entré, premier sorti)|Règle de stock : la marchandise entrée en premier sort en premier.|Listez les produits en FIFO avant de choisir le rayonnage ; un canal à une entrée ne le permet pas.
+es|FIFO (primero en entrar, primero en salir)|Regla de stock por la que sale primero lo que entró primero.|Liste los productos FIFO antes de elegir estantería; un canal de una sola entrada no sirve.
+ar|FIFO (الداخل أولًا يخرج أولًا)|قاعدة مخزون تُشحن فيها البضاعة التي دخلت أولًا قبل غيرها.|حدد المنتجات التي تحتاج FIFO قبل اختيار الرف؛ القناة ذات المدخل الواحد لا تحققه.
+ru|FIFO (первым пришёл — первым ушёл)|Правило запаса: товар, поступивший первым, отгружается первым.|До выбора стеллажей перечислите товары FIFO: канал с одним входом этого не даст.
+@lifo asrs/sistem last-in-first-out
+tr|LIFO (son giren ilk çıkar)|Kanala en son konan paletin ilk alındığı düzendir.|Aynı kanala tek parti ve tek ürün koyun; karışırsa alttaki parti unutulur.
+en|LIFO (last in, first out)|The arrangement in which the last pallet placed in a channel is the first taken out.|Keep one product and one batch per channel, or the older batch gets forgotten.
+de|LIFO (last in, first out)|Die zuletzt in den Kanal gestellte Palette wird zuerst entnommen.|Je Kanal nur ein Artikel und eine Charge, sonst bleibt die alte liegen.
+fr|LIFO (dernier entré, premier sorti)|La dernière palette placée dans un canal est la première reprise.|Un seul produit et un seul lot par canal, sinon l'ancien lot est oublié.
+es|LIFO (último en entrar, primero en salir)|El último palé colocado en un canal es el primero que se saca.|Un solo producto y lote por canal; si no, el lote viejo se olvida.
+ar|LIFO (الداخل أخيرًا يخرج أولًا)|ترتيب تُسحب فيه أولًا آخر طبلية وُضعت في القناة.|ضع منتجًا واحدًا ودفعة واحدة في كل قناة وإلا نُسيت الدفعة الأقدم.
+ru|LIFO (последним пришёл — первым ушёл)|Паллета, поставленная в канал последней, забирается первой.|Один товар и одна партия на канал, иначе старая партия забудется.
+@cift-derinlik asrs/sistem double-deep-storage
+tr|Çift derinlikli raf|Koridorun her yanında arka arkaya 2 palet ya da kutunun durduğu raf düzenidir.|Arkadaki yükü almak için öndekinin taşınması gerekir; aynı ürünü çifter yerleştirin.
+en|Double-deep storage|A rack layout with 2 pallets or totes behind each other on each side of the aisle.|Reaching the rear load means moving the front one; store the same product in pairs.
+de|Doppeltiefe Lagerung|Regalanordnung mit 2 Paletten oder Behältern hintereinander je Gangseite.|Für die hintere Einheit muss die vordere weg; gleiche Artikel paarweise lagern.
+fr|Stockage double profondeur|Rayonnage avec 2 palettes ou bacs l'un derrière l'autre de chaque côté de l'allée.|Pour atteindre l'arrière il faut déplacer l'avant ; stockez le même article par paires.
+es|Almacenaje de doble profundidad|Estantería con 2 palés o cajas uno detrás de otro a cada lado del pasillo.|Para sacar el de atrás hay que mover el de delante; guarde el mismo producto en pares.
+ar|التخزين بعمق مزدوج|ترتيب رفوف تقف فيه طبليتان أو صندوقان خلف بعضهما على كل جانب من الممر.|الوصول إلى الخلفية يستلزم نقل الأمامية؛ خزّن المنتج نفسه أزواجًا.
+ru|Хранение двойной глубины|Стеллаж, где по каждую сторону прохода стоят 2 паллеты или лотка друг за другом.|Чтобы взять дальнюю единицу, нужно убрать переднюю: храните один товар парами.

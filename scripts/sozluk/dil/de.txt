@@ -295,3 +295,6 @@ rogar: Deckel ; Zulauf ; Auslauf liegt tiefer ; Gerinne ; 1 je Richtungswechsel 
 enerji-kimlik-belgesi: Sparsamste ; Höchster Verbrauch ; Klasse des Hauses ; Energieausweis
 avan-proje: Vorentwurf ; Entwurf ; Ausführung ; Baukörper, Lage ; Maße, Material ; Details, Bau ; Änderungen sind im Vorentwurf am günstigsten ; Vorentwurf
 is-bitirme-belgesi: FERTIGSTELLUNGSNACHWEIS ; Auftrag ; Unternehmer ; Vertragssumme ; Abnahmedatum ; Privater Auftrag ; Vertrag, Rechnung, Freigabe ; Öffentlicher Auftrag ; nach dem Abnahmeprotokoll ; Wofür? ; Erfahrung im Wettbewerb ; Es zählen die letzten 15 Jahre ; Fertigstellungsnachweis
+agv: AGV ; AMR ; Hindernis ; Das AGV wartet am Hindernis, der AMR fährt herum ; AGV und AMR
+fifo: FIFO ; LIFO ; Eingang ; Ausgang ; Ware mit Verfallsdatum braucht FIFO ; FIFO und LIFO
+mini-load: Behälter ; Trägt Behälter statt Paletten und versorgt Kommissionierplätze ; Mini-Load

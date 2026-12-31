@@ -1,0 +1,468 @@
+@agv
+tr
+U AGV, fabrika ve depoda paleti ya da kasayı sürücüsüz taşır. Güzergâhı yerdeki şerit, manyetik bant, tel ya da duvardaki reflektörler belirler. Filo yazılımı hangi aracın hangi işi alacağına karar verir. Sık tekrarlanan, sabit iki nokta arasındaki taşımada güçlüdür.
+N Saatlik taşıma sayısını ve mesafeyi vardiya bazında çıkarın.
+N Güzergâhı yaya ve forklift yollarından ayırın.
+N Şarj noktalarını ve bekleme ceplerini yerleşim projesinde gösterin.
+H Araç sayısını ortalama debiye göre belirlemek. Yoğun saatte hat önü boş kalır.
+O Araç, şarj, yazılım ve zemin işlerini keşifte ayrı kalem yapın.
+T Güzergâhı kısaltan yerleşim araç sayısını azaltır; önce yerleşimi, sonra filoyu belirleyin.
+Q AGV ile AMR farkı nedir? | AGV sabit yolu izler; AMR yolunu haritadan kendi seçer.
+Q Zemin özel olmalı mı? | Düzgün, temiz ve derzleri bakımlı olmalı; tolerans araç üreticisinden istenir.
+S Servis otobüsü gibi: durağı ve yolu bellidir, yolu kapanınca bekler.
+en
+U An AGV moves pallets or bins without a driver in factories and warehouses. A line, magnetic tape, wire or wall reflectors define the route. Fleet software decides which vehicle takes which job. It is strong on frequent moves between fixed points.
+N List moves per hour and distances by shift.
+N Separate the route from pedestrian and forklift paths.
+N Show charging points and waiting bays on the layout.
+H Sizing the fleet on average throughput. At peak the lines run empty.
+O Price vehicles, charging, software and floor works as separate items.
+T A layout with shorter routes needs fewer vehicles; settle the layout before the fleet.
+Q How does an AGV differ from an AMR? | An AGV follows a fixed path; an AMR chooses its own from a map.
+Q Does it need a special floor? | A flat, clean floor with maintained joints; ask the vehicle maker for tolerances.
+S Like a shuttle bus: fixed stops and road, and it waits when the road is blocked.
+de
+U Ein FTF transportiert Paletten oder Behälter ohne Fahrer in Werk und Lager. Linie, Magnetband, Draht oder Reflektoren legen den Kurs fest. Die Leitsteuerung vergibt die Aufträge. Stark ist es bei häufigen Fahrten zwischen festen Punkten.
+N Fahrten je Stunde und Wege je Schicht erfassen.
+N Kurs von Fuß- und Staplerwegen trennen.
+N Ladepunkte und Wartebuchten im Layout zeigen.
+H Die Flotte nach der Durchschnittsleistung bemessen. In der Spitze stehen die Linien leer.
+O Fahrzeuge, Laden, Software und Bodenarbeiten getrennt kalkulieren.
+T Kürzere Wege sparen Fahrzeuge; erst Layout, dann Flotte festlegen.
+Q Was unterscheidet FTF und AMR? | Das FTF folgt einem festen Weg, der AMR wählt ihn selbst.
+Q Braucht es einen Spezialboden? | Eben, sauber, Fugen gepflegt; Toleranzen beim Hersteller erfragen.
+S Wie ein Werksbus: feste Haltestellen, und bei Sperrung wartet er.
+fr
+U Un AGV déplace palettes ou bacs sans conducteur en usine et en entrepôt. Ligne, bande magnétique, fil ou réflecteurs fixent le trajet. Le logiciel de flotte attribue les missions. Il excelle entre points fixes et fréquents.
+N Relevez les trajets par heure et les distances par poste.
+N Séparez le trajet des voies piétonnes et chariots.
+N Montrez recharge et zones d'attente sur le plan.
+H Dimensionner la flotte sur le débit moyen. En pointe les lignes manquent.
+O Chiffrez véhicules, recharge, logiciel et sol séparément.
+T Des trajets plus courts demandent moins de véhicules ; fixez d'abord l'implantation.
+Q Différence entre AGV et AMR ? | L'AGV suit un chemin fixe ; l'AMR choisit le sien.
+Q Faut-il un sol spécial ? | Plan, propre, joints entretenus ; demandez les tolérances au fabricant.
+S Comme une navette : arrêts fixes, et elle attend si la route est barrée.
+es
+U Un AGV mueve palés o cajas sin conductor en fábrica y almacén. Línea, cinta magnética, cable o reflectores marcan la ruta. El software de flota reparte las tareas. Rinde en traslados frecuentes entre puntos fijos.
+N Anote viajes por hora y distancias por turno.
+N Separe la ruta de peatones y carretillas.
+N Muestre carga y zonas de espera en el plano.
+H Dimensionar la flota por el caudal medio. En punta las líneas se quedan vacías.
+O Presupueste vehículos, carga, software y solera por separado.
+T Rutas más cortas piden menos vehículos; fije antes la distribución.
+Q ¿En qué se diferencian AGV y AMR? | El AGV sigue una ruta fija; el AMR elige la suya.
+Q ¿Necesita solera especial? | Plana, limpia y con juntas cuidadas; pida tolerancias al fabricante.
+S Como un autobús de empresa: paradas fijas, y si la calle está cortada, espera.
+ar
+U تنقل AGV الطبليات أو الصناديق دون سائق في المصنع والمستودع. يحدد المسار خط أو شريط مغناطيسي أو سلك أو عاكسات. يوزع برنامج الأسطول المهام. وتتفوق في النقل المتكرر بين نقاط ثابتة.
+N احسب النقلات في الساعة والمسافات لكل وردية.
+N افصل المسار عن طرق المشاة والرافعات الشوكية.
+N بيّن نقاط الشحن وجيوب الانتظار على المخطط.
+H تحديد عدد المركبات حسب المعدل المتوسط، فتفرغ الخطوط في الذروة.
+O سعّر المركبات والشحن والبرنامج وأعمال الأرضية بنودًا منفصلة.
+T المسار الأقصر يحتاج مركبات أقل؛ ثبّت التخطيط قبل الأسطول.
+Q ما الفرق بين AGV وAMR؟ | تتبع AGV مسارًا ثابتًا، ويختار AMR طريقه من الخريطة.
+Q هل تحتاج أرضية خاصة؟ | مستوية ونظيفة وفواصلها مصانة، واطلب التفاوتات من المصنّع.
+S مثل حافلة الخدمة: مواقف وطريق ثابتان، وإذا أُغلق الطريق انتظرت.
+ru
+U AGV перевозит паллеты и лотки без водителя на заводе и складе. Маршрут задают линия, магнитная лента, провод или отражатели. ПО флота распределяет задания. Силён на частых рейсах между постоянными точками.
+N Выпишите рейсы в час и расстояния по сменам.
+N Отделите маршрут от путей людей и погрузчиков.
+N Покажите зарядку и карманы ожидания на плане.
+H Считать парк по средней производительности. В пик линии простаивают.
+O Тележки, зарядку, ПО и пол оценивайте отдельными строками.
+T Короткие маршруты требуют меньше машин: сначала планировка, потом парк.
+Q Чем AGV отличается от AMR? | AGV идёт по фиксированному пути, AMR выбирает его сам.
+Q Нужен ли особый пол? | Ровный, чистый, с ухоженными швами; допуски запросите у производителя.
+S Как служебный автобус: остановки постоянны, а при перекрытии он ждёт.
+@amr
+tr
+U AMR, haritasını ve sensörlerini kullanarak yolunu kendi planlayan robottur. Önüne bir engel çıkarsa güvenli mesafede yavaşlar ve başka yol arar. Yol değişikliği için yere bant döşemek gerekmez; harita güncellenir. Rafı operatöre getiren sistemlerde de bu aile kullanılır.
+N Kablosuz ağ kapsamasını depo dolu haldeyken ölçün.
+N Kalabalık geçişlerde hız ve öncelik kurallarını tanımlayın.
+N Harita değişikliğini kimin yapacağını işletme sözleşmesine yazın.
+H Dar ve sürekli tıkalı koridorda robotun hep yol bulacağını varsaymak.
+O Teklifte robot başına yazılım lisansını ve batarya ömrünü ayrı sorun.
+T Talep arttıkça robot ekleyin; ilk gün en yüksek filoyu almak gerekmez.
+Q AMR insanla aynı alanda çalışır mı? | Güvenlik sensörleriyle çalışabilir; risk değerlendirmesi yine yapılır.
+Q Kurulum ne kadar sürer? | Sabit sisteme göre kısadır; süre alan ve entegrasyona bağlıdır.
+S Navigasyon kullanan sürücü gibi: yol kapanınca başka sokaktan gider.
+en
+U An AMR is a robot that plans its own route with a map and sensors. Facing an obstacle it slows at a safe distance and finds another way. No floor tape is needed to change routes; the map is updated. Rack-to-operator systems use this family too.
+N Measure wireless coverage with the warehouse full.
+N Define speed and priority rules at busy crossings.
+N Write into the contract who changes the map.
+H Assuming the robot will always find a way through a narrow, blocked aisle.
+O Ask separately for licence per robot and battery life.
+T Add robots as demand grows; you need not buy the peak fleet on day one.
+Q Can an AMR work beside people? | With safety sensors yes; a risk assessment is still required.
+Q How long is installation? | Shorter than fixed systems; it depends on area and integration.
+S Like a driver with satnav: when the road is closed it takes another street.
+de
+U Ein AMR plant seinen Weg mit Karte und Sensoren selbst. Vor Hindernissen bremst er im sicheren Abstand und sucht einen anderen Weg. Für neue Wege braucht es kein Bodenband, nur eine Kartenänderung. Auch Regal-zum-Menschen-Systeme gehören dazu.
+N WLAN bei vollem Lager messen.
+N Tempo- und Vorfahrtsregeln an Kreuzungen festlegen.
+N Im Vertrag regeln, wer die Karte ändert.
+H Annehmen, der Roboter finde im engen, verstellten Gang immer einen Weg.
+O Lizenz je Roboter und Batterielebensdauer getrennt abfragen.
+T Roboter mit dem Bedarf ergänzen statt sofort die Spitzenflotte zu kaufen.
+Q Arbeitet ein AMR neben Menschen? | Mit Sicherheitssensoren ja; die Risikobeurteilung bleibt nötig.
+Q Wie lange dauert die Einführung? | Kürzer als bei festen Anlagen, abhängig von Fläche und Anbindung.
+S Wie mit Navi: Ist die Straße gesperrt, fährt man durch eine andere.
+fr
+U Un AMR planifie son chemin avec une carte et des capteurs. Devant un obstacle il ralentit et cherche une autre voie. Pas de bande au sol pour changer de trajet, on met la carte à jour. Les systèmes étagère vers opérateur en font partie.
+N Mesurez le Wi-Fi entrepôt plein.
+N Fixez vitesses et priorités aux croisements.
+N Écrivez au contrat qui modifie la carte.
+H Croire que le robot passera toujours dans une allée étroite encombrée.
+O Demandez à part la licence par robot et la durée de batterie.
+T Ajoutez des robots avec la demande au lieu d'acheter la flotte de pointe.
+Q Un AMR travaille-t-il près des personnes ? | Oui avec capteurs de sécurité ; l'analyse de risque reste nécessaire.
+Q Combien dure l'installation ? | Moins qu'un système fixe, selon surface et intégration.
+S Comme avec un GPS : route fermée, on passe par une autre rue.
+es
+U Un AMR planifica su ruta con mapa y sensores. Ante un obstáculo frena a distancia segura y busca otro camino. No hace falta cinta en el suelo para cambiar rutas; se actualiza el mapa. Los sistemas estantería a persona son de esta familia.
+N Mida la cobertura inalámbrica con el almacén lleno.
+N Defina velocidad y prioridad en los cruces.
+N Deje por contrato quién cambia el mapa.
+H Suponer que el robot siempre pasará por un pasillo estrecho y ocupado.
+O Pida aparte licencia por robot y vida de batería.
+T Añada robots según crezca la demanda, sin comprar la flota punta el primer día.
+Q ¿Puede trabajar junto a personas? | Con sensores de seguridad sí; la evaluación de riesgos sigue siendo necesaria.
+Q ¿Cuánto tarda la instalación? | Menos que un sistema fijo, según superficie e integración.
+S Como con navegador: calle cortada, se va por otra.
+ar
+U يخطط AMR طريقه بنفسه بخريطة ومستشعرات. عند العائق يبطئ على مسافة آمنة ويبحث عن طريق آخر. لا يلزم شريط أرضي لتغيير المسارات بل تُحدَّث الخريطة. وأنظمة نقل الرف إلى العامل من هذه العائلة.
+N قس تغطية الشبكة والمستودع ممتلئ.
+N حدد قواعد السرعة والأولوية في التقاطعات المزدحمة.
+N اكتب في العقد من يغير الخريطة.
+H افتراض أن الروبوت سيجد طريقًا دائمًا في ممر ضيق مسدود.
+O اسأل منفصلًا عن ترخيص كل روبوت وعمر البطارية.
+T أضف الروبوتات مع نمو الطلب دون شراء أسطول الذروة من اليوم الأول.
+Q هل يعمل AMR بجوار الناس؟ | نعم بمستشعرات السلامة، ويبقى تقييم المخاطر لازمًا.
+Q كم يستغرق التركيب؟ | أقل من الأنظمة الثابتة، حسب المساحة والتكامل.
+S مثل سائق معه خريطة ملاحة: إذا أُغلق الطريق سلك شارعًا آخر.
+ru
+U AMR сам планирует путь по карте и датчикам. Перед препятствием он замедляется и ищет обход. Лента на полу для смены маршрута не нужна: обновляют карту. Системы «стеллаж к оператору» относятся сюда же.
+N Измерьте Wi-Fi на заполненном складе.
+N Задайте скорости и приоритеты на перекрёстках.
+N Пропишите в договоре, кто меняет карту.
+H Считать, что в узком забитом проходе робот всегда найдёт путь.
+O Отдельно спросите лицензию на робота и ресурс батареи.
+T Добавляйте роботов по мере роста спроса, а не покупайте пиковый парк сразу.
+Q Работает ли AMR рядом с людьми? | С датчиками безопасности да; оценка рисков всё равно нужна.
+Q Сколько длится внедрение? | Меньше, чем у стационарных систем; зависит от площади и интеграции.
+S Как с навигатором: дорогу закрыли — едет по другой.
+@mini-load
+tr
+U Mini-load, küçük yükler için kurulan istif makineli otomatik depodur. Makine kutu, koli ya da tepsiyi raftan alır ve toplama istasyonuna gönderir. Operatör yürümez, mal ayağına gelir. Yedek parça, ilaç, elektronik ve e-ticarette yaygındır.
+N Ürünleri kutu ölçüsü ve ağırlığına göre sınıflandırın.
+N Saatlik satır sayısını istasyon başına hesaplayın.
+N Kutuların dayanımını ve taban düzlüğünü test edin.
+H Makinenin hızına bakıp istasyondaki insanın hızını unutmak.
+O Kutu, raf, makine, konveyör ve istasyonu keşifte ayrı gösterin.
+T Tek kutu ailesi ve standart bölme, raf kaybını ve yedek parçayı azaltır.
+Q Mini-load ile palet AS/RS farkı nedir? | Biri kutu, diğeri palet taşır; raf ve makine ölçüleri farklıdır.
+Q Çift derinlik olur mu? | Evet; yoğunluk artar, arkadaki kutu için ek hareket gerekir.
+S Eczanedeki çekmeceli dolap gibi: aranan kutu kişinin önüne gelir.
+en
+U Mini-load is an automated store with a stacker crane for small loads. The crane takes a tote, carton or tray and sends it to a picking station. The operator does not walk; goods come to them. It is common for spare parts, pharma, electronics and e-commerce.
+N Classify goods by tote size and weight.
+N Calculate order lines per hour per station.
+N Test tote strength and base flatness.
+H Watching crane speed and forgetting the pace of the person at the station.
+O Show totes, rack, crane, conveyor and station separately in the estimate.
+T One tote family with standard dividers cuts lost rack space and spares.
+Q How does it differ from a pallet AS/RS? | One handles totes, the other pallets; rack and crane sizes differ.
+Q Can it be double-deep? | Yes; density rises but rear totes need an extra move.
+S Like the drawer cabinet at a pharmacy: the box you need comes to you.
+de
+U Mini-Load ist ein Automatiklager mit Regalbediengerät für kleine Lasten. Das Gerät holt Behälter, Karton oder Tablar und bringt ihn zur Kommissionierstation. Ware kommt zum Menschen. Üblich für Ersatzteile, Pharma, Elektronik und E-Commerce.
+N Waren nach Behältermaß und Gewicht einteilen.
+N Positionen je Stunde und Station rechnen.
+N Festigkeit und Bodenebenheit der Behälter prüfen.
+H Auf die Gerätegeschwindigkeit schauen und das Tempo an der Station vergessen.
+O Behälter, Regal, Gerät, Fördertechnik und Station getrennt ausweisen.
+T Eine Behälterfamilie spart Regalverlust und Ersatzteile.
+Q Unterschied zum Paletten-AS/RS? | Behälter statt Paletten; Regal und Gerät haben andere Maße.
+Q Geht doppeltief? | Ja; mehr Dichte, aber ein Zusatzweg für hintere Behälter.
+S Wie der Schubladenschrank in der Apotheke: Die Packung kommt zu einem.
+fr
+U Le mini-load est un magasin automatique à transstockeur pour petites charges. La machine prend un bac, carton ou plateau et l'envoie au poste de préparation. La marchandise vient à l'opérateur. Courant en pièces, pharmacie, électronique et e-commerce.
+N Classez les produits par taille de bac et poids.
+N Calculez les lignes par heure et par poste.
+N Testez la résistance et la planéité des bacs.
+H Regarder la vitesse de la machine et oublier le rythme au poste.
+O Montrez bacs, rayonnage, machine, convoyeur et poste séparément.
+T Une seule famille de bacs réduit les pertes et les pièces de rechange.
+Q Différence avec l'AS/RS palettes ? | Des bacs au lieu de palettes ; dimensions différentes.
+Q Peut-il être en double profondeur ? | Oui ; plus dense, avec un mouvement en plus.
+S Comme le meuble à tiroirs de la pharmacie : la boîte vient à vous.
+es
+U El mini-load es un almacén automático con transelevador para cargas pequeñas. La máquina toma una caja o bandeja y la envía al puesto de picking. La mercancía va al operario. Es común en repuestos, farmacia, electrónica y comercio en línea.
+N Clasifique los productos por tamaño de caja y peso.
+N Calcule líneas por hora y puesto.
+N Ensaye resistencia y planitud de las cajas.
+H Mirar la velocidad de la máquina y olvidar el ritmo del puesto.
+O Presente cajas, estantería, máquina, transportador y puesto por separado.
+T Una sola familia de cajas reduce huecos perdidos y repuestos.
+Q ¿En qué difiere del AS/RS de palés? | Mueve cajas, no palés; cambian las medidas.
+Q ¿Puede ser de doble fondo? | Sí; más densidad con un movimiento extra.
+S Como el mueble de cajones de la farmacia: la caja llega a usted.
+ar
+U الميني لود مستودع آلي برافعة للأحمال الصغيرة. تأخذ الرافعة صندوقًا أو صينية وترسلها إلى محطة الالتقاط، فتأتي البضاعة إلى العامل. وهو شائع في قطع الغيار والأدوية والإلكترونيات والتجارة الإلكترونية.
+N صنّف المنتجات حسب قياس الصندوق والوزن.
+N احسب الأسطر في الساعة لكل محطة.
+N اختبر متانة الصناديق واستواء قاعدتها.
+H النظر إلى سرعة الرافعة ونسيان سرعة العامل في المحطة.
+O أظهر الصناديق والرف والرافعة والسيور والمحطة منفصلة في الكشف.
+T عائلة صناديق واحدة تقلل الفراغ الضائع وقطع الغيار.
+Q ما الفرق عن مستودع الطبليات؟ | ينقل صناديق لا طبليات، وقياسات الرف والرافعة مختلفة.
+Q هل يمكن بعمق مزدوج؟ | نعم، تزيد الكثافة مع حركة إضافية للخلفي.
+S مثل خزانة الأدراج في الصيدلية: العلبة المطلوبة تصل إليك.
+ru
+U Mini-load — автоматический склад со штабелёром для мелких грузов. Машина берёт лоток или коробку и отправляет к станции отбора: товар едет к оператору. Распространён для запчастей, лекарств, электроники и интернет-торговли.
+N Разделите товары по размеру лотка и весу.
+N Посчитайте строки в час на станцию.
+N Проверьте прочность и ровность дна лотков.
+H Смотреть на скорость машины и забыть темп человека на станции.
+O Лотки, стеллаж, машину, конвейер и станцию показывайте отдельно.
+T Один типоряд лотков сокращает потери места и запчасти.
+Q Чем отличается от паллетного AS/RS? | Возит лотки, а не паллеты; размеры другие.
+Q Возможна ли двойная глубина? | Да: плотнее, но нужен лишний ход за дальним лотком.
+S Как шкаф с ящиками в аптеке: нужная коробка приходит к вам.
+@fifo
+tr
+U FIFO, ilk giren malın ilk çıkması kuralıdır. Gıda, ilaç ve kimyada son kullanma tarihi nedeniyle aranır; tarih esaslı olanına FEFO denir. Depoda iki yoldan sağlanır: her palete erişen raf ve yazılım, ya da bir uçtan yüklenip öbür uçtan boşalan kanal. Kural rafta değil kayıtta da tutulmalıdır.
+N Ürünlerin giriş tarihini ve partisini etikette ve sistemde tutun.
+N FIFO isteyen ürünlere uygun raf tipini seçin.
+N Yazılımda toplama sırasını tarihe bağlayın ve elle atlamayı kayda alın.
+H Tek girişli derin kanalda FIFO yapıldığını sanmak. Öndeki yeni mal önce çıkar.
+O Stok yaşlandırma raporunu aylık işletme raporuna ekleyin.
+T Tarihi geçen stok doğrudan kayıptır; FEFO uyarı eşiğini sevkten haftalar önceye koyun.
+Q FIFO ile FEFO farkı nedir? | FIFO giriş tarihine, FEFO son kullanma tarihine bakar.
+Q Her depoda şart mı? | Ömrü olmayan malzemede şart değildir; yine de parti takibi işe yarar.
+S Marketteki süt rafı gibi: eski tarihli öne konur ki önce satılsın.
+en
+U FIFO means the goods that came in first go out first. Food, pharma and chemicals need it because of expiry dates; the date-based version is FEFO. A warehouse achieves it either with access to every pallet plus software, or with channels loaded at one end and emptied at the other. The rule must live in records, not only in racking.
+N Keep receipt date and batch on the label and in the system.
+N Choose a rack type suited to FIFO products.
+N Tie picking order to dates in software and log manual overrides.
+H Believing a single-entry deep channel gives FIFO. The newer front pallet leaves first.
+O Add a stock ageing report to the monthly operating report.
+T Expired stock is pure loss; set the FEFO warning weeks before dispatch limits.
+Q FIFO or FEFO? | FIFO looks at receipt date, FEFO at expiry date.
+Q Is it always required? | Not for goods without shelf life, though batch tracking still helps.
+S Like the milk shelf in a shop: older dates go to the front to sell first.
+de
+U FIFO heißt: Was zuerst kam, geht zuerst. Lebensmittel, Pharma und Chemie brauchen das wegen Verfallsdaten; nach Datum heißt es FEFO. Erreicht wird es mit Direktzugriff und Software oder mit Kanälen, die hinten beschickt und vorn geleert werden. Die Regel muss auch im Datensatz stehen.
+N Eingangsdatum und Charge auf Etikett und im System führen.
+N Passenden Regaltyp für FIFO-Artikel wählen.
+N Entnahmefolge im System an Daten binden und Eingriffe protokollieren.
+H Glauben, ein Kanal mit einer Öffnung liefere FIFO.
+O Bestandsalter in den Monatsbericht aufnehmen.
+T Abgelaufene Ware ist Totalverlust; FEFO-Warnung Wochen vorher setzen.
+Q FIFO oder FEFO? | FIFO nach Eingang, FEFO nach Verfall.
+Q Immer nötig? | Ohne Haltbarkeit nicht, Chargenverfolgung hilft dennoch.
+S Wie im Milchregal: ältere Daten stehen vorn.
+fr
+U FIFO : premier entré, premier sorti. L'alimentaire, la pharmacie et la chimie l'exigent à cause des dates limites ; par date on parle de FEFO. On l'obtient par accès direct et logiciel, ou par des canaux chargés d'un côté et vidés de l'autre. La règle doit aussi vivre dans les données.
+N Tenez date d'entrée et lot sur l'étiquette et dans le système.
+N Choisissez un rayonnage adapté aux produits FIFO.
+N Liez l'ordre de prélèvement aux dates et tracez les forçages.
+H Croire qu'un canal à une seule entrée assure le FIFO.
+O Ajoutez l'âge du stock au rapport mensuel.
+T Le périmé est une perte sèche ; alertez des semaines avant.
+Q FIFO ou FEFO ? | FIFO selon l'entrée, FEFO selon la péremption.
+Q Toujours obligatoire ? | Non sans durée de vie, mais le suivi de lot aide.
+S Comme au rayon lait : les dates proches sont devant.
+es
+U FIFO significa que sale primero lo que entró primero. Alimentos, farmacia y química lo exigen por las fechas; por caducidad se llama FEFO. Se logra con acceso a cada palé y software, o con canales que se cargan por un lado y se vacían por el otro. La regla debe estar también en los datos.
+N Registre fecha de entrada y lote en etiqueta y sistema.
+N Elija la estantería adecuada a los productos FIFO.
+N Ligue el orden de picking a las fechas y registre las excepciones.
+H Creer que un canal de una sola entrada da FIFO.
+O Añada la antigüedad del stock al informe mensual.
+T Lo caducado es pérdida directa; avise semanas antes.
+Q ¿FIFO o FEFO? | FIFO mira la entrada, FEFO la caducidad.
+Q ¿Es siempre obligatorio? | No sin vida útil, aunque el lote ayuda.
+S Como la leche del súper: las fechas cercanas van delante.
+ar
+U FIFO أي أن ما دخل أولًا يخرج أولًا. تطلبه الأغذية والأدوية والكيماويات بسبب تواريخ الانتهاء، وحين يعتمد على التاريخ يسمى FEFO. يتحقق بالوصول إلى كل طبلية مع البرنامج، أو بقنوات تُحمَّل من طرف وتُفرَّغ من الآخر. ويجب أن تُسجل القاعدة في البيانات لا في الرفوف وحدها.
+N احفظ تاريخ الدخول والدفعة على الملصق وفي النظام.
+N اختر نوع رف يناسب منتجات FIFO.
+N اربط ترتيب السحب بالتواريخ وسجّل التجاوز اليدوي.
+H الظن أن قناة بمدخل واحد تحقق FIFO.
+O أضف تقرير أعمار المخزون إلى تقرير التشغيل الشهري.
+T المخزون المنتهي خسارة مباشرة؛ اجعل التنبيه قبل أسابيع.
+Q ما الفرق بين FIFO وFEFO؟ | الأول حسب تاريخ الدخول والثاني حسب تاريخ الانتهاء.
+Q هل يلزم دائمًا؟ | ليس لما لا ينتهي، وتتبع الدفعة مفيد مع ذلك.
+S مثل رف الحليب في المتجر: الأقرب انتهاءً في الأمام.
+ru
+U FIFO: что пришло первым, первым и уходит. Пищевой, фармацевтической и химической продукции это нужно из-за сроков годности; по сроку правило называется FEFO. Его дают доступ к каждой паллете с ПО или каналы с загрузкой с одной стороны и выдачей с другой. Правило должно жить и в данных.
+N Храните дату прихода и партию на этикетке и в системе.
+N Подберите тип стеллажа под товары FIFO.
+N Привяжите очередь отбора к датам и фиксируйте ручные обходы.
+H Думать, что канал с одним входом обеспечивает FIFO.
+O Добавьте возраст запаса в ежемесячный отчёт.
+T Просрочка — прямой убыток; ставьте предупреждение за недели.
+Q FIFO или FEFO? | FIFO по дате прихода, FEFO по сроку годности.
+Q Всегда обязательно? | Без срока годности нет, но учёт партий полезен.
+S Как молочная полка в магазине: ближний срок стоит впереди.
+@lifo
+tr
+U LIFO, son konan yükün ilk alındığı düzendir. Tek ağzı olan derin kanallarda ve itmeli raflarda kendiliğinden oluşur. Yoğunluk yüksek, forklift ya da mekik yolu kısadır. Aynı partiden çok palet tutan ve tarihi sorun olmayan ürünlere uygundur.
+N Her kanala tek ürün ve tek parti atayın.
+N Kanal derinliğini parti büyüklüğüne göre seçin.
+N Kanalın tamamen boşalmadan yeniden doldurulmasını yasaklayın.
+H Çok çeşitli ürünü derin kanala koymak. Gözler yarım kalır, yoğunluk kâğıtta kalır.
+O Doluluk hesabında kanal verimini ayrıca gösterin; teorik göz sayısı yetmez.
+T Uygun üründe LIFO koridor sayısını azaltır ve aynı alanda daha çok palet tutar.
+Q LIFO ile FIFO farkı nedir? | LIFO'da son giren, FIFO'da ilk giren önce çıkar.
+Q Gıdada kullanılır mı? | Yalnız aynı parti aynı gün tüketiliyorsa dikkatle kullanılır.
+S Üst üste yığılan tabaklar gibi: en son koyduğunuzu ilk alırsınız.
+en
+U LIFO is the arrangement in which the last load put in is taken first. It happens by itself in single-mouth deep channels and push-back racks. Density is high and truck or shuttle paths are short. It suits products with many pallets per batch and no date pressure.
+N Assign one product and one batch to each channel.
+N Choose channel depth to match batch size.
+N Do not refill a channel before it is empty.
+H Putting many product types into deep channels. Slots stay half empty and density exists only on paper.
+O Show channel efficiency in the fill calculation; theoretical slots are not enough.
+T With suitable goods LIFO needs fewer aisles and holds more pallets in the same area.
+Q LIFO or FIFO? | In LIFO the last in leaves first, in FIFO the first in.
+Q Is it used for food? | Only with care, when one batch is used the same day.
+S Like a stack of plates: the last one you put on is the first you take.
+de
+U LIFO: Die zuletzt eingelagerte Einheit wird zuerst entnommen. Das ergibt sich in Kanälen mit einer Öffnung und in Einschubregalen. Die Dichte ist hoch, die Wege sind kurz. Geeignet bei vielen Paletten je Charge ohne Datumsdruck.
+N Je Kanal ein Artikel und eine Charge.
+N Kanaltiefe nach Chargengröße wählen.
+N Kanal erst leer wieder füllen.
+H Viele Artikel in tiefe Kanäle stellen. Plätze bleiben halb leer.
+O Kanalnutzung in der Füllgradrechnung getrennt zeigen.
+T Passend eingesetzt spart LIFO Gänge und bringt mehr Paletten auf die Fläche.
+Q LIFO oder FIFO? | Bei LIFO geht die letzte, bei FIFO die erste Einheit zuerst.
+Q Für Lebensmittel? | Nur vorsichtig, wenn eine Charge am selben Tag verbraucht wird.
+S Wie ein Tellerstapel: Den letzten nimmt man zuerst.
+fr
+U LIFO : la dernière charge posée est reprise en premier. C'est naturel dans les canaux à une seule bouche et les rayonnages push-back. Densité élevée, trajets courts. Adapté aux lots nombreux sans contrainte de date.
+N Un produit et un lot par canal.
+N Choisissez la profondeur selon la taille du lot.
+N Ne rechargez pas un canal avant qu'il soit vide.
+H Mettre beaucoup de références en canaux profonds. Les places restent vides.
+O Montrez le taux d'utilisation des canaux dans le calcul.
+T Bien utilisé, le LIFO réduit les allées et loge plus de palettes.
+Q LIFO ou FIFO ? | En LIFO le dernier entré sort d'abord, en FIFO le premier.
+Q Pour l'alimentaire ? | Avec prudence, si un lot est consommé le jour même.
+S Comme une pile d'assiettes : la dernière posée part la première.
+es
+U LIFO es el orden en que sale primero lo último colocado. Ocurre solo en canales de una sola boca y estanterías push-back. Alta densidad y recorridos cortos. Sirve para lotes grandes sin presión de fecha.
+N Un producto y un lote por canal.
+N Elija la profundidad según el tamaño del lote.
+N No rellene un canal antes de vaciarlo.
+H Meter muchas referencias en canales profundos. Quedan huecos a medias.
+O Muestre el aprovechamiento del canal en el cálculo de ocupación.
+T Bien usado, LIFO ahorra pasillos y guarda más palés en la misma superficie.
+Q ¿LIFO o FIFO? | En LIFO sale lo último, en FIFO lo primero.
+Q ¿Se usa en alimentos? | Con cuidado, si el lote se consume el mismo día.
+S Como una pila de platos: el último que puso es el primero que toma.
+ar
+U LIFO ترتيب يُسحب فيه آخر ما وُضع أولًا. يحدث تلقائيًا في القنوات ذات الفتحة الواحدة ورفوف الدفع. الكثافة عالية والمسارات قصيرة. يناسب المنتجات كثيرة الطبليات للدفعة الواحدة دون ضغط تاريخ.
+N خصص لكل قناة منتجًا ودفعة واحدة.
+N اختر عمق القناة حسب حجم الدفعة.
+N لا تعد ملء القناة قبل أن تفرغ.
+H وضع أصناف كثيرة في قنوات عميقة فتبقى المواقع نصف فارغة.
+O أظهر كفاءة القناة في حساب الإشغال منفصلة.
+T مع المنتج المناسب يقلل LIFO الممرات ويستوعب طبليات أكثر.
+Q ما الفرق بين LIFO وFIFO؟ | في الأول يخرج الأخير أولًا وفي الثاني الأول.
+Q هل يستخدم للأغذية؟ | بحذر، إذا استُهلكت الدفعة في اليوم نفسه.
+S مثل كومة الأطباق: ما تضعه أخيرًا تأخذه أولًا.
+ru
+U LIFO: последний поставленный груз забирают первым. Так получается в каналах с одним устьем и в набивных стеллажах с подачей назад. Плотность высока, пути коротки. Подходит для крупных партий без давления сроков.
+N Один товар и одна партия на канал.
+N Глубину канала выбирайте по размеру партии.
+N Не заполняйте канал заново, пока он не пуст.
+H Ставить много артикулов в глубокие каналы: места стоят полупустыми.
+O Показывайте эффективность канала в расчёте заполнения отдельно.
+T При подходящем товаре LIFO экономит проходы и вмещает больше паллет.
+Q LIFO или FIFO? | В LIFO первым уходит последний, в FIFO — первый.
+Q Подходит ли для пищи? | Осторожно, если партия расходуется в тот же день.
+S Как стопка тарелок: последнюю берут первой.
+@cift-derinlik
+tr
+U Çift derinlikli rafta koridorun her yanında 2 yük arka arkaya durur. İstif makinesi teleskopik çatalla arkadaki göze de uzanır. Tek derinliğe göre aynı alanda daha az koridor gerekir. Karşılığında arkadaki yük için öndeki başka göze taşınır.
+N Aynı üründen kaç palet tutulduğunu çıkarın; çift sayılar uygundur.
+N Çatal uzama boyunu ve sehimini makine üreticisiyle teyit edin.
+N Yer değiştirme hareketlerini çevrim süresi hesabına katın.
+H Doluluk yükseldiğinde yer değiştirmenin artacağını hesaba katmamak.
+O Tek ve çift derinliği aynı kapasite ve debiyle 2 seçenek olarak fiyatlayın.
+T Çift derinlik çoğu projede 1 koridor ve 1 istif makinesi tasarrufu sağlayabilir; hesabı debiyle birlikte yapın.
+Q Tek derinliğe göre avantajı nedir? | Daha az koridor, daha yüksek yoğunluk.
+Q Her üründe olur mu? | Çeşit çok, adet azsa yer değiştirme artar ve avantaj azalır.
+S Dolaptaki arka arkaya kavanozlar gibi: arkadakini almak için öndekini kenara çekersiniz.
+en
+U In double-deep storage 2 loads stand one behind the other on each side of the aisle. The crane reaches the rear slot with a telescopic fork. Fewer aisles are needed than single-deep for the same area. In return the front load is moved aside to reach the rear one.
+N List pallets per product; even numbers fit best.
+N Confirm fork reach and deflection with the crane maker.
+N Include relocation moves in the cycle time.
+H Ignoring that relocations rise as the fill level grows.
+O Price single and double depth as 2 options with equal capacity and throughput.
+T Double depth can often save an aisle and a crane; calculate it together with throughput.
+Q What is the gain over single depth? | Fewer aisles and higher density.
+Q Does it suit every product? | With many items and few pallets each, relocations grow and the gain shrinks.
+S Like jars one behind another in a cupboard: you move the front one to reach the back.
+de
+U Bei doppeltiefer Lagerung stehen je Gangseite 2 Einheiten hintereinander. Das Gerät greift mit der Teleskopgabel in das hintere Fach. Es braucht weniger Gänge als einfachtief. Dafür muss die vordere Einheit umgesetzt werden.
+N Paletten je Artikel erfassen; gerade Zahlen passen.
+N Gabelauszug und Durchbiegung mit dem Hersteller klären.
+N Umlagerungen in die Spielzeit einrechnen.
+H Übersehen, dass Umlagerungen mit dem Füllgrad steigen.
+O Einfach- und doppeltief bei gleicher Kapazität und Leistung anbieten lassen.
+T Doppeltief spart oft einen Gang und ein Gerät; mit dem Durchsatz rechnen.
+Q Vorteil gegenüber einfachtief? | Weniger Gänge, höhere Dichte.
+Q Für jedes Sortiment? | Bei vielen Artikeln mit wenigen Paletten sinkt der Vorteil.
+S Wie Gläser hintereinander im Schrank: Das vordere rückt man beiseite.
+fr
+U En double profondeur, 2 charges sont l'une derrière l'autre de chaque côté. La fourche télescopique atteint l'alvéole arrière. Il faut moins d'allées qu'en simple profondeur. En contrepartie on déplace la charge avant.
+N Comptez les palettes par article ; les nombres pairs conviennent.
+N Confirmez course et flèche de fourche avec le fabricant.
+N Intégrez les déplacements au temps de cycle.
+H Oublier que les réorganisations augmentent avec le remplissage.
+O Chiffrez simple et double profondeur à capacité et débit égaux.
+T La double profondeur épargne souvent une allée et une machine ; calculez avec le débit.
+Q Quel gain ? | Moins d'allées et plus de densité.
+Q Pour tous les produits ? | Avec beaucoup d'articles et peu de palettes, le gain fond.
+S Comme des bocaux l'un derrière l'autre : on écarte celui de devant.
+es
+U En doble profundidad hay 2 cargas, una detrás de otra, a cada lado del pasillo. La horquilla telescópica llega al hueco trasero. Se necesitan menos pasillos que en simple fondo. A cambio se mueve la carga delantera.
+N Cuente palés por artículo; los pares encajan mejor.
+N Confirme alcance y flecha de horquilla con el fabricante.
+N Incluya las reubicaciones en el tiempo de ciclo.
+H Olvidar que las reubicaciones crecen con el llenado.
+O Presupueste simple y doble fondo con igual capacidad y caudal.
+T El doble fondo suele ahorrar un pasillo y una máquina; calcúlelo con el caudal.
+Q ¿Qué se gana? | Menos pasillos y más densidad.
+Q ¿Sirve para todo? | Con muchos artículos y pocos palés, la ventaja baja.
+S Como botes uno detrás de otro: aparta el de delante para coger el de atrás.
+ar
+U في العمق المزدوج تقف حمولتان خلف بعضهما على كل جانب من الممر. تصل الرافعة إلى الموقع الخلفي بشوكة تلسكوبية. تحتاج ممرات أقل من العمق المفرد، لكن الحمولة الأمامية تُنقل للوصول إلى الخلفية.
+N احسب طبليات كل صنف، والأعداد الزوجية أنسب.
+N أكد مدى الشوكة وترخيمها مع المصنّع.
+N أدخل حركات النقل في زمن الدورة.
+H إغفال أن حركات النقل تزيد مع ارتفاع الإشغال.
+O سعّر المفرد والمزدوج خيارين بالسعة والمعدل نفسيهما.
+T قد يوفر العمق المزدوج ممرًا ورافعة، واحسبه مع المعدل.
+Q ما الميزة؟ | ممرات أقل وكثافة أعلى.
+Q هل يناسب كل المنتجات؟ | مع أصناف كثيرة وطبليات قليلة تقل الميزة.
+S مثل مرطبانات خلف بعضها في الخزانة: تزيح الأمامي لتأخذ الخلفي.
+ru
+U При двойной глубине по каждую сторону прохода стоят 2 груза друг за другом. Штабелёр достаёт дальнюю ячейку телескопическими вилами. Проходов нужно меньше, чем при одинарной глубине. Зато ближний груз переставляют.
+N Посчитайте паллеты на артикул: лучше чётные количества.
+N Уточните вылет и прогиб вил у производителя.
+N Включите перестановки во время цикла.
+H Забывать, что перестановки растут с заполнением.
+O Оцените одинарную и двойную глубину при равной ёмкости и производительности.
+T Двойная глубина часто экономит проход и машину; считайте вместе с потоком.
+Q В чём выгода? | Меньше проходов и выше плотность.
+Q Подходит ли всем товарам? | При множестве артикулов по паре паллет выгода тает.
+S Как банки друг за другом в шкафу: переднюю отодвигают, чтобы взять дальнюю.

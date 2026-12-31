@@ -650,3 +650,6 @@ y:dikey-depolama-asansoru|P|Tepsi yerleşimini gerçek parça yükseklikleriyle 
 y:otomatik-depo-tarihi|T|Referans listesinde yıl, sistem tipi, palet ya da kutu sayısı ve ölçülmüş debi isteyin. Yalnız firma adı referans sayılmaz.
 y:otomatik-depo-tarihi|O|Denenmiş standart modülü seçin. Dünyada ilk olacak bir çözümün geliştirme riski çoğu zaman yatırımcıya kalır.
 y:otomatik-depo-tarihi|P|Referans ziyaretini vardiya yoğunken yapın; boş saatte gezilen depo sorunlarını göstermez.
+y:turkiye-otomatik-depo-projeleri|T|Teklifte raf, makine, konveyör, yazılım ve yangın kalemlerini ayrı isteyin. Tek götürü bedelde tasarruf noktası görünmez.
+y:turkiye-otomatik-depo-projeleri|O|Proje başında ürün ölçüsü ve ağırlık dökümünü sahadan ölçtürün. Katalog değeriyle kurulan göz ölçüsü sahada taşma yapar.
+y:turkiye-otomatik-depo-projeleri|P|Referans firmaya yalnız tedarikçiyle değil, işletmeciyle de gidin. Arıza süresini ve yedek parça bekleme süresini işletmeci söyler.

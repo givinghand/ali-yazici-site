@@ -650,3 +650,6 @@ y:dikey-depolama-asansoru|P|Implantez les plateaux avec les hauteurs réelles ; 
 y:otomatik-depo-tarihi|T|Exigez année, type de système, nombre de palettes ou bacs et débit mesuré. Un nom d'entreprise seul n'est pas une référence.
 y:otomatik-depo-tarihi|O|Choisissez un module standard éprouvé. Le risque d'une première mondiale reste souvent à l'investisseur.
 y:otomatik-depo-tarihi|P|Visitez les références en pleine activité ; en heure creuse l'entrepôt cache ses problèmes.
+y:turkiye-otomatik-depo-projeleri|T|Demandez rayonnage, machines, convoyeurs, logiciel et incendie en lignes séparées. Un forfait unique cache les économies.
+y:turkiye-otomatik-depo-projeleri|O|Mesurez dimensions et poids des produits sur place au début. Un alvéole calculé sur catalogue déborde en pratique.
+y:turkiye-otomatik-depo-projeleri|P|Visitez la référence avec l'exploitant, pas seulement avec le fournisseur. Lui connaît les arrêts et les délais de pièces.

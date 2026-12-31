@@ -650,3 +650,6 @@ y:dikey-depolama-asansoru|P|Distribuya las bandejas con alturas reales; una sola
 y:otomatik-depo-tarihi|T|Pida año, tipo de sistema, número de palés o cajas y caudal medido. Un nombre de empresa no basta como referencia.
 y:otomatik-depo-tarihi|O|Elija un módulo estándar probado. El riesgo de una primicia mundial suele quedar para el inversor.
 y:otomatik-depo-tarihi|P|Visite las referencias en turno cargado; en horas tranquilas no se ven los problemas.
+y:turkiye-otomatik-depo-projeleri|T|Pida estantería, máquinas, transportadores, software e incendio por separado. Un precio cerrado oculta el ahorro.
+y:turkiye-otomatik-depo-projeleri|O|Mida dimensiones y pesos del producto en obra al inicio. Un hueco calculado por catálogo se desborda.
+y:turkiye-otomatik-depo-projeleri|P|Visite la referencia con el operador, no solo con el proveedor. Él le dirá las paradas y la espera de repuestos.

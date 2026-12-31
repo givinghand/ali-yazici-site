@@ -650,3 +650,6 @@ y:dikey-depolama-asansoru|P|Tablare mit echten Teilehöhen planen; ein hohes Tei
 y:otomatik-depo-tarihi|T|In der Referenzliste Jahr, Systemtyp, Paletten- oder Behälterzahl und gemessenen Durchsatz verlangen. Ein Firmenname allein ist keine Referenz.
 y:otomatik-depo-tarihi|O|Erprobte Standardmodule wählen. Das Entwicklungsrisiko einer Weltneuheit bleibt meist beim Investor.
 y:otomatik-depo-tarihi|P|Referenzen in der Spitzenschicht besuchen; in ruhigen Stunden zeigt das Lager seine Probleme nicht.
+y:turkiye-otomatik-depo-projeleri|T|Regal, Geräte, Fördertechnik, Software und Brandschutz getrennt anbieten lassen. Eine Pauschale verdeckt das Sparpotenzial.
+y:turkiye-otomatik-depo-projeleri|O|Maße und Gewichte der Ware zu Beginn vor Ort messen. Nach Katalog bemessene Fächer laufen in der Praxis über.
+y:turkiye-otomatik-depo-projeleri|P|Referenzen mit dem Betreiber besuchen, nicht nur mit dem Lieferanten. Stillstand und Ersatzteilzeiten nennt der Betreiber.

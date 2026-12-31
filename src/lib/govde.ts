@@ -8,6 +8,7 @@ import { SEMALAR } from '../data/semalar';
 import { YAZI_GORSEL, YAZI_SVG } from '../data/yazi-gorsel';
 import { gorselHtml, type S } from './gorsel';
 import { cizimTerimHtml } from './terim-kisa';
+import { arsivHtml } from './arsiv';
 import { tt, type Lang } from '../i18n';
 
 const duz = (s: string) => s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
@@ -61,6 +62,7 @@ function gorseller(html: string, lang: Lang) {
     .replace(/<div data-foto="([\w-]+)" data-alt="([^"]+)"><\/div>/g, (_, f: string, alt: string) => `<figure class="pimg pfoto" data-noix><div class="pimg-f"><img src="/gorseller/yazilar/${f}.webp" alt="${alt}" width="820" height="613" loading="lazy" decoding="async"></div><figcaption>${alt}</figcaption></figure>`)
     // <div data-sema="ad"></div>: src/data/cizim-alt içindeki dilsiz SVG çizimi (numaraların karşılığı yazıda)
     .replace(/<div data-sema="([\w-]+)"><\/div>/g, (_, ad: string) => `<figure class="sema sema-no" data-noix>${fs.readFileSync(`src/data/sema/${ad}.svg`, 'utf8')}</figure>`)
+    .replace(/<div data-arsiv><\/div>/g, () => arsivHtml(lang))
     .replace(/<div data-gorsel="([\w-]+)"><\/div>/g, (_, ad: string) => {
       if (YAZI_SVG[ad]) return YAZI_SVG[ad](t, lang);
       if (YAZI_GORSEL[ad]) return gorselHtml(YAZI_GORSEL[ad], t);

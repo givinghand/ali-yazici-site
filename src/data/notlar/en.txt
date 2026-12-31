@@ -662,3 +662,6 @@ y:otomatik-depo-onculeri|P|Academic routing and layout methods can cut travel an
 y:otomatik-depo-proje-adimlari|T|Attach gate criteria to the contract and open no payment without a signed measurement record.
 y:otomatik-depo-proje-adimlari|O|Check that foundation and rack load data carry one shared revision number.
 y:otomatik-depo-proje-adimlari|P|Propose savings at concept design. Changes after tender do not deliver the same gain.
+y:otomatik-depo-proje-arsivi|T|Pick 3 similar references and ask them the same questions; compare answers in one table.
+y:otomatik-depo-proje-arsivi|O|Add pallet count and height of similar projects to the feasibility file as support.
+y:otomatik-depo-proje-arsivi|P|Taking the standard module of a similar site lowers custom design cost.

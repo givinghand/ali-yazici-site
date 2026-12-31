@@ -13,7 +13,7 @@ export const ARAMA_BASLIK: Record<string, Partial<Record<Lang, string>>> = {
 };
 // Terim sayfasının yanında ayrıca listelenen ilgili yazılar (Türkçe yazı adı)
 export const ARAMA_YAZI: Record<string, string[]> = {
-  asrs: ['otomatik-depo-proje-adimlari', 'otomatik-depo-onculeri', 'otomatik-depo-firmalari', 'turkiye-otomatik-depo-projeleri', 'otomatik-depo-tarihi', 'akilli-depo-sistemleri-tipleri', 'istif-makinesi-parcalari', 'robotlu-kutu-depolama', 'dikey-depolama-asansoru', 'asrs-palet-istif-makineli', 'asrs-mini-load', 'asrs-mekikli-depo', 'asrs-raf-tasiyicili-depo', 'asrs-tepsili-depo', 'asrs-yatirimi-geri-donus-suresi'],
+  asrs: ['otomatik-depo-proje-arsivi', 'otomatik-depo-proje-adimlari', 'otomatik-depo-onculeri', 'otomatik-depo-firmalari', 'turkiye-otomatik-depo-projeleri', 'otomatik-depo-tarihi', 'akilli-depo-sistemleri-tipleri', 'istif-makinesi-parcalari', 'robotlu-kutu-depolama', 'dikey-depolama-asansoru', 'asrs-palet-istif-makineli', 'asrs-mini-load', 'asrs-mekikli-depo', 'asrs-raf-tasiyicili-depo', 'asrs-tepsili-depo', 'asrs-yatirimi-geri-donus-suresi'],
   's-egrisi': ['kazanilmis-deger-analizi'], kur: ['sicak-ve-soguk-havada-beton'], 'eksik-kusur': ['daire-teslim-alirken-kontrol-listesi'], 'raf-tasiyicili': ['asrs-raf-tasiyicili-depo'],
 };
 // Excel şablonu sayfalarında yalnız arama başlığı (sayfa içi ad aynı kalır)

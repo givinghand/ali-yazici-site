@@ -1,0 +1,155 @@
+Bertelsmann|Gütersloh|DE|1962|Demag|P|||
+Matsushita Electric||JP|1966||R P|||
+Asahi Kasei|Nobeoka|JP|1969|Daifuku|P|||
+Toyota Kasuga||JP|1971|Daifuku|R P|||
+Hosenreizou||JP|1973|Daifuku|P|||c
+Nissan Sagamihara|Sagamihara|JP|1980|Daifuku|M|||
+Elotec|Oppdal|NO|2005|Element Logic, AutoStore|C|||
+Staples||US|2006|Kiva Systems|A|||
+NewCold Melbourne II|Melbourne|AU|2017||P|110000||c
+Tee Yih Jia Food Hub||SG|2022||P|||c
+NewCold Dinteloord||NL|2025||P|134000|40|c
+Würth Industrie Service|Bad Mergentheim|DE|2024||P|59000|50|
+Walmart|Brooksville|US|2022|Symbotic|O|||
+Ocado Erith|London|GB|2018|Ocado|C O|||
+JD Logistics Asia No. 1|Kunshan|CN|2017||P K|||
+Kroger||US||Witron|O|||
+Migros One Bilkent|Ankara|TR|||O|||
+Eren Perakende||TR|2025|Dematic, ILA|K|||
+Hayat Kimya|İzmit|TR|2011|Mecalux|R P S|161000|46|
+Tadım|Gebze|TR|2016|Mecalux|P|5364||
+Çaykur|İyidere|TR|2016|Mecalux|P S|||
+Konya Şeker|Çumra|TR||Mecalux|R P||38|
+Femaş|Kayseri|TR|2022|Mecalux|P M|||
+Brisa||TR|2018|Mecalux|P|||
+Turkish Cargo||TR||Mecalux|F|||
+Congelados de Navarra||ES|2016|Mecalux|R P|160000|44|c
+Porcelanosa||ES|2020|Mecalux|P|95140|35|
+Intersurgical||LT|2018|Mecalux|R P|50400|30|
+Thule||PL|2025|Mecalux|R P|40000|42|
+Bem Brasil||BR|2017|Mecalux|R P S|33696|25|c
+Cepsa|Gibraltar|ES|2016|Mecalux|R P|28630|37|
+PepsiCo Michrów|Michrów|PL|2026|Mecalux|R P|28500|38|
+Delaviuda||ES||Mecalux|R P|22000|42|
+Korteks İplik||TR||ÜÇGE DRS|P|||
+Abalıoğlu Yem|Niğde|TR|2025|ÜÇGE DRS|P|||c
+Yayla Gıda|Niğde|TR|2024|ÜÇGE DRS|P|13000||
+Göymen Food||TR||ÜÇGE DRS|R P|10000|25|
+Abalıoğlu Yağ||TR||ÜÇGE DRS|P K|6000|20|
+Abalıoğlu Lezita|İzmir|TR|2022|ÜÇGE DRS|P|10618||
+Standart Pompa||TR|2022|ÜÇGE DRS|F|3300||
+Doğuş Çay||TR||ÜÇGE DRS|P|10000|25|
+Kat Mekatronik||TR||ÜÇGE DRS|M|||
+Sanset|Kırklareli|TR|2016|SSI Schäfer|S|11000||c
+Ispak Ambalaj|İzmit|TR|2017|SSI Schäfer|R P|10000|30|
+Abdi İbrahim|İstanbul|TR|2010||P|14500||
+LC Waikiki|İstanbul|TR|2014|SSI Schäfer|M K|||
+Nobel İlaç|Düzce|TR|2018|SSI Schäfer|P|17500||
+Coop Sverige|Eskilstuna|SE|2021|SSI Schäfer|P O|||
+ASKO Oslofjord|Sande|NO|2022|SSI Schäfer|S|28700||c
+NewCold Corby|Corby|GB|2022|SSI Schäfer|R P||41|c
+Barry Callebaut|Lokeren|BE|2021|SSI Schäfer|R P|83000|41|
+Apotea|Varberg|SE|2025|SSI Schäfer|S M O|||
+JYSK|Nässjö|SE|2016|SSI Schäfer|P|165000|40|
+Fresh Servant|Edsevö|FI||SSI Schäfer|S|||c
+Gebr. Ostendorf||DE|2026|SSI Schäfer|S|3000||
+Temesist Gebze|Gebze|TR||Temesist|F|16000|12|
+Temesist||TR||Temesist|R S|11000|14.5|c
+Temesist||TR||Temesist|P||27|c
+Temesist||TR||Temesist|R S|||
+Temesist|Samsun, Sinop|TR|||F||22|
+Netlog, Ülker||TR|2005|Netlog|F|||
+Aves|Mersin|TR|||P|10000||
+Ekol Lojistik Tulip|Gebze|TR|2027|TGW|M||39.6|
+Lezita|Kahramanmaraş|TR|2027||P|||c
+Yayla Agro||TR|2023|ÜÇGE DRS, Iskra Impuls|P|||c
+Namet|Gebze|TR||Lodamaster, WAT Otonom|P|||c
+Hepsiburada|Gebze|TR|2018|Lodamaster|K|||
+Arvato||TR|2018|Lodamaster|K|||
+Colin’s||TR|2018|Lodamaster|K|||
+InPost|||2020|Lodamaster|K|||
+BR Mağazacılık||TR|2021|Lodamaster|K|||
+Magyar Posta||HU|2022|Lodamaster|K|||
+Sürat Kargo||TR|2024|Lodamaster|K|||
+Fillo Lojistik|İstanbul|TR|2026|Lodamaster|K|||
+Yurtiçi Kargo|Bursa|TR|2026|Lodamaster|K|||
+Kuryenet||TR|2023|Libiao|A K|||
+Aydınlı Group||TR|2025|Lodamaster|A K|||
+BSH||TR|2018|Lodamaster|K|||
+Continental||RO|2025|Lodamaster|K|||
+Continental||ZA|2026|Lodamaster|K|||
+Farmasi||TR|2018|Lodamaster|K|||
+EGGER|||2015|Lodamaster|K|||
+Pharmaceutical Warehouse||TR|2026|Lodamaster|K|||
+Ülker|Gebze|TR|2024|WAT Otonom|A|||
+Kadooğlu Yağ|Gaziantep|TR|2026|WAT Otonom|A|||
+BİMED||TR|2026|WAT Otonom|A|||
+Beko|Ankara|TR|2024|WAT Otonom|A|||
+Beko|Çayırova|TR|2017|WAT Otonom|A|||
+Beko|Eskişehir|TR||WAT Otonom|A|||
+Toyotetsu||TR||WAT Otonom|A|||
+Arçelik-LG|Gebze|TR||WAT Otonom|A|||
+Aras Kargo|Ankara|TR|2024|Exon Robotik|K|||
+ebebek||TR|2024|Exon Robotik|K|||
+LC Waikiki|Yalova|TR|2024|Exon Robotik|K|||
+LC Waikiki|İstanbul|TR|2024|Exon Robotik|M K|||
+Horoz Lojistik|Çerkezköy|TR|2026|Exon Robotik|K|||
+hepsiJET||TR|2026|Exon Robotik|K|||
+Başbuğ Oto|Gebze, Gaziantep|TR|2024|Exon Robotik|K|||
+TAV||TR|2026|Exon Robotik|K|||
+Barsan Global Lojistik|İstanbul|TR||RETA|F|50000||
+Norm Fasteners|Salihli|TR||RETA|F|32000||
+Kalisan|Aliağa|TR||RETA|F|||
+BSH Türkiye||TR||RETA|F|||
+Eczacıbaşı Vitra||TR||RETA|F|||
+Lukoil||TR||RETA|F|2500||
+Hermos||TR||RETA|F|1710||
+Reyka||TR||RETA|F|2684||
+Bosch||TR||RETA|F|||
+Tahtakale Spot||TR||RETA|F|||
+Safa Tarım||TR||RETA|F|8540||
+Fitpak||TR||RETA|F|3300||
+Norm Fasteners|Çiğli|TR||RETA|F|||
+Dikkaya Grup||TR||RETA|F|1550||
+Haus||TR||RETA|F|||
+Başbuğ Oto|İzmir|TR||RETA|F|||
+DB Schenker Arkas|Manisa|TR||RETA|F|||
+Ekici Peynir||TR||RETA|F|||
+Landmark Group|Dubai|AE||Dematic|R P S|36000|43|
+Agristo||BE||Dematic|P|43000|47.5|c
+Salling Group||DK||Dematic|P S|||
+Lotte Chilsung||KR||Dematic|P|8208|42|
+Sela, Adidas||IL||Dematic|C|||
+Sivafrost||BE||Dematic|P|30000||c
+Mondelēz|Truganina|AU|2026|Swisslog|P|85000||
+Varner||NO|2024|Swisslog|C P|||
+Pepsi Bottling Ventures||US|2016|Swisslog|S|7800||
+Agile Cold Storage||US|2025|Swisslog|P|||c
+La Réserve des Saveurs||FR|2025|Swisslog, AutoStore|C|||c
+REWE|Magdeburg|DE|2024|Swisslog|O|||
+Puma|Geiselwind|DE|2021|TGW|S K|||
+Picnic||DE|2025|TGW|S O|||c
+AKKO Makina||TR|2026|Kardex|M|||
+RHW Logistik|Krefeld|DE|2024|Kardex Mlog|P|30000|42|
+MAHLE Aftermarket|Olive Branch|US|2024|Kardex, AutoStore|C|||
+Arrow Electronics|Venlo|NL|2022|Vanderlande|S K|||
+Kaufland||DE|2024|Vanderlande|O A|||
+Coca-Cola Bottlers||JP|2021|Daifuku|P S|60000||
+The Arnott’s Group|Sydney|AU||Daifuku|P|28840||
+Liebherr||||Jungheinrich|R P S||30|
+Wicke||DE|2025|Jungheinrich|R P|22596|25.5|
+Wehkamp||NL|2017|KNAPP|S|||
+Kramp|||2026|KNAPP|S|||
+Coca-Cola||||System Logistics|P S|21168||
+Barilla|Pedrignano|IT|2023|E80 Group|P A|||
+Teklas|Bartın|TR||Peak Porter|A O|||
+Teklas||||OMRON|A O|||
+L’Oréal|Ormes|FR||Alstef|A|||
+Suntory||||Alstef|P S|||
+NÖM|Baden|AT||voestalpine|R P|26628|30|c
+Nexen Tire|Žatec|CZ||voestalpine|R P|18000|50|
+Stow|İzmit|TR||Stow|R P S|||
+Şirin Kristal|Lüleburgaz|TR||Stow|F|123000||
+Stockhabo||BE||Stow, Movu|R S|60000|36.5|c
+Alcar||DE||viastore|R P||23|
+Poultry cold store||UA||viastore|P|||c

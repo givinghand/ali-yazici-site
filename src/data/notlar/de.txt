@@ -662,3 +662,6 @@ y:otomatik-depo-onculeri|P|Forschungsmethoden zu Wegen und Layout senken Spielze
 y:otomatik-depo-proje-adimlari|T|Torkriterien zum Vertragsanhang machen; keine Abschlagszahlung ohne unterschriebenes Aufmaß.
 y:otomatik-depo-proje-adimlari|O|Prüfen, dass Fundament- und Regallasten eine gemeinsame Revisionsnummer tragen.
 y:otomatik-depo-proje-adimlari|P|Einsparungen im Vorentwurf vorschlagen. Nach der Vergabe bringt dieselbe Änderung weniger.
+y:otomatik-depo-proje-arsivi|T|3 ähnliche Referenzen wählen, gleiche Fragen stellen, Antworten in einer Tabelle vergleichen.
+y:otomatik-depo-proje-arsivi|O|Palettenzahl und Höhe ähnlicher Projekte als Beleg in die Machbarkeitsakte legen.
+y:otomatik-depo-proje-arsivi|P|Das Standardmodul einer ähnlichen Anlage senkt Sonderkonstruktionskosten.

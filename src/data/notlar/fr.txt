@@ -662,3 +662,6 @@ y:otomatik-depo-onculeri|P|Les méthodes de routage et d'implantation réduisent
 y:otomatik-depo-proje-adimlari|T|Annexez les critères de jalon au contrat ; pas de paiement sans relevé signé.
 y:otomatik-depo-proje-adimlari|O|Vérifiez que charges de fondation et de rayonnage portent le même indice.
 y:otomatik-depo-proje-adimlari|P|Proposez les économies dès l'avant-projet ; après l'appel d'offres le gain baisse.
+y:otomatik-depo-proje-arsivi|T|Choisissez 3 références proches, posez les mêmes questions et comparez dans un tableau.
+y:otomatik-depo-proje-arsivi|O|Joignez palettes et hauteur de projets voisins au dossier de faisabilité.
+y:otomatik-depo-proje-arsivi|P|Reprendre le module standard d'un site proche réduit le coût d'étude sur mesure.

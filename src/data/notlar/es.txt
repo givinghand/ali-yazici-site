@@ -662,3 +662,6 @@ y:otomatik-depo-onculeri|P|Los métodos de rutas y distribución reducen recorri
 y:otomatik-depo-proje-adimlari|T|Anexe al contrato los criterios de cada puerta; sin medición firmada no se certifica.
 y:otomatik-depo-proje-adimlari|O|Compruebe que cargas de cimentación y estantería lleven la misma revisión.
 y:otomatik-depo-proje-adimlari|P|Proponga el ahorro en el anteproyecto; tras la licitación rinde menos.
+y:otomatik-depo-proje-arsivi|T|Elija 3 referencias parecidas, haga las mismas preguntas y compare en una tabla.
+y:otomatik-depo-proje-arsivi|O|Añada palés y altura de proyectos parecidos al estudio de viabilidad.
+y:otomatik-depo-proje-arsivi|P|Tomar el módulo estándar de una planta parecida abarata el diseño a medida.

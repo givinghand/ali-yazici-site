@@ -662,3 +662,6 @@ y:otomatik-depo-onculeri|P|طرق المسارات والتخطيط البحثي
 y:otomatik-depo-proje-adimlari|T|ألحق معايير البوابات بالعقد، ولا دفعة دون محضر قياس موقّع.
 y:otomatik-depo-proje-adimlari|O|تأكد أن أحمال الأساس والرفوف تحمل رقم مراجعة واحدًا.
 y:otomatik-depo-proje-adimlari|P|اقترح التوفير في التصميم المبدئي، فالتغيير بعد المناقصة لا يحقق المكسب نفسه.
+y:otomatik-depo-proje-arsivi|T|اختر 3 مشاريع مشابهة واطرح عليها الأسئلة نفسها وقارن الإجابات في جدول.
+y:otomatik-depo-proje-arsivi|O|أضف عدد طبليات وارتفاع المشاريع المشابهة سندًا لملف الجدوى.
+y:otomatik-depo-proje-arsivi|P|أخذ الوحدة القياسية لمنشأة مشابهة يخفض كلفة التصميم الخاص.

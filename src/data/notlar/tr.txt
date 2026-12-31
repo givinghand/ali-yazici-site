@@ -662,3 +662,6 @@ y:otomatik-depo-onculeri|P|Akademik rota ve yerleşim yöntemleri ek yatırım i
 y:otomatik-depo-proje-adimlari|T|Kapı kriterlerini sözleşmeye ek yapın; her kapıda ölçü tutanağı imzalanmadan hakediş açılmasın.
 y:otomatik-depo-proje-adimlari|O|Temel ve raf yük verisinin tek revizyon numarasıyla paylaşıldığını kontrol edin.
 y:otomatik-depo-proje-adimlari|P|Tasarruf önerisini kavramsal tasarımda verin. İhaleden sonraki değişiklik aynı kazancı sağlamaz.
+y:otomatik-depo-proje-arsivi|T|Referans listesinden 3 benzer proje seçip aynı soruları sorun; yanıtları tek tabloda karşılaştırın.
+y:otomatik-depo-proje-arsivi|O|Fizibilite dosyasına benzer projelerin palet sayısını ve yüksekliğini kaynak olarak ekleyin.
+y:otomatik-depo-proje-arsivi|P|Yakın ölçekte çalışan bir tesisin standart modülünü almak özel tasarım maliyetini düşürür.

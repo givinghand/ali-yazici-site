@@ -698,3 +698,6 @@ y:otomatik-depo-elektrik-emniyet-parcalari|P|Leaving 20% spare space avoids an e
 y:otomatik-depo-birlesim-ve-kabuk|T|Turn joint details into a photo checklist before erection.
 y:otomatik-depo-birlesim-ve-kabuk|O|Name who owns load path and tightness for each detail.
 y:otomatik-depo-birlesim-ve-kabuk|P|Shop welding with site bolting shortens erection.
+y:imar-yonetmeligi-degisikligi-2027|T|Have the permit date written into the schedule; after 1 January 2027 a missing energy document holds the permit, and a waiting site burns money.
+y:imar-yonetmeligi-degisikligi-2027|O|In take-off and estimates, price external strengthening as safety work only; do not count income from extra area.
+y:imar-yonetmeligi-degisikligi-2027|S|Before terrace work, mark the 1 m line from the parapet on the slab, measure the 40% area and record it.

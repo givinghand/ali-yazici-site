@@ -698,3 +698,6 @@ y:otomatik-depo-elektrik-emniyet-parcalari|P|Panoda %20 yedek yer bırakmak sonr
 y:otomatik-depo-birlesim-ve-kabuk|T|Birleşim detaylarını montajdan önce fotoğraflı kontrol listesine çevirin.
 y:otomatik-depo-birlesim-ve-kabuk|O|Yük yolu ve sızdırmazlık sorumlusunu her detayda yazın.
 y:otomatik-depo-birlesim-ve-kabuk|P|Atölye kaynağı ve saha bulonu montaj süresini kısaltır.
+y:imar-yonetmeligi-degisikligi-2027|T|Teklif takvimine ruhsat tarihini yazdırın; 1 Ocak 2027 sonrasında eksik enerji belgesi ruhsatı bekletir, bekleyen şantiye para yakar.
+y:imar-yonetmeligi-degisikligi-2027|O|Metraj ve keşifte dıştan güçlendirmeyi yalnız güvenlik işi olarak fiyatlayın; ek alan geliri yazmayın.
+y:imar-yonetmeligi-degisikligi-2027|S|Teras işine başlamadan parapetten 1 m çizgisini döşemeye işaretleyin ve %40 alanı ölçüp tutanağa yazın.

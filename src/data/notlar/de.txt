@@ -698,3 +698,6 @@ y:otomatik-depo-elektrik-emniyet-parcalari|P|20 % Platzreserve spart später ein
 y:otomatik-depo-birlesim-ve-kabuk|T|Details vor der Montage als Fotocheckliste führen.
 y:otomatik-depo-birlesim-ve-kabuk|O|Je Detail Verantwortung für Lastpfad und Dichtheit nennen.
 y:otomatik-depo-birlesim-ve-kabuk|P|Werkstattschweißen und Schrauben vor Ort verkürzen die Montage.
+y:imar-yonetmeligi-degisikligi-2027|T|Das Genehmigungsdatum in den Terminplan schreiben; ab 1. Januar 2027 hält ein fehlender Energienachweis die Genehmigung auf, und Stillstand kostet Geld.
+y:imar-yonetmeligi-degisikligi-2027|O|Verstärkung von außen nur als Sicherheitsmaßnahme kalkulieren, keine Erlöse aus Zusatzfläche ansetzen.
+y:imar-yonetmeligi-degisikligi-2027|S|Vor der Terrassenarbeit die 1-m-Linie zur Brüstung markieren, die 40-%-Fläche messen und protokollieren.

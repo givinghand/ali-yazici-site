@@ -55,6 +55,7 @@ export const YERLER: Record<string, string[]> = {
   'merhaba': [],
   // Proje Yönetimi
   'teknik-ofis-nedir': ['proje/genel'],
+  'imar-yonetmeligi-degisikligi-2027': ['proje/genel'],
   'is-programi-ve-kritik-yol': ['proje/planlama'],
   'kazanilmis-deger-analizi': ['proje/planlama'],
   'nakit-akisi-ve-s-egrisi': ['proje/planlama'],

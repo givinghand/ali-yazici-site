@@ -698,3 +698,6 @@ y:otomatik-depo-elektrik-emniyet-parcalari|P|20 % резерва в шкафу �
 y:otomatik-depo-birlesim-ve-kabuk|T|Сделайте из узлов фотоконтрольный список.
 y:otomatik-depo-birlesim-ve-kabuk|O|Назначьте ответственного за каждый узел.
 y:otomatik-depo-birlesim-ve-kabuk|P|Сварка в цехе и болты на площадке ускоряют монтаж.
+y:imar-yonetmeligi-degisikligi-2027|T|Внесите дату разрешения в график: после 1 января 2027 года отсутствие энергодокумента задерживает разрешение, а простой стоит денег.
+y:imar-yonetmeligi-degisikligi-2027|O|В смете считайте наружное усиление только как работу по безопасности, без дохода от лишней площади.
+y:imar-yonetmeligi-degisikligi-2027|S|До работ на террасе отметьте на плите линию в 1 м от парапета, измерьте 40% и зафиксируйте.

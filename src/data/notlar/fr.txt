@@ -698,3 +698,6 @@ y:otomatik-depo-elektrik-emniyet-parcalari|P|20 % de réserve évite une armoire
 y:otomatik-depo-birlesim-ve-kabuk|T|Faites des détails une liste photo avant montage.
 y:otomatik-depo-birlesim-ve-kabuk|O|Nommez le responsable de chaque détail.
 y:otomatik-depo-birlesim-ve-kabuk|P|Souder en atelier, boulonner sur site raccourcit le montage.
+y:imar-yonetmeligi-degisikligi-2027|T|Inscrivez la date du permis au planning : après le 1er janvier 2027, une pièce énergie manquante bloque le permis, et un chantier à l’arrêt coûte.
+y:imar-yonetmeligi-degisikligi-2027|O|Au métré, chiffrez le renforcement extérieur comme un travail de sécurité seul, sans recette de surface en plus.
+y:imar-yonetmeligi-degisikligi-2027|S|Avant les travaux, tracez la ligne à 1 m de l’acrotère, mesurez les 40 % et consignez-les.

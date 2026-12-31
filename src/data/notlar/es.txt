@@ -698,3 +698,6 @@ y:otomatik-depo-elektrik-emniyet-parcalari|P|Un 20 % de reserva evita un cuadro 
 y:otomatik-depo-birlesim-ve-kabuk|T|Convierta los detalles en lista con fotos.
 y:otomatik-depo-birlesim-ve-kabuk|O|Nombre responsable de cada detalle.
 y:otomatik-depo-birlesim-ve-kabuk|P|Soldar en taller y atornillar en obra acorta.
+y:imar-yonetmeligi-degisikligi-2027|T|Fije la fecha de licencia en el programa: desde el 1 de enero de 2027 un documento energético que falte frena la licencia, y la obra parada cuesta.
+y:imar-yonetmeligi-degisikligi-2027|O|En la medición, valore el refuerzo exterior solo como obra de seguridad, sin ingresos por superficie extra.
+y:imar-yonetmeligi-degisikligi-2027|S|Antes de la azotea, marque la línea a 1 m del antepecho, mida el 40 % y déjelo por escrito.

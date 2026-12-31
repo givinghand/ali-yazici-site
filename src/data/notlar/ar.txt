@@ -698,3 +698,6 @@ y:otomatik-depo-elektrik-emniyet-parcalari|P|ترك 20% احتياطًا يمن�
 y:otomatik-depo-birlesim-ve-kabuk|T|حول التفاصيل إلى قائمة فحص مصورة قبل التركيب.
 y:otomatik-depo-birlesim-ve-kabuk|O|سم المسؤول عن كل تفصيل.
 y:otomatik-depo-birlesim-ve-kabuk|P|اللحام في الورشة والبراغي في الموقع يقصران المدة.
+y:imar-yonetmeligi-degisikligi-2027|T|اكتبوا تاريخ الرخصة في الجدول؛ بعد 1 يناير 2027 يؤخر نقص مستند الطاقة الرخصة، والموقع المتوقف يكلف مالا.
+y:imar-yonetmeligi-degisikligi-2027|O|في الحصر سعّروا التدعيم الخارجي عملا للسلامة فقط دون إيراد من مساحة إضافية.
+y:imar-yonetmeligi-degisikligi-2027|S|قبل أعمال السطح حددوا خط 1 م من الدروة على البلاطة وقيسوا مساحة 40% وسجلوها.

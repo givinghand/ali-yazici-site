@@ -8548,6 +8548,42 @@
      }
     }
    ]
+  },
+  {
+   "slug": "imar-yonetmeligi-degisikligi-2027",
+   "en": "zoning-regulation-changes-2027",
+   "yer": "proje/genel",
+   "tarih": "2026-12-31",
+   "resim": [
+    {
+     "f": "imar-yonetmeligi-degisikligi-2027-1",
+     "w": 1600,
+     "h": 1040,
+     "alt": {
+      "tr": "Yürürlük takvimi: 24 Aralık 2026, Teras, cam panel, güçlendirme, 1 Ocak 2027, Enerji belgeleri, döngü analizi",
+      "en": "Effective dates: 24 December 2026, Terraces, glass, strengthening, 1 January 2027, Energy documents, life cycle",
+      "de": "Stichtage: 24. Dezember 2026, Terrasse, Glas, Verstärkung, 1. Januar 2027, Energienachweise, Lebenszyklus",
+      "fr": "Dates d’application: 24 décembre 2026, Terrasses, vitrages, renforcement, 1er janvier 2027, Pièces énergie, cycle de vie",
+      "es": "Fechas de aplicación: 24 diciembre 2026, Azoteas, vidrio, refuerzo, 1 enero 2027, Energía, ciclo de vida",
+      "ar": "تواريخ السريان: 24 ديسمبر 2026, الأسطح والزجاج والتدعيم, 1 يناير 2027, مستندات الطاقة ودورة الحياة",
+      "ru": "Сроки вступления в силу: 24 декабря 2026, Террасы, стекло, усиление, 1 января 2027, Энергодокументы, жизненный цикл"
+     }
+    },
+    {
+     "f": "imar-yonetmeligi-degisikligi-2027-2",
+     "w": 1600,
+     "h": 1040,
+     "alt": {
+      "tr": "Çatı terası örtüsü sınırları: En fazla %40, En az 1 m, Mahya kotu, Parapet",
+      "en": "Roof terrace cover limits: At most 40%, At least 1 m, Ridge level, Parapet",
+      "de": "Grenzen der Terrassenüberdachung: Höchstens 40 %, Mindestens 1 m, Firsthöhe, Brüstung",
+      "fr": "Limites de la couverture de terrasse: 40 % au plus, 1 m au moins, Faîtage, Acrotère",
+      "es": "Límites de la cubierta de azotea: Máximo 40 %, Mínimo 1 m, Cumbrera, Antepecho",
+      "ar": "حدود تغطية السطح: 40% على الأكثر, 1 م على الأقل, قمة السقف, الدروة",
+      "ru": "Пределы покрытия террасы: Не более 40%, Не менее 1 м, Уровень конька, Парапет"
+     }
+    }
+   ]
   }
  ]
 }

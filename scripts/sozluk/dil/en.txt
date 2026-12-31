@@ -298,3 +298,6 @@ is-bitirme-belgesi: COMPLETION CERTIFICATE ; Name of work ; Contractor ; Contrac
 agv: AGV ; AMR ; Obstacle ; The AGV waits at an obstacle, the AMR goes around it ; AGV and AMR
 fifo: FIFO ; LIFO ; Inbound ; Outbound ; Goods with an expiry date need FIFO ; FIFO and LIFO
 mini-load: Tote ; Carries totes instead of pallets and feeds picking stations ; Mini-load
+direk: Mast ; Lift carriage ; Top guide rail ; Aisle buffer ; Safety gear ; Encoder ; The stacker crane travels on a rail in the aisle ; Stacker crane layout
+erp: ERP ; Orders and accounting ; WMS ; Stock and tasks ; WCS ; Equipment traffic ; PLC ; Machine control ; SCADA ; HMI ; Each layer gives tasks to the one below ; Software layers
+fat: FAT ; At the factory ; SAT ; On site ; Availability ; In operation ; Each test is recorded separately ; Acceptance tests

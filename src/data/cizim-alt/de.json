@@ -338,5 +338,8 @@
  "yuksek-rafli-depo": "Bauablauf eines Hochregallagers: Bedarf und Palettendaten, Baugrunduntersuchung und Gründung, Ebene Bodenplatte aus Beton, Montage von Regalen und Maschinen, Lasttest und Abnahme",
  "agv": "AGV und AMR: AGV, AMR, Hindernis, Das AGV wartet am Hindernis, der AMR fährt herum",
  "fifo": "FIFO und LIFO: FIFO, LIFO, Eingang, Ausgang, Ware mit Verfallsdatum braucht FIFO",
- "mini-load": "Mini-Load: Behälter, Trägt Behälter statt Paletten und versorgt Kommissionierplätze"
+ "mini-load": "Mini-Load: Behälter, Trägt Behälter statt Paletten und versorgt Kommissionierplätze",
+ "direk": "Aufbau des Regalbediengeräts: Mast, Hubwagen, Obere Führungsschiene, Gassenpuffer, Fangvorrichtung, Drehgeber, Das Regalbediengerät fährt auf einer Schiene in der Gasse",
+ "erp": "Softwareebenen: ERP, Aufträge und Buchhaltung, WMS, Bestand und Aufgaben, WCS, Geräteverkehr, SPS, Maschinensteuerung",
+ "fat": "Abnahmeprüfungen: FAT, Im Werk, SAT, Auf der Baustelle, Verfügbarkeit, Im Betrieb, Jeder Test wird getrennt protokolliert"
 }

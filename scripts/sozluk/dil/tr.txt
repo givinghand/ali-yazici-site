@@ -298,3 +298,6 @@ is-bitirme-belgesi: İŞ BİTİRME BELGESİ ; İşin adı ; Yüklenici ; Sözle�
 agv: AGV ; AMR ; Engel ; AGV engelde bekler, AMR etrafından dolanır ; AGV ve AMR
 fifo: FIFO ; LIFO ; Giriş ; Çıkış ; Son kullanma tarihi olan ürün FIFO ister ; FIFO ve LIFO
 mini-load: Kutu ; Palet yerine kutu taşır, toplama istasyonunu besler ; Mini-load
+direk: Direk ; Yük arabası ; Üst kılavuz rayı ; Koridor tamponu ; Emniyet tertibatı ; Enkoder ; İstif makinesi koridorda ray üstünde yürür ; İstif makinesi düzeni
+erp: ERP ; Sipariş ve muhasebe ; WMS ; Stok ve görev ; WCS ; Ekipman trafiği ; PLC ; Makine kumandası ; SCADA ; HMI ; Her katman bir altına görev verir ; Yazılım katmanları
+fat: FAT ; Fabrikada ; SAT ; Sahada ; Kullanılabilirlik ; İşletmede ; Testler ayrı ayrı kayda geçer ; Kabul testleri

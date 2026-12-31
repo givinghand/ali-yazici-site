@@ -347,3 +347,6 @@ is-bitirme-belgesi: yuklenici gecici-kabul iskan
 agv: agv amr
 fifo: fifo lifo
 mini-load: mini-load
+direk: direk yuk-arabasi
+erp: erp wms wcs plc
+fat: fat sat kullanilabilirlik

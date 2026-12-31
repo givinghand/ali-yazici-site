@@ -338,5 +338,8 @@
  "yuksek-rafli-depo": "Secuencia de montaje del almacén en altura: Necesidades y datos del palé, Estudio del terreno y cimentación, Solera de hormigón bien plana, Montaje de estanterías y máquinas, Prueba con carga y entrega",
  "agv": "AGV y AMR: AGV, AMR, Obstáculo, El AGV espera ante el obstáculo, el AMR lo rodea",
  "fifo": "FIFO y LIFO: FIFO, LIFO, Entrada, Salida, El producto con caducidad exige FIFO",
- "mini-load": "Mini-load: Caja, Lleva cajas en vez de palés y abastece el picking"
+ "mini-load": "Mini-load: Caja, Lleva cajas en vez de palés y abastece el picking",
+ "direk": "Esquema del transelevador: Mástil, Carro elevador, Carril guía superior, Tope de pasillo, Paracaídas, Encoder, El transelevador circula sobre un carril en el pasillo",
+ "erp": "Capas de software: ERP, Pedidos y contabilidad, WMS, Stock y tareas, WCS, Tráfico de equipos, PLC, Mando de máquina",
+ "fat": "Pruebas de recepción: FAT, En fábrica, SAT, En obra, Disponibilidad, En operación, Cada prueba se registra aparte"
 }

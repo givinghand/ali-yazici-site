@@ -298,3 +298,6 @@ is-bitirme-belgesi: FERTIGSTELLUNGSNACHWEIS ; Auftrag ; Unternehmer ; Vertragssu
 agv: AGV ; AMR ; Hindernis ; Das AGV wartet am Hindernis, der AMR fährt herum ; AGV und AMR
 fifo: FIFO ; LIFO ; Eingang ; Ausgang ; Ware mit Verfallsdatum braucht FIFO ; FIFO und LIFO
 mini-load: Behälter ; Trägt Behälter statt Paletten und versorgt Kommissionierplätze ; Mini-Load
+direk: Mast ; Hubwagen ; Obere Führungsschiene ; Gassenpuffer ; Fangvorrichtung ; Drehgeber ; Das Regalbediengerät fährt auf einer Schiene in der Gasse ; Aufbau des Regalbediengeräts
+erp: ERP ; Aufträge und Buchhaltung ; WMS ; Bestand und Aufgaben ; WCS ; Geräteverkehr ; SPS ; Maschinensteuerung ; SCADA ; HMI ; Jede Ebene gibt Aufgaben nach unten ; Softwareebenen
+fat: FAT ; Im Werk ; SAT ; Auf der Baustelle ; Verfügbarkeit ; Im Betrieb ; Jeder Test wird getrennt protokolliert ; Abnahmeprüfungen

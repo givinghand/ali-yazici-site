@@ -1,0 +1,48 @@
+@direk asrs/sistem stacker-crane-mast
+tr|Direk (istif makinesi)|İstif makinesinin yük arabasını taşıyan düşey çelik kolonudur.|Direk salınımı durmadan çatal uzatılırsa palet rafa çarpar; bekleme süresini ayarda ölçün.
+en|Mast (stacker crane)|The vertical steel column of a stacker crane that guides the lift carriage.|If the fork extends before the mast stops swaying, the pallet hits the rack; measure the settling time.
+de|Mast (Regalbediengerät)|Die senkrechte Stahlsäule des Regalbediengeräts, an der der Hubwagen fährt.|Fährt die Gabel aus, bevor der Mast ruhig ist, stößt die Palette ans Regal; Beruhigungszeit messen.
+fr|Mât (transstockeur)|La colonne verticale en acier qui guide le chariot de levage.|Si la fourche sort avant l'arrêt du balancement, la palette heurte le rack ; mesurez le temps d'amortissement.
+es|Mástil (transelevador)|La columna vertical de acero que guía el carro elevador.|Si la horquilla sale antes de parar el balanceo, el palé golpea la estantería; mida el tiempo de reposo.
+ar|الصاري (رافعة التخزين)|العمود الفولاذي الرأسي الذي تتحرك عليه عربة الرفع.|إذا امتدت الشوكة قبل سكون الصاري اصطدمت الطبلية بالرف؛ قس زمن الاستقرار.
+ru|Мачта (штабелёра)|Вертикальная стальная колонна штабелёра, по которой движется грузовая каретка.|Если вилы выдвинуть до затухания колебаний, паллета ударит стеллаж; измерьте время успокоения.
+@yuk-arabasi asrs/sistem lift-carriage
+tr|Yük arabası|İstif makinesinde direk boyunca inip çıkan ve çatalı taşıyan arabadır.|Kılavuz makara boşluğu çatal ucunda büyür; makaraları bakımda ölçün.
+en|Lift carriage|The carriage that travels up and down the mast and carries the fork.|Play in the guide rollers grows at the fork tip; measure them at service.
+de|Hubwagen|Der am Mast auf und ab fahrende Wagen, der die Gabel trägt.|Spiel der Führungsrollen wirkt an der Gabelspitze verstärkt; bei der Wartung messen.
+fr|Chariot de levage|Le chariot qui monte et descend le long du mât et porte la fourche.|Le jeu des galets s'amplifie au bout de la fourche ; mesurez-le à l'entretien.
+es|Carro elevador|El carro que sube y baja por el mástil y lleva la horquilla.|La holgura de los rodillos se amplifica en la punta de la horquilla; mídala en mantenimiento.
+ar|عربة الرفع|العربة التي تصعد وتنزل على الصاري وتحمل الشوكة.|خلوص بكرات التوجيه يتضخم عند طرف الشوكة؛ قسه في الصيانة.
+ru|Грузовая каретка|Каретка, движущаяся по мачте и несущая вилы.|Люфт направляющих роликов усиливается на конце вил; измеряйте при обслуживании.
+@erp asrs/sistem erp
+tr|ERP (kurumsal kaynak planlama)|Sipariş, satın alma ve muhasebeyi yürüten, depoya iş emrini gönderen şirket yazılımıdır.|ERP ile WMS arasında hangi verinin kimde tutulacağını yazılı belirleyin.
+en|ERP (enterprise resource planning)|Company software that runs orders, purchasing and accounting and sends work to the warehouse.|Write down which data is owned by the ERP and which by the WMS.
+de|ERP (Unternehmenssoftware)|Software für Aufträge, Einkauf und Buchhaltung, die dem Lager Aufträge sendet.|Schriftlich festlegen, welche Daten im ERP und welche im WMS führend sind.
+fr|ERP (progiciel de gestion intégré)|Logiciel d'entreprise pour commandes, achats et comptabilité, qui envoie le travail à l'entrepôt.|Écrivez quelles données appartiennent à l'ERP et lesquelles au WMS.
+es|ERP (planificación de recursos)|Software de empresa para pedidos, compras y contabilidad que envía el trabajo al almacén.|Deje por escrito qué datos manda el ERP y cuáles el WMS.
+ar|ERP (تخطيط موارد المؤسسة)|برنامج الشركة للطلبات والمشتريات والمحاسبة ويرسل أوامر العمل إلى المستودع.|حدد كتابة أي البيانات مرجعها ERP وأيها WMS.
+ru|ERP (система управления предприятием)|ПО компании для заказов, закупок и учёта, передающее задания складу.|Письменно определите, какие данные ведёт ERP, а какие WMS.
+@fat asrs/sistem factory-acceptance-test
+tr|FAT (fabrika kabul testi)|Ekipmanın sevk edilmeden önce fabrikada sınandığı kabul testidir.|Test listesini ve kabul ölçütünü testten önce imzalatın.
+en|FAT (factory acceptance test)|The acceptance test of equipment at the factory before shipment.|Get the test list and acceptance criteria signed before the test.
+de|FAT (Werksabnahme)|Abnahmeprüfung der Technik im Werk vor dem Versand.|Prüfliste und Abnahmekriterien vor dem Test unterschreiben lassen.
+fr|FAT (réception en usine)|Essai de réception de l'équipement à l'usine avant expédition.|Faites signer la liste d'essais et les critères avant le test.
+es|FAT (prueba de aceptación en fábrica)|Prueba del equipo en fábrica antes del envío.|Haga firmar la lista de pruebas y criterios antes del ensayo.
+ar|FAT (اختبار القبول في المصنع)|اختبار المعدات في المصنع قبل الشحن.|وقع قائمة الاختبار ومعايير القبول قبل إجرائه.
+ru|FAT (заводские приёмочные испытания)|Приёмочные испытания оборудования на заводе до отгрузки.|Подпишите перечень проверок и критерии до испытаний.
+@sat asrs/sistem site-acceptance-test
+tr|SAT (saha kabul testi)|Kurulumdan sonra ekipmanın sahada, bağlandığı sistemle birlikte sınandığı testtir.|Elektrik, ağ ve yazılım hazır olmadan SAT tarihi vermeyin.
+en|SAT (site acceptance test)|The test of equipment on site after installation, together with the connected system.|Do not fix a SAT date before power, network and software are ready.
+de|SAT (Abnahme auf der Baustelle)|Prüfung der Technik nach Montage am Einsatzort zusammen mit dem System.|Keinen SAT-Termin ohne fertige Stromversorgung, Netzwerk und Software.
+fr|SAT (réception sur site)|Essai de l'équipement après montage, avec le système raccordé.|Ne fixez pas de date avant que courant, réseau et logiciel soient prêts.
+es|SAT (prueba de aceptación en obra)|Prueba del equipo ya montado junto al sistema conectado.|No fije fecha sin energía, red y software listos.
+ar|SAT (اختبار القبول في الموقع)|اختبار المعدات بعد التركيب مع النظام المتصل بها.|لا تحدد موعده قبل جاهزية الكهرباء والشبكة والبرمجيات.
+ru|SAT (приёмочные испытания на площадке)|Испытания смонтированного оборудования вместе с подключённой системой.|Не назначайте дату, пока не готовы питание, сеть и ПО.
+@kullanilabilirlik asrs/sistem availability
+tr|Kullanılabilirlik|Sistemin planlanan çalışma süresinin ne kadarında işini yapabildiğini gösteren orandır.|Hangi duruşun hesaba girmeyeceğini sözleşmede tek tek yazın.
+en|Availability|The share of planned operating time in which the system can do its job.|List in the contract which stops are excluded from the calculation.
+de|Verfügbarkeit|Anteil der geplanten Betriebszeit, in dem die Anlage ihre Aufgabe erfüllen kann.|Im Vertrag einzeln festlegen, welche Stillstände nicht zählen.
+fr|Disponibilité|Part du temps de fonctionnement prévu pendant laquelle le système peut travailler.|Énumérez au contrat les arrêts exclus du calcul.
+es|Disponibilidad|Parte del tiempo de operación previsto en que el sistema puede trabajar.|Liste en el contrato las paradas que no cuentan.
+ar|الإتاحة|نسبة وقت التشغيل المخطط الذي يستطيع النظام فيه أداء عمله.|اذكر في العقد التوقفات المستثناة من الحساب واحدًا واحدًا.
+ru|Готовность|Доля планового времени работы, в течение которой система выполняет свою задачу.|Перечислите в договоре простои, не входящие в расчёт.

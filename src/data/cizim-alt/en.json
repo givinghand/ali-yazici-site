@@ -338,5 +338,8 @@
  "yuksek-rafli-depo": "High-bay warehouse construction sequence: Requirements and pallet data, Soil investigation and foundation, Flat floor slab concrete, Rack and machine installation, Loaded trials and handover",
  "agv": "AGV and AMR: AGV, AMR, Obstacle, The AGV waits at an obstacle, the AMR goes around it",
  "fifo": "FIFO and LIFO: FIFO, LIFO, Inbound, Outbound, Goods with an expiry date need FIFO",
- "mini-load": "Mini-load: Tote, Carries totes instead of pallets and feeds picking stations"
+ "mini-load": "Mini-load: Tote, Carries totes instead of pallets and feeds picking stations",
+ "direk": "Stacker crane layout: Mast, Lift carriage, Top guide rail, Aisle buffer, Safety gear, Encoder, The stacker crane travels on a rail in the aisle",
+ "erp": "Software layers: ERP, Orders and accounting, WMS, Stock and tasks, WCS, Equipment traffic, PLC, Machine control",
+ "fat": "Acceptance tests: FAT, At the factory, SAT, On site, Availability, In operation, Each test is recorded separately"
 }

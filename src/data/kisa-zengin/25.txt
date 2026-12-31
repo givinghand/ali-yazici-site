@@ -1,0 +1,468 @@
+@direk
+tr
+U Direk, istif makinesinin en yüksek parçasıdır ve yük arabasını kılavuzlar. Tek direkli ya da çift direkli yapılır. Yükseklik ve yük arttıkça salınım tasarımı belirler.
+N Yük ağırlığı ile yüksekliğe göre tek ya da çift direk seçimini isteyin.
+N Üst kılavuz rayı kuvvetlerini raf tasarımcısına yazılı verin.
+N Kaldırma ve sevk parçalarının ağırlıklarını montajdan önce alın.
+H Direği yalnız taşıma hesabıyla seçmek. Salınım uzun sürerse saatlik kapasite düşer.
+O Direk ağırlığı ve kaldırma noktaları vinç planına girer.
+T Gereksiz yüksek ivme istememek direk ve sürücü boyutunu küçültür.
+Q Tek direk mi çift direk mi? | Hafif yük ve orta yükseklikte tek direk yeterlidir; ağır yük ve büyük yükseklikte çift direk tercih edilir.
+Q Salınım nasıl azaltılır? | Sürüş yazılımı ivmeyi yumuşatır, gerekirse aktif sönümleme kullanılır.
+S Uzun bir olta gibi: ucu, sapı durduktan sonra da bir süre sallanır.
+en
+U The mast is the tallest part of a stacker crane and guides the lift carriage. It is built as a single or twin mast. As height and load grow, sway governs the design.
+N Ask for single or twin mast according to load and height.
+N Give top guide rail forces to the rack designer in writing.
+N Get lifting and shipping weights before erection.
+H Choosing the mast on strength alone. Long sway lowers hourly capacity.
+O Mast weight and lifting points go into the crane plan.
+T Not asking for needless acceleration keeps mast and drives smaller.
+Q Single or twin mast? | A single mast suits light loads and medium height; heavy loads and great height favour twin masts.
+Q How is sway reduced? | Drive software softens acceleration, with active damping if needed.
+S Like a long fishing rod: the tip keeps moving after your hand stops.
+de
+U Der Mast ist das höchste Teil des Regalbediengeräts und führt den Hubwagen. Er wird als Einmast oder Zweimast gebaut. Mit Höhe und Last bestimmt die Schwingung die Auslegung.
+N Ein- oder Zweimast nach Last und Höhe begründen lassen.
+N Kräfte an der oberen Führung schriftlich an den Regalplaner geben.
+N Hub- und Versandgewichte vor der Montage anfordern.
+H Den Mast nur nach Festigkeit wählen. Lange Schwingung senkt die Leistung.
+O Mastgewicht und Anschlagpunkte gehören in den Kranplan.
+T Keine unnötige Beschleunigung fordern spart an Mast und Antrieb.
+Q Einmast oder Zweimast? | Für leichte Lasten und mittlere Höhe genügt ein Mast; schwere Lasten und große Höhen sprechen für zwei.
+Q Wie mindert man Schwingung? | Die Antriebssoftware glättet die Beschleunigung, bei Bedarf mit aktiver Dämpfung.
+S Wie eine lange Angelrute: die Spitze wippt weiter, wenn die Hand schon steht.
+fr
+U Le mât est la partie la plus haute du transstockeur et guide le chariot. Il est simple ou double. Plus la hauteur et la charge montent, plus le balancement dimensionne.
+N Faites justifier mât simple ou double selon charge et hauteur.
+N Transmettez par écrit les efforts du guidage haut au concepteur des racks.
+N Obtenez les poids de levage avant le montage.
+H Choisir le mât sur la seule résistance. Un long balancement réduit la cadence.
+O Poids et points de levage vont au plan de grutage.
+T Ne pas exiger d'accélération inutile réduit mât et variateurs.
+Q Mât simple ou double ? | Simple pour charges légères et hauteur moyenne ; double pour charges lourdes et grande hauteur.
+Q Comment réduire le balancement ? | Le pilotage adoucit l'accélération, avec amortissement actif si besoin.
+S Comme une longue canne à pêche : la pointe bouge encore quand la main s'est arrêtée.
+es
+U El mástil es la parte más alta del transelevador y guía el carro. Puede ser simple o doble. Al crecer altura y carga, el balanceo gobierna el diseño.
+N Pida justificar mástil simple o doble según carga y altura.
+N Entregue por escrito las fuerzas de la guía superior al calculista.
+N Pida los pesos de izado antes del montaje.
+H Elegir el mástil solo por resistencia. Un balanceo largo baja la capacidad.
+O Peso y puntos de izado van al plan de grúa.
+T No exigir aceleración innecesaria reduce mástil y variadores.
+Q ¿Simple o doble? | Simple para cargas ligeras y altura media; doble para cargas pesadas y gran altura.
+Q ¿Cómo se reduce el balanceo? | El control suaviza la aceleración, con amortiguación activa si hace falta.
+S Como una caña larga: la punta sigue moviéndose cuando la mano ya paró.
+ar
+U الصاري أعلى أجزاء رافعة التخزين ويوجه عربة الرفع. يصنع مفردًا أو مزدوجًا. ومع زيادة الارتفاع والحمل يحكم التأرجح التصميم.
+N اطلب تبرير المفرد أو المزدوج حسب الحمل والارتفاع.
+N سلم قوى الدليل العلوي كتابة لمصمم الرفوف.
+N خذ أوزان الرفع قبل التركيب.
+H اختيار الصاري بالمقاومة وحدها؛ فالتأرجح الطويل يخفض الطاقة بالساعة.
+O يدخل وزن الصاري ونقاط رفعه في خطة الرافعة.
+T عدم طلب تسارع زائد يصغر الصاري والمشغلات.
+Q مفرد أم مزدوج؟ | المفرد للحمل الخفيف والارتفاع المتوسط، والمزدوج للحمل الثقيل والارتفاع الكبير.
+Q كيف يقل التأرجح؟ | يلطف برنامج القيادة التسارع، مع تخميد فعال عند الحاجة.
+S مثل صنارة طويلة: يبقى طرفها يهتز بعد توقف اليد.
+ru
+U Мачта — самая высокая часть штабелёра, по ней движется каретка. Бывает одинарной и двойной. С ростом высоты и груза определяющими становятся колебания.
+N Просите обосновать одну или две мачты по грузу и высоте.
+N Письменно передайте усилия верхней направляющей расчётчику стеллажей.
+N Получите массы для подъёма до монтажа.
+H Выбирать мачту только по прочности. Долгие колебания снижают производительность.
+O Масса мачты и точки строповки входят в план крана.
+T Не требовать лишнего ускорения — мачта и приводы меньше.
+Q Одна или две мачты? | Одной хватает для лёгких грузов и средней высоты; тяжёлые грузы и большая высота требуют двух.
+Q Как уменьшить колебания? | Привод сглаживает разгон, при необходимости с активным демпфированием.
+S Как длинная удочка: кончик качается, когда рука уже остановилась.
+@yuk-arabasi
+tr
+U Yük arabası kayış ya da halatla direk boyunca hareket eder; teleskopik çatal ve yük sensörleri bunun üzerindedir. Konumu enkoder ya da lazerle ölçülür.
+N Palet taşma ve ağırlık sınırını araba tasarımına yazdırın.
+N Kayış ya da halatın düşme emniyetini isteyin.
+N Sensörlere bakım için erişimi kontrol edin.
+H Yük kontrolünü atlamak. Taşan streç film çatalı durdurur.
+O Araba ve çatal yedek parça kodlarını teslimde alın.
+T Hafif araba kaldırma enerjisini düşürür.
+Q Yük arabası neyle kaldırılır? | Kayış, halat ya da zincirle; seçim yüke, hıza ve yüksekliğe bağlıdır.
+Q Konumu nasıl bilir? | Enkoder ve lazer ölçümü kullanır, göz hizasını sensörle doğrular.
+S Apartman asansörünün kabini gibidir; farkı, kapıda bir de uzanan kolu vardır.
+en
+U The carriage moves along the mast on belts or ropes and holds the telescopic fork and load sensors. Its position is measured by encoder or laser.
+N Put pallet overhang and weight limits into the carriage design.
+N Ask for fall protection of belt or rope.
+N Check maintenance access to sensors.
+H Skipping load profile checks. Loose stretch film stops the fork.
+O Get carriage and fork spare part codes at handover.
+T A lighter carriage lowers lifting energy.
+Q What lifts the carriage? | Belts, ropes or chains, depending on load, speed and height.
+Q How does it know its position? | Encoder and laser, with a sensor confirming the rack location.
+S Like a lift car, except it also has an arm that reaches out at the door.
+de
+U Der Hubwagen fährt an Riemen oder Seilen am Mast und trägt Teleskopgabel und Lastsensoren. Seine Position messen Geber oder Laser.
+N Überstand und Gewicht der Palette in die Auslegung schreiben.
+N Absturzsicherung von Riemen oder Seil verlangen.
+N Wartungszugang zu den Sensoren prüfen.
+H Die Konturkontrolle weglassen. Lose Folie stoppt die Gabel.
+O Ersatzteilnummern bei Übergabe holen.
+T Ein leichter Wagen spart Hubenergie.
+Q Womit wird gehoben? | Mit Riemen, Seilen oder Ketten, je nach Last, Tempo und Höhe.
+Q Woher kennt er die Position? | Geber und Laser, ein Sensor bestätigt das Fach.
+S Wie eine Aufzugkabine, nur mit einem Arm, der aus der Tür greift.
+fr
+U Le chariot se déplace sur le mât par courroies ou câbles et porte la fourche télescopique et les capteurs. Un codeur ou un laser mesure sa position.
+N Inscrivez débord et poids de palette dans la conception.
+N Exigez l'antichute de courroie ou câble.
+N Vérifiez l'accès aux capteurs.
+H Omettre le contrôle de gabarit : un film lâche arrête la fourche.
+O Obtenez les codes des pièces à la réception.
+T Un chariot léger réduit l'énergie de levage.
+Q Qu'est-ce qui le soulève ? | Courroies, câbles ou chaînes selon charge, vitesse et hauteur.
+Q Comment connaît-il sa position ? | Codeur et laser, un capteur confirme l'alvéole.
+S Comme une cabine d'ascenseur avec, en plus, un bras qui sort par la porte.
+es
+U El carro se mueve por el mástil con correas o cables y lleva la horquilla telescópica y los sensores. Un encoder o láser mide su posición.
+N Incluya vuelo y peso del palé en el diseño.
+N Pida anticaída de correa o cable.
+N Revise el acceso a los sensores.
+H Omitir el control de contorno: un film suelto para la horquilla.
+O Obtenga códigos de repuesto en la entrega.
+T Un carro ligero gasta menos energía.
+Q ¿Qué lo levanta? | Correas, cables o cadenas según carga, velocidad y altura.
+Q ¿Cómo sabe dónde está? | Encoder y láser; un sensor confirma el hueco.
+S Como la cabina de un ascensor, pero con un brazo que sale por la puerta.
+ar
+U تتحرك العربة على الصاري بأحزمة أو حبال وتحمل الشوكة التلسكوبية وحساسات الحمل، ويقاس موقعها بالمشفر أو الليزر.
+N أدخل بروز الطبلية ووزنها في التصميم.
+N اطلب حماية السقوط للحزام أو الحبل.
+N تحقق من وصول الصيانة للحساسات.
+H إهمال فحص أبعاد الحمل؛ فالغلاف المرتخي يوقف الشوكة.
+O خذ رموز قطع الغيار عند التسليم.
+T العربة الخفيفة توفر طاقة الرفع.
+Q بم ترفع العربة؟ | بأحزمة أو حبال أو سلاسل حسب الحمل والسرعة والارتفاع.
+Q كيف تعرف موقعها؟ | بالمشفر والليزر، ويؤكد حساس موضع الخانة.
+S مثل مقصورة المصعد، لكن لها ذراع تمتد من الباب.
+ru
+U Каретка движется по мачте на ремнях или канатах и несёт телескопические вилы и датчики. Положение измеряет энкодер или лазер.
+N Заложите свес и массу паллеты в конструкцию.
+N Требуйте защиту от падения при обрыве.
+N Проверьте доступ к датчикам.
+H Пропустить контроль габарита: свободная плёнка останавливает вилы.
+O Получите артикулы запчастей при сдаче.
+T Лёгкая каретка экономит энергию подъёма.
+Q Чем поднимают каретку? | Ремнями, канатами или цепями — по грузу, скорости и высоте.
+Q Как она знает своё место? | По энкодеру и лазеру, ячейку подтверждает датчик.
+S Как кабина лифта, только из дверей выдвигается рука.
+@erp
+tr
+U ERP şirketin siparişini, stok değerini ve muhasebesini tutar. Depoya ne gelip ne çıkacağını WMS’e bildirir, gerçekleşeni geri alır. Raf gözünü ERP değil WMS bilir.
+N Mesaj listesini ve alanlarını arayüz belgesine yazın.
+N Bağlantı kopunca kuyrukta ne olacağını deneyin.
+N Canlıya geçişten önce stok sayımını eşitleyin.
+H Arayüz işini sona bırakmak. Testte eksik alanlar çıkar ve açılış gecikir.
+O Arayüz geliştirme bedelini teklifte ayrı kalem isteyin.
+T Standart mesajları kullanmak özel yazılım bedelini azaltır.
+Q WMS yerine ERP kullanılabilir mi? | Basit depoda olabilir; otomatik ekipman süren tesiste WMS ve WCS gerekir.
+Q Stok hangisinde doğrudur? | Fiziksel konum WMS’te, mali değer ERP’de tutulur; ikisi düzenli uzlaştırılır.
+S Lokantada kasa ile mutfak gibi: kasa siparişi yazar, tabağın nerede piştiğini mutfak bilir.
+en
+U The ERP holds orders, stock value and accounting. It tells the WMS what will arrive and leave and receives what actually happened. The rack slot is known by the WMS, not the ERP.
+N Write messages and fields into the interface document.
+N Test what queues when the link drops.
+N Align stock counts before go-live.
+H Leaving the interface to the end: missing fields show up in testing and delay opening.
+O Ask for interface development as a separate bid item.
+T Using standard messages cuts custom code.
+Q Can the ERP replace a WMS? | In a simple store perhaps; with automated equipment a WMS and WCS are needed.
+Q Which stock is right? | Physical location lives in the WMS, financial value in the ERP; reconcile regularly.
+S Like the till and the kitchen: the till takes the order, the kitchen knows where the plate is.
+de
+U Das ERP führt Aufträge, Bestandswert und Buchhaltung. Es meldet dem WMS Zu- und Abgänge und erhält die Rückmeldung. Den Lagerplatz kennt das WMS.
+N Nachrichten und Felder im Schnittstellendokument festhalten.
+N Verhalten bei Leitungsausfall testen.
+N Vor dem Start Bestände abgleichen.
+H Die Schnittstelle ans Ende schieben: fehlende Felder verzögern den Start.
+O Schnittstellenentwicklung als eigene Position verlangen.
+T Standardnachrichten sparen Sonderprogrammierung.
+Q Ersetzt das ERP ein WMS? | In einfachen Lagern vielleicht; mit Automatik braucht es WMS und WCS.
+Q Welcher Bestand gilt? | Der Platz im WMS, der Wert im ERP; regelmäßig abstimmen.
+S Wie Kasse und Küche: die Kasse nimmt auf, die Küche weiß, wo der Teller steht.
+fr
+U L'ERP tient commandes, valeur du stock et comptabilité. Il annonce au WMS les entrées et sorties et reçoit le réalisé. L'alvéole est connue du WMS.
+N Écrivez messages et champs dans le document d'interface.
+N Testez la coupure de liaison.
+N Alignez les stocks avant le démarrage.
+H Reporter l'interface à la fin : les champs manquants retardent l'ouverture.
+O Demandez l'interface en poste séparé.
+T Des messages standard réduisent le développement.
+Q L'ERP remplace-t-il le WMS ? | Peut-être en entrepôt simple ; avec de l'automatique il faut WMS et WCS.
+Q Quel stock fait foi ? | L'emplacement dans le WMS, la valeur dans l'ERP ; rapprochez-les.
+S Comme la caisse et la cuisine : la caisse note, la cuisine sait où est le plat.
+es
+U El ERP lleva pedidos, valor del stock y contabilidad. Avisa al WMS de entradas y salidas y recibe lo ejecutado. El hueco lo conoce el WMS.
+N Escriba mensajes y campos en el documento de interfaz.
+N Pruebe la caída del enlace.
+N Cuadre existencias antes del arranque.
+H Dejar la interfaz al final: los campos que faltan retrasan la apertura.
+O Pida el desarrollo de interfaz como partida aparte.
+T Mensajes estándar reducen programación a medida.
+Q ¿Puede el ERP sustituir al WMS? | Quizá en un almacén simple; con automatismos hacen falta WMS y WCS.
+Q ¿Qué stock vale? | La ubicación en el WMS y el valor en el ERP; concílielos.
+S Como la caja y la cocina: la caja anota, la cocina sabe dónde está el plato.
+ar
+U يحفظ ERP الطلبات وقيمة المخزون والمحاسبة، ويبلغ WMS بالداخل والخارج ويستلم المنفذ. أما خانة الرف فيعرفها WMS.
+N اكتب الرسائل والحقول في وثيقة الواجهة.
+N جرب ما يحدث عند انقطاع الاتصال.
+N طابق الجرد قبل التشغيل.
+H ترك الواجهة للنهاية؛ فتظهر الحقول الناقصة وتؤخر الافتتاح.
+O اطلب تطوير الواجهة بندًا مستقلًا.
+T الرسائل القياسية تقلل البرمجة الخاصة.
+Q هل يغني ERP عن WMS؟ | ربما في مستودع بسيط، ومع المعدات الآلية يلزم WMS وWCS.
+Q أي مخزون هو الصحيح؟ | الموقع في WMS والقيمة في ERP، ويطابقان دوريًا.
+S مثل صندوق المطعم ومطبخه: الصندوق يسجل الطلب والمطبخ يعرف مكان الطبق.
+ru
+U ERP ведёт заказы, стоимость запаса и учёт. Он сообщает WMS о приходе и отгрузке и получает факт. Ячейку знает WMS, а не ERP.
+N Запишите сообщения и поля в документ интерфейса.
+N Проверьте поведение при обрыве связи.
+N Сверьте остатки до запуска.
+H Оставить интерфейс на конец: недостающие поля задерживают открытие.
+O Просите разработку интерфейса отдельной статьёй.
+T Стандартные сообщения сокращают доработки.
+Q Заменит ли ERP систему WMS? | На простом складе возможно; с автоматикой нужны WMS и WCS.
+Q Какой остаток верный? | Место ведёт WMS, стоимость — ERP; их сверяют.
+S Как касса и кухня: касса принимает заказ, кухня знает, где блюдо.
+@fat
+tr
+U FAT, makine ve panoların üreticinin tesisinde çizime ve fonksiyona göre denetlenmesidir. Geçmeyen madde kayda yazılır ve kapanmadan sevk onayı verilmez.
+N Test tarihini sevkten en az 1 hafta öncesine koyun.
+N Kendi paletinizi ve kutunuzu fabrikaya gönderin.
+N Ölçü aletlerinin kalibrasyon kaydını isteyin.
+H Eksikleri sahada tamamlanır diye kabul etmek. Sahada düzeltme daha pahalıdır.
+O Tutanağa seri numarası, yazılım sürümü ve açık madde listesi girer.
+T Fabrikada yakalanan hata vinç ve bekleme bedelini önler.
+Q FAT geçince iş teslim alınmış olur mu? | Hayır; sahada SAT ve performans testi ayrıca yapılır.
+Q Her ekipmana FAT gerekir mi? | İstif makinesi, pano ve karmaşık modüller için istenir; standart parçada belge yeterli olabilir.
+S Terzide prova gibi: eksik orada iğnelenir, düğün sabahı değil.
+en
+U FAT checks machines and cabinets at the maker’s works against drawings and functions. Failed items are recorded and no shipping release is given until they are closed.
+N Set the test at least 1 week before shipment.
+N Send your own pallets and totes to the factory.
+N Ask for calibration records of instruments.
+H Accepting gaps to be finished on site; fixing on site costs more.
+O Record serial number, software version and open items.
+T A fault caught at the factory avoids crane and waiting costs.
+Q Is the work accepted after FAT? | No; SAT and performance tests follow on site.
+Q Does everything need a FAT? | Cranes, cabinets and complex modules do; standard parts may need only documents.
+S Like a fitting at the tailor: pins go in there, not on the wedding morning.
+de
+U Die FAT prüft Geräte und Schränke beim Hersteller auf Zeichnung und Funktion. Mängel werden protokolliert; ohne Erledigung keine Versandfreigabe.
+N Termin mindestens 1 Woche vor Versand.
+N Eigene Paletten und Behälter ins Werk schicken.
+N Kalibriernachweise der Messmittel verlangen.
+H Mängel zur Erledigung auf der Baustelle akzeptieren; dort ist es teurer.
+O Seriennummer, Softwarestand und offene Punkte ins Protokoll.
+T Im Werk gefundene Fehler sparen Kran- und Wartekosten.
+Q Ist mit der FAT abgenommen? | Nein, SAT und Leistungstest folgen.
+Q Braucht alles eine FAT? | Geräte, Schränke und komplexe Module ja; Normteile oft nur Belege.
+S Wie die Anprobe beim Schneider: gesteckt wird dort, nicht am Hochzeitsmorgen.
+fr
+U La FAT contrôle machines et armoires chez le constructeur, selon plans et fonctions. Les réserves sont notées ; pas d'expédition avant levée.
+N Fixez l'essai au moins 1 semaine avant le départ.
+N Envoyez vos palettes et bacs à l'usine.
+N Demandez l'étalonnage des instruments.
+H Accepter de finir sur site : la reprise y coûte plus.
+O Notez numéro de série, version logicielle et réserves.
+T Un défaut vu en usine évite grue et attente.
+Q La FAT vaut-elle réception ? | Non, SAT et essais de performance suivent sur site.
+Q Tout passe-t-il en FAT ? | Machines, armoires et modules complexes oui ; les pièces standard sur documents.
+S Comme l'essayage chez le tailleur : les épingles se mettent là, pas le matin du mariage.
+es
+U La FAT revisa máquinas y cuadros en el fabricante según planos y funciones. Los fallos se anotan y no se libera el envío hasta cerrarlos.
+N Fije la prueba al menos 1 semana antes del envío.
+N Envíe sus palés y cajas a la fábrica.
+N Pida la calibración de los instrumentos.
+H Aceptar pendientes para obra: allí cuesta más.
+O Anote número de serie, versión de software y pendientes.
+T Un fallo visto en fábrica evita grúa y esperas.
+Q ¿Con la FAT queda recibido? | No; luego vienen SAT y rendimiento.
+Q ¿Todo necesita FAT? | Máquinas, cuadros y módulos complejos sí; piezas estándar con documentos.
+S Como la prueba en el sastre: los alfileres van allí, no la mañana de la boda.
+ar
+U يفحص FAT الآلات واللوحات لدى المصنع وفق الرسومات والوظائف، وتسجل الملاحظات ولا يؤذن بالشحن قبل إغلاقها.
+N حدد الاختبار قبل الشحن بأسبوع على الأقل.
+N أرسل طبلياتك وصناديقك إلى المصنع.
+N اطلب سجلات معايرة الأجهزة.
+H قبول النواقص لإكمالها في الموقع، وهناك أغلى.
+O سجل الرقم التسلسلي وإصدار البرنامج والبنود المفتوحة.
+T الخطأ المكتشف في المصنع يوفر كلفة الرافعة والانتظار.
+Q هل يعد العمل مستلمًا بعد FAT؟ | لا، يليه SAT واختبار الأداء.
+Q هل يلزم كل معدة؟ | للرافعات واللوحات والوحدات المعقدة نعم، وللقطع القياسية قد تكفي الوثائق.
+S مثل البروفة عند الخياط: تضبط هناك لا صباح العرس.
+ru
+U FAT проверяет машины и шкафы у изготовителя по чертежам и функциям. Замечания записывают; без закрытия отгрузку не разрешают.
+N Назначайте испытания минимум за 1 неделю до отгрузки.
+N Отправьте на завод свои паллеты и лотки.
+N Запросите поверку приборов.
+H Соглашаться доделать на площадке: там дороже.
+O В акт пишут номер, версию ПО и открытые пункты.
+T Найденное на заводе экономит кран и простой.
+Q Значит ли FAT приёмку? | Нет, дальше SAT и испытания производительности.
+Q Всему ли нужна FAT? | Машинам, шкафам и сложным модулям — да; стандартным деталям хватает документов.
+S Как примерка у портного: булавки ставят там, а не утром свадьбы.
+@sat
+tr
+U SAT’ta makine yerinde, gerçek güç, ağ ve komşu ekipmanla denenir. FAT’ta geçen bir fonksiyon sahada bağlantı yüzünden kalabilir.
+N Ön koşul listesini (güç, ağ, temiz alan) imzalatın.
+N Sinyal listesini tek tek işaretleyin.
+N Emniyet fonksiyonlarını ayrı kayda alın.
+H SAT’ı performans testi saymak. Biri çalıştığını, öbürü kapasiteyi gösterir.
+O Her açık maddeye sorumlu ve kapanış tarihi yazın.
+T Hazırlıksız saha için gelen ekibin bekleme bedeli boşa gider; ön koşulu 1 hafta önce kontrol edin.
+Q SAT’ı kim yapar? | Yüklenici yapar; işveren ya da müşaviri tanıklık eder.
+Q Kalan eksikle geçici kabul olur mu? | Emniyeti ve işletmeyi etkilemeyen maddeler süre verilerek listeye alınabilir.
+S Yeni buzdolabını fişe takmak gibi: dükkânda çalışması evdeki prizi garanti etmez.
+en
+U In SAT the machine is tested in place with real power, network and neighbouring equipment. A function that passed FAT can fail on site because of connections.
+N Sign off prerequisites (power, network, clean area).
+N Tick the signal list one by one.
+N Record safety functions separately.
+H Treating SAT as the performance test: one shows it works, the other capacity.
+O Give every open item an owner and date.
+T A team waiting on an unready site costs money; check prerequisites 1 week ahead.
+Q Who performs SAT? | The contractor, witnessed by the client or consultant.
+Q Can provisional acceptance have open items? | Items not affecting safety or operation can be listed with a deadline.
+S Like plugging in a new fridge: working in the shop does not guarantee your socket.
+de
+U Bei der SAT wird das Gerät am Ort mit echter Versorgung, Netz und Nachbartechnik geprüft. Was in der FAT ging, kann an Anschlüssen scheitern.
+N Voraussetzungen (Strom, Netz, saubere Fläche) abzeichnen lassen.
+N Signalliste einzeln abhaken.
+N Sicherheitsfunktionen getrennt protokollieren.
+H SAT mit Leistungstest verwechseln: eine zeigt Funktion, der andere Durchsatz.
+O Jedem offenen Punkt Verantwortlichen und Termin geben.
+T Warten auf unfertiger Baustelle kostet; Voraussetzungen 1 Woche vorher prüfen.
+Q Wer führt die SAT durch? | Der Auftragnehmer, der Bauherr oder Berater ist Zeuge.
+Q Abnahme mit Restpunkten? | Punkte ohne Einfluss auf Sicherheit und Betrieb mit Frist möglich.
+S Wie beim neuen Kühlschrank: im Laden laufen heißt nicht, dass die Steckdose passt.
+fr
+U En SAT la machine est essayée en place avec le vrai courant, réseau et voisins. Une fonction réussie en FAT peut échouer à cause des raccordements.
+N Faites signer les prérequis (courant, réseau, zone propre).
+N Cochez la liste des signaux un à un.
+N Enregistrez à part les fonctions de sécurité.
+H Prendre la SAT pour l'essai de performance : l'une montre que ça marche, l'autre la cadence.
+O Chaque réserve a un responsable et une date.
+T Une équipe qui attend coûte ; vérifiez les prérequis 1 semaine avant.
+Q Qui réalise la SAT ? | L'entreprise, devant le client ou son conseil.
+Q Réception avec réserves ? | Possible si elles ne touchent ni sécurité ni exploitation, avec délai.
+S Comme un frigo neuf : marcher en magasin ne garantit pas votre prise.
+es
+U En la SAT la máquina se prueba en su sitio con energía, red y equipos vecinos reales. Lo superado en FAT puede fallar por conexiones.
+N Firme los requisitos previos (energía, red, zona limpia).
+N Marque la lista de señales una a una.
+N Registre aparte las funciones de seguridad.
+H Tomar la SAT por prueba de rendimiento: una muestra que funciona, la otra la capacidad.
+O Cada pendiente con responsable y fecha.
+T Un equipo esperando cuesta; revise los requisitos 1 semana antes.
+Q ¿Quién hace la SAT? | El contratista, ante el cliente o su consultor.
+Q ¿Recepción con pendientes? | Sí, si no afectan seguridad ni operación y tienen plazo.
+S Como una nevera nueva: funcionar en la tienda no garantiza su enchufe.
+ar
+U في SAT تختبر الآلة في مكانها مع التغذية والشبكة والمعدات المجاورة الفعلية، وقد تفشل وظيفة نجحت في FAT بسبب التوصيلات.
+N وقع الشروط المسبقة (كهرباء وشبكة ومكان نظيف).
+N أشر على قائمة الإشارات واحدة واحدة.
+N سجل وظائف السلامة منفصلة.
+H عد SAT اختبار أداء؛ الأول يبين العمل والثاني الطاقة.
+O لكل بند مفتوح مسؤول وتاريخ.
+T انتظار الفريق في موقع غير جاهز مكلف، فافحص الشروط قبل أسبوع.
+Q من يجري SAT؟ | المقاول بحضور المالك أو استشاريه.
+Q هل يستلم مع نواقص؟ | ما لا يمس السلامة والتشغيل يدرج بمهلة.
+S مثل ثلاجة جديدة: عملها في المتجر لا يضمن مقبس بيتك.
+ru
+U При SAT машину испытывают на месте с реальными питанием, сетью и соседним оборудованием. Пройденное на FAT может не пройти из-за подключений.
+N Подпишите условия готовности (питание, сеть, чистая зона).
+N Отмечайте список сигналов по одному.
+N Функции безопасности фиксируйте отдельно.
+H Считать SAT тестом производительности: один показывает работу, другой мощность.
+O Каждому замечанию — ответственный и срок.
+T Ожидание бригады стоит денег; проверьте готовность за 1 неделю.
+Q Кто проводит SAT? | Подрядчик при заказчике или консультанте.
+Q Можно ли принять с замечаниями? | Не влияющие на безопасность и работу — со сроком.
+S Как новый холодильник: работа в магазине не гарантирует вашу розетку.
+@kullanilabilirlik
+tr
+U Kullanılabilirlik, çalışması planlanan sürede sistemin işini yapabildiği zamanın oranıdır. FEM 9.222 ölçümü fonksiyon ve performans testinden ayrı ele alır. %98 ile %99 arasında yılda onlarca saat fark eder.
+N Ölçüm süresini ve vardiya saatlerini sözleşmeye yazın.
+N Duruş kodlarını ve saati kimin durduracağını belirleyin.
+N WCS alarm kaydı ile PLC kaydını birlikte saklayın.
+H Yalnız yüzde yazıp yöntemi yazmamak. Ölçülemeyen şart uygulanamaz.
+O Her duruşa makine, neden ve süre girilir; ay sonunda tablo imzalanır.
+T Gerekenden yüksek oran istemek yedek ekipman ve fiyatı büyütür.
+Q %98 ne demek? | 1.000 saatlik planlı çalışmada toplam 20 saat duruş demektir.
+Q Palet hatası duruş sayılır mı? | Sözleşmede ayrılır; yükten kaynaklanan duruş çoğu zaman yüklenici dışı sayılır.
+S Dükkânın açık yazan tabelası gibi: kapı açık ama kasa çalışmıyorsa sayılmaz.
+en
+U Availability is the share of planned time in which the system can do its job. FEM 9.222 treats its measurement separately from function and performance tests. Between 98% and 99% lie tens of hours a year.
+N Write the measuring period and shift hours into the contract.
+N Define stop codes and who stops the clock.
+N Keep WCS alarm and PLC logs together.
+H Stating a percentage without a method; what cannot be measured cannot be enforced.
+O Log machine, cause and duration for each stop and sign monthly.
+T Asking for more than needed raises redundancy and price.
+Q What is 98%? | 20 hours of stops in 1,000 planned hours.
+Q Do pallet faults count? | The contract decides; load-related stops are usually not charged to the contractor.
+S Like an open sign on a shop: with the till dead it does not count.
+de
+U Verfügbarkeit ist der Anteil der geplanten Zeit, in dem die Anlage arbeiten kann. FEM 9.222 misst sie getrennt von Funktion und Leistung. Zwischen 98 % und 99 % liegen Dutzende Stunden im Jahr.
+N Messzeitraum und Schichtzeiten in den Vertrag.
+N Störcodes festlegen und wer die Uhr anhält.
+N WCS- und SPS-Protokolle gemeinsam aufbewahren.
+H Eine Prozentzahl ohne Methode; Unmessbares ist nicht durchsetzbar.
+O Je Stillstand Gerät, Ursache, Dauer; monatlich abzeichnen.
+T Zu hohe Werte verteuern durch Redundanz.
+Q Was heißt 98 %? | 20 Stunden Stillstand in 1.000 geplanten Stunden.
+Q Zählen Palettenfehler? | Der Vertrag entscheidet; ladungsbedingte Stopps meist nicht zu Lasten des Lieferanten.
+S Wie das Offen-Schild am Laden: mit toter Kasse zählt es nicht.
+fr
+U La disponibilité est la part du temps prévu où le système peut travailler. FEM 9.222 la mesure à part des essais de fonction et de performance. Entre 98 % et 99 %, des dizaines d'heures par an.
+N Écrivez période de mesure et horaires au contrat.
+N Définissez les codes d'arrêt et qui arrête le chrono.
+N Gardez ensemble journaux WCS et automate.
+H Un pourcentage sans méthode : ce qui ne se mesure pas ne s'exige pas.
+O Machine, cause et durée par arrêt, signature mensuelle.
+T Exiger trop renchérit par la redondance.
+Q Que veut dire 98 % ? | 20 heures d'arrêt sur 1.000 prévues.
+Q Les défauts de palette comptent-ils ? | Le contrat le dit ; ceux dus à la charge sont en général exclus.
+S Comme le panneau ouvert d'une boutique : caisse en panne, il ne compte pas.
+es
+U La disponibilidad es la parte del tiempo previsto en que el sistema puede trabajar. FEM 9.222 la mide aparte de función y rendimiento. Entre 98 % y 99 % hay decenas de horas al año.
+N Ponga periodo de medida y turnos en el contrato.
+N Defina códigos de parada y quién detiene el reloj.
+N Guarde juntos registros WCS y PLC.
+H Un porcentaje sin método: lo que no se mide no se exige.
+O Máquina, causa y duración de cada parada, firma mensual.
+T Pedir de más encarece por redundancia.
+Q ¿Qué es 98 %? | 20 horas de parada en 1.000 previstas.
+Q ¿Cuentan los fallos de palé? | Lo fija el contrato; los debidos a la carga suelen excluirse.
+S Como el cartel de abierto: con la caja averiada no cuenta.
+ar
+U الإتاحة نسبة الوقت المخطط الذي يستطيع النظام فيه العمل. يقيسها FEM 9.222 منفصلة عن اختباري الوظيفة والأداء، وبين 98% و99% عشرات الساعات سنويًا.
+N اكتب مدة القياس وساعات الورديات في العقد.
+N حدد رموز التوقف ومن يوقف العداد.
+N احفظ سجلات WCS وPLC معًا.
+H كتابة نسبة دون طريقة؛ ما لا يقاس لا يلزم به.
+O سجل الآلة والسبب والمدة لكل توقف ووقع شهريًا.
+T طلب نسبة أعلى من الحاجة يرفع السعر بمعدات احتياطية.
+Q ماذا تعني 98%؟ | 20 ساعة توقف في 1000 ساعة مخططة.
+Q هل تحسب أعطال الطبلية؟ | يحددها العقد، وغالبًا لا يحمل المقاول ما سببه الحمل.
+S مثل لافتة «مفتوح»: إن تعطل الصندوق فلا قيمة لها.
+ru
+U Готовность — доля планового времени, в которое система способна работать. FEM 9.222 измеряет её отдельно от функций и производительности. Между 98 % и 99 % — десятки часов в год.
+N Запишите период измерения и смены в договор.
+N Определите коды простоя и кто останавливает часы.
+N Храните вместе журналы WCS и ПЛК.
+H Процент без методики: что не измерить, то не потребовать.
+O По каждому простою — машина, причина, время; подпись ежемесячно.
+T Завышенное требование дорожает из-за резервирования.
+Q Что такое 98 %? | 20 часов простоя на 1.000 плановых.
+Q Считаются ли сбои паллет? | Решает договор; вызванные грузом обычно не относят на подрядчика.
+S Как табличка «открыто»: при сломанной кассе она ничего не значит.

@@ -298,3 +298,6 @@ is-bitirme-belgesi: ATTESTATION DE FIN DE TRAVAUX ; Objet ; Entreprise ; Montant
 agv: AGV ; AMR ; Obstacle ; L’AGV attend devant l’obstacle, l’AMR le contourne ; AGV et AMR
 fifo: FIFO ; LIFO ; Entrée ; Sortie ; Un produit à date limite exige le FIFO ; FIFO et LIFO
 mini-load: Bac ; Porte des bacs au lieu de palettes et alimente la préparation ; Mini-load
+direk: Mât ; Chariot de levage ; Rail de guidage haut ; Butoir d’allée ; Parachute ; Codeur ; Le transstockeur roule sur un rail dans l’allée ; Schéma du transstockeur
+erp: ERP ; Commandes et comptabilité ; WMS ; Stock et tâches ; WCS ; Trafic des équipements ; Automate ; Commande machine ; SCADA ; IHM ; Chaque couche donne des tâches à la suivante ; Couches logicielles
+fat: FAT ; En usine ; SAT ; Sur site ; Disponibilité ; En exploitation ; Chaque essai est enregistré à part ; Essais de réception

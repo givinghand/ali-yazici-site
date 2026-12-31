@@ -298,3 +298,6 @@ is-bitirme-belgesi: CERTIFICADO DE FIN DE OBRA ; Obra ; Contratista ; Importe de
 agv: AGV ; AMR ; Obstáculo ; El AGV espera ante el obstáculo, el AMR lo rodea ; AGV y AMR
 fifo: FIFO ; LIFO ; Entrada ; Salida ; El producto con caducidad exige FIFO ; FIFO y LIFO
 mini-load: Caja ; Lleva cajas en vez de palés y abastece el picking ; Mini-load
+direk: Mástil ; Carro elevador ; Carril guía superior ; Tope de pasillo ; Paracaídas ; Encoder ; El transelevador circula sobre un carril en el pasillo ; Esquema del transelevador
+erp: ERP ; Pedidos y contabilidad ; WMS ; Stock y tareas ; WCS ; Tráfico de equipos ; PLC ; Mando de máquina ; SCADA ; HMI ; Cada capa da tareas a la inferior ; Capas de software
+fat: FAT ; En fábrica ; SAT ; En obra ; Disponibilidad ; En operación ; Cada prueba se registra aparte ; Pruebas de recepción

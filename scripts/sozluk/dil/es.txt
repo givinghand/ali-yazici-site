@@ -323,3 +323,6 @@ malzeme2: Punto de parada ; No se pasa sin aprobación ; Desgarro laminar ; Rotu
 kapsam: Límite de batería ; Borde del alcance del contratista ; Hueco de alcance ; Trabajo que nadie asumió ; RACI ; Matriz de funciones ; SLA ; Tiempo de respuesta y nivel de servicio ; Marque el límite antes de ofertar ; Alcance y responsabilidad
 kabul: Congelación de diseño ; Se cierran los cambios ; IQ/OQ/PQ ; Prueba de instalación, operación y rendimiento ; OAT ; Prueba de aceptación por operación ; GMP ; Normas de fabricación farma y alimentaria ; Sin evidencia no hay recepción ; Recepción y cualificación
 tedarik: BOM ; Lista de materiales y piezas ; OEM ; Fabricante original ; JIT ; La pieza llega cuando se necesita ; ACR ; Robot autónomo de cajas ; Lista vieja, pedido erróneo ; Términos de compra
+yazilim: WES ; Ordena el trabajo ; MFC ; Dirige el flujo ; GMAO ; Sigue las tareas ; OT ; Tecnología de planta ; Separe las redes ; Capas de control
+devre: ISO 13849 ; Norma de circuitos de seguridad ; PL ; Nivel requerido ; STO ; Quita el par con seguridad ; MCC ; Centro de control de motores ; Entregue el cálculo ; Circuito de seguridad
+okuma: ACK ; Acuse de recibo ; RFID ; Lectura sin contacto ; DWS ; Medir, pesar, leer ; MDR ; Motor dentro del rodillo ; Pruebe la tasa de lectura ; Lectura, medida y accionamiento

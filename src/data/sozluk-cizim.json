@@ -363,5 +363,8 @@
  "malzeme2": "Onay durağı, kalın levha kusuru, sertlik ve aralık",
  "kapsam": "Kimin neyi, hangi sürede yapacağı",
  "kabul": "Tasarım donmasından işletme testine",
- "tedarik": "Parça listesi, üretici, teslim zamanı ve kutu robotu"
+ "tedarik": "Parça listesi, üretici, teslim zamanı ve kutu robotu",
+ "yazilim": "Depo yürütme, akış kontrolü, bakım yazılımı ve saha ağı",
+ "devre": "Performans seviyesi, güvenli tork kesme ve motor panosu",
+ "okuma": "Onay mesajı, etiket okuma, ölçüm istasyonu ve motorlu makara"
 }

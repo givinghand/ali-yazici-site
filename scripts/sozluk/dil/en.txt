@@ -323,3 +323,6 @@ malzeme2: Hold point ; Stop not passed without approval ; Lamellar tearing ; Lay
 kapsam: Battery limit ; Edge of the contractor's scope ; Scope gap ; Work nobody has taken ; RACI ; Matrix of duties ; SLA ; Response time and service level ; Draw the limit before bids ; Scope and responsibility
 kabul: Design freeze ; Design closes to change ; IQ/OQ/PQ ; Proof of install, operation, performance ; OAT ; Acceptance test by operators ; GMP ; Production rules for pharma and food ; No acceptance without evidence ; Acceptance and qualification
 tedarik: BOM ; List of materials and parts ; OEM ; Original maker of the product ; JIT ; Part arrives exactly when needed ; ACR ; Autonomous robot carrying cases ; A stale list orders wrong ; Procurement terms
+yazilim: WES ; Runs work in order ; MFC ; Routes material flow ; CMMS ; Tracks maintenance jobs ; OT ; Technology running the floor ; Separate the networks ; Control layers
+devre: ISO 13849 ; Standard for safety circuits ; PL ; Required safety level ; STO ; Removes motor torque safely ; MCC ; Motor control centre ; Hand over the safety calculation ; Safety circuit and power
+okuma: ACK ; Received confirmation ; RFID ; Contactless tag reading ; DWS ; Dimension, weigh, scan ; MDR ; Motor inside the roller ; Test read rate at acceptance ; Reading, measuring and drive

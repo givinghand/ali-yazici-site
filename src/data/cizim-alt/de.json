@@ -363,5 +363,8 @@
  "malzeme2": "Prüfpunkte der Fertigung: Haltepunkt, Nicht ohne Freigabe weiter, Terrassenbruch, Schichtriss im Dickblech, Shore A, Härteskala für Gummi, Teilung, Abstand von Löchern oder Rollen",
  "kapsam": "Umfang und Verantwortung: Liefergrenze, Rand des Lieferumfangs, Schnittstellenlücke, Arbeit ohne Zuständigen, RACI, Aufgaben- und Rollenmatrix, SLA, Reaktionszeit und Servicegrad",
  "kabul": "Abnahme und Qualifizierung: Design Freeze, Entwurf für Änderungen zu, IQ/OQ/PQ, Nachweis Einbau, Funktion, Leistung, OAT, Abnahmetest durch den Betrieb, GMP, Herstellregeln für Pharma und Lebensmittel",
- "tedarik": "Beschaffungsbegriffe: BOM, Liste der Teile und Werkstoffe, OEM, Ursprünglicher Hersteller, JIT, Teil kommt genau bei Bedarf, ACR, Autonomer Behälterroboter"
+ "tedarik": "Beschaffungsbegriffe: BOM, Liste der Teile und Werkstoffe, OEM, Ursprünglicher Hersteller, JIT, Teil kommt genau bei Bedarf, ACR, Autonomer Behälterroboter",
+ "yazilim": "Steuerungsebenen: WES, Steuert die Auftragsfolge, MFR, Lenkt den Materialfluss, IPS, Verfolgt Wartungsaufträge, OT, Technik auf dem Hallenboden",
+ "devre": "Sicherheitskreis und Leistung: ISO 13849, Norm für Sicherheitssteuerungen, PL, Gefordertes Sicherheitsniveau, STO, Nimmt das Motormoment sicher weg, MCC, Motorsteuerzentrale",
+ "okuma": "Lesen, Messen, Antreiben: ACK, Empfangsbestätigung, RFID, Berührungsloses Lesen, DWS, Messen, Wiegen, Lesen, MDR, Motor in der Rolle"
 }

@@ -1,0 +1,96 @@
+@wes asrs/sistem warehouse-execution-system
+tr|WES (depo yürütme sistemi)|WMS’in verdiği işleri makine ve insanlara anlık sırayla dağıtan yazılım katmanıdır.|WMS, WES ve WCS sınırını sözleşmede çizin.
+en|WES (warehouse execution system)|The software layer that releases WMS work to machines and people in real time.|Draw the line between WMS, WES and WCS in the contract.
+de|WES (Lagerausführungssystem)|Schicht, die Aufträge aus dem WMS in Echtzeit auf Maschinen und Menschen verteilt.|Grenzen zwischen WMS, WES und WCS vertraglich ziehen.
+fr|WES (système d'exécution d'entrepôt)|Couche qui répartit en temps réel le travail du WMS entre machines et personnes.|Fixez les limites WMS, WES, WCS au contrat.
+es|WES (sistema de ejecución de almacén)|Capa que reparte en tiempo real el trabajo del SGA entre máquinas y personas.|Delimite SGA, WES y SCA en contrato.
+ar|WES (نظام تنفيذ المستودع)|طبقة برمجية توزع أعمال WMS على الآلات والعاملين لحظيًا.|ارسم الحدود بين WMS وWES وWCS في العقد.
+ru|WES (система исполнения склада)|Слой ПО, в реальном времени распределяющий задания WMS между машинами и людьми.|Границы WMS, WES, WCS пропишите в договоре.
+@mfc asrs/sistem material-flow-controller
+tr|MFC (malzeme akış kontrolörü)|Konveyör, shuttle ve vinç arasındaki taşıma görevlerini yönlendiren kontrol katmanıdır.|Tıkanma ve alternatif rota davranışını testte deneyin.
+en|MFC (material flow controller)|The control layer directing transport tasks between conveyors, shuttles and cranes.|Test jam and alternative route behaviour.
+de|MFR (Materialflussrechner)|Steuerebene, die Transportaufträge zwischen Förderern, Shuttles und Kränen lenkt.|Stau- und Umleitungsverhalten testen.
+fr|MFC (contrôleur de flux)|Couche qui oriente les transports entre convoyeurs, navettes et transstockeurs.|Testez bouchons et déviations.
+es|MFC (controlador de flujo)|Capa que dirige transportes entre transportadores, shuttles y transelevadores.|Pruebe atascos y rutas alternativas.
+ar|MFC (متحكم تدفق المواد)|طبقة توجه مهام النقل بين السيور والشاتل والرافعات.|اختبر سلوك الانسداد والمسار البديل.
+ru|MFC (контроллер материального потока)|Слой, направляющий перевозки между конвейерами, шаттлами и штабелёрами.|Проверьте поведение при заторах и объездах.
+@cmms asrs/sistem computerized-maintenance-management-system
+tr|CMMS (bakım yönetim yazılımı)|Bakım planlarını, iş emirlerini, yedek parçayı ve arıza geçmişini tutan yazılımdır.|Ekipman kimlikleriyle parça listesini devreye almada yükleyin.
+en|CMMS (computerized maintenance management system)|Software holding maintenance plans, work orders, spares and fault history.|Load asset IDs and part lists at commissioning.
+de|IPS / CMMS (Instandhaltungssoftware)|Software für Wartungspläne, Aufträge, Ersatzteile und Störhistorie.|Anlagen-IDs und Stücklisten bei Inbetriebnahme laden.
+fr|GMAO|Logiciel des plans d'entretien, ordres, pièces et historique des pannes.|Chargez actifs et nomenclatures à la mise en service.
+es|GMAO (gestión de mantenimiento)|Software de planes, órdenes, repuestos e historial de averías.|Cargue equipos y listas en la puesta en marcha.
+ar|CMMS (برنامج إدارة الصيانة)|برنامج يحفظ خطط الصيانة وأوامر العمل وقطع الغيار وسجل الأعطال.|حمّل معرفات المعدات وقوائم القطع عند التشغيل.
+ru|CMMS (система управления ТОиР)|ПО с планами ТО, нарядами, запчастями и историей отказов.|Идентификаторы и спецификации загрузите при пуске.
+@ot asrs/sistem operational-technology
+tr|OT (saha işletme teknolojisi)|Makineleri, sensörleri ve kontrol sistemlerini çalıştıran donanım ve yazılımdır.|Ofis ağı ile saha ağını ayrı tutun.
+en|OT (operational technology)|Hardware and software that run machines, sensors and control systems.|Keep office and shop networks apart.
+de|OT (Betriebstechnik)|Hard- und Software, die Maschinen, Sensoren und Steuerungen betreibt.|Büro- und Anlagennetz trennen.
+fr|OT (technologie opérationnelle)|Matériel et logiciel qui font tourner machines et commandes.|Séparez réseaux bureau et atelier.
+es|OT (tecnología operativa)|Equipos y programas que mueven máquinas, sensores y control.|Separe red de oficina y de planta.
+ar|OT (تقنية التشغيل)|العتاد والبرمجيات التي تشغل الآلات والحساسات وأنظمة التحكم.|افصل شبكة المكتب عن شبكة الموقع.
+ru|OT (операционные технологии)|Оборудование и ПО, управляющие машинами, датчиками и контроллерами.|Разделите офисную и цеховую сети.
+@iso-13849 asrs/sistem iso-13849
+tr|ISO 13849 (emniyetle ilgili kumanda sistemleri)|Makinelerin emniyet fonksiyonlarının tasarım ve doğrulama kurallarını veren standarttır.|Emniyet fonksiyonlarını liste halinde isteyin.
+en|ISO 13849 (safety-related control systems)|Standard for designing and validating machine safety functions.|Ask for the list of safety functions.
+de|ISO 13849 (sicherheitsbezogene Steuerungen)|Norm für Entwurf und Validierung von Sicherheitsfunktionen.|Liste der Funktionen verlangen.
+fr|ISO 13849 (systèmes de commande de sécurité)|Norme de conception et validation des fonctions de sécurité.|Exigez la liste des fonctions.
+es|ISO 13849 (mandos relativos a la seguridad)|Norma de diseño y validación de funciones de seguridad.|Pida la lista de funciones.
+ar|ISO 13849 (أنظمة التحكم المتعلقة بالأمان)|معيار تصميم وظائف أمان الآلات والتحقق منها.|اطلب قائمة وظائف الأمان.
+ru|ISO 13849 (системы управления, связанные с безопасностью)|Стандарт проектирования и проверки функций безопасности машин.|Требуйте перечень функций.
+@pl asrs/sistem performance-level
+tr|PL (performans seviyesi)|Emniyet fonksiyonunun tehlikeli arızaya ne kadar az düşeceğini a’dan e’ye gösteren seviyedir.|Gerekli PL’yi risk analizinden alın, katalogdan değil.
+en|PL (performance level)|A grade from a to e of how rarely a safety function fails dangerously.|Take the required PL from risk assessment, not a catalogue.
+de|PL (Performance Level)|Stufe a bis e, wie selten eine Sicherheitsfunktion gefährlich versagt.|Erforderlichen PL aus der Risikobeurteilung, nicht aus dem Katalog.
+fr|PL (niveau de performance)|Note de a à e de la rareté d'une défaillance dangereuse.|Le PL requis vient de l'analyse, pas du catalogue.
+es|PL (nivel de prestaciones)|Grado de a a e de lo raro que es un fallo peligroso.|El PL requerido sale del riesgo, no del catálogo.
+ar|PL (مستوى الأداء)|درجة من a إلى e تبين ندرة فشل وظيفة الأمان فشلًا خطرًا.|خذ المستوى المطلوب من تحليل المخاطر لا من الكتالوج.
+ru|PL (уровень эффективности защиты)|Ступень от a до e: насколько редко функция безопасности опасно отказывает.|Требуемый PL берут из оценки риска, а не из каталога.
+@sto asrs/sistem safe-torque-off
+tr|STO (güvenli tork kesme)|Motor sürücüsünün motora tork üretmesini güvenli biçimde engelleyen fonksiyondur.|STO’yu enerjinin kesildiği anlamında kullanmayın.
+en|STO (safe torque off)|A drive function that safely stops the motor producing torque.|Do not treat STO as power removed.
+de|STO (sicher abgeschaltetes Moment)|Funktion, die sicher verhindert, dass der Antrieb Moment erzeugt.|STO nicht mit spannungsfrei verwechseln.
+fr|STO (suppression sûre du couple)|Fonction qui empêche sûrement le variateur de produire du couple.|STO n'est pas hors tension.
+es|STO (par desconectado seguro)|Función que impide con seguridad que el variador genere par.|STO no es sin tensión.
+ar|STO (فصل العزم الآمن)|وظيفة تمنع المغير بأمان من توليد عزم في المحرك.|لا تعد STO فصلًا للكهرباء.
+ru|STO (безопасное отключение момента)|Функция, надёжно не дающая приводу создавать момент.|STO — не снятие напряжения.
+@mcc asrs/sistem motor-control-center
+tr|MCC (motor kontrol panosu)|Birçok motorun besleme, koruma ve kumandasını tek panoda toplayan dağıtım yapısıdır.|Pano etiketlerini motor kodlarıyla aynı yapın.
+en|MCC (motor control center)|A cabinet assembly that supplies, protects and controls many motors in one place.|Match cabinet labels to motor codes.
+de|MCC (Motorsteuerzentrale)|Schaltschrank, der viele Motoren versorgt, schützt und steuert.|Beschriftung wie Motorkennzeichen.
+fr|MCC (tableau de commande moteurs)|Armoire qui alimente, protège et commande de nombreux moteurs.|Étiquettes identiques aux codes moteurs.
+es|MCC (centro de control de motores)|Armario que alimenta, protege y manda muchos motores.|Etiquetas iguales a los códigos.
+ar|MCC (لوحة التحكم بالمحركات)|لوحة تجمع تغذية وحماية وتحكم محركات كثيرة في مكان واحد.|طابق ملصقات اللوحة مع رموز المحركات.
+ru|MCC (щит управления двигателями)|Шкаф, питающий, защищающий и управляющий многими двигателями.|Маркировка — по кодам двигателей.
+@ack asrs/sistem acknowledgement
+tr|ACK (alındı onayı)|Bir sistemin gönderilen mesajı aldığını bildiren kısa yanıttır.|ACK işin yapıldığı anlamına gelmez, bitiş mesajı ayrıca beklenir.
+en|ACK (acknowledgement)|A short reply saying a system received a message.|ACK does not mean the job is done; wait for completion.
+de|ACK (Quittung)|Kurze Antwort, dass eine Nachricht angekommen ist.|ACK heißt nicht erledigt; Fertigmeldung abwarten.
+fr|ACK (accusé de réception)|Courte réponse indiquant qu'un message est reçu.|ACK n'est pas « fait » ; attendez la fin.
+es|ACK (acuse de recibo)|Respuesta corta que confirma la recepción de un mensaje.|ACK no significa hecho; espere el fin.
+ar|ACK (تأكيد الاستلام)|رد قصير يبين أن النظام استلم الرسالة.|ACK لا يعني أن العمل انتهى، فانتظر رسالة الإتمام.
+ru|ACK (квитанция о приёме)|Короткий ответ, что сообщение получено.|ACK не значит «выполнено»; ждите завершения.
+@rfid asrs/sistem rfid
+tr|RFID (radyo frekanslı tanıma)|Etiketteki bilgiyi görmeden radyo dalgasıyla okuyan tanıma teknolojisidir.|Metal ve sıvı yakınında okuma testini sahada yapın.
+en|RFID (radio frequency identification)|Identification that reads tags by radio waves without line of sight.|Test reading near metal and liquids on site.
+de|RFID|Identifikation per Funk ohne Sichtkontakt.|Lesen nahe Metall und Flüssigkeit vor Ort testen.
+fr|RFID|Identification par radio sans visibilité directe.|Testez près du métal et des liquides.
+es|RFID|Identificación por radio sin línea de visión.|Pruebe cerca de metal y líquidos.
+ar|RFID (التعرف بموجات الراديو)|تقنية تقرأ الوسم بموجات الراديو دون رؤية مباشرة.|اختبر القراءة قرب المعدن والسوائل في الموقع.
+ru|RFID (радиочастотная идентификация)|Чтение меток радиоволнами без прямой видимости.|Проверьте чтение у металла и жидкостей на месте.
+@dws asrs/sistem dimensioning-weighing-scanning
+tr|DWS (ölç, tart, oku istasyonu)|Koli ya da paketi hat üzerinde ölçen, tartan ve barkodunu okuyan istasyondur.|Tartı yasal metrolojiye tabiyse sınıfını isteyin.
+en|DWS (dimensioning, weighing, scanning)|A station that measures, weighs and reads a parcel in line.|If the scale is legal-for-trade, ask for its class.
+de|DWS (Messen, Wiegen, Lesen)|Station, die Pakete im Fluss vermisst, wiegt und liest.|Bei eichpflichtiger Waage Klasse verlangen.
+fr|DWS (dimensionner, peser, lire)|Poste qui mesure, pèse et lit un colis en ligne.|Balance réglementée : demandez la classe.
+es|DWS (medir, pesar, leer)|Puesto que mide, pesa y lee un bulto en línea.|Báscula legal: pida su clase.
+ar|DWS (قياس ووزن ومسح)|محطة تقيس الطرد وتزنه وتقرأ باركوده على الخط.|إن كان الميزان قانونيًا فاطلب فئته.
+ru|DWS (обмер, взвешивание, сканирование)|Станция, что в потоке измеряет, взвешивает и читает посылку.|Для поверяемых весов запросите класс.
+@mdr asrs/sistem motor-driven-roller
+tr|MDR (motorlu makara)|İçine motoru yerleştirilmiş, konveyörün bir bölgesini süren makaradır.|Yük ağırlığını makara kapasitesiyle karşılaştırın.
+en|MDR (motor driven roller)|A roller with a motor inside that drives one conveyor zone.|Compare load weight with roller capacity.
+de|MDR (Motorrolle)|Rolle mit innenliegendem Motor für eine Förderzone.|Lastgewicht mit Rollenleistung vergleichen.
+fr|MDR (rouleau motorisé)|Rouleau à moteur intégré qui entraîne une zone.|Comparez poids et capacité.
+es|MDR (rodillo motorizado)|Rodillo con motor interior que mueve una zona.|Compare peso y capacidad.
+ar|MDR (البكرة المحركة)|بكرة بداخلها محرك تقود منطقة من السير.|قارن وزن الحمل بقدرة البكرة.
+ru|MDR (мотор-ролик)|Ролик со встроенным двигателем, приводящий одну зону.|Сравните массу груза с возможностями ролика.

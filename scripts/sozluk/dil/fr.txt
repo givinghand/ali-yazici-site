@@ -323,3 +323,6 @@ malzeme2: Point d'arrêt ; Non franchi sans accord ; Arrachement lamellaire ; D�
 kapsam: Limite de fourniture ; Bord du périmètre de l'entreprise ; Vide de périmètre ; Travail que personne n'a pris ; RACI ; Matrice des rôles ; SLA ; Délai d'intervention et niveau de service ; Tracer la limite avant les offres ; Périmètre et responsabilités
 kabul: Gel de conception ; La conception se ferme ; IQ/OQ/PQ ; Preuve d'installation, marche, performance ; OAT ; Essai par l'exploitant ; BPF ; Règles de fabrication pharma et alimentaire ; Pas de réception sans preuve ; Réception et qualification
 tedarik: BOM ; Liste des matières et pièces ; OEM ; Fabricant d'origine ; JIT ; La pièce arrive au bon moment ; ACR ; Robot autonome porteur de bacs ; Liste périmée, commande fausse ; Termes d'achat
+yazilim: WES ; Ordonne le travail ; MFC ; Oriente le flux ; GMAO ; Suit les travaux d'entretien ; OT ; Technologie du terrain ; Séparer les réseaux ; Couches de commande
+devre: ISO 13849 ; Norme des circuits de sécurité ; PL ; Niveau exigé ; STO ; Supprime le couple en sécurité ; MCC ; Armoire de commande moteurs ; Remettre le calcul de sécurité ; Circuit de sécurité
+okuma: ACK ; Accusé de réception ; RFID ; Lecture sans contact ; DWS ; Dimensionner, peser, lire ; MDR ; Moteur dans le rouleau ; Tester le taux de lecture ; Lecture, mesure et entraînement

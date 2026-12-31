@@ -372,3 +372,6 @@ malzeme2: hold-point lamellar-tearing shore-a pitch
 kapsam: battery-limit scope-gap raci sla
 kabul: design-freeze iq-oq-pq oat gmp
 tedarik: bom oem jit acr
+yazilim: wes mfc cmms ot
+devre: iso-13849 pl sto mcc
+okuma: ack rfid dws mdr

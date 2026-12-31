@@ -323,3 +323,6 @@ malzeme2: Hold point ; Onaysız geçilmeyen durak ; Lamellar tearing ; Kalın le
 kapsam: Battery limit ; Yüklenici kapsamının sınırı ; Scope gap ; Kimsenin üstlenmediği iş ; RACI ; Görev ve sorumluluk matrisi ; SLA ; Müdahale süresi ve hizmet seviyesi ; Sınır çizilmeden teklif alınmaz ; Kapsam ve sorumluluk
 kabul: Design freeze ; Tasarım değişikliğe kapanır ; IQ/OQ/PQ ; Kurulum, çalışma, performans kanıtı ; OAT ; İşletme ekibiyle kabul testi ; GMP ; İlaç ve gıdada üretim kuralı ; Kanıtsız kabul olmaz ; Kabul ve yeterlilik
 tedarik: BOM ; Malzeme ve parça listesi ; OEM ; Ürünü tasarlayan asıl üretici ; JIT ; Parça tam ihtiyaçta gelir ; ACR ; Kutu taşıyan otonom robot ; Liste güncel değilse sipariş yanlış olur ; Tedarik terimleri
+yazilim: WES ; İşi sırayla yürütür ; MFC ; Malzeme akışını yönlendirir ; CMMS ; Bakım işlerini izler ; OT ; Sahayı çalıştıran teknoloji ; Ağlar ayrılmazsa risk büyür ; Kontrol katmanları
+devre: ISO 13849 ; Emniyet devresi standardı ; PL ; Gerekli emniyet seviyesi ; STO ; Motor torkunu güvenle keser ; MCC ; Motor kontrol panosu ; Emniyet hesabı belgeyle teslim edilir ; Emniyet devresi ve güç
+okuma: ACK ; Alındı onayı ; RFID ; Temassız etiket okuma ; DWS ; Ölç, tart, oku ; MDR ; İçinden motorlu makara ; Okuma oranı kabulde ölçülür ; Okuma, ölçme ve tahrik

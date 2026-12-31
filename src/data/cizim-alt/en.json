@@ -363,5 +363,8 @@
  "malzeme2": "Fabrication checkpoints: Hold point, Stop not passed without approval, Lamellar tearing, Layer tear in thick plate, Shore A, Rubber hardness scale, Pitch, Spacing of holes or rollers",
  "kapsam": "Scope and responsibility: Battery limit, Edge of the contractor's scope, Scope gap, Work nobody has taken, RACI, Matrix of duties, SLA, Response time and service level",
  "kabul": "Acceptance and qualification: Design freeze, Design closes to change, IQ/OQ/PQ, Proof of install, operation, performance, OAT, Acceptance test by operators, GMP, Production rules for pharma and food",
- "tedarik": "Procurement terms: BOM, List of materials and parts, OEM, Original maker of the product, JIT, Part arrives exactly when needed, ACR, Autonomous robot carrying cases"
+ "tedarik": "Procurement terms: BOM, List of materials and parts, OEM, Original maker of the product, JIT, Part arrives exactly when needed, ACR, Autonomous robot carrying cases",
+ "yazilim": "Control layers: WES, Runs work in order, MFC, Routes material flow, CMMS, Tracks maintenance jobs, OT, Technology running the floor",
+ "devre": "Safety circuit and power: ISO 13849, Standard for safety circuits, PL, Required safety level, STO, Removes motor torque safely, MCC, Motor control centre",
+ "okuma": "Reading, measuring and drive: ACK, Received confirmation, RFID, Contactless tag reading, DWS, Dimension, weigh, scan, MDR, Motor inside the roller"
 }

@@ -1,0 +1,936 @@
+@wes
+tr
+U WES istasyon yoğunluğuna bakarak işleri dengeler, sorter ve robotları aynı hedefe yönlendirir.
+N Katman görevlerini tabloya yazın.
+N Mesaj arayüzünü test edin.
+N Yedek çalışma modu tanımlayın.
+H İki yazılıma aynı işi vermek.
+O Sorumluluk tablosu ICD’ye eklenir.
+T Net görev ayrımı çift lisans bedelini önler.
+Q WMS yeterli mi? | Basit akışta çoğunlukla evet.
+Q WCS’den farkı? | WCS makineyi, WES işi yönetir.
+S Restoranda siparişi mutfak istasyonlarına dağıtan şef gibi.
+en
+U It balances stations and steers sorters and robots to the same goal.
+N Tabulate each layer’s duties.
+N Test the interfaces.
+N Define a fallback mode.
+H Giving two systems the same job.
+O Add the matrix to the ICD.
+T Clear split avoids paying twice.
+Q Is WMS enough? | For simple flows often yes.
+Q Versus WCS? | WCS runs machines, WES runs work.
+S Like a head chef sending orders to kitchen stations.
+de
+U Balanciert Plätze und steuert Sorter und Roboter auf ein Ziel.
+N Aufgaben je Ebene tabellieren.
+N Schnittstellen testen.
+N Rückfallbetrieb festlegen.
+H Zwei Systeme dieselbe Aufgabe.
+O Tabelle ins ICD.
+T Klare Trennung vermeidet Doppellizenzen.
+Q Reicht WMS? | Bei einfachen Flüssen.
+Q Zum WCS? | WCS führt Maschinen, WES Aufträge.
+S Wie der Küchenchef, der Bestellungen verteilt.
+fr
+U Il équilibre les postes et coordonne trieurs et robots.
+N Tableau des rôles.
+N Testez les interfaces.
+N Mode dégradé défini.
+H Deux logiciels pour la même tâche.
+O Tableau annexé à l'ICD.
+T Évite de payer deux fois.
+Q Le WMS suffit-il ? | Flux simples.
+Q Et le WCS ? | WCS pilote les machines, WES le travail.
+S Comme le chef qui répartit les commandes.
+es
+U Equilibra puestos y dirige clasificadores y robots.
+N Tabla de funciones.
+N Pruebe interfaces.
+N Modo degradado.
+H Dos sistemas con la misma tarea.
+O Tabla en el ICD.
+T Evita pagar doble.
+Q ¿Basta el SGA? | En flujos simples.
+Q ¿Frente a SCA? | SCA mueve máquinas, WES trabajo.
+S Como el jefe de cocina que reparte comandas.
+ar
+U يوازن المحطات ويوجه الفارزات والروبوتات نحو هدف واحد.
+N اكتب مهام كل طبقة في جدول.
+N اختبر الواجهات.
+N عرف وضع العمل البديل.
+H إعطاء نظامين المهمة نفسها.
+O يضاف الجدول إلى ICD.
+T الفصل الواضح يمنع دفع ترخيصين.
+Q هل يكفي WMS؟ | في التدفق البسيط غالبًا.
+Q ما الفرق عن WCS؟ | WCS يدير الآلة وWES يدير العمل.
+S مثل رئيس الطهاة يوزع الطلبات على محطات المطبخ.
+ru
+U Балансирует станции и направляет сортеры и роботов.
+N Таблица обязанностей.
+N Испытайте интерфейсы.
+N Опишите резервный режим.
+H Две системы на одну задачу.
+O Таблицу — в ICD.
+T Чёткое деление без двойных лицензий.
+Q Хватит ли WMS? | Для простых потоков.
+Q А WCS? | WCS ведёт машины, WES — задания.
+S Как шеф-повар, раздающий заказы по участкам.
+@mfc
+tr
+U MFC her taşıma birimine hedef ve rota verir, engel olunca yeniden yönlendirir. Çoğu sistemde WCS’in bir parçasıdır.
+N Rota tablosunu dokümante edin.
+N Alternatif rotaları listeleyin.
+N Kayıtları saklayın.
+H Tek rotalı tasarımda tek arızaya bağlanmak.
+O Rota değişiklikleri onaylı olur.
+T Alternatif rota duruş maliyetini azaltır.
+Q WCS ile aynı mı? | Çoğunlukla onun bir işlevi.
+Q Kimin sorumluluğu? | Entegratör.
+S Trafik polisinin kapalı yolda araçları yan sokağa yönlendirmesi gibi.
+en
+U It gives each load a destination and route and reroutes around blockages. Often part of the WCS.
+N Document the route table.
+N List alternative routes.
+N Keep logs.
+H A single route that hangs on one fault.
+O Approve route changes.
+T Alternative routes cut downtime.
+Q Same as WCS? | Often one of its functions.
+Q Who owns it? | The integrator.
+S Like a traffic officer sending cars around a closed street.
+de
+U Vergibt Ziel und Route und leitet bei Störungen um; oft Teil des WCS.
+N Routentabelle dokumentieren.
+N Alternativen listen.
+N Protokolle aufbewahren.
+H Nur eine Route ohne Ausweg.
+O Änderungen freigeben.
+T Alternativrouten senken Stillstand.
+Q Gleich WCS? | Meist eine Funktion davon.
+Q Wer verantwortet? | Der Integrator.
+S Wie ein Verkehrspolizist bei gesperrter Straße.
+fr
+U Donne destination et itinéraire, contourne les blocages ; souvent dans le WCS.
+N Documentez les routes.
+N Listez les alternatives.
+N Gardez les journaux.
+H Un seul chemin pour tout.
+O Changements approuvés.
+T Des déviations réduisent l'arrêt.
+Q Comme le WCS ? | Souvent une fonction.
+Q Qui ? | L'intégrateur.
+S Comme l'agent qui dévie une rue barrée.
+es
+U Asigna destino y ruta y desvía ante bloqueos; a menudo en el SCA.
+N Documente rutas.
+N Liste alternativas.
+N Guarde registros.
+H Una sola ruta sin salida.
+O Cambios aprobados.
+T Las rutas alternativas reducen paradas.
+Q ¿Igual que SCA? | Suele ser una función.
+Q ¿De quién? | Del integrador.
+S Como el guardia que desvía una calle cortada.
+ar
+U يعطي كل وحدة وجهة ومسارًا ويعيد التوجيه عند العائق، وغالبًا جزء من WCS.
+N وثق جدول المسارات.
+N اذكر البدائل.
+N احفظ السجلات.
+H تصميم بمسار وحيد يتوقف بعطل واحد.
+O يعتمد تغيير المسار.
+T المسارات البديلة تقلل التوقف.
+Q هل هو WCS؟ | غالبًا وظيفة منه.
+Q من المسؤول؟ | المتكامل.
+S مثل شرطي المرور يحول السيارات عن طريق مغلق.
+ru
+U Назначает цель и маршрут, обходит блокировки; часто часть WCS.
+N Документируйте маршруты.
+N Перечислите обходы.
+N Храните журналы.
+H Единственный маршрут без запаса.
+O Изменения согласуют.
+T Обходные пути снижают простои.
+Q Это WCS? | Обычно его функция.
+Q Чья ответственность? | Интегратора.
+S Как регулировщик, отправляющий в объезд.
+@cmms
+tr
+U Periyodik bakım otomatik iş emri olur, arıza kaydı neden koduyla tutulur.
+N Ekipman ağacını kurun.
+N Bakım talimatlarını ekleyin.
+N Kritik yedek stoğunu izleyin.
+H Sistemi kurup kayıt girmemek.
+O Aylık raporla performans izlenir.
+T Planlı bakım acil arıza maliyetini düşürür.
+Q Excel yeter mi? | Küçük tesiste başlangıç olabilir.
+Q WCS’ten veri alır mı? | Çoğunlukla çalışma saati alır.
+S Arabanın servis defteri gibi: ne zaman ne yapılmış yazar.
+en
+U Periodic tasks become automatic work orders; faults are logged with cause codes.
+N Build the asset tree.
+N Attach procedures.
+N Track critical spares.
+H Installing it and never entering data.
+O Review monthly reports.
+T Planned maintenance lowers emergency cost.
+Q Is a spreadsheet enough? | It can start a small site.
+Q Data from WCS? | Usually running hours.
+S Like a car’s service book.
+de
+U Periodische Aufgaben werden automatisch Aufträge; Störungen mit Ursachencode.
+N Anlagenbaum.
+N Anleitungen anhängen.
+N Kritische Teile überwachen.
+H Einführen und nicht pflegen.
+O Monatsberichte prüfen.
+T Planung senkt Notfallkosten.
+Q Reicht Excel? | Für kleine Standorte anfangs.
+Q Daten aus WCS? | Meist Betriebsstunden.
+S Wie das Serviceheft.
+fr
+U Les tâches périodiques génèrent des ordres ; pannes codées.
+N Arborescence des équipements.
+N Modes opératoires joints.
+N Suivez les pièces critiques.
+H Installer sans saisir.
+O Rapports mensuels.
+T Le préventif réduit l'urgence.
+Q Excel suffit ? | Au début d'un petit site.
+Q Données du WCS ? | Souvent les heures.
+S Comme le carnet d'entretien.
+es
+U Las tareas periódicas generan órdenes; averías codificadas.
+N Árbol de equipos.
+N Adjunte procedimientos.
+N Vigile repuestos críticos.
+H Implantarlo sin registrar.
+O Informes mensuales.
+T El preventivo ahorra urgencias.
+Q ¿Basta Excel? | Para empezar.
+Q ¿Datos del SCA? | Horas de marcha.
+S Como el libro de revisiones.
+ar
+U تتحول المهام الدورية إلى أوامر عمل آلية وتسجل الأعطال برمز السبب.
+N ابن شجرة المعدات.
+N أرفق التعليمات.
+N تابع القطع الحرجة.
+H تركيبه دون إدخال بيانات.
+O تراجع التقارير شهريًا.
+T الصيانة المخططة تخفض كلفة الطوارئ.
+Q هل يكفي الإكسل؟ | بداية لموقع صغير.
+Q هل يأخذ من WCS؟ | ساعات التشغيل غالبًا.
+S مثل دفتر خدمة السيارة.
+ru
+U Периодические работы создают наряды; отказы — с кодом причины.
+N Дерево оборудования.
+N Приложите инструкции.
+N Следите за критичными запчастями.
+H Внедрить и не вносить данные.
+O Ежемесячные отчёты.
+T Плановое ТО снижает аварийные расходы.
+Q Хватит Excel? | Для начала малой площадки.
+Q Данные из WCS? | Наработка.
+S Как сервисная книжка машины.
+@ot
+tr
+U OT’de süreklilik ve güvenlik önceliktir; güncelleme zamanı üretime göre planlanır.
+N Ağ bölgelerini ayırın.
+N Uzaktan erişimi kontrollü açın.
+N Yedekleme yapın ve geri yüklemeyi deneyin.
+H PLC’yi doğrudan internete açmak.
+O Erişim kayıtları tutulur.
+T Saldırı ya da hata kaynaklı duruş maliyeti azalır.
+Q IT’den farkı? | IT veri, OT fiziksel süreci yönetir.
+Q Kim sorumlu? | İşletme ve IT birlikte.
+S Evin elektrik panosunun misafir Wi-Fi’sine bağlı olmaması gibi.
+en
+U In OT availability and safety come first; updates are planned around operations.
+N Segment network zones.
+N Control remote access.
+N Back up and test restores.
+H Exposing a PLC to the internet.
+O Keep access logs.
+T Fewer attack or error stops.
+Q Versus IT? | IT handles data, OT physical processes.
+Q Who owns it? | Operations with IT.
+S Like not wiring your fuse box to guest Wi-Fi.
+de
+U Verfügbarkeit und Sicherheit zuerst; Updates nach Betriebsplan.
+N Netzzonen.
+N Fernzugriff kontrollieren.
+N Sicherung und Rückspielen testen.
+H SPS offen ins Internet.
+O Zugriffe protokollieren.
+T Weniger Stillstand durch Angriffe.
+Q Zur IT? | IT Daten, OT Prozesse.
+Q Verantwortung? | Betrieb mit IT.
+S Wie der Sicherungskasten nicht im Gäste-WLAN.
+fr
+U Disponibilité et sûreté d'abord ; mises à jour planifiées.
+N Zones réseau.
+N Accès distant contrôlé.
+N Sauvegardes testées.
+H Automate exposé à internet.
+O Journalisez les accès.
+T Moins d'arrêts par attaque.
+Q Et l'IT ? | L'IT gère les données, l'OT le physique.
+Q Qui ? | Exploitation et IT.
+S Comme ne pas mettre le tableau électrique sur le Wi-Fi invité.
+es
+U Disponibilidad y seguridad primero; actualizaciones planificadas.
+N Zonas de red.
+N Acceso remoto controlado.
+N Copias probadas.
+H PLC expuesto a internet.
+O Registre accesos.
+T Menos paradas por ataques.
+Q ¿Frente a IT? | IT datos, OT proceso.
+Q ¿Quién? | Operación con IT.
+S Como no conectar el cuadro al Wi-Fi de invitados.
+ar
+U الاستمرارية والأمان أولًا، وتخطط التحديثات حسب التشغيل.
+N قسم الشبكة إلى مناطق.
+N اضبط الوصول عن بعد.
+N انسخ احتياطيًا واختبر الاستعادة.
+H وصل PLC بالإنترنت مباشرة.
+O تسجل عمليات الوصول.
+T يقل التوقف بسبب الهجوم أو الخطأ.
+Q ما الفرق عن IT؟ | IT للبيانات وOT للعملية الفيزيائية.
+Q من المسؤول؟ | التشغيل مع IT.
+S مثل ألا توصل لوحة الكهرباء بشبكة الضيوف.
+ru
+U Главное — доступность и безопасность; обновления по плану производства.
+N Сетевые зоны.
+N Контролируемый удалённый доступ.
+N Резервы с проверкой восстановления.
+H ПЛК напрямую в интернет.
+O Журнал доступа.
+T Меньше простоев от атак и ошибок.
+Q А IT? | IT — данные, OT — процесс.
+Q Кто отвечает? | Эксплуатация вместе с IT.
+S Как не подключать щиток к гостевому Wi-Fi.
+@iso-13849
+tr
+U Her fonksiyon için gereken performans seviyesi risk analizinden gelir; elemanlar ve mimari buna göre seçilir.
+N Risk değerlendirmesini isteyin.
+N Doğrulama raporunu saklayın.
+N Değişiklikte yeniden hesaplayın.
+H Emniyet rölesi takınca iş bitti sanmak.
+O Hesap ve test teslim dosyasında.
+T Doğru seviye gereksiz pahalı tasarımı da önler.
+Q PL ile ilişkisi? | Sonuç PL olarak ifade edilir.
+Q IEC 62061 ile farkı? | Alternatif bir standarttır.
+S Kapı kilidinin hem kapalı hem kilitli olduğunu iki ayrı şeyle kontrol etmek gibi.
+en
+U Required performance level comes from risk assessment; parts and architecture follow.
+N Ask for the risk assessment.
+N Keep the validation report.
+N Recalculate after changes.
+H Thinking a safety relay finishes the job.
+O Put calculations and tests in handover.
+T The right level avoids over-design.
+Q Link to PL? | Results are expressed as PL.
+Q Versus IEC 62061? | An alternative standard.
+S Like checking a door is both shut and locked with two different things.
+de
+U Der erforderliche PL kommt aus der Risikobeurteilung; Bauteile und Architektur folgen.
+N Risikobeurteilung fordern.
+N Validierungsbericht aufbewahren.
+N Bei Änderungen neu rechnen.
+H Mit einem Sicherheitsrelais alles erledigt glauben.
+O Nachweise zur Übergabe.
+T Passender PL vermeidet Überdimensionierung.
+Q Zum PL? | Ergebnis als PL.
+Q Zu IEC 62061? | Alternative Norm.
+S Wie Tür zu und verriegelt, doppelt geprüft.
+fr
+U Le niveau requis vient de l'analyse de risques ; composants et architecture suivent.
+N Analyse de risques.
+N Gardez la validation.
+N Recalculez après modification.
+H Croire un relais suffisant.
+O Calculs et essais au dossier.
+T Le bon niveau évite la surconception.
+Q Et le PL ? | Résultat exprimé en PL.
+Q Et IEC 62061 ? | Norme alternative.
+S Comme vérifier qu'une porte est fermée et verrouillée.
+es
+U El nivel requerido sale de la evaluación de riesgos.
+N Pida la evaluación.
+N Guarde la validación.
+N Recalcule tras cambios.
+H Creer que un relé basta.
+O Cálculos y pruebas al expediente.
+T El nivel correcto evita sobredimensionar.
+Q ¿Y el PL? | El resultado se expresa en PL.
+Q ¿Frente a IEC 62061? | Alternativa.
+S Como comprobar puerta cerrada y bloqueada.
+ar
+U يأتي مستوى الأداء المطلوب من تحليل المخاطر، ثم تختار العناصر والبنية.
+N اطلب تقييم المخاطر.
+N احفظ تقرير التحقق.
+N أعد الحساب بعد التغيير.
+H الظن أن تركيب مرحل أمان يكفي.
+O تدخل الحسابات والاختبارات ملف التسليم.
+T المستوى الصحيح يمنع تصميمًا مكلفًا.
+Q علاقته بـ PL؟ | تعبر النتيجة بـ PL.
+Q وIEC 62061؟ | معيار بديل.
+S مثل التأكد من أن الباب مغلق ومقفل بوسيلتين.
+ru
+U Нужный уровень следует из оценки риска; компоненты и структуру подбирают.
+N Запросите оценку риска.
+N Храните отчёт проверки.
+N Пересчитывайте после изменений.
+H Думать, что реле безопасности достаточно.
+O Расчёты и тесты — в досье.
+T Верный уровень без переусложнения.
+Q А PL? | Результат выражают как PL.
+Q А IEC 62061? | Альтернативный стандарт.
+S Как проверить, что дверь и закрыта, и заперта.
+@pl
+tr
+U PLr gereken seviyedir, hesaplanan PL bunu karşılamalıdır. e en yükseğidir.
+N Her fonksiyona PLr yazın.
+N Eleman verilerini saklayın.
+N Test sıklığını planlayın.
+H Tek sertifikalı parça ile tüm devreyi PL e saymak.
+O Hesap yazılımı çıktısı dosyalanır.
+T Doğru seviye maliyeti dengeler.
+Q a ile e ne demek? | a en düşük, e en yüksek.
+Q PL yalnız parça mı? | Hayır, devrenin bütünü.
+S Kemerin, hava yastığının ve frenin birlikte koruması gibi.
+en
+U PLr is required; the achieved PL must meet it. e is highest.
+N State PLr per function.
+N Keep component data.
+N Plan test intervals.
+H Calling a whole circuit PL e because one part is certified.
+O File the calculation output.
+T The right level balances cost.
+Q a to e? | a lowest, e highest.
+Q Just components? | No, the whole circuit.
+S Like belt, airbag and brakes protecting together.
+de
+U PLr ist gefordert; der erreichte PL muss ihn erfüllen. e ist höchste.
+N PLr je Funktion.
+N Bauteildaten aufbewahren.
+N Testintervalle planen.
+H Wegen eines Bauteils den Kreis als PL e zählen.
+O Berechnung ablegen.
+T Passender PL hält Kosten.
+Q a bis e? | a niedrig, e hoch.
+Q Nur Bauteile? | Der ganze Kreis.
+S Wie Gurt, Airbag und Bremse zusammen.
+fr
+U PLr requis, le PL atteint doit le couvrir. e est le plus haut.
+N PLr par fonction.
+N Données composants.
+N Planifiez les essais.
+H Déclarer PL e pour un seul composant certifié.
+O Archivez le calcul.
+T Le bon niveau équilibre le coût.
+Q De a à e ? | a le plus bas.
+Q Seulement les composants ? | Le circuit entier.
+S Comme ceinture, airbag et freins ensemble.
+es
+U PLr es el requerido; el logrado debe cumplirlo. e es el máximo.
+N PLr por función.
+N Datos de componentes.
+N Plan de pruebas.
+H Dar PL e a todo por una pieza.
+O Archive el cálculo.
+T El nivel adecuado equilibra coste.
+Q ¿a a e? | a mínimo.
+Q ¿Solo piezas? | El circuito entero.
+S Como cinturón, airbag y frenos juntos.
+ar
+U PLr هو المطلوب ويجب أن يبلغه المحقق، وe الأعلى.
+N اكتب PLr لكل وظيفة.
+N احفظ بيانات العناصر.
+N خطط فترات الاختبار.
+H عد الدائرة كلها PL e لأن قطعة واحدة معتمدة.
+O يحفظ ناتج الحساب.
+T المستوى الصحيح يوازن الكلفة.
+Q من a إلى e؟ | a الأدنى.
+Q هل للقطعة فقط؟ | لا، للدائرة كلها.
+S مثل الحزام والوسادة والمكابح معًا.
+ru
+U PLr — требуемый, достигнутый должен его покрывать; e — высший.
+N PLr для каждой функции.
+N Данные компонентов.
+N Интервалы проверок.
+H Считать весь контур PL e из-за одной детали.
+O Сохраняйте расчёт.
+T Верный уровень балансирует цену.
+Q От a до e? | a — низший.
+Q Только детали? | Весь контур.
+S Как ремень, подушка и тормоза вместе.
+@sto
+tr
+U Sürücü beslenir ama motoru döndüremez. Acil durdurma ve kapı kilidinde sık kullanılır.
+N Fren ihtiyacını ayrıca değerlendirin.
+N Devreyi test edip kayda alın.
+N Elektrik işi için yine enerjiyi ayırın.
+H Düşey eksende STO’yu fren yerine saymak.
+O Emniyet devre şeması güncel tutulur.
+T Kontaktör azalır, yeniden başlama hızlanır.
+Q Yük düşer mi? | Fren yoksa dikey eksende düşebilir.
+Q Bakımda yeterli mi? | Hayır, LOTO gerekir.
+S Gaz pedalını kilitlemek gibi: motor çalışsa da araç çekmez.
+en
+U The drive stays powered but cannot turn the motor; used with e-stop and gate switches.
+N Assess braking separately.
+N Test and record it.
+N Still isolate for electrical work.
+H Treating STO as a brake on vertical axes.
+O Keep the safety schematic current.
+T Fewer contactors and faster restart.
+Q Can load fall? | Without a brake on a vertical axis, yes.
+Q Enough for service? | No, apply LOTO.
+S Like locking the accelerator: the engine runs but cannot pull.
+de
+U Der Umrichter bleibt versorgt, kann aber nicht drehen; für Not-Halt und Türen.
+N Bremse separat bewerten.
+N Testen und dokumentieren.
+N Für Elektroarbeit trennen.
+H STO als Bremse bei Hubachsen.
+O Schaltplan aktuell halten.
+T Weniger Schütze, schneller Anlauf.
+Q Fällt die Last? | Ohne Bremse möglich.
+Q Reicht für Wartung? | Nein, LOTO.
+S Wie ein gesperrtes Gaspedal.
+fr
+U Le variateur reste alimenté sans pouvoir entraîner ; arrêt d'urgence et portes.
+N Évaluez le frein.
+N Testez et consignez.
+N Consignez pour l'électrique.
+H STO pris pour un frein vertical.
+O Schéma à jour.
+T Moins de contacteurs, redémarrage rapide.
+Q La charge peut-elle tomber ? | Sans frein, oui.
+Q Suffit en maintenance ? | Non, LOTO.
+S Comme bloquer l'accélérateur.
+es
+U El variador sigue alimentado pero no mueve; paros y puertas.
+N Evalúe el freno.
+N Pruebe y registre.
+N Aísle para trabajos eléctricos.
+H Usar STO como freno vertical.
+O Esquema actualizado.
+T Menos contactores y arranque rápido.
+Q ¿Puede caer la carga? | Sin freno, sí.
+Q ¿Basta para mantenimiento? | No, LOTO.
+S Como bloquear el acelerador.
+ar
+U يبقى المغير مغذى لكنه لا يدير المحرك، ويستخدم مع إيقاف الطوارئ وأقفال الأبواب.
+N قيم الفرامل منفصلًا.
+N اختبر وسجل.
+N اعزل للأعمال الكهربائية.
+H عده فرملة في المحور الرأسي.
+O يحدث مخطط الأمان.
+T يقل عدد الكونتاكتورات ويسرع التشغيل.
+Q هل يسقط الحمل؟ | دون فرامل ممكن.
+Q هل يكفي للصيانة؟ | لا، يلزم LOTO.
+S مثل قفل دواسة الوقود.
+ru
+U Привод под питанием, но не вращает; для аварийного стопа и дверей.
+N Тормоз оценивайте отдельно.
+N Проверяйте и записывайте.
+N Для электроработ отключайте.
+H Считать STO тормозом вертикальной оси.
+O Схему держите актуальной.
+T Меньше контакторов, быстрый пуск.
+Q Упадёт ли груз? | Без тормоза может.
+Q Хватит для ТО? | Нет, LOTO.
+S Как заблокированная педаль газа.
+@mcc
+tr
+U Konveyör gruplarında sigorta, kontaktör ve sürücüler MCC içinde durur; arıza tek yerden bulunur.
+N Isı hesabı yapın.
+N Yedek çıkış bırakın.
+N Termal kamera ile yıllık kontrol.
+H Kabloları etiketsiz bırakmak.
+O Tek hat şeması panoda asılı olur.
+T Düzenli pano arıza arama süresini kısaltır.
+Q Saha sürücüsüyle farkı? | Sürücü motorun yanında olur.
+Q Yedek ne kadar? | Genelde yaklaşık %20 yer.
+S Evdeki sigorta kutusunun büyük hali gibi.
+en
+U Breakers, contactors and drives for conveyor groups sit inside, so faults are found in one place.
+N Calculate heat.
+N Leave spare outlets.
+N Do an annual thermal scan.
+H Unlabelled cables.
+O Keep a single-line diagram at the panel.
+T A tidy panel shortens fault finding.
+Q Versus field drives? | Field drives sit beside motors.
+Q How much spare? | About 20% space is common.
+S Like a large home fuse box.
+de
+U Sicherungen, Schütze und Umrichter der Fördergruppen an einem Ort.
+N Wärme rechnen.
+N Reserveabgänge.
+N Jährliche Thermografie.
+H Kabel unbeschriftet.
+O Übersichtsplan am Schrank.
+T Ordnung verkürzt Fehlersuche.
+Q Zu Feldumrichtern? | Diese sitzen am Motor.
+Q Reserve? | Oft 20 %.
+S Wie ein großer Sicherungskasten.
+fr
+U Disjoncteurs, contacteurs et variateurs regroupés.
+N Bilan thermique.
+N Départs de réserve.
+N Thermographie annuelle.
+H Câbles non repérés.
+O Schéma unifilaire sur place.
+T Un tableau clair raccourcit le dépannage.
+Q Et les variateurs de terrain ? | Près du moteur.
+Q Réserve ? | Souvent 20 %.
+S Comme un grand tableau domestique.
+es
+U Protecciones, contactores y variadores juntos.
+N Cálculo térmico.
+N Salidas de reserva.
+N Termografía anual.
+H Cables sin marcar.
+O Unifilar en el armario.
+T Un cuadro ordenado acorta averías.
+Q ¿Variadores de campo? | Junto al motor.
+Q ¿Reserva? | Un 20 %.
+S Como un gran cuadro de casa.
+ar
+U توضع قواطع وكونتاكتورات ومغيرات مجموعات السيور داخلها فيعثر على العطل في مكان واحد.
+N احسب الحرارة.
+N اترك مخارج احتياطية.
+N افحص بكاميرا حرارية سنويًا.
+H ترك الكبلات دون تعليم.
+O يعلق المخطط أحادي الخط.
+T اللوحة المرتبة تقصر البحث عن العطل.
+Q ما الفرق عن مغير الميدان؟ | ذاك قرب المحرك.
+Q كم الاحتياط؟ | نحو 20% غالبًا.
+S مثل صندوق قواطع البيت بحجم كبير.
+ru
+U Автоматы, контакторы и приводы конвейеров в одном месте.
+N Расчёт нагрева.
+N Резервные отходящие.
+N Ежегодная термография.
+H Кабели без маркировки.
+O Однолинейная схема на месте.
+T Порядок сокращает поиск отказа.
+Q А полевые приводы? | Стоят у двигателя.
+Q Резерв? | Около 20 %.
+S Как большой домашний щиток.
+@ack
+tr
+U WMS görev yollar, WCS ACK döner, iş bitince tamamlandı mesajı gelir. Yanıt gelmezse mesaj yeniden gönderilir.
+N Zaman aşımını tanımlayın.
+N Mesaj numarası kullanın.
+N Çift gönderimi engelleyin.
+H ACK’i iş tamam saymak.
+O Arayüz kayıtlarında iz bırakır.
+T Net mesaj düzeni kayıp görev ve sayım farkını azaltır.
+Q NAK nedir? | Reddedildi yanıtıdır.
+Q Yanıt gelmezse? | Belirlenen sayıda tekrar, sonra alarm.
+S Telefonda “tamam duydum” demek gibi; iş yapıldı demek değildir.
+en
+U The WMS sends a task, the WCS returns ACK, later a done message arrives. Without a reply the message is resent.
+N Define timeouts.
+N Number messages.
+N Block duplicates.
+H Treating ACK as completion.
+O Interface logs keep the trace.
+T A clear protocol cuts lost tasks and count errors.
+Q What is NAK? | A rejection reply.
+Q No reply? | Retry a set number, then alarm.
+S Like saying “heard you” on the phone, not “done”.
+de
+U WMS sendet Auftrag, WCS quittiert, später kommt die Fertigmeldung. Ohne Antwort erneut senden.
+N Timeout festlegen.
+N Nachrichten nummerieren.
+N Doppelte verhindern.
+H ACK als Abschluss werten.
+O Protokolle behalten die Spur.
+T Klares Protokoll verringert Verluste.
+Q NAK? | Ablehnung.
+Q Keine Antwort? | Wiederholen, dann Alarm.
+S Wie „verstanden“ am Telefon.
+fr
+U Le WMS envoie, le WCS accuse réception, puis signale la fin. Sans réponse, renvoi.
+N Délais définis.
+N Messages numérotés.
+N Évitez les doublons.
+H Prendre l'ACK pour l'achèvement.
+O Traces aux journaux d'interface.
+T Moins de tâches perdues.
+Q NAK ? | Refus.
+Q Sans réponse ? | Relances puis alarme.
+S Comme « bien reçu » au téléphone.
+es
+U El SGA envía, el SCA acusa, luego avisa fin. Sin respuesta se reenvía.
+N Defina tiempos.
+N Numere mensajes.
+N Evite duplicados.
+H Tomar ACK por terminado.
+O Queda en registros.
+T Menos tareas perdidas.
+Q ¿NAK? | Rechazo.
+Q ¿Sin respuesta? | Reintentos y alarma.
+S Como decir «oído» por teléfono.
+ar
+U يرسل WMS المهمة فيرد WCS بالاستلام ثم تأتي رسالة الإتمام، وإن لم يرد تعاد الرسالة.
+N عرف المهلة.
+N رقم الرسائل.
+N امنع التكرار.
+H عد ACK إتمامًا.
+O تحفظ سجلات الواجهة الأثر.
+T البروتوكول الواضح يقلل المهام الضائعة.
+Q ما NAK؟ | رد بالرفض.
+Q إن لم يأت رد؟ | تعاد عدة مرات ثم إنذار.
+S مثل قولك «سمعت» في الهاتف لا «أنجزت».
+ru
+U WMS шлёт задание, WCS квитирует, позже приходит «готово». Без ответа повтор.
+N Задайте тайм-аут.
+N Нумеруйте сообщения.
+N Не допускайте дублей.
+H Считать ACK завершением.
+O Следы — в журналах.
+T Меньше потерянных заданий.
+Q NAK? | Отказ.
+Q Нет ответа? | Повторы, потом тревога.
+S Как «услышал» по телефону.
+@rfid
+tr
+U Pasif etiket okuyucudan aldığı enerjiyle yanıt verir. Aynı anda çok etiket okunabilir.
+N Etiket yerini test edin.
+N Anten gücünü ayarlayın.
+N Barkodu yedek tutun.
+H Okuma oranını ölçmeden karar vermek.
+O Okuma oranı kabul testine yazılır.
+T Toplu okuma sayım süresini kısaltır.
+Q Barkodun yerini alır mı? | Her durumda değil.
+Q Etiket pahalı mı? | Barkoddan pahalıdır.
+S Otoyolda gişeden durmadan geçmek gibi.
+en
+U A passive tag replies using energy from the reader; many tags read at once.
+N Test tag position.
+N Tune antenna power.
+N Keep barcode as backup.
+H Deciding without measuring read rate.
+O Write read rate into acceptance.
+T Bulk reading shortens counts.
+Q Replaces barcode? | Not always.
+Q Costly tags? | More than barcodes.
+S Like passing a toll without stopping.
+de
+U Passive Tags antworten mit der Energie des Lesers; viele zugleich.
+N Tagposition testen.
+N Antennenleistung einstellen.
+N Barcode als Reserve.
+H Ohne Leserate entscheiden.
+O Leserate in die Abnahme.
+T Pulklesen verkürzt Inventur.
+Q Ersetzt Barcode? | Nicht immer.
+Q Teuer? | Mehr als Barcode.
+S Wie Maut ohne Halt.
+fr
+U Le tag passif répond avec l'énergie du lecteur ; lecture multiple.
+N Position du tag.
+N Puissance d'antenne.
+N Code-barres en secours.
+H Décider sans mesurer le taux.
+O Taux à la réception.
+T La lecture en masse accélère l'inventaire.
+Q Remplace le code-barres ? | Pas toujours.
+Q Plus cher ? | Oui.
+S Comme un télépéage.
+es
+U La etiqueta pasiva responde con energía del lector; lectura múltiple.
+N Posición de etiqueta.
+N Potencia de antena.
+N Código de barras de respaldo.
+H Decidir sin medir la tasa.
+O Tasa en la aceptación.
+T Leer en bloque acorta recuentos.
+Q ¿Sustituye el código? | No siempre.
+Q ¿Más caro? | Sí.
+S Como el telepeaje.
+ar
+U يرد الوسم السلبي بطاقة القارئ، وتقرأ وسوم كثيرة معًا.
+N اختبر موضع الوسم.
+N اضبط قدرة الهوائي.
+N أبقِ الباركود احتياطًا.
+H القرار دون قياس نسبة القراءة.
+O تكتب النسبة في القبول.
+T القراءة الجماعية تقصر الجرد.
+Q هل يحل محل الباركود؟ | ليس دائمًا.
+Q هل هو أغلى؟ | نعم.
+S مثل المرور من بوابة الرسوم دون توقف.
+ru
+U Пассивная метка отвечает энергией считывателя; читаются сразу многие.
+N Проверьте место метки.
+N Настройте мощность антенны.
+N Штрихкод — в резерве.
+H Решать без замера процента чтения.
+O Процент — в приёмку.
+T Групповое чтение ускоряет инвентаризацию.
+Q Заменяет штрихкод? | Не всегда.
+Q Дороже? | Да.
+S Как проезд платной дороги без остановки.
+@dws
+tr
+U Ölçü ve ağırlık sisteme otomatik yazılır; taşıyıcı seçimi ve faturalama buna göre yapılır.
+N Kalibrasyon planı yapın.
+N Okunamayanı ayıran çıkış koyun.
+N Bant hızını istasyona göre seçin.
+H Kalibrasyonsuz tartıyla faturalamak.
+O Kayıtlar anlaşmazlıkta kanıttır.
+T Doğru ölçü navlun itirazını ve elle işi azaltır.
+Q Nerede kullanılır? | Giriş ve sevkiyat hattında.
+Q Hata ne olur? | Parça red çıkışına gider.
+S Havalimanında bavulun tartılıp etiketlenmesi gibi.
+en
+U Size and weight go to the system for carrier choice and billing.
+N Plan calibration.
+N Add a reject exit.
+N Match belt speed.
+H Billing with an uncalibrated scale.
+O Records serve as evidence.
+T Right data cuts freight disputes and manual work.
+Q Where used? | Inbound and dispatch.
+Q On error? | The item goes to reject.
+S Like weighing and tagging a suitcase at the airport.
+de
+U Maße und Gewicht gehen ins System für Versand und Abrechnung.
+N Kalibrierplan.
+N Fehlerausgang.
+N Bandgeschwindigkeit abstimmen.
+H Mit ungeprüfter Waage abrechnen.
+O Daten als Nachweis.
+T Richtige Daten senken Reklamationen.
+Q Wo? | Eingang und Versand.
+Q Bei Fehler? | Ausschleusen.
+S Wie Koffer wiegen und etikettieren.
+fr
+U Dimensions et poids alimentent transport et facturation.
+N Plan d'étalonnage.
+N Sortie de rejet.
+N Vitesse adaptée.
+H Facturer avec une balance non étalonnée.
+O Enregistrements probants.
+T Moins de litiges de fret.
+Q Où ? | Réception et expédition.
+Q En erreur ? | Vers le rejet.
+S Comme la pesée des bagages.
+es
+U Medidas y peso van al sistema para transporte y facturación.
+N Plan de calibración.
+N Salida de rechazo.
+N Velocidad ajustada.
+H Facturar con báscula sin calibrar.
+O Registros como prueba.
+T Menos disputas de flete.
+Q ¿Dónde? | Entrada y expedición.
+Q ¿Error? | A rechazo.
+S Como pesar y etiquetar la maleta.
+ar
+U تدخل الأبعاد والوزن للنظام لاختيار الناقل والفوترة.
+N خطط للمعايرة.
+N أضف مخرج رفض.
+N اضبط سرعة السير.
+H الفوترة بميزان غير معاير.
+O السجلات دليل عند الخلاف.
+T البيانات الصحيحة تقلل نزاعات الشحن.
+Q أين تستعمل؟ | في الاستلام والشحن.
+Q عند الخطأ؟ | إلى الرفض.
+S مثل وزن الحقيبة ووسمها في المطار.
+ru
+U Размеры и вес идут в систему для перевозчика и счёта.
+N План поверки.
+N Выход брака.
+N Скорость ленты под станцию.
+H Выставлять счёт по неповеренным весам.
+O Записи — доказательство.
+T Меньше споров о фрахте.
+Q Где? | Приёмка и отгрузка.
+Q При ошибке? | В брак.
+S Как взвесить и промаркировать чемодан.
+@mdr
+tr
+U Genelde 24 V ile çalışır, yalnız yük varken döner, ZPA bölgelerinde kullanılır.
+N Bölge başına kart planlayın.
+N Yedek makara tutun.
+N Sıcaklık ve toz şartını kontrol edin.
+H Ağır palet için hafif koli makarası seçmek.
+O Arıza tek bölgede kalır.
+T Yalnız gerektiğinde çalışması enerji ve gürültüyü azaltır.
+Q Palet için olur mu? | Ağır tip gerekir.
+Q Bakımı? | Makara değiştirilir.
+S Her odanın ayrı anahtarlı lambası gibi: yalnız gereken yanar.
+en
+U Usually 24 V, runs only when a load is there, used in ZPA zones.
+N Plan a card per zone.
+N Keep spare rollers.
+N Check heat and dust.
+H Choosing a carton roller for heavy pallets.
+O A fault stays in one zone.
+T Running on demand saves energy and noise.
+Q For pallets? | Heavy type needed.
+Q Maintenance? | Swap the roller.
+S Like a light per room: only what is needed is on.
+de
+U Meist 24 V, läuft nur bei Bedarf, in ZPA-Zonen.
+N Karte je Zone.
+N Ersatzrollen.
+N Temperatur und Staub prüfen.
+H Kartonrolle für schwere Paletten.
+O Ausfall bleibt lokal.
+T Bedarfslauf spart Energie und Lärm.
+Q Für Paletten? | Schwere Ausführung.
+Q Wartung? | Rolle tauschen.
+S Wie Licht je Zimmer.
+fr
+U Souvent 24 V, ne tourne qu'au besoin, en zones ZPA.
+N Une carte par zone.
+N Rouleaux de rechange.
+N Chaleur et poussière.
+H Rouleau à colis pour palettes lourdes.
+O La panne reste locale.
+T Fonctionnement à la demande économise.
+Q Pour palettes ? | Type renforcé.
+Q Entretien ? | Remplacer le rouleau.
+S Comme une lampe par pièce.
+es
+U Suele ser 24 V, gira solo cuando hace falta, en zonas ZPA.
+N Tarjeta por zona.
+N Repuestos.
+N Calor y polvo.
+H Rodillo de cajas para palés pesados.
+O El fallo queda en una zona.
+T A demanda ahorra energía y ruido.
+Q ¿Para palés? | Tipo reforzado.
+Q ¿Mantenimiento? | Cambiar rodillo.
+S Como una luz por habitación.
+ar
+U تعمل غالبًا بـ 24 فولت ولا تدور إلا عند وجود حمل، وتستعمل في مناطق ZPA.
+N خطط لبطاقة لكل منطقة.
+N احتفظ ببكرات احتياطية.
+N تحقق من الحرارة والغبار.
+H اختيار بكرة كراتين لطبليات ثقيلة.
+O يبقى العطل في منطقة واحدة.
+T العمل عند الحاجة يوفر الطاقة ويخفض الضجيج.
+Q هل تصلح للطبليات؟ | يلزم النوع الثقيل.
+Q الصيانة؟ | تبدل البكرة.
+S مثل مصباح لكل غرفة.
+ru
+U Обычно 24 В, крутится только при грузе, в зонах ZPA.
+N Плата на зону.
+N Запасные ролики.
+N Учтите жар и пыль.
+H Коробочный ролик под тяжёлую паллету.
+O Отказ остаётся локальным.
+T Работа по требованию бережёт энергию и слух.
+Q Для паллет? | Нужен усиленный.
+Q Обслуживание? | Замена ролика.
+S Как лампа в каждой комнате.

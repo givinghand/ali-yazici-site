@@ -1,5 +1,6 @@
 {
  "ui": {
+  "Rack members stacked by address on site": "Элементы стеллажа, разложенные по адресам",
   "You can see the source and date of each price used in the calculation.": "Видны источник и дата каждой цены в расчёте.",
   "Engineering calculations.": "Инженерные расчёты.",
   "The summary shows the total of priced items, the coverage ratio and the missing items; the result downloads as a numbered, protected Excel file.": "Сводка показывает итог позиций с ценой, степень охвата и недостающие позиции; результат скачивается как пронумерованный защищённый файл Excel.",

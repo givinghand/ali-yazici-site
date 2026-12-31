@@ -109,11 +109,11 @@
  ],
  "birim-fiyat-analizi-nasil-yapilir": [
   {
-   "f": "beton-dokum-ekibi",
+   "f": "doseme-betonunu-yayan-ve-sikistiran-ekip",
    "w": 1600,
    "h": 1040,
-   "tr": "Beton döküm ekibi",
-   "en": "Concrete pouring crew"
+   "tr": "Döşeme betonunu yayan ve sıkıştıran ekip",
+   "en": "Crew spreading and compacting slab concrete"
   },
   {
    "f": "mala-ile-tugla-duvar-orulmesi",
@@ -201,11 +201,11 @@
    "en": "Fluctuating price chart"
   },
   {
-   "f": "santiyede-transmikser-ve-ekskavator",
+   "f": "kazi-yapan-iki-ekskavator",
    "w": 1600,
    "h": 1040,
-   "tr": "Şantiyede transmikser ve ekskavatör",
-   "en": "Concrete mixer truck and excavator on site"
+   "tr": "Kazı yapan 2 ekskavatör",
+   "en": "2 excavators digging"
   }
  ],
  "hakedis-hazirlarken-yapilan-7-hata": [
@@ -435,11 +435,11 @@
    "en": "Site team in front of a machine"
   },
   {
-   "f": "iskele-uzerinde-calisan-ekip",
+   "f": "sahada-evrak-kontrol-eden-iki-muhendis",
    "w": 1600,
    "h": 1040,
-   "tr": "İskele üzerinde çalışan ekip",
-   "en": "Crew working on scaffolding"
+   "tr": "Sahada evrak kontrol eden 2 mühendis",
+   "en": "2 engineers checking paperwork on site"
   },
   {
    "f": "santiye-giris-yasak-levhasi",
@@ -449,11 +449,11 @@
    "en": "Construction site keep-out sign"
   },
   {
-   "f": "tasiyici-karkas-uzerinde-usta",
+   "f": "tablet-uzerinden-planlari-gozden-geciren-iki-saha-calisani",
    "w": 1600,
    "h": 1040,
-   "tr": "Taşıyıcı karkas üzerinde usta",
-   "en": "Worker on a structural frame"
+   "tr": "Tablet üzerinden planları gözden geçiren 2 saha çalışanı",
+   "en": "2 site staff reviewing plans on a tablet"
   },
   {
    "f": "dosya-ve-form-yiginlari",
@@ -472,11 +472,11 @@
    "en": "Worker measuring a window opening"
   },
   {
-   "f": "yukaridan-bakisla-kolon-donatisi-uzerinde-calisan-ekip",
+   "f": "sahada-projeye-bakan-muhendis",
    "w": 1600,
    "h": 1040,
-   "tr": "Yukarıdan bakışla kolon donatısı üzerinde çalışan ekip",
-   "en": "Crew working on column reinforcement, seen from above"
+   "tr": "Sahada projeye bakan mühendis",
+   "en": "Engineer looking at a drawing on site"
   },
   {
    "f": "duvar-olcusunu-kontrol-eden-santiye-ekibi",
@@ -525,11 +525,11 @@
    "en": "Crew spreading and compacting slab concrete"
   },
   {
-   "f": "beton-pompasiyla-temel-dokumu",
+   "f": "kalip-dikmeleri-ve-betonarme-perdeler",
    "w": 1600,
    "h": 1040,
-   "tr": "Beton pompasıyla temel dökümü",
-   "en": "Foundation pour with a concrete pump"
+   "tr": "Kalıp dikmeleri ve betonarme perdeler",
+   "en": "Formwork props and concrete walls"
   }
  ],
  "kaba-insaat-yapi-yaklasik-maliyet-farki": [
@@ -731,11 +731,21 @@
  ],
  "santiye-envanter-takibi": [
   {
-   "f": "rafta-istiflenmis-celik-profiller",
-   "w": 1600,
-   "h": 1040,
-   "tr": "Rafta istiflenmiş çelik profiller",
-   "en": "Steel profiles stacked on a storage rack"
+   "f": "sevke-hazir-raf-paketleri",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Sevke hazır raf paketleri",
+    "en": "Rack packages ready for shipment",
+    "de": "Versandfertige Regalpakete",
+    "fr": "Colis de rayonnage prêts à partir",
+    "es": "Paquetes de estantería listos",
+    "ar": "طرود رفوف جاهزة للشحن",
+    "ru": "Пакеты стеллажей к отгрузке"
+   },
+   "sabit": true,
+   "tr": "Sevke hazır raf paketleri",
+   "en": "Rack packages ready for shipment"
   },
   {
    "f": "sayim-formu-dolduran-gorevli",
@@ -857,18 +867,18 @@
  ],
  "santiye-kurulumu-nasil-yapilir": [
   {
-   "f": "kusbakisi-betonarme-santiye",
+   "f": "buyuk-santiyenin-havadan-gorunusu",
    "w": 1600,
    "h": 1040,
-   "tr": "Kuşbakışı betonarme şantiye",
-   "en": "Concrete building site seen from above"
+   "tr": "Büyük şantiyenin havadan görünüşü",
+   "en": "Aerial view of a large construction site"
   },
   {
-   "f": "islak-zeminde-mikser-ve-ekskavator",
+   "f": "santiye-raf-malzeme-istif-sahasi",
    "w": 1600,
    "h": 1040,
-   "tr": "Islak zeminde mikser ve ekskavatör",
-   "en": "Mixer truck and excavator on wet ground"
+   "tr": "Şantiyede adresli istiflenmiş raf elemanları",
+   "en": "Rack members stacked by address on site"
   }
  ],
  "bodrum-su-yalitimi-ve-drenaj": [
@@ -912,18 +922,18 @@
  ],
  "sicak-ve-soguk-havada-beton": [
   {
-   "f": "doseme-betonunu-yayan-ekip",
+   "f": "doseme-betonunu-yayan-ve-sikistiran-ekip",
    "w": 1600,
    "h": 1040,
-   "tr": "Döşeme betonunu yayan ekip",
-   "en": "Crew spreading slab concrete"
+   "tr": "Döşeme betonunu yayan ve sıkıştıran ekip",
+   "en": "Crew spreading and compacting slab concrete"
   },
   {
-   "f": "temel-uzerinde-beton-pompasi-bomu",
+   "f": "dikmeler-altinda-betonarme-karkas",
    "w": 1600,
    "h": 1040,
-   "tr": "Temel üzerinde beton pompası bomu",
-   "en": "Concrete pump boom over a foundation"
+   "tr": "Dikmeler altında betonarme karkas",
+   "en": "Concrete frame on formwork props"
   }
  ],
  "duvar-nasil-orulur": [
@@ -935,11 +945,11 @@
    "en": "Laying a block wall with mortar"
   },
   {
-   "f": "harc-uzerine-tugla-yerlestiren-el",
+   "f": "mala-ile-tugla-duvar-orulmesi",
    "w": 1600,
    "h": 1040,
-   "tr": "Harç üzerine tuğla yerleştiren el",
-   "en": "Hand placing a brick on mortar"
+   "tr": "Mala ile tuğla duvar örülmesi",
+   "en": "Bricklaying with a trowel"
   }
  ],
  "cati-cesitleri-ve-egim-hesabi": [
@@ -974,11 +984,11 @@
    "en": "Testing a distribution board"
   },
   {
-   "f": "duvar-icinde-acik-su-borulari",
+   "f": "cam-dus-bolmeli-beyaz-banyo",
    "w": 1600,
    "h": 1040,
-   "tr": "Duvar içinde açık su boruları",
-   "en": "Exposed water pipes inside a wall"
+   "tr": "Cam duş bölmeli beyaz banyo",
+   "en": "White bathroom with a glass shower"
   }
  ],
  "alci-siva-ve-boya-sirasi": [
@@ -990,11 +1000,11 @@
    "en": "Applying plaster with a steel trowel"
   },
   {
-   "f": "sivasi-dokulmus-tugla-duvar",
+   "f": "bos-odada-duvar-dibi-ve-zemin",
    "w": 1600,
    "h": 1040,
-   "tr": "Sıvası dökülmüş tuğla duvar",
-   "en": "Brick wall with fallen plaster"
+   "tr": "Boş odada duvar dibi ve zemin",
+   "en": "Wall base and floor in an empty room"
   }
  ],
  "sap-kac-cm-kac-gunde-kurur": [

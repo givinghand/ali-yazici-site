@@ -1,5 +1,6 @@
 {
  "ui": {
+  "Rack members stacked by address on site": "Elementos de estantería acopiados por dirección",
   "You can see the source and date of each price used in the calculation.": "Puede ver la fuente y la fecha de cada precio utilizado.",
   "Engineering calculations.": "Cálculos de ingeniería.",
   "The summary shows the total of priced items, the coverage ratio and the missing items; the result downloads as a numbered, protected Excel file.": "El resumen muestra el total de partidas con precio, el grado de cobertura y las partidas que faltan; el resultado se descarga en un Excel numerado y protegido.",

@@ -1,5 +1,6 @@
 {
  "ui": {
+  "Rack members stacked by address on site": "عناصر رفوف مخزنة بالعناوين في الموقع",
   "You can see the source and date of each price used in the calculation.": "يظهر مصدر كل سعر مستخدم في الحساب وتاريخه.",
   "Engineering calculations.": "حسابات هندسية.",
   "The summary shows the total of priced items, the coverage ratio and the missing items; the result downloads as a numbered, protected Excel file.": "يعرض الملخص إجمالي البنود المسعّرة ونسبة التغطية والبنود الناقصة؛ وتُحمَّل النتيجة كملف Excel مرقّم ومحمي.",

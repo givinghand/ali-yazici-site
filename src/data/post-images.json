@@ -1481,5 +1481,62 @@
    "tr": "Yedek parça rafları ve tezgâhı olan bakım atölyesi",
    "en": "Maintenance workshop with spare part shelves"
   }
+ ],
+ "otomatik-depo-ihalesi": [
+  {
+   "f": "sevke-hazir-raf-paketleri",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Sevke hazır raf paketleri",
+    "en": "Rack packages ready for shipment",
+    "de": "Versandfertige Regalpakete",
+    "fr": "Colis de rayonnage prêts à partir",
+    "es": "Paquetes de estantería listos",
+    "ar": "طرود رفوف جاهزة للشحن",
+    "ru": "Пакеты стеллажей к отгрузке"
+   },
+   "sabit": true,
+   "tr": "Sevke hazır raf paketleri",
+   "en": "Rack packages ready for shipment"
+  }
+ ],
+ "otomatik-depo-tasarimi": [
+  {
+   "f": "palet-ve-kasa-yuk-birimleri",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Palet ve kasa yük birimleri",
+    "en": "Pallet and tote load units",
+    "de": "Paletten und Behälter als Ladeeinheiten",
+    "fr": "Palettes et bacs comme unités de charge",
+    "es": "Palés y cajas como unidades de carga",
+    "ar": "طبليات وصناديق كوحدات تحميل",
+    "ru": "Паллеты и лотки как грузовые единицы"
+   },
+   "sabit": true,
+   "tr": "Palet ve kasa yük birimleri",
+   "en": "Pallet and tote load units"
+  }
+ ],
+ "depo-otomasyonunda-yeni-teknolojiler": [
+  {
+   "f": "rafa-tirmanan-kutu-robotu",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Rafa tırmanan kutu robotu",
+    "en": "Rack-climbing tote robot",
+    "de": "Kletternder Behälterroboter",
+    "fr": "Robot grimpeur de bacs",
+    "es": "Robot trepador de cajas",
+    "ar": "روبوت صناديق يتسلق الرف",
+    "ru": "Робот, взбирающийся по стеллажу"
+   },
+   "sabit": true,
+   "tr": "Rafa tırmanan kutu robotu",
+   "en": "Rack-climbing tote robot"
+  }
  ]
 }

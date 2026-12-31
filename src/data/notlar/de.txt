@@ -677,3 +677,12 @@ y:otomatik-depo-santiye-montaji|P|Zonenweise montieren und Geräte in fertigen Z
 y:otomatik-depo-bakimi|T|Inbetriebnahmewerte von Schiene, Rad und Schwingung als Referenz aufbewahren.
 y:otomatik-depo-bakimi|O|Reaktions- und Reparaturzeit im Wartungsvertrag getrennt nennen.
 y:otomatik-depo-bakimi|P|Antriebe und Steuerung erneuern statt abbauen erhält den Stahlbau.
+y:otomatik-depo-ihalesi|T|Die Vergleichstabelle vor der Ausschreibung erstellen und von allen ausfüllen lassen.
+y:otomatik-depo-ihalesi|O|Je Position eine Spalte für den Verantwortlichen ergänzen.
+y:otomatik-depo-ihalesi|P|Ausschlüsse vor Vertrag bepreisen erspart Nachtragsverhandlungen.
+y:otomatik-depo-tasarimi|T|Daten aus einem Zeitraum mit Hochsaison nehmen, nicht aus 1 Woche.
+y:otomatik-depo-tasarimi|O|Jede Annahme mit Quelle und Verantwortlichem in einer Liste führen.
+y:otomatik-depo-tasarimi|P|Lagertiefe und Gassen per Simulation entscheiden vermeidet überzählige Geräte.
+y:depo-otomasyonunda-yeni-teknolojiler|T|Die Testartikel selbst wählen, nicht der Lieferant.
+y:depo-otomasyonunda-yeni-teknolojiler|O|Einsparversprechen mit Messmethode ins Angebot schreiben lassen.
+y:depo-otomasyonunda-yeni-teknolojiler|P|Roboter stufenweise mit dem Wachstum zu kaufen senkt die Anfangsinvestition.

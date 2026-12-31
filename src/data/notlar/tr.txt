@@ -677,3 +677,12 @@ y:otomatik-depo-santiye-montaji|P|Montajı alt bölgelere ayırıp biten bölged
 y:otomatik-depo-bakimi|T|Devreye almada ölçülen ray, teker ve titreşim değerlerini referans olarak saklayın; sapma buradan okunur.
 y:otomatik-depo-bakimi|O|Bakım sözleşmesine müdahale süresi ile onarım süresini ayrı yazın.
 y:otomatik-depo-bakimi|P|Eski makineyi sökmek yerine sürücü ve kumandayı yenilemek çeliği yerinde tutar.
+y:otomatik-depo-ihalesi|T|Teklif karşılaştırma tablosunu ihaleye çıkmadan hazırlayın; teklifçi boşlukları aynı tabloya doldursun.
+y:otomatik-depo-ihalesi|O|Her kaleme kimin üstlendiğini yazan bir sütun ekleyin.
+y:otomatik-depo-ihalesi|P|Hariç kalemleri sözleşmeden önce fiyatlamak ek iş pazarlığını ortadan kaldırır.
+y:otomatik-depo-tasarimi|T|Veriyi 1 haftalık değil, yoğun sezonu içeren dönemden alın.
+y:otomatik-depo-tasarimi|O|Her varsayımı kaynağı ve sahibiyle tek listede tutun.
+y:otomatik-depo-tasarimi|P|Çift derinlik ve ek koridor kararını simülasyonla vermek fazla makine alımını önler.
+y:depo-otomasyonunda-yeni-teknolojiler|T|Deneme ürün listesini siz seçin, tedarikçi değil.
+y:depo-otomasyonunda-yeni-teknolojiler|O|Kazanç iddiasını ölçüm yöntemiyle birlikte teklife yazdırın.
+y:depo-otomasyonunda-yeni-teknolojiler|P|Robot sayısını zirveye göre değil, büyüme planıyla kademeli almak ilk yatırımı düşürür.

@@ -677,3 +677,12 @@ y:otomatik-depo-santiye-montaji|P|Monter par zones et démarrer les machines dan
 y:otomatik-depo-bakimi|T|Conservez les valeurs de mise en service du rail, des galets et vibrations.
 y:otomatik-depo-bakimi|O|Séparez délai d'intervention et délai de réparation au contrat.
 y:otomatik-depo-bakimi|P|Renouveler variateurs et commande plutôt que démonter garde l'acier en place.
+y:otomatik-depo-ihalesi|T|Préparez le tableau comparatif avant la consultation et faites-le remplir par tous.
+y:otomatik-depo-ihalesi|O|Ajoutez une colonne désignant le responsable de chaque poste.
+y:otomatik-depo-ihalesi|P|Chiffrer les exclusions avant signature évite les avenants.
+y:otomatik-depo-tasarimi|T|Prenez des données incluant la haute saison, pas une semaine.
+y:otomatik-depo-tasarimi|O|Listez chaque hypothèse avec source et responsable.
+y:otomatik-depo-tasarimi|P|Trancher par simulation évite d'acheter des machines en trop.
+y:depo-otomasyonunda-yeni-teknolojiler|T|Choisissez vous-même les articles d'essai.
+y:depo-otomasyonunda-yeni-teknolojiler|O|Faites écrire les gains promis avec la méthode de mesure.
+y:depo-otomasyonunda-yeni-teknolojiler|P|Ajouter les robots par paliers réduit l'investissement initial.

@@ -677,3 +677,12 @@ y:otomatik-depo-santiye-montaji|P|تقسيم التركيب إلى مناطق و
 y:otomatik-depo-bakimi|T|احتفظ بقيم السكة والعجلة والاهتزاز عند التشغيل مرجعًا للانحراف.
 y:otomatik-depo-bakimi|O|افصل في عقد الصيانة بين زمن الاستجابة وزمن الإصلاح.
 y:otomatik-depo-bakimi|P|تجديد المشغلات والتحكم بدل الفك يبقي الفولاذ مكانه.
+y:otomatik-depo-ihalesi|T|أعد جدول المقارنة قبل الطرح واطلب من الجميع تعبئته.
+y:otomatik-depo-ihalesi|O|أضف عمودًا يبين من يتولى كل بند.
+y:otomatik-depo-ihalesi|P|تسعير المستثنيات قبل التوقيع يلغي مساومة الأعمال الإضافية.
+y:otomatik-depo-tasarimi|T|خذ بيانات من فترة تشمل موسم الذروة لا من أسبوع.
+y:otomatik-depo-tasarimi|O|احفظ كل افتراض مع مصدره وصاحبه في قائمة واحدة.
+y:otomatik-depo-tasarimi|P|تقرير العمق والممرات بالمحاكاة يمنع شراء آلات زائدة.
+y:depo-otomasyonunda-yeni-teknolojiler|T|اختر أصناف الاختبار بنفسك لا المورد.
+y:depo-otomasyonunda-yeni-teknolojiler|O|اطلب كتابة وعود التوفير في العرض مع طريقة القياس.
+y:depo-otomasyonunda-yeni-teknolojiler|P|شراء الروبوتات على مراحل مع النمو يخفض الاستثمار الأول.

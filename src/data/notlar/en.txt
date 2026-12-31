@@ -677,3 +677,12 @@ y:otomatik-depo-santiye-montaji|P|Splitting erection into zones and starting cra
 y:otomatik-depo-bakimi|T|Keep commissioning values of rail, wheel and vibration as the reference for drift.
 y:otomatik-depo-bakimi|O|State response time and repair time separately in the service contract.
 y:otomatik-depo-bakimi|P|Renewing drives and controls instead of dismantling keeps the steel in place.
+y:otomatik-depo-ihalesi|T|Prepare the comparison table before tendering and have bidders fill the same one.
+y:otomatik-depo-ihalesi|O|Add a column naming who owns each item.
+y:otomatik-depo-ihalesi|P|Pricing exclusions before signature removes later variation bargaining.
+y:otomatik-depo-tasarimi|T|Take data from a period that includes the busy season, not one week.
+y:otomatik-depo-tasarimi|O|Keep every assumption with its source and owner in one list.
+y:otomatik-depo-tasarimi|P|Deciding depth and extra aisles by simulation avoids buying surplus machines.
+y:depo-otomasyonunda-yeni-teknolojiler|T|Choose the test items yourself, not the supplier.
+y:depo-otomasyonunda-yeni-teknolojiler|O|Have savings claims written into the bid with the measuring method.
+y:depo-otomasyonunda-yeni-teknolojiler|P|Adding robots in steps with growth lowers the first investment.

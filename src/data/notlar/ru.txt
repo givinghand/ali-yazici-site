@@ -677,3 +677,12 @@ y:otomatik-depo-santiye-montaji|P|Монтаж захватками с ранн�
 y:otomatik-depo-bakimi|T|Храните пусковые значения рельса, колёс и вибрации как эталон.
 y:otomatik-depo-bakimi|O|В договоре разделяйте время реакции и время ремонта.
 y:otomatik-depo-bakimi|P|Замена приводов и управления вместо демонтажа сохраняет металл.
+y:otomatik-depo-ihalesi|T|Готовьте сравнительную таблицу до тендера и пусть все заполняют одну.
+y:otomatik-depo-ihalesi|O|Добавьте графу с ответственным по каждой статье.
+y:otomatik-depo-ihalesi|P|Оценка исключений до подписания убирает торг по допработам.
+y:otomatik-depo-tasarimi|T|Берите данные за период с пиковым сезоном, а не за неделю.
+y:otomatik-depo-tasarimi|O|Держите каждое допущение с источником и ответственным в одном списке.
+y:otomatik-depo-tasarimi|P|Решения по моделированию не дают купить лишние машины.
+y:depo-otomasyonunda-yeni-teknolojiler|T|Товары для испытаний выбирайте сами.
+y:depo-otomasyonunda-yeni-teknolojiler|O|Обещания экономии вносите в предложение с методом замера.
+y:depo-otomasyonunda-yeni-teknolojiler|P|Добавление роботов по мере роста снижает первые вложения.

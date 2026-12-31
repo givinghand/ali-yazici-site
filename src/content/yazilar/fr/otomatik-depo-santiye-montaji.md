@@ -23,6 +23,8 @@ Les pièces sont stockées par sous-zone de montage avec adresse ; pas de prél�
 
 Niveau et axes sont relevés avant de réceptionner le radier. L'ancienne édition FEM 9.831 donne ±10, ±15, ±20 mm selon la longueur ; précisez l'édition applicable.
 
+<div data-foto="zemin-lazer-olcumu" data-alt="Relevé laser et station totale sur le radier"></div>
+
 Détectez les armatures avant perçage, sans couper les principales. Nettoyez et serrez les ancrages chimiques selon la fiche. Remplissez sous les platines au mortier sans retrait, dans l'épaisseur admise, sans charger avant la résistance requise.
 
 <div data-foto="temel-ankraj-civatalari" data-alt="Rangées de tiges d'ancrage"></div>
@@ -30,6 +32,8 @@ Détectez les armatures avant perçage, sans couper les principales. Nettoyez et
 ## Montage racks
 
 Les racks sont souvent assemblés au sol en modules et levés au palonnier ; angle d'élingue et chaînes figurent au plan de levage. À 30–45 m, l'aplomb total ne dépasse pas 15 mm et l'axe des montants ±3 mm, module par module.
+
+<div data-foto="kaldirma-travers-halati" data-alt="Élingues sur un palonnier"></div>
 
 Boulons serrés selon la méthode approuvée et marqués. Aucune découpe sans accord du calcul.
 
@@ -68,6 +72,8 @@ Sprinklers en rack et supports sont vérifiés face à la course du mât et à l
 ## Les essais
 
 Ordre : achèvement mécanique, mise sous tension contrôlée, test E/S, validation des fonctions de sécurité, marche à vide, essais en charge. Un signal qui change à l'écran n'est pas une validation (ISO 13849-2).
+
+<div data-foto="istif-makinesi-zemin-rayi" data-alt="Rail du transstockeur dans l’allée"></div>
 
 FEM 9.222 distingue essais de fonction, de performance et de disponibilité. Débit horaire, mix, durée et imputation des arrêts vont au contrat. Aucune règle universelle de 98 % ni de durée. Testez les pannes avant la performance.
 

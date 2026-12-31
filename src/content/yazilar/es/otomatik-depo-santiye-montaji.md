@@ -23,6 +23,8 @@ Las piezas se acopian por subzona de montaje y con dirección; sin retirada libr
 
 Antes de recibir la losa se miden nivel y ejes. La edición antigua de FEM 9.831 da ±10, ±15 y ±20 mm según la longitud; indique qué edición rige.
 
+<div data-foto="zemin-lazer-olcumu" data-alt="Medición láser y estación total en la losa"></div>
+
 Escanee la armadura antes de taladrar y no corte barras principales. Limpie y apriete los anclajes químicos según ficha. Rellene bajo las placas con grout sin retracción dentro del espesor admitido y no cargue antes de la resistencia requerida.
 
 <div data-foto="temel-ankraj-civatalari" data-alt="Filas de pernos de anclaje"></div>
@@ -30,6 +32,8 @@ Escanee la armadura antes de taladrar y no corte barras principales. Limpie y ap
 ## Montaje estantería
 
 La estantería suele montarse en el suelo por módulos e izarse con balancín; ángulo de eslingas y cadenas figuran en el plan de izado. A 30–45 m el desplome total no debe pasar de 15 mm ni el eje de puntales de ±3 mm, módulo a módulo.
+
+<div data-foto="kaldirma-travers-halati" data-alt="Eslingas en un balancín"></div>
 
 Tornillos apretados con el método aprobado y marcados. Sin cortes ni taladros sin aprobación estructural.
 
@@ -68,6 +72,8 @@ Rociadores en estantería y soportes se revisan frente al recorrido del mástil 
 ## Las pruebas
 
 Orden: finalización mecánica, energizado controlado, prueba E/S, validación de funciones de seguridad, marcha en vacío y con carga. Que cambie una señal en pantalla no es validar (ISO 13849-2).
+
+<div data-foto="istif-makinesi-zemin-rayi" data-alt="Carril del transelevador en el pasillo"></div>
 
 FEM 9.222 trata función, rendimiento y disponibilidad como pruebas distintas. Capacidad por hora, mezcla, ventana e imputación de paradas van al contrato. No existe un 98 % ni duración universal. Pruebe fallos antes del rendimiento.
 

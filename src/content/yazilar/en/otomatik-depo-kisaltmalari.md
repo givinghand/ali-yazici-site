@@ -1,5 +1,5 @@
 ---
-title: "Automated warehouse abbreviations: WMS, WCS, AGV, SRM and 70 more"
+title: "Automated warehouse abbreviations: WMS, WCS, AGV, SRM and 127 terms"
 seo: "AS/RS abbreviations glossary"
 description: "Abbreviations in warehouse automation bids and specifications: a searchable list with expansions and plain meanings."
 answer: "AS/RS is an automated storage and retrieval system. The WMS manages stock, the WCS drives equipment and the PLC controls the machine. An SRM is a stacker crane, a VLM a vertical lift module."

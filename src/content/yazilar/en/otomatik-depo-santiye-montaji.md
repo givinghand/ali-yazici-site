@@ -23,6 +23,8 @@ Parts are stacked by erection sub-zone with addresses; no free picking from the 
 
 Level and axes are surveyed before the slab is accepted. The older edition of FEM 9.831 gives ±10, ±15 and ±20 mm classes for overall slab level by length; write which edition applies.
 
+<div data-foto="zemin-lazer-olcumu" data-alt="Laser and total station survey on the slab"></div>
+
 Scan reinforcement before drilling anchors and never cut main bars. Clean holes and torque chemical anchors to the product data. Fill under base plates fully with non-shrink grout within its permitted thickness, and do not load before it reaches release strength.
 
 <div data-foto="temel-ankraj-civatalari" data-alt="Rows of anchor bolts in the foundation"></div>
@@ -30,6 +32,8 @@ Scan reinforcement before drilling anchors and never cut main bars. Clean holes 
 ## Rack erection
 
 Racks are usually assembled on the ground as modules and lifted with a spreader beam; sling angle and chain capacity are in the lift plan. At 30–45 m, total plumb deviation should not exceed 15 mm and upright axis deviation ±3 mm, measured module by module.
+
+<div data-foto="kaldirma-travers-halati" data-alt="Lifting slings on a spreader beam"></div>
 
 Bolts are tightened by the approved torque method and marked. No cutting or drilling on site without structural approval.
 
@@ -68,6 +72,8 @@ In-rack sprinkler pipes and hangers are checked against mast travel and maintena
 ## Commissioning
 
 Order: mechanical completion, controlled energising, I/O test, safety function validation, dry runs, loaded tests. A signal changing on screen is not safety validation (ISO 13849-2).
+
+<div data-foto="istif-makinesi-zemin-rayi" data-alt="Stacker crane rail along the aisle"></div>
 
 FEM 9.222 treats function, performance and availability tests as separate evidence. Put hourly throughput, product mix, test window and who owns each stop into the contract. No universal 98% requirement or test duration exists; the parties agree it. Inject faults before the performance test.
 

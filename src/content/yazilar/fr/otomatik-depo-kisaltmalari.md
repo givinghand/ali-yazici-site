@@ -1,5 +1,5 @@
 ---
-title: "Sigles de l'entrepôt automatisé : WMS, WCS, AGV, SRM et 70 autres"
+title: "Sigles de l'entrepôt automatisé : WMS, WCS, AGV, SRM et 127 termes"
 seo: "Glossaire des sigles AS/RS"
 description: "Sigles rencontrés dans les offres et cahiers des charges : liste consultable avec forme longue et sens."
 answer: "AS/RS désigne un système automatique de stockage et de déstockage. Le WMS gère le stock, le WCS pilote les équipements, l'automate la machine. SRM est le transstockeur, VLM le module vertical."

@@ -23,6 +23,8 @@ Teile werden nach Montagezonen mit Adresse gelagert; keine freie Entnahme. Eing�
 
 Vor Übernahme der Bodenplatte werden Höhe und Achsen vermessen. Die ältere Ausgabe der FEM 9.831 nennt je nach Länge ±10, ±15, ±20 mm für die Plattenhöhe; die gültige Ausgabe wird festgelegt.
 
+<div data-foto="zemin-lazer-olcumu" data-alt="Laser- und Tachymetermessung auf der Platte"></div>
+
 Vor dem Bohren Bewehrung orten, Hauptstäbe nicht durchtrennen. Verbundanker nach Produktdaten reinigen und anziehen. Fußplatten voll mit schwindfreiem Verguss im zulässigen Dickenbereich unterfüllen und erst nach Freigabefestigkeit belasten.
 
 <div data-foto="temel-ankraj-civatalari" data-alt="Reihen von Ankerschrauben im Fundament"></div>
@@ -30,6 +32,8 @@ Vor dem Bohren Bewehrung orten, Hauptstäbe nicht durchtrennen. Verbundanker nac
 ## Regalmontage
 
 Regale werden meist liegend als Module gebaut und mit Traverse gehoben; Anschlagwinkel und Ketten stehen im Hebeplan. Bei 30–45 m darf die Lotabweichung gesamt 15 mm und die Achsabweichung der Stützen ±3 mm nicht überschreiten, gemessen je Modul.
+
+<div data-foto="kaldirma-travers-halati" data-alt="Anschlagmittel an der Traverse"></div>
 
 Schrauben nach freigegebenem Anziehverfahren anziehen und markieren. Kein Schneiden oder Bohren ohne statische Freigabe.
 
@@ -68,6 +72,8 @@ Regalsprinkler und Aufhängungen werden gegen Mastfahrt und Wartungszugang gepr�
 ## Die Inbetriebnahme
 
 Folge: mechanische Fertigstellung, kontrolliertes Einschalten, I/O-Test, Validierung der Sicherheitsfunktionen, Leerfahrten, Lasttests. Ein Signalwechsel am Bildschirm ist keine Validierung (ISO 13849-2).
+
+<div data-foto="istif-makinesi-zemin-rayi" data-alt="Fahrschiene in der Gasse"></div>
 
 FEM 9.222 behandelt Funktions-, Leistungs- und Verfügbarkeitstest als getrennte Nachweise. Durchsatz, Artikelmix, Messfenster und Zuordnung jeder Störung gehören in den Vertrag. Eine allgemeine 98-%-Pflicht oder Testdauer gibt es nicht. Störszenarien vor dem Leistungstest prüfen.
 

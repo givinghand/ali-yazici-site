@@ -23,6 +23,8 @@ Parçalar montaj alt bölgesine göre adresli istiflenir; serbest malzeme çekim
 
 Radye teslim alınmadan kot ve aks ölçülür. FEM 9.831’in eski baskısı radye genel kotu için boya göre ±10, ±15 ve ±20 mm sınıfları verir; projede hangi baskının geçerli olduğu yazılır.
 
+<div data-foto="zemin-lazer-olcumu" data-alt="Zeminde lazer ve total station ölçümü"></div>
+
 Ankraj delmeden önce donatı taraması yapılır; ana donatı kesilmez. Kimyasal ankrajda delik temizliği ve tork değeri ürün belgesine göre uygulanır. Taban plakası altı büzülmesiz grout ile tam doldurulur; kalınlık ürünün izin verdiği aralıkta kalır ve grout yük dayanımına ulaşmadan yüklenmez.
 
 <div data-foto="temel-ankraj-civatalari" data-alt="Temelde sıralı ankraj cıvataları"></div>
@@ -30,6 +32,8 @@ Ankraj delmeden önce donatı taraması yapılır; ana donatı kesilmez. Kimyasa
 ## Raf montajı
 
 Raf çoğunlukla yerde modül olarak kurulup travers ile vinçle kaldırılır; sapan açısı ve zincir kapasitesi kaldırma planında yazar. 30–45 m yükseklikte toplam şakül sapması 15 mm’yi, dikme aks sapması ±3 mm’yi aşmamalıdır; her modülde ölçülür.
+
+<div data-foto="kaldirma-travers-halati" data-alt="Traverse bağlanan kaldırma halatları"></div>
 
 Cıvatalar onaylı tork yöntemiyle sıkılır, sıkılan cıvata işaretlenir. Sahada statik onayı olmadan kesme ve delme yapılmaz.
 
@@ -68,6 +72,8 @@ Raf içi sprinkler boruları ve askıları, mast hareket alanı ve bakım erişi
 ## Devreye alma
 
 Sıra: mekanik tamamlanma, kontrollü enerji verme, giriş çıkış sinyal testi, emniyet fonksiyonlarının doğrulanması, boşta hareket, yüklü test. Ekranda sinyalin değişmesi emniyet doğrulaması sayılmaz (ISO 13849-2).
+
+<div data-foto="istif-makinesi-zemin-rayi" data-alt="Koridor boyunca istif makinesi rayı"></div>
 
 FEM 9.222 fonksiyon, performans ve kullanılabilirlik testlerini ayrı kanıt sayar. Saatlik kapasite, ürün karışımı, ölçüm süresi ve duruşun kime yazılacağı sözleşmede yazılır. Standartlarda her depo için geçerli tek bir %98 şartı ya da test süresi yoktur; taraflar belirler. Arıza senaryoları performans testinden önce denenir.
 

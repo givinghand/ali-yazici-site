@@ -1,5 +1,5 @@
 ---
-title: "Abkürzungen im Automatiklager: WMS, WCS, AGV, SRM und 70 weitere"
+title: "Abkürzungen im Automatiklager: WMS, WCS, AGV, SRM und 127 Begriffe"
 seo: "AS/RS-Abkürzungsverzeichnis"
 description: "Abkürzungen aus Angeboten und Lastenheften der Lagerautomation: durchsuchbare Liste mit Langform und Bedeutung."
 answer: "AS/RS ist ein automatisches Lager- und Entnahmesystem. Das WMS verwaltet Bestände, das WCS steuert die Geräte, die SPS die Maschine. SRM ist das Regalbediengerät, VLM der Vertikallift."

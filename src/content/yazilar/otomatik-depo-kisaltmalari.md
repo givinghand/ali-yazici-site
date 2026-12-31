@@ -1,6 +1,6 @@
 ---
-title: "Otomatik depo kısaltmaları: WMS, WCS, AGV, SRM ve 70'ten fazlası"
-seo: "AS/RS kısaltmaları sözlüğü"
+title: "Otomatik depo kısaltmaları: WMS, WCS, AGV, SRM ve 127 terim"
+seo: "AS/RS terim ve kısaltma sözlüğü"
 description: "Depo otomasyonu şartname ve tekliflerinde geçen kısaltmalar: açılımı ve sade Türkçe karşılığıyla aranabilir liste."
 answer: "AS/RS otomatik depolama ve geri alma sistemidir. WMS stoku yönetir, WCS ekipmanı sürer, PLC makineyi kumanda eder. SRM istif makinesi, VLM dikey depolama asansörüdür."
 date: 2026-12-31

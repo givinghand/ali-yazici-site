@@ -1,5 +1,5 @@
 ---
-title: "Siglas del almacén automático: WMS, WCS, AGV, SRM y 70 más"
+title: "Siglas del almacén automático: WMS, WCS, AGV, SRM y 127 términos"
 seo: "Glosario de siglas AS/RS"
 description: "Siglas de ofertas y pliegos de automatización: lista con buscador, forma larga y significado."
 answer: "AS/RS es un sistema automático de almacenaje y recuperación. El WMS gestiona el stock, el WCS mueve los equipos, el PLC manda la máquina. SRM es el transelevador y VLM el módulo vertical."

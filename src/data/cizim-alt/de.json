@@ -354,5 +354,8 @@
  "estop": "Sicherheitsfunktionen: Not-Halt, Stoppt die Bewegung auf Druck, LOTO, Energie sperren und kennzeichnen, Watchdog, Erkennt eine stumme Steuerung, Handshake, Zwei Maschinen bestätigen die Übergabe",
  "ip": "Feldelektronik: PROFINET, Industrielles Ethernet, IP67, Staubdicht, kurz tauchfest, ZPA, Berührungsloses Stauen in Zonen, LPN, Etikettnummer der Ladeeinheit",
  "fem": "Lagernormen: FEM, Regeln für Förder- und Lagertechnik, EN 15620, Regaltoleranzen und Freimaße, DIN 15185, Schmalgang: Boden und Betrieb, EN 1090, Konformität im Stahlbau",
- "yangin": "Brandschutz im Lager: ESFR, Schnell löschende Deckensprinkler, VESDA, Ansaugrauchmelder, NFPA 13, Norm für Sprinklerplanung, FM Global, Merkblätter des Versicherers"
+ "yangin": "Brandschutz im Lager: ESFR, Schnell löschende Deckensprinkler, VESDA, Ansaugrauchmelder, NFPA 13, Norm für Sprinklerplanung, FM Global, Merkblätter des Versicherers",
+ "galvaniz": "Verzinkung: HDG, Tauchen in flüssiges Zink, Weißrost, Weißer Belag auf neuem Zink, Säureaustritt, Säureflecken aus Spalten, Sweepen, Leichtes Strahlen vor Farbe",
+ "kaynak": "Schweißqualität: WPS, Schriftliche Schweißanweisung, ISO 3834, Qualitätsanforderungen beim Schweißen, WEZ, Wärmeeinflusszone, ZfP, Prüfen ohne Zerstören",
+ "bulon": "Stahlverbindungen und Qualität: DTI, Scheibe zeigt Vorspannung, Gleitfest, Verbindung ohne Schlupf, Überhöhung, Längskrümmung eines Profils, 3.1, Werkszeugnis des Herstellers"
 }

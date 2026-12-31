@@ -314,3 +314,6 @@ estop: Not-Halt ; Stoppt die Bewegung auf Druck ; LOTO ; Energie sperren und ken
 ip: PROFINET ; Industrielles Ethernet ; IP67 ; Staubdicht, kurz tauchfest ; ZPA ; Berührungsloses Stauen in Zonen ; LPN ; Etikettnummer der Ladeeinheit ; Schutzart zum Ort wählen ; Feldelektronik
 fem: FEM ; Regeln für Förder- und Lagertechnik ; EN 15620 ; Regaltoleranzen und Freimaße ; DIN 15185 ; Schmalgang: Boden und Betrieb ; EN 1090 ; Konformität im Stahlbau ; Ausgabejahr in den Vertrag ; Lagernormen
 yangin: ESFR ; Schnell löschende Deckensprinkler ; VESDA ; Ansaugrauchmelder ; NFPA 13 ; Norm für Sprinklerplanung ; FM Global ; Merkblätter des Versicherers ; Brandkonzept vor dem Layout ; Brandschutz im Lager
+galvaniz: HDG ; Tauchen in flüssiges Zink ; Weißrost ; Weißer Belag auf neuem Zink ; Säureaustritt ; Säureflecken aus Spalten ; Sweepen ; Leichtes Strahlen vor Farbe ; Entlüftungslöcher einplanen ; Verzinkung
+kaynak: WPS ; Schriftliche Schweißanweisung ; ISO 3834 ; Qualitätsanforderungen beim Schweißen ; WEZ ; Wärmeeinflusszone ; ZfP ; Prüfen ohne Zerstören ; Nur freigegebene Parameter ; Schweißqualität
+bulon: DTI ; Scheibe zeigt Vorspannung ; Gleitfest ; Verbindung ohne Schlupf ; Überhöhung ; Längskrümmung eines Profils ; 3.1 ; Werkszeugnis des Herstellers ; Zeugnis passt zur Schmelzennummer ; Stahlverbindungen und Qualität

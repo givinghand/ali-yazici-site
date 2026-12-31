@@ -363,3 +363,6 @@ estop: e-stop loto watchdog handshake
 ip: profinet ip67 zpa lpn
 fem: fem en-15620 din-15185 en-1090
 yangin: esfr vesda nfpa-13 fm-global
+galvaniz: hdg white-rust acid-weeping sweep-blasting
+kaynak: wps iso-3834 haz ndt
+bulon: dti slip-critical camber en-10204-3-1

@@ -1,0 +1,936 @@
+@hdg
+tr
+U Kaplama kalınlığı çelik kalınlığına göre değişir ve ölçüm cihazıyla kontrol edilir. Kapalı profiller için delik tasarımı şarttır.
+N Parça boyunu galvaniz kazanına göre tasarlayın.
+N Kalınlığı teslimde ölçün.
+N Taşımada ahşap takozla ayırın.
+H Galvanizden sonra kaynak ve delik açmak.
+O Hasarlı yer çinkoca zengin boyayla onarılır.
+T Uzun ömür boya bakımını ortadan kaldırır.
+Q Kaç mikron? | Kalınlığa göre çoğunlukla 55–85 mikron.
+Q Boya gerekir mi? | Kuru iç ortamda çoğu kez gerekmez.
+S Kurabiyeyi çikolataya batırmak gibi: her yeri kaplanır ama boşluk varsa içi de dolar.
+en
+U Coating thickness depends on steel thickness and is checked with a gauge. Hollow sections need designed holes.
+N Size parts for the bath.
+N Measure thickness at handover.
+N Separate with timber in transport.
+H Welding or drilling after galvanizing.
+O Repair damage with zinc-rich paint.
+T Long life removes repainting.
+Q How many microns? | Often 55–85 by steel thickness.
+Q Paint needed? | Often not in dry indoor use.
+S Like dipping a biscuit in chocolate: every face is covered, and any gap fills too.
+de
+U Die Schichtdicke hängt von der Stahldicke ab und wird gemessen. Hohlprofile brauchen Löcher.
+N Teile nach Badgröße planen.
+N Dicke bei Abnahme messen.
+N Mit Holz getrennt transportieren.
+H Nachträglich schweißen oder bohren.
+O Schäden mit Zinkstaubfarbe ausbessern.
+T Lange Lebensdauer spart Anstriche.
+Q Wie viele µm? | Meist 55–85.
+Q Farbe nötig? | Innen trocken oft nicht.
+S Wie ein Keks in Schokolade: alles bedeckt, auch Hohlräume.
+fr
+U L'épaisseur dépend de celle de l'acier et se mesure. Les profils creux demandent des trous.
+N Dimensionnez selon le bain.
+N Mesurez à la réception.
+N Calez avec du bois au transport.
+H Souder ou percer après.
+O Réparez à la peinture riche en zinc.
+T La longévité évite la peinture.
+Q Combien de microns ? | Souvent 55 à 85.
+Q Peinture ? | Souvent inutile en intérieur sec.
+S Comme un biscuit trempé dans le chocolat.
+es
+U El espesor depende del del acero y se mide. Los perfiles huecos requieren agujeros.
+N Piezas a medida de la cuba.
+N Mida al recibir.
+N Separe con madera.
+H Soldar o taladrar después.
+O Repare con pintura rica en zinc.
+T Larga vida sin repintar.
+Q ¿Cuántas micras? | A menudo 55–85.
+Q ¿Pintura? | En interior seco, a menudo no.
+S Como bañar una galleta en chocolate.
+ar
+U تعتمد سماكة الطلاء على سماكة الفولاذ وتقاس بجهاز، والمقاطع المجوفة تحتاج فتحات.
+N صمم القطع حسب حوض الغلفنة.
+N قس السماكة عند الاستلام.
+N افصل بالخشب أثناء النقل.
+H اللحام أو الثقب بعد الغلفنة.
+O يصلح التلف بدهان غني بالزنك.
+T طول العمر يغني عن إعادة الدهان.
+Q كم ميكرون؟ | غالبًا 55–85.
+Q هل يلزم دهان؟ | غالبًا لا في الداخل الجاف.
+S مثل غمس البسكويت في الشوكولاتة: يغطي كل وجه ويملأ الفراغ.
+ru
+U Толщина зависит от толщины стали и проверяется прибором. Замкнутым профилям нужны отверстия.
+N Размеры — под ванну.
+N Замеряйте при приёмке.
+N Перекладывайте деревом.
+H Варить или сверлить после.
+O Повреждения — цинконаполненной краской.
+T Долгий срок избавляет от покраски.
+Q Сколько мкм? | Часто 55–85.
+Q Нужна ли краска? | В сухом помещении часто нет.
+S Как печенье в шоколаде: покрыто всё, и щели тоже.
+@white-rust
+tr
+U Çinko henüz koruyucu tabakasını oluşturmadan yoğuşma alırsa beyaz tuzlar oluşur. Hafifse fırçalanır, ağırsa kaplama kalınlığı ölçülür.
+N Parçaları aralıklı ve eğimli istifleyin.
+N Üstünü havalanacak şekilde örtün.
+N Teslimde yüzeyi fotoğraflayın.
+H Naylonla sımsıkı sarmak.
+O Hasar tutanağı nakliye belgesine eklenir.
+T Doğru istif yeniden galvaniz bedelini önler.
+Q Kırmızı pas mı olur? | Hayır, önce çinko etkilenir.
+Q Kaplama biter mi? | Ağır durumda incelir, ölçülür.
+S Islak çamaşırı torbada bırakınca koku yapması gibi.
+en
+U Before zinc forms its protective layer, condensation makes white salts. Light cases are brushed; heavy ones need thickness checks.
+N Stack spaced and sloped.
+N Cover so air can pass.
+N Photograph surfaces on delivery.
+H Wrapping tight in plastic.
+O Attach damage notes to delivery papers.
+T Good stacking avoids regalvanizing.
+Q Is it red rust? | No, zinc is attacked first.
+Q Is the coating lost? | In heavy cases it thins; measure.
+S Like wet laundry left in a bag.
+de
+U Vor Bildung der Schutzschicht entstehen durch Kondensat Salze. Leicht abbürsten, stark: Schichtdicke messen.
+N Mit Abstand und Gefälle stapeln.
+N Luftig abdecken.
+N Oberfläche bei Lieferung fotografieren.
+H Dicht in Folie wickeln.
+O Schaden zum Lieferschein.
+T Richtiges Lagern spart Nachverzinken.
+Q Roter Rost? | Nein, zuerst leidet das Zink.
+Q Schicht weg? | Bei starkem Befall dünner.
+S Wie nasse Wäsche im Sack.
+fr
+U Avant la couche protectrice, la condensation forme des sels. Léger : brosser ; fort : mesurer.
+N Empilez espacé et incliné.
+N Bâchez en laissant l'air.
+N Photographiez à la livraison.
+H Emballer serré en plastique.
+O Joignez le constat au bon.
+T Un bon stockage évite la reprise.
+Q Rouille rouge ? | Non, le zinc d'abord.
+Q Couche perdue ? | Amincie si forte.
+S Comme du linge mouillé laissé dans un sac.
+es
+U Antes de la capa protectora, la condensación forma sales. Leve: cepillar; grave: medir.
+N Apile separado e inclinado.
+N Cubra dejando ventilar.
+N Fotografíe al recibir.
+H Envolver apretado en plástico.
+O Acta junto al albarán.
+T Buen apilado evita regalvanizar.
+Q ¿Es óxido rojo? | No, primero el zinc.
+Q ¿Se pierde la capa? | Si es grave, adelgaza.
+S Como ropa mojada en una bolsa.
+ar
+U قبل تكون الطبقة الواقية يصنع التكاثف أملاحًا بيضاء، فالخفيف يفرك والشديد تقاس سماكته.
+N رص بمسافات وميل.
+N غط مع ترك التهوية.
+N صور السطح عند الاستلام.
+H لفها بإحكام بالنايلون.
+O يرفق محضر الضرر بسند النقل.
+T الرص الصحيح يمنع إعادة الغلفنة.
+Q هل هو صدأ أحمر؟ | لا، يتأثر الزنك أولًا.
+Q هل يزول الطلاء؟ | يرق في الحالات الشديدة.
+S مثل غسيل مبلل متروك في كيس.
+ru
+U До защитного слоя конденсат образует соли. Лёгкий счищают, сильный — меряют покрытие.
+N Укладывайте с зазором и уклоном.
+N Накрывайте с проветриванием.
+N Фотографируйте при приёмке.
+H Плотно оборачивать плёнкой.
+O Акт приложите к накладной.
+T Правильное хранение избавляет от переделки.
+Q Это красная ржавчина? | Нет, сначала страдает цинк.
+Q Покрытие пропадает? | При сильном — тоньше.
+S Как мокрое бельё в пакете.
+@acid-weeping
+tr
+U Dar aralıkta kalan asit çinkoyla kaplanamaz; haftalar sonra kahverengi akıntı yapar. Sorun tasarımda çözülür.
+N Üst üste levhaları tasarımda azaltın.
+N Galvanizciden tasarım görüşü alın.
+N Sızan yeri temizleyip onarın.
+H Aralıklı kaynakla bindirme yapmak.
+O Leke fotoğrafı ve konum kaydedilir.
+T Detayı baştan düzeltmek sahada onarımı önler.
+Q Kaplama kötü mü? | Genelde sebep detaydır.
+Q Kendiliğinden geçer mi? | Geçmez, onarım ister.
+S Demliğin kulbunda kalan suyun sonradan damlaması gibi.
+en
+U Acid in a tight gap cannot be coated and weeps brown weeks later. It is solved in design.
+N Reduce lapped plates.
+N Ask the galvanizer to review.
+N Clean and repair the spot.
+H Stitch welding overlapped plates.
+O Record stain photo and location.
+T Fixing the detail early avoids site repair.
+Q Is the coating bad? | Usually the detail is the cause.
+Q Does it stop by itself? | No, it needs repair.
+S Like water left in a teapot handle dripping later.
+de
+U Im engen Spalt entsteht keine Zinkschicht; Wochen später laufen braune Spuren. Lösung in der Konstruktion.
+N Überlappungen reduzieren.
+N Verzinker prüfen lassen.
+N Stelle reinigen und ausbessern.
+H Unterbrochene Naht an Überlappungen.
+O Foto und Lage notieren.
+T Früh korrigiertes Detail spart Reparatur.
+Q Schicht schlecht? | Meist ist es das Detail.
+Q Hört es auf? | Nein.
+S Wie Wasser aus dem Kannengriff.
+fr
+U Dans un jeu serré, pas de zinc ; des coulures apparaissent des semaines après.
+N Réduisez les recouvrements.
+N Faites relire par le galvanisateur.
+N Nettoyez et réparez.
+H Soudure discontinue sur recouvrement.
+O Notez photo et position.
+T Corriger le détail tôt évite les réparations.
+Q Mauvais revêtement ? | Souvent le détail.
+Q Cela cesse ? | Non.
+S Comme l'eau restée dans l'anse d'une théière.
+es
+U En rendijas estrechas no hay zinc; semanas después escurre marrón.
+N Reduzca solapes.
+N Pida revisión al galvanizador.
+N Limpie y repare.
+H Soldadura discontinua en solapes.
+O Anote foto y posición.
+T Corregir el detalle evita reparar en obra.
+Q ¿Mal recubrimiento? | Suele ser el detalle.
+Q ¿Para solo? | No.
+S Como el agua que gotea del asa de la tetera.
+ar
+U لا يتكون الزنك في الفراغ الضيق، فيسيل بعد أسابيع، والحل في التصميم.
+N قلل الألواح المتراكبة.
+N استشر شركة الغلفنة في التصميم.
+N نظف الموضع وأصلحه.
+H لحام متقطع على التراكب.
+O تسجل الصورة والموقع.
+T تصحيح التفصيل مبكرًا يمنع الإصلاح في الموقع.
+Q هل الطلاء سيئ؟ | غالبًا السبب التفصيل.
+Q هل يتوقف وحده؟ | لا.
+S مثل ماء محبوس في مقبض الإبريق يقطر لاحقًا.
+ru
+U В узкой щели цинк не ложится; через недели идут бурые следы.
+N Меньше нахлёстов.
+N Покажите узел цинковщику.
+N Очистить и отремонтировать.
+H Прерывистый шов по нахлёсту.
+O Фото и место — в журнал.
+T Исправленный заранее узел избавляет от ремонта.
+Q Плохое покрытие? | Обычно виноват узел.
+Q Само пройдёт? | Нет.
+S Как вода из ручки чайника, капающая позже.
+@sweep-blasting
+tr
+U İnce aşındırıcıyla yüzey matlaştırılır, çinko tabakası korunur. Ardından boya kısa sürede uygulanır.
+N Deneme parçasıyla ayarlayın.
+N Boyayı aynı gün atın.
+N Kalınlığı önce ve sonra ölçün.
+H Galvanizi normal kumlamayla sökmek.
+O Yüzey hazırlığı raporlanır.
+T Doğru hazırlık boya dökülmesini ve yeniden işi önler.
+Q Neden gerekir? | Parlak çinkoya boya zayıf tutunur.
+Q Kim yapar? | Boya uygulayıcısı.
+S Boyadan önce duvarı hafif zımparalamak gibi.
+en
+U Fine abrasive dulls the surface while keeping the zinc. Paint follows soon.
+N Tune on a test piece.
+N Paint the same day.
+N Measure thickness before and after.
+H Blasting galvanizing like bare steel.
+O Report surface preparation.
+T Good preparation avoids peeling and rework.
+Q Why needed? | Paint grips poorly on bright zinc.
+Q Who does it? | The paint applicator.
+S Like lightly sanding a wall before painting.
+de
+U Feines Strahlmittel mattiert, die Zinkschicht bleibt. Danach bald beschichten.
+N An Probestück einstellen.
+N Am selben Tag lackieren.
+N Dicke vorher und nachher messen.
+H Zink wie Rohstahl strahlen.
+O Vorbereitung dokumentieren.
+T Gute Vorbereitung verhindert Abplatzen.
+Q Warum? | Auf blankem Zink haftet Farbe schlecht.
+Q Wer? | Der Beschichter.
+S Wie die Wand vor dem Streichen leicht anschleifen.
+fr
+U Un abrasif fin matifie sans enlever le zinc ; peindre vite ensuite.
+N Réglez sur un témoin.
+N Peignez le jour même.
+N Mesurez avant et après.
+H Sabler comme de l'acier nu.
+O Consignez la préparation.
+T Bonne préparation, pas d'écaillage.
+Q Pourquoi ? | La peinture tient mal sur zinc brillant.
+Q Qui ? | Le peintre industriel.
+S Comme poncer un mur avant de peindre.
+es
+U Un abrasivo fino matiza sin quitar zinc; pinte pronto.
+N Ajuste con probeta.
+N Pinte el mismo día.
+N Mida antes y después.
+H Chorrear como acero desnudo.
+O Registre la preparación.
+T Buena preparación evita desconchados.
+Q ¿Por qué? | La pintura agarra mal en zinc brillante.
+Q ¿Quién? | El pintor industrial.
+S Como lijar la pared antes de pintar.
+ar
+U مادة سفع ناعمة تطفئ لمعان السطح دون إزالة الزنك، ثم يدهن سريعًا.
+N اضبط على قطعة تجريبية.
+N ادهن في اليوم نفسه.
+N قس السماكة قبل وبعد.
+H سفع الغلفنة كالفولاذ العاري.
+O يوثق تحضير السطح.
+T التحضير الجيد يمنع التقشر.
+Q لماذا؟ | الدهان يلتصق بضعف على الزنك اللامع.
+Q من ينفذه؟ | منفذ الدهان.
+S مثل صنفرة خفيفة للجدار قبل الدهان.
+ru
+U Мелкий абразив матирует, не снимая цинк; красят вскоре после.
+N Настройте на образце.
+N Красьте в тот же день.
+N Меряйте толщину до и после.
+H Обдувать как чёрную сталь.
+O Подготовку фиксируют.
+T Хорошая подготовка предотвращает отслоение.
+Q Зачем? | На блестящем цинке краска держится плохо.
+Q Кто делает? | Маляр-антикоррозийщик.
+S Как слегка ошкурить стену перед покраской.
+@wps
+tr
+U WPS, deneme kaynağıyla doğrulanmış parametreleri verir. Kalınlık ya da malzeme aralığı dışına çıkılırsa geçerli değildir.
+N Her birleşim tipine numara verin.
+N Parametreleri resimle eşleyin.
+N Kaynakçı sertifikasını kontrol edin.
+H Ezbere ayarla kaynak yapmak.
+O Kaynak no, WPS no ve kaynakçı kayda girer.
+T İlk seferde doğru kaynak tamir ve muayene giderini azaltır.
+Q Kim onaylar? | Kaynak koordinatörü ya da yetkili kuruluş.
+Q WPQR nedir? | WPS’i doğrulayan deneme kaydıdır.
+S Yemek tarifi gibi: ölçü, sıcaklık ve süre yazılıdır.
+en
+U It gives parameters proven by a trial weld and is not valid outside its thickness or material range.
+N Number each joint type.
+N Match settings to drawings.
+N Check welder certificates.
+H Welding with remembered settings.
+O Record weld, WPS and welder numbers.
+T Right first time cuts repair and testing.
+Q Who approves? | The welding coordinator or a notified body.
+Q What is a WPQR? | The trial record behind the WPS.
+S Like a recipe: amounts, heat and time are written.
+de
+U Sie nennt durch Probeschweißung belegte Parameter und gilt nur im Dicken- und Werkstoffbereich.
+N Nahttypen nummerieren.
+N Zeichnungen zuordnen.
+N Schweißerprüfung kontrollieren.
+H Nach Gefühl einstellen.
+O Naht-, WPS- und Schweißernummer erfassen.
+T Gleich richtig spart Nacharbeit.
+Q Wer gibt frei? | Schweißaufsicht oder Stelle.
+Q Was ist WPQR? | Der Nachweis hinter der WPS.
+S Wie ein Rezept.
+fr
+U Paramètres prouvés par essai, valables dans la plage d'épaisseur et matière.
+N Numérotez les joints.
+N Reliez aux plans.
+N Vérifiez les qualifications.
+H Régler de mémoire.
+O Consignez soudure, DMOS, soudeur.
+T Bien du premier coup, moins de reprises.
+Q Qui approuve ? | Le coordonnateur ou un organisme.
+Q QMOS ? | L'essai qui justifie.
+S Comme une recette de cuisine.
+es
+U Parámetros probados por ensayo, válidos en su rango de espesor y material.
+N Numere las uniones.
+N Relacione con planos.
+N Revise certificados.
+H Soldar de memoria.
+O Registre unión, WPS y soldador.
+T Bien a la primera ahorra reparaciones.
+Q ¿Quién aprueba? | El coordinador u organismo.
+Q ¿WPQR? | El ensayo que lo respalda.
+S Como una receta.
+ar
+U يعطي معاملات ثبتت بلحام تجريبي، ولا يصلح خارج مدى السماكة والمادة.
+N رقم كل نوع وصلة.
+N اربط المعاملات بالرسومات.
+N تحقق من شهادة اللحام.
+H اللحام بضبط من الذاكرة.
+O يسجل رقم اللحام والإجراء واللحام.
+T الصحة من أول مرة تقلل الإصلاح والفحص.
+Q من يعتمده؟ | منسق اللحام أو جهة مخولة.
+Q ما WPQR؟ | سجل التجربة التي تثبته.
+S مثل وصفة طعام بمقادير وحرارة ووقت.
+ru
+U Режимы подтверждены пробным швом и действуют только в своих толщинах и материалах.
+N Нумеруйте типы соединений.
+N Свяжите с чертежами.
+N Проверьте аттестацию.
+H Варить по памяти.
+O Записывайте шов, WPS и сварщика.
+T С первого раза — меньше ремонта.
+Q Кто утверждает? | Координатор или орган.
+Q Что такое WPQR? | Отчёт испытаний.
+S Как рецепт: всё записано.
+@iso-3834
+tr
+U Standart personel, ekipman, sarf, prosedür ve kayıt şartlarını verir. Kapsamlı, standart ve temel seviyeleri vardır.
+N Geçerlilik tarihini kontrol edin.
+N Kaynak koordinatörünü isteyin.
+N Alt yükleniciyi de sorun.
+H Belgeyi kaynakçı sertifikası sanmak.
+O Sertifika kopyası satın alma dosyasına konur.
+T Oturmuş kalite sistemi tamir ve gecikmeyi azaltır.
+Q ISO 9001 yetmez mi? | Kaynağa özel şartları içermez.
+Q EN 1090 ile ilişkisi? | Üretim kontrolünde birlikte kullanılır.
+S Ehliyetli şoför yetmez, aracın muayenesi de olmalı gibi.
+en
+U It sets requirements for staff, equipment, consumables, procedures and records, at comprehensive, standard or basic level.
+N Check validity.
+N Ask for the welding coordinator.
+N Cover subcontractors too.
+H Taking it for a welder certificate.
+O File a copy with the purchase.
+T A settled system cuts repair and delay.
+Q Is ISO 9001 enough? | It lacks welding-specific rules.
+Q Link to EN 1090? | Used together in production control.
+S A licensed driver is not enough; the vehicle must pass too.
+de
+U Anforderungen an Personal, Geräte, Zusätze, Anweisungen und Nachweise in drei Stufen.
+N Gültigkeit prüfen.
+N Schweißaufsicht benennen lassen.
+N Unterlieferanten einbeziehen.
+H Als Schweißerzeugnis missverstehen.
+O Kopie zur Bestellung.
+T Gutes System spart Nacharbeit.
+Q Reicht ISO 9001? | Ohne Schweißspezifika.
+Q Bezug zu EN 1090? | Gemeinsam in der WPK.
+S Führerschein allein reicht nicht, das Auto braucht TÜV.
+fr
+U Personnel, matériel, consommables, procédures et enregistrements, à trois niveaux.
+N Vérifiez la validité.
+N Coordonnateur désigné.
+N Incluez les sous-traitants.
+H La prendre pour une qualification de soudeur.
+O Copie au dossier d'achat.
+T Un système solide réduit reprises et retards.
+Q ISO 9001 suffit ? | Pas de règles de soudage.
+Q Lien avec EN 1090 ? | Utilisés ensemble.
+S Le permis ne suffit pas, le véhicule doit être contrôlé.
+es
+U Personal, equipos, consumibles, procedimientos y registros, en tres niveles.
+N Revise vigencia.
+N Pida coordinador.
+N Incluya subcontratas.
+H Confundirlo con carné de soldador.
+O Copia al expediente de compra.
+T Un sistema asentado reduce retrasos.
+Q ¿Basta ISO 9001? | No cubre la soldadura.
+Q ¿Con EN 1090? | Se usan juntos.
+S No basta el carné; el vehículo también se revisa.
+ar
+U يحدد متطلبات العاملين والمعدات والمستهلكات والإجراءات والسجلات بثلاثة مستويات.
+N تحقق من الصلاحية.
+N اطلب منسق اللحام.
+N اشمل المقاولين من الباطن.
+H ظنها شهادة لحام.
+O تحفظ نسخة في ملف الشراء.
+T النظام المستقر يقلل الإصلاح والتأخير.
+Q هل يكفي ISO 9001؟ | لا يشمل شروط اللحام.
+Q علاقته بـ EN 1090؟ | يستعملان معًا.
+S مثل أن رخصة السائق لا تكفي دون فحص المركبة.
+ru
+U Требования к персоналу, оборудованию, материалам, процедурам и записям, три уровня.
+N Проверьте срок.
+N Назначен ли координатор.
+N Учтите субподрядчиков.
+H Принимать за удостоверение сварщика.
+O Копия — в дело закупки.
+T Отлаженная система сокращает переделки.
+Q Мало ISO 9001? | Нет сварочных требований.
+Q Связь с EN 1090? | Применяют вместе.
+S Мало прав у водителя, машина тоже проходит осмотр.
+@haz
+tr
+U Bölge sertleşebilir ya da zayıflayabilir; çatlak çoğu kez burada başlar. Ön ısıtma ve soğuma hızı önemlidir.
+N WPS’teki ısı girdisine uyun.
+N Kalın parçada ön ısıtma yapın.
+N Muayenede kaynak kenarına da bakın.
+H Yalnız kaynak dikişine bakmak.
+O Isı girdisi kayıtlarda izlenir.
+T Doğru parametre çatlak tamirini önler.
+Q Erimiş mi? | Hayır, yalnız ısınmıştır.
+Q Gözle görülür mü? | Renk değişimi ipucudur, kesin değildir.
+S Ütünün bastığı yerin çevresinde parlayan kumaş gibi.
+en
+U The zone can harden or weaken and cracks often start here. Preheat and cooling rate matter.
+N Follow the WPS heat input.
+N Preheat thick parts.
+N Inspect the weld toe too.
+H Looking only at the bead.
+O Track heat input in records.
+T Right settings avoid crack repair.
+Q Did it melt? | No, it was only heated.
+Q Visible? | Colour is a hint, not proof.
+S Like the shiny fabric around where an iron sat.
+de
+U Sie kann aufhärten oder schwächen; Risse beginnen oft hier. Vorwärmen und Abkühlen zählen.
+N Wärmeeintrag der WPS einhalten.
+N Dickes vorwärmen.
+N Auch den Nahtübergang prüfen.
+H Nur die Naht ansehen.
+O Wärmeeintrag dokumentieren.
+T Richtige Werte sparen Reparaturen.
+Q Geschmolzen? | Nein.
+Q Sichtbar? | Anlauffarben sind nur Hinweis.
+S Wie der glänzende Rand um das Bügeleisen.
+fr
+U Elle peut durcir ou s'affaiblir ; les fissures y naissent souvent.
+N Respectez l'énergie du DMOS.
+N Préchauffez l'épais.
+N Contrôlez aussi le pied du cordon.
+H Ne regarder que le cordon.
+O Suivez l'énergie.
+T Bons réglages, pas de reprises.
+Q Fondue ? | Non.
+Q Visible ? | La couleur n'est qu'un indice.
+S Comme le tissu lustré autour d'un fer.
+es
+U Puede endurecer o debilitarse; las grietas suelen nacer ahí.
+N Respete el aporte de la WPS.
+N Precaliente lo grueso.
+N Revise también el pie del cordón.
+H Mirar solo el cordón.
+O Registre el aporte.
+T Buenos parámetros evitan reparar.
+Q ¿Fundió? | No.
+Q ¿Se ve? | El color es solo pista.
+S Como el brillo alrededor de la plancha.
+ar
+U قد تتصلد أو تضعف، وكثيرًا ما يبدأ الشق فيها، ويهم التسخين المسبق وسرعة التبريد.
+N التزم بحرارة WPS.
+N سخن القطع السميكة مسبقًا.
+N افحص حافة اللحام أيضًا.
+H النظر إلى خط اللحام فقط.
+O تتبع الحرارة في السجلات.
+T المعاملات الصحيحة تمنع إصلاح الشقوق.
+Q هل انصهرت؟ | لا.
+Q هل ترى؟ | اللون مؤشر لا دليل.
+S مثل لمعان القماش حول موضع المكواة.
+ru
+U Может закалиться или ослабнуть; трещины часто начинаются здесь.
+N Соблюдайте тепловложение WPS.
+N Толстое подогревайте.
+N Проверяйте и край шва.
+H Смотреть только на валик.
+O Фиксируйте тепловложение.
+T Верные режимы избавляют от ремонта.
+Q Плавилась? | Нет.
+Q Видна? | Цвет — лишь подсказка.
+S Как блестящий ореол вокруг утюга.
+@ndt
+tr
+U Gözle muayene, penetrant, manyetik parçacık, ultrasonik ve radyografi kullanılır. Yöntem kusur tipine ve kalınlığa göre seçilir.
+N Önce gözle muayene yapın.
+N Muayeneci belgesini isteyin.
+N Red edilen yeri işaretleyip tekrar test edin.
+H Muayeneyi boyadan sonraya bırakmak.
+O Rapor kaynak numarasına bağlanır.
+T Atölyede bulunan kusur sahada sökümü önler.
+Q Her kaynak test edilir mi? | Oran sınıfa ve sözleşmeye bağlıdır.
+Q UT ile RT farkı? | Ses dalgası ve ışın kullanır.
+S Karpuzu kesmeden tıklayıp anlamak gibi.
+en
+U Visual, penetrant, magnetic particle, ultrasonic and radiographic methods are chosen by flaw type and thickness.
+N Start with visual checks.
+N Require inspector certificates.
+N Mark and retest rejects.
+H Testing after painting.
+O Tie reports to weld numbers.
+T Faults found in the shop avoid site removal.
+Q Every weld? | The rate depends on class and contract.
+Q UT versus RT? | Sound waves versus radiation.
+S Like tapping a watermelon to judge it without cutting.
+de
+U Sicht-, Eindring-, Magnetpulver-, Ultraschall- und Durchstrahlungsprüfung je nach Fehlerart und Dicke.
+N Mit Sichtprüfung beginnen.
+N Prüferzertifikate verlangen.
+N Mängel markieren und nachprüfen.
+H Erst nach dem Lackieren prüfen.
+O Berichte an Nahtnummern binden.
+T Fehler in der Werkstatt ersparen Demontage.
+Q Jede Naht? | Je nach Klasse.
+Q UT und RT? | Schall oder Strahlung.
+S Wie die Melone anklopfen statt aufschneiden.
+fr
+U Visuel, ressuage, magnétoscopie, ultrasons et radio selon défaut et épaisseur.
+N Commencez par le visuel.
+N Exigez les certifications.
+N Marquez et recontrôlez.
+H Contrôler après peinture.
+O Rapports liés aux soudures.
+T Un défaut trouvé à l'atelier évite la dépose.
+Q Toutes ? | Selon classe et contrat.
+Q UT et RT ? | Ultrasons ou rayons.
+S Comme taper la pastèque sans l'ouvrir.
+es
+U Visual, líquidos, partículas, ultrasonidos y radiografía según defecto y espesor.
+N Empiece por visual.
+N Exija certificados.
+N Marque y repita.
+H Ensayar tras pintar.
+O Informes ligados a la soldadura.
+T Hallar en taller evita desmontar.
+Q ¿Todas? | Según clase y contrato.
+Q ¿UT y RT? | Sonido o radiación.
+S Como golpear la sandía sin cortarla.
+ar
+U يستعمل الفحص البصري والمخترق والمغناطيسي وفوق الصوتي والإشعاعي حسب نوع العيب والسماكة.
+N ابدأ بالفحص البصري.
+N اطلب شهادة الفاحص.
+N علم المرفوض وأعد اختباره.
+H إرجاء الفحص إلى ما بعد الدهان.
+O يربط التقرير برقم اللحام.
+T كشف العيب في الورشة يمنع الفك في الموقع.
+Q هل يفحص كل لحام؟ | النسبة حسب الفئة والعقد.
+Q ما الفرق بين UT وRT؟ | موجات صوت أو إشعاع.
+S مثل نقر البطيخة لمعرفتها دون قطعها.
+ru
+U Визуальный, капиллярный, магнитный, ультразвуковой и радиографический — по дефекту и толщине.
+N Начинайте с визуального.
+N Требуйте удостоверения.
+N Брак отмечайте и перепроверяйте.
+H Контроль после покраски.
+O Отчёты привязывайте к швам.
+T Дефект, найденный в цехе, не разбирают на площадке.
+Q Все швы? | Доля по классу и договору.
+Q UT и RT? | Звук или излучение.
+S Как простукать арбуз, не разрезая.
+@dti
+tr
+U Cıvata sıkılırken pulun kabarcıkları ezilir; kalan boşluk ön gerilmeyi gösterir. Yüksek dayanımlı birleşimlerde kullanılır.
+N Pulun yönünü doğru takın.
+N Sıkmayı yıldız sırayla yapın.
+N Örnekleme ile kontrol edin.
+H Pulu iki kez kullanmak.
+O Kontrol tutanağı bulon grubuna bağlanır.
+T Gözle görülen kontrol yeniden sıkma işini azaltır.
+Q Tork anahtarı yerine mi? | Ön gerilme için alternatif yöntemdir.
+Q Ezilmezse? | Cıvata henüz yeterince sıkılmamıştır.
+S Düdüklü tencerenin hazır olunca haber vermesi gibi.
+en
+U Tightening flattens the bumps; the remaining gap shows preload. Used in high-strength joints.
+N Fit the washer the right way.
+N Tighten in sequence.
+N Check a sample.
+H Reusing a washer.
+O Tie records to bolt groups.
+T A visible check cuts retightening.
+Q Instead of torque? | It is an alternative preload method.
+Q If not flattened? | The bolt is not tight enough.
+S Like a pressure cooker telling you it is ready.
+de
+U Beim Anziehen flachen die Noppen ab; der Restspalt zeigt die Vorspannung. Für hochfeste Verbindungen.
+N Richtig herum einbauen.
+N In Reihenfolge anziehen.
+N Stichproben prüfen.
+H Scheibe zweimal verwenden.
+O Protokoll je Schraubengruppe.
+T Sichtbare Kontrolle spart Nachziehen.
+Q Statt Drehmoment? | Alternative Methode.
+Q Nicht eingedrückt? | Zu locker.
+S Wie der Schnellkochtopf, der sich meldet.
+fr
+U Le serrage écrase les bossages ; le jeu restant indique la précharge.
+N Sens de pose correct.
+N Serrez dans l'ordre.
+N Contrôle par sondage.
+H Réutiliser la rondelle.
+O Relevés par groupe.
+T Un contrôle visible évite de resserrer.
+Q À la place du couple ? | Méthode alternative.
+Q Pas écrasée ? | Pas assez serré.
+S Comme la soupape qui siffle quand c'est prêt.
+es
+U Al apretar se aplastan; la holgura restante indica el pretensado.
+N Colóquela en su sentido.
+N Apriete en secuencia.
+N Verifique muestras.
+H Reutilizar arandela.
+O Registro por grupo.
+T Control visible evita reaprietes.
+Q ¿En vez del par? | Método alternativo.
+Q ¿Sin aplastar? | Falta apriete.
+S Como la olla a presión que avisa.
+ar
+U عند الشد تنسحق النتوءات ويبين الفراغ المتبقي مقدار الشد.
+N ركبها بالاتجاه الصحيح.
+N شد بالترتيب.
+N افحص عينة.
+H استعمال الحلقة مرتين.
+O يربط المحضر بمجموعة البراغي.
+T الفحص المرئي يقلل إعادة الشد.
+Q هل تغني عن عزم الشد؟ | طريقة بديلة.
+Q إن لم تنسحق؟ | البرغي غير مشدود كفاية.
+S مثل قدر الضغط الذي ينبهك حين يجهز.
+ru
+U При затяжке выступы сминаются; остаточный зазор показывает натяжение.
+N Ставьте нужной стороной.
+N Затягивайте по порядку.
+N Проверяйте выборочно.
+H Использовать повторно.
+O Протокол по группам болтов.
+T Видимый контроль уменьшает перезатяжку.
+Q Вместо момента? | Альтернативный метод.
+Q Не смялись? | Затянуто слабо.
+S Как скороварка, что сама сообщает о готовности.
+@slip-critical
+tr
+U Yük altında delik boşluğu kadar kayma istenmeyen yerlerde kullanılır: ray bağlantısı, yorulma ve ters yönlü yük.
+N Yüzey sınıfını resme yazın.
+N Ön gerilmeli cıvata kullanın.
+N Sıkmayı kayıt altına alın.
+H Normal sıkılmış cıvatayı yeterli saymak.
+O Yüzey hazırlığı fotoğraflanır.
+T Gevşeme ve aşınma tamiri azalır.
+Q Ray neden böyle? | İstif makinesinin gidiş dönüşü yükü ters çevirir.
+Q Kaynakla mı değiştirilir? | Proje kararıdır.
+S Mengeneyle sıkılan iki tahtanın kaymaması gibi.
+en
+U Used where hole-clearance slip is unacceptable: rail fixings, fatigue and reversing loads.
+N State the surface class on drawings.
+N Use preloaded bolts.
+N Record tightening.
+H Treating snug bolts as enough.
+O Photograph surface preparation.
+T Less loosening and wear repair.
+Q Why for rails? | Crane travel reverses the load.
+Q Replace with welding? | A design decision.
+S Like two boards held in a vice that cannot slide.
+de
+U Wo Lochspiel-Schlupf nicht zulässig ist: Schienenbefestigung, Ermüdung, Wechsellast.
+N Oberflächenklasse angeben.
+N Vorgespannte Schrauben.
+N Anziehen dokumentieren.
+H Handfest für ausreichend halten.
+O Vorbereitung fotografieren.
+T Weniger Lockern und Reparaturen.
+Q Warum an Schienen? | Die Last wechselt die Richtung.
+Q Schweißen stattdessen? | Entscheidung der Planung.
+S Wie zwei Bretter im Schraubstock.
+fr
+U Là où le jeu des trous est inadmissible : rails, fatigue, efforts alternés.
+N Classe de surface au plan.
+N Boulons précontraints.
+N Consignez le serrage.
+H Se contenter du serrage à la main.
+O Photographiez la préparation.
+T Moins de desserrage.
+Q Pourquoi aux rails ? | L'effort change de sens.
+Q Souder à la place ? | Choix d'étude.
+S Comme deux planches dans un étau.
+es
+U Donde no se admite el juego: carriles, fatiga, cargas alternas.
+N Clase de superficie en plano.
+N Tornillos pretensados.
+N Registre apriete.
+H Dar por bueno el apriete simple.
+O Fotografíe la preparación.
+T Menos aflojes.
+Q ¿Por qué en carriles? | La carga se invierte.
+Q ¿Soldar? | Lo decide el proyecto.
+S Como dos tablas en un tornillo de banco.
+ar
+U تستعمل حيث لا يقبل انزلاق خلوص الثقب: تثبيت السكك والتعب والأحمال المنعكسة.
+N اكتب فئة السطح في الرسم.
+N استعمل براغي مسبقة الشد.
+N سجل الشد.
+H عد الشد العادي كافيًا.
+O يصور تحضير السطح.
+T يقل الارتخاء وإصلاح الاهتراء.
+Q لماذا في السكك؟ | حركة الرافعة تعكس الحمل.
+Q هل يستبدل باللحام؟ | قرار تصميمي.
+S مثل لوحين في ملزمة لا ينزلقان.
+ru
+U Там, где сдвиг в зазоре недопустим: крепление рельсов, усталость, знакопеременная нагрузка.
+N Класс поверхности — на чертеже.
+N Болты с натяжением.
+N Фиксируйте затяжку.
+H Считать обычную затяжку достаточной.
+O Фотографируйте подготовку.
+T Меньше ослаблений.
+Q Почему на рельсах? | Нагрузка меняет знак.
+Q Заменить сваркой? | Решает проект.
+S Как две доски в тисках.
+@camber
+tr
+U İmalat hatası ya da taşıma camber oluşturabilir. Kirişlerde sehimi karşılamak için bilerek de verilir.
+N Toleransı resme yazın.
+N İp ya da lazerle ölçün.
+N Parçaları destekli istifleyin.
+H Eğri parçayı zorlayarak monte etmek.
+O Ölçüm değeri parça numarasıyla kaydedilir.
+T Erken ayırmak sahada düzeltme ve bekleme bedelini önler.
+Q Kamber hata mı? | Verilmişse hayır, tolerans dışıysa evet.
+Q Sweep ile farkı? | Sweep yan yöndeki eğriliktir.
+S Uzun bir tahtayı göz hizasında bakınca görülen kavis gibi.
+en
+U Fabrication or transport can cause it. It is also given on purpose to offset deflection.
+N State the tolerance.
+N Check with string or laser.
+N Stack with supports.
+H Forcing a bowed part into place.
+O Record the value with part number.
+T Early sorting avoids site correction.
+Q Is camber a fault? | Not if designed; yes if out of tolerance.
+Q Versus sweep? | Sweep is sideways bow.
+S Like the curve you see sighting along a long plank.
+de
+U Entsteht durch Fertigung oder Transport; wird auch gegen Durchbiegung vorgegeben.
+N Toleranz angeben.
+N Mit Schnur oder Laser prüfen.
+N Unterstützt lagern.
+H Krummes Teil mit Gewalt montieren.
+O Wert mit Teilenummer erfassen.
+T Früh aussortieren spart Richten.
+Q Ein Fehler? | Nur außerhalb der Toleranz.
+Q Zur seitlichen Krümmung? | Die heißt Sweep.
+S Wie der Bogen beim Blick entlang eines Bretts.
+fr
+U Fabrication ou transport la créent ; on la donne aussi contre la flèche.
+N Tolérance au plan.
+N Cordeau ou laser.
+N Stockez sur appuis.
+H Forcer une pièce courbe.
+O Notez valeur et numéro.
+T Trier tôt évite les corrections.
+Q Un défaut ? | Seulement hors tolérance.
+Q Et la flèche latérale ? | On dit sweep.
+S Comme la courbe vue en visant une planche.
+es
+U La causan fabricación o transporte; también se da contra la flecha.
+N Tolerancia en plano.
+N Cordel o láser.
+N Apile con apoyos.
+H Forzar una pieza curva.
+O Anote valor y número.
+T Separar pronto evita correcciones.
+Q ¿Es fallo? | Solo fuera de tolerancia.
+Q ¿Y la lateral? | Se llama sweep.
+S Como la curva al mirar a lo largo de una tabla.
+ar
+U قد ينتج عن التصنيع أو النقل، ويعطى عمدًا لمقاومة الترخيم.
+N اكتب التفاوت في الرسم.
+N قس بخيط أو ليزر.
+N رص على مساند.
+H تركيب القطعة المنحنية بالقوة.
+O تسجل القيمة برقم القطعة.
+T الفرز المبكر يمنع التصحيح في الموقع.
+Q هل هو عيب؟ | إن خرج عن التفاوت.
+Q وما الانحناء الجانبي؟ | يسمى sweep.
+S مثل القوس الذي تراه حين تنظر على طول لوح.
+ru
+U Возникает при изготовлении или перевозке; задают и намеренно против прогиба.
+N Допуск на чертеже.
+N Струной или лазером.
+N Складируйте на опорах.
+H Силой ставить кривую деталь.
+O Значение — с номером детали.
+T Ранний отбор избавляет от правки.
+Q Это дефект? | Если вне допуска.
+Q А боковой изгиб? | Называется sweep.
+S Как изгиб, видимый вдоль доски.
+@en-10204-3-1
+tr
+U Kimyasal bileşim ve mekanik değerler o partiden verilir. 2.2 belgesi ise parti testi içermeyebilir.
+N Siparişe 3.1 şartını yazın.
+N Gelen malzemede eşleştirin.
+N Belgeleri dijital arşivleyin.
+H Belgeyi malzemeyle eşleştirmeden dosyalamak.
+O İzlenebilirlik için döküm no parça listesine girer.
+T Yanlış kalite çeliği sahaya gitmeden yakalamak büyük söküm bedelini önler.
+Q 3.2 ile farkı? | 3.2’de bağımsız tarafın onayı da vardır.
+Q Zorunlu mu? | Sözleşme ve sınıf belirler.
+S İlaç kutusundaki parti numarasıyla raporun eşleşmesi gibi.
+en
+U Chemistry and mechanical values come from that batch; a 2.2 report may not include batch tests.
+N Write 3.1 into the order.
+N Match on receipt.
+N Archive digitally.
+H Filing without matching to material.
+O Put heat numbers in the part list.
+T Catching wrong steel early avoids costly removal.
+Q Versus 3.2? | 3.2 adds an independent party.
+Q Mandatory? | Contract and class decide.
+S Like matching a medicine’s batch number to its report.
+de
+U Chemie und Festigkeit stammen aus dieser Charge; 2.2 enthält keine Chargenprüfung.
+N 3.1 in der Bestellung fordern.
+N Beim Eingang zuordnen.
+N Digital archivieren.
+H Ohne Zuordnung abheften.
+O Schmelzen in die Stückliste.
+T Falschen Stahl früh zu finden spart Demontage.
+Q 3.2? | Zusätzlich unabhängige Stelle.
+Q Pflicht? | Nach Vertrag und Klasse.
+S Wie die Chargennummer beim Medikament.
+fr
+U Chimie et mécanique viennent du lot ; un 2.2 peut ne pas en tester.
+N Exigez le 3.1 à la commande.
+N Rapprochez à la réception.
+N Archivez.
+H Classer sans rapprocher.
+O Coulées dans la nomenclature.
+T Détecter tôt un mauvais acier évite la dépose.
+Q Et 3.2 ? | Ajoute un tiers indépendant.
+Q Obligatoire ? | Selon contrat et classe.
+S Comme le numéro de lot d'un médicament.
+es
+U Química y mecánica son de ese lote; el 2.2 puede no ensayar el lote.
+N Pida 3.1 en el pedido.
+N Cruce al recibir.
+N Archive digital.
+H Archivar sin cruzar.
+O Coladas en la lista de piezas.
+T Detectar acero erróneo evita desmontajes.
+Q ¿Frente a 3.2? | Añade un tercero.
+Q ¿Obligatorio? | Según contrato y clase.
+S Como el lote de un medicamento.
+ar
+U التركيب الكيميائي والخواص من تلك الدفعة، أما 2.2 فقد لا تشمل اختبارها.
+N اشترط 3.1 في الطلب.
+N طابق عند الاستلام.
+N احفظها رقميًا.
+H حفظ الشهادة دون مطابقة.
+O تدخل أرقام الصبات في قائمة القطع.
+T كشف الفولاذ الخطأ مبكرًا يمنع فكًا مكلفًا.
+Q ما الفرق عن 3.2؟ | فيها طرف مستقل.
+Q هل هي إلزامية؟ | يحددها العقد والفئة.
+S مثل مطابقة رقم دفعة الدواء بتقريره.
+ru
+U Химия и свойства — по этой партии; 2.2 может их не содержать.
+N Пропишите 3.1 в заказе.
+N Сверяйте при приёмке.
+N Архивируйте.
+H Подшивать без сверки.
+O Плавки — в ведомость.
+T Ранняя находка не той стали избавляет от демонтажа.
+Q Отличие от 3.2? | Там ещё независимая сторона.
+Q Обязателен? | По договору и классу.
+S Как номер серии лекарства и отчёт.

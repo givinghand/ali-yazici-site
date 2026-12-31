@@ -354,5 +354,8 @@
  "estop": "Durdurma, kilitleme ve haberleşme denetimi",
  "ip": "Ağ, koruma sınıfı ve konveyör biriktirme",
  "fem": "Makine, raf toleransı, zemin ve çelik imalatı",
- "yangin": "Söndürme, erken algılama ve sigorta kuralı"
+ "yangin": "Söndürme, erken algılama ve sigorta kuralı",
+ "galvaniz": "Galvaniz, beyaz pas, asit sızması ve boya öncesi kumlama",
+ "kaynak": "Prosedür, kalite sistemi, etkilenen bölge ve muayene",
+ "bulon": "Ön gerilme, kayma, eğrilik ve malzeme belgesi"
 }

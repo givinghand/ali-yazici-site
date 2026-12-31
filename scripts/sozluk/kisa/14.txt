@@ -1,0 +1,96 @@
+@hdg asrs/sistem hot-dip-galvanizing
+tr|HDG (sıcak daldırma galvaniz)|Çeliği erimiş çinkoya daldırarak korozyona karşı kaplama yöntemidir.|Parçada havalandırma ve akıtma deliği bırakmadan daldırtmayın.
+en|HDG (hot-dip galvanizing)|Coating steel against corrosion by dipping it in molten zinc.|Do not dip parts without vent and drain holes.
+de|HDG (Feuerverzinken)|Korrosionsschutz durch Tauchen des Stahls in flüssiges Zink.|Ohne Entlüftungs- und Ablauflöcher nicht tauchen.
+fr|HDG (galvanisation à chaud)|Protection de l'acier par immersion dans le zinc fondu.|Pas d'immersion sans évents et trous d'écoulement.
+es|HDG (galvanizado en caliente)|Protección del acero sumergiéndolo en zinc fundido.|No sumerja sin agujeros de ventilación y drenaje.
+ar|HDG (الغلفنة بالغمس الساخن)|حماية الفولاذ من الصدأ بغمسه في زنك منصهر.|لا تغمس قطعة دون فتحات تهوية وتصريف.
+ru|HDG (горячее цинкование)|Защита стали окунанием в расплавленный цинк.|Без дренажных и вентиляционных отверстий не окунайте.
+@white-rust asrs/sistem white-rust
+tr|White rust (beyaz pas)|Yeni galvanizli yüzeyde nemli ve havasız bekleyince oluşan beyaz tozlu korozyondur.|Galvanizli parçaları üst üste ıslak bırakmayın.
+en|White rust|White powdery corrosion on new galvanized steel kept damp and airless.|Do not stack wet galvanized parts.
+de|Weißrost|Weißer, pulvriger Belag auf neu verzinktem Stahl bei Nässe ohne Luft.|Verzinkte Teile nicht nass stapeln.
+fr|Rouille blanche|Corrosion blanche poudreuse sur galvanisé neuf gardé humide et sans air.|Pas d'empilage mouillé.
+es|Óxido blanco|Corrosión blanca en galvanizado nuevo guardado húmedo y sin aire.|No apile piezas mojadas.
+ar|الصدأ الأبيض|تآكل أبيض مسحوقي على الغلفنة الجديدة المحفوظة رطبة دون هواء.|لا ترص القطع المغلفنة وهي مبللة.
+ru|Белая ржавчина|Белый рыхлый налёт на новой оцинковке, лежащей во влаге без воздуха.|Не складывайте мокрые детали стопой.
+@acid-weeping asrs/sistem acid-weeping
+tr|Acid weeping (asit sızması)|Galvaniz öncesi asit banyosunda aralıklara giren sıvının sonradan pas lekesi olarak sızmasıdır.|Bindirme yüzeylerini tam kaynakla kapatın ya da açık boşluk bırakın.
+en|Acid weeping|Acid trapped in gaps during pickling that later seeps out as rust stains.|Seal-weld lapped faces or leave an open gap.
+de|Säureaustritt|Beim Beizen in Spalten eingedrungene Säure tritt später als Rostfahne aus.|Überlappungen dicht schweißen oder offen spalten.
+fr|Suintement acide|Acide piégé dans les jeux au décapage, qui ressort en traces de rouille.|Soudez étanche les recouvrements ou laissez un jeu.
+es|Exudación ácida|Ácido atrapado en rendijas durante el decapado que sale como manchas de óxido.|Suelde estanco los solapes o deje holgura.
+ar|نضح الحمض|حمض يحتبس في الفراغات أثناء التنظيف ثم يخرج لاحقًا بقعًا صدئة.|لحّم أسطح التراكب بإحكام أو اترك فراغًا مفتوحًا.
+ru|Выход кислоты|Кислота, оставшаяся в щелях после травления, выступает ржавыми потёками.|Нахлёсты заваривайте герметично или оставляйте зазор.
+@sweep-blasting asrs/sistem sweep-blasting
+tr|Sweep blasting (süpürme kumlama)|Galvanizli yüzeye boya tutunsun diye yapılan hafif ve kontrollü kumlamadır.|Kumlama basıncını yüksek tutmayın, çinkoyu sökersiniz.
+en|Sweep blasting|Light controlled blasting of galvanized steel so paint will adhere.|Keep pressure low or you strip the zinc.
+de|Sweepen (Sweep-Strahlen)|Leichtes Strahlen verzinkter Flächen, damit Farbe haftet.|Druck niedrig halten, sonst ist das Zink weg.
+fr|Sablage de balayage|Sablage léger du galvanisé pour l'accrochage de la peinture.|Pression basse, sinon le zinc part.
+es|Chorreado de barrido|Chorreado suave del galvanizado para que agarre la pintura.|Presión baja o arrancará el zinc.
+ar|السفع الخفيف|سفع خفيف مضبوط للسطح المغلفن ليلتصق الدهان.|أبقِ الضغط منخفضًا وإلا نزعت الزنك.
+ru|Свип-бластинг|Лёгкая абразивная обдувка оцинковки для сцепления краски.|Давление низкое, иначе снимете цинк.
+@wps asrs/sistem welding-procedure-specification
+tr|WPS (kaynak prosedür şartnamesi)|Bir kaynağın hangi yöntem, tel, gaz ve ayarla yapılacağını yazan onaylı belgedir.|Kaynakçının yanında güncel WPS olsun.
+en|WPS (welding procedure specification)|The approved document stating process, wire, gas and settings for a weld.|Keep the current WPS with the welder.
+de|WPS (Schweißanweisung)|Freigegebenes Dokument mit Verfahren, Draht, Gas und Einstellungen.|Aktuelle WPS beim Schweißer halten.
+fr|DMOS / WPS (mode opératoire de soudage)|Document approuvé indiquant procédé, fil, gaz et réglages.|Le DMOS à jour au poste.
+es|WPS (especificación de soldeo)|Documento aprobado con proceso, hilo, gas y parámetros.|WPS vigente junto al soldador.
+ar|WPS (إجراء اللحام)|وثيقة معتمدة تحدد طريقة اللحام والسلك والغاز والضبط.|ليكن الإجراء الحالي مع اللحام.
+ru|WPS (технологическая карта сварки)|Утверждённый документ: способ, проволока, газ и режимы.|Актуальная WPS — у сварщика.
+@iso-3834 asrs/sistem iso-3834
+tr|ISO 3834 (kaynakta kalite şartları)|Kaynaklı imalat yapan atölyenin kalite sistemini tanımlayan standarttır.|Sertifikanın hangi seviyede olduğunu sorun.
+en|ISO 3834 (welding quality requirements)|Standard defining the quality system of a welding fabricator.|Ask which level the certificate covers.
+de|ISO 3834 (Qualitätsanforderungen beim Schweißen)|Norm für das Qualitätssystem eines Schweißbetriebs.|Stufe des Zertifikats erfragen.
+fr|ISO 3834 (exigences qualité soudage)|Norme du système qualité d'un atelier de soudage.|Demandez le niveau certifié.
+es|ISO 3834 (requisitos de calidad en soldeo)|Norma del sistema de calidad de un taller de soldadura.|Pregunte el nivel certificado.
+ar|ISO 3834 (متطلبات جودة اللحام)|معيار يعرف نظام جودة ورشة اللحام.|اسأل عن مستوى الشهادة.
+ru|ISO 3834 (требования к качеству сварки)|Стандарт системы качества сварочного производства.|Уточните уровень сертификата.
+@haz asrs/sistem heat-affected-zone
+tr|HAZ (ısıdan etkilenen bölge)|Kaynakta erimeyen ama ısıyla yapısı değişen metal bölgesidir.|İnce cidarlı soğuk profilde ısı girdisini sınırlayın.
+en|HAZ (heat-affected zone)|Metal that did not melt but changed structure from welding heat.|Limit heat input on thin cold-formed sections.
+de|WEZ (Wärmeeinflusszone)|Nicht geschmolzenes, durch Schweißwärme im Gefüge verändertes Metall.|Bei dünnen Kaltprofilen Wärmeeintrag begrenzen.
+fr|ZAT (zone affectée thermiquement)|Métal non fondu dont la structure a changé sous la chaleur.|Limitez l'apport sur les profils minces.
+es|ZAT (zona afectada térmicamente)|Metal sin fundir cuya estructura cambió por el calor.|Limite el aporte en perfiles finos.
+ar|HAZ (المنطقة المتأثرة بالحرارة)|معدن لم ينصهر لكن تغيرت بنيته بحرارة اللحام.|حد من الحرارة في المقاطع الرقيقة المشكلة على البارد.
+ru|ЗТВ (зона термического влияния)|Нерасплавленный металл, изменивший структуру от нагрева.|На тонких холодногнутых профилях ограничивайте тепловложение.
+@ndt asrs/sistem non-destructive-testing
+tr|NDT (tahribatsız muayene)|Parçaya zarar vermeden kaynak ve malzemedeki kusuru bulma yöntemleridir.|Muayene oranını sözleşmeye yazın.
+en|NDT (non-destructive testing)|Methods that find flaws in welds and material without damaging them.|Write the testing rate into the contract.
+de|ZfP (zerstörungsfreie Prüfung)|Verfahren zum Auffinden von Fehlern ohne Schaden am Teil.|Prüfumfang vertraglich festlegen.
+fr|CND (contrôle non destructif)|Méthodes détectant les défauts sans abîmer la pièce.|Inscrivez le taux de contrôle.
+es|END (ensayos no destructivos)|Métodos que hallan defectos sin dañar la pieza.|Ponga el porcentaje en contrato.
+ar|NDT (الفحص غير الإتلافي)|طرق لكشف العيوب في اللحام والمادة دون إتلافها.|اكتب نسبة الفحص في العقد.
+ru|НК (неразрушающий контроль)|Методы поиска дефектов без повреждения детали.|Объём контроля запишите в договор.
+@dti asrs/sistem direct-tension-indicator
+tr|DTI (ön gerilme gösterge pulu)|Cıvata istenen ön gerilmeye gelince çıkıntıları ezilen özel puldur.|Aralığı sentille ölçmeden tamam demeyin.
+en|DTI (direct tension indicator)|A special washer whose bumps flatten when the bolt reaches preload.|Do not sign off without checking the gap with a feeler.
+de|DTI (Vorspannscheibe)|Spezialscheibe, deren Noppen bei erreichter Vorspannung eingedrückt werden.|Erst nach Fühlerlehre freigeben.
+fr|DTI (rondelle indicatrice)|Rondelle dont les bossages s'écrasent à la précharge voulue.|Contrôlez le jeu à la cale avant de valider.
+es|DTI (arandela indicadora)|Arandela cuyos resaltes se aplastan al lograr el pretensado.|No dé por bueno sin galga.
+ar|DTI (حلقة مؤشر الشد)|حلقة خاصة تنسحق نتوءاتها عند بلوغ الشد المسبق.|لا تعتمد قبل قياس الفراغ بالمقياس.
+ru|DTI (шайба-индикатор)|Шайба, выступы которой сминаются при нужном натяжении.|Не принимайте без щупа.
+@slip-critical asrs/sistem slip-critical-connection
+tr|Slip-critical (kaymaya karşı birleşim)|Yükü cıvata gövdesiyle değil, sıkma kuvvetinin oluşturduğu sürtünmeyle aktaran birleşimdir.|Temas yüzeyini boyayla kaygan bırakmayın.
+en|Slip-critical joint|A joint that carries load by friction from bolt clamping, not by the bolt shank.|Do not leave the faying surfaces slippery with paint.
+de|Gleitfeste Verbindung|Überträgt Last durch Reibung aus der Vorspannung, nicht über den Schaft.|Kontaktflächen nicht rutschig beschichten.
+fr|Assemblage sans glissement|Transmet l'effort par frottement dû au serrage, pas par la tige.|Pas de peinture glissante aux surfaces de contact.
+es|Unión sin deslizamiento|Transmite la carga por fricción del apriete, no por el vástago.|No deje las caras resbaladizas con pintura.
+ar|وصلة مانعة للانزلاق|تنقل الحمل بالاحتكاك الناتج عن شد البرغي لا بساقه.|لا تترك أسطح التماس ملساء بالدهان.
+ru|Фрикционное соединение|Передаёт нагрузку трением от натяжения, а не телом болта.|Не оставляйте контактные поверхности скользкими от краски.
+@camber asrs/sistem camber
+tr|Camber (boyuna eğrilik)|Profilin boyunca istemli ya da istemsiz oluşan hafif eğriliktir.|Ray ve direk parçalarını montajdan önce ölçün.
+en|Camber|A slight intended or unintended bow along a section.|Measure rails and mast parts before erection.
+de|Überhöhung / Krümmung|Leichte gewollte oder ungewollte Biegung längs eines Profils.|Schienen und Mastteile vor Montage messen.
+fr|Contreflèche (cambrure)|Légère courbure voulue ou non le long d'un profil.|Mesurez rails et mâts avant montage.
+es|Contraflecha (curvatura)|Ligera curvatura deseada o no a lo largo del perfil.|Mida carriles y mástiles antes del montaje.
+ar|التقوس (Camber)|انحناء خفيف مقصود أو غير مقصود على طول المقطع.|قس السكك وأجزاء السارية قبل التركيب.
+ru|Строительный подъём / выгиб|Лёгкий намеренный или случайный изгиб по длине профиля.|Замерьте рельсы и мачты до монтажа.
+@en-10204-3-1 asrs/sistem en-10204-inspection-certificate
+tr|EN 10204 3.1 (malzeme test belgesi)|Üreticinin teslim ettiği partiye ait test sonuçlarını kendi yetkili muayenecisiyle onayladığı belgedir.|Belgedeki döküm numarasını malzemede arayın.
+en|EN 10204 3.1 (inspection certificate)|A certificate where the maker’s authorised inspector confirms test results of the delivered batch.|Find the heat number on the material.
+de|EN 10204 3.1 (Abnahmeprüfzeugnis)|Zeugnis, in dem der befugte Prüfer des Herstellers Ergebnisse der Lieferung bestätigt.|Schmelzennummer am Material suchen.
+fr|EN 10204 3.1 (certificat de réception)|Certificat où l'inspecteur du fabricant atteste les essais du lot livré.|Retrouvez la coulée sur la matière.
+es|EN 10204 3.1 (certificado de inspección)|Certificado donde el inspector del fabricante confirma ensayos del lote entregado.|Busque la colada en el material.
+ar|EN 10204 3.1 (شهادة فحص المادة)|شهادة يؤكد فيها فاحص المصنع المخول نتائج اختبار الدفعة المسلمة.|ابحث عن رقم الصبة على المادة.
+ru|EN 10204 3.1 (сертификат приёмки)|Документ, где инспектор завода подтверждает испытания поставленной партии.|Найдите номер плавки на металле.

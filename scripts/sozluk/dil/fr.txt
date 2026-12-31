@@ -301,3 +301,6 @@ mini-load: Bac ; Porte des bacs au lieu de palettes et alimente la préparation 
 direk: Mât ; Chariot de levage ; Rail de guidage haut ; Butoir d’allée ; Parachute ; Codeur ; Le transstockeur roule sur un rail dans l’allée ; Schéma du transstockeur
 erp: ERP ; Commandes et comptabilité ; WMS ; Stock et tâches ; WCS ; Trafic des équipements ; Automate ; Commande machine ; SCADA ; IHM ; Chaque couche donne des tâches à la suivante ; Couches logicielles
 fat: FAT ; En usine ; SAT ; Sur site ; Disponibilité ; En exploitation ; Chaque essai est enregistré à part ; Essais de réception
+mtbf: MTBF ; Temps moyen entre deux pannes ; MTTR ; Temps moyen de réparation ; TRS ; Disponibilité × cadence × qualité ; KPI ; Principal indicateur suivi ; Définir d'abord, mesurer ensuite ; Indicateurs de maintenance
+urs: URS ; Ce que veut l'utilisateur ; FDS ; Comment le système fonctionne ; ICD ; Interfaces entre systèmes ; ITP ; Quoi contrôler et quand ; Chaque document s'appuie sur le précédent ; Documents de projet
+tco: CAPEX ; Investissement initial ; OPEX ; Coût d'exploitation annuel ; TCO ; Coût total sur la durée de vie ; ROI ; Retour sur investissement ; Décider sur le coût global ; Termes de coût

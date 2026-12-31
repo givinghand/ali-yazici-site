@@ -341,5 +341,8 @@
  "mini-load": "Mini-load: Caja, Lleva cajas en vez de palés y abastece el picking",
  "direk": "Esquema del transelevador: Mástil, Carro elevador, Carril guía superior, Tope de pasillo, Paracaídas, Encoder, El transelevador circula sobre un carril en el pasillo",
  "erp": "Capas de software: ERP, Pedidos y contabilidad, WMS, Stock y tareas, WCS, Tráfico de equipos, PLC, Mando de máquina",
- "fat": "Pruebas de recepción: FAT, En fábrica, SAT, En obra, Disponibilidad, En operación, Cada prueba se registra aparte"
+ "fat": "Pruebas de recepción: FAT, En fábrica, SAT, En obra, Disponibilidad, En operación, Cada prueba se registra aparte",
+ "mtbf": "Medidas de mantenimiento: MTBF, Tiempo medio entre dos fallos, MTTR, Tiempo medio de reparación, OEE, Disponibilidad × velocidad × calidad, KPI, Indicador principal seguido",
+ "urs": "Documentos del proyecto: URS, Lo que necesita el usuario, FDS, Cómo funcionará el sistema, ICD, Interfaces entre sistemas, ITP, Qué se inspecciona y cuándo",
+ "tco": "Términos de coste: CAPEX, Inversión inicial, OPEX, Gasto operativo anual, TCO, Coste total de vida, ROI, Retorno de la inversión"
 }

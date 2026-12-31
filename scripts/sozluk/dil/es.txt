@@ -301,3 +301,6 @@ mini-load: Caja ; Lleva cajas en vez de palés y abastece el picking ; Mini-load
 direk: Mástil ; Carro elevador ; Carril guía superior ; Tope de pasillo ; Paracaídas ; Encoder ; El transelevador circula sobre un carril en el pasillo ; Esquema del transelevador
 erp: ERP ; Pedidos y contabilidad ; WMS ; Stock y tareas ; WCS ; Tráfico de equipos ; PLC ; Mando de máquina ; SCADA ; HMI ; Cada capa da tareas a la inferior ; Capas de software
 fat: FAT ; En fábrica ; SAT ; En obra ; Disponibilidad ; En operación ; Cada prueba se registra aparte ; Pruebas de recepción
+mtbf: MTBF ; Tiempo medio entre dos fallos ; MTTR ; Tiempo medio de reparación ; OEE ; Disponibilidad × velocidad × calidad ; KPI ; Indicador principal seguido ; Primero definir, luego medir ; Medidas de mantenimiento
+urs: URS ; Lo que necesita el usuario ; FDS ; Cómo funcionará el sistema ; ICD ; Interfaces entre sistemas ; ITP ; Qué se inspecciona y cuándo ; Cada documento se apoya en el anterior ; Documentos del proyecto
+tco: CAPEX ; Inversión inicial ; OPEX ; Gasto operativo anual ; TCO ; Coste total de vida ; ROI ; Retorno de la inversión ; Decidir por el coste de vida ; Términos de coste

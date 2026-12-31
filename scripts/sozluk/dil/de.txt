@@ -301,3 +301,6 @@ mini-load: Behälter ; Trägt Behälter statt Paletten und versorgt Kommissionie
 direk: Mast ; Hubwagen ; Obere Führungsschiene ; Gassenpuffer ; Fangvorrichtung ; Drehgeber ; Das Regalbediengerät fährt auf einer Schiene in der Gasse ; Aufbau des Regalbediengeräts
 erp: ERP ; Aufträge und Buchhaltung ; WMS ; Bestand und Aufgaben ; WCS ; Geräteverkehr ; SPS ; Maschinensteuerung ; SCADA ; HMI ; Jede Ebene gibt Aufgaben nach unten ; Softwareebenen
 fat: FAT ; Im Werk ; SAT ; Auf der Baustelle ; Verfügbarkeit ; Im Betrieb ; Jeder Test wird getrennt protokolliert ; Abnahmeprüfungen
+mtbf: MTBF ; Mittlere Zeit zwischen zwei Ausfällen ; MTTR ; Mittlere Reparaturzeit ; OEE ; Verfügbarkeit × Leistung × Qualität ; KPI ; Verfolgte Hauptkennzahl ; Erst definieren, dann messen ; Instandhaltungskennzahlen
+urs: URS ; Was der Nutzer braucht ; FDS ; Wie die Anlage arbeitet ; ICD ; Schnittstellen zwischen Systemen ; ITP ; Was wann geprüft wird ; Jedes Dokument baut auf dem vorigen auf ; Projektdokumente
+tco: CAPEX ; Anfangsinvestition ; OPEX ; Jährliche Betriebskosten ; TCO ; Kosten über die Lebensdauer ; ROI ; Kapitalrendite ; Nach Lebenszykluskosten entscheiden ; Kostenbegriffe

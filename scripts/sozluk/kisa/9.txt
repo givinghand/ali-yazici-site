@@ -1,0 +1,96 @@
+@mtbf asrs/sistem mtbf
+tr|MTBF (arızalar arası ortalama süre)|Onarılabilir bir ekipmanda iki arıza arasında geçen ortalama çalışma süresidir.|Arıza tanımını yazmadan MTBF değeri istemeyin.
+en|MTBF (mean time between failures)|The average operating time between two failures of repairable equipment.|Do not ask for an MTBF without defining failure.
+de|MTBF (mittlere Zeit zwischen Ausfällen)|Mittlere Betriebszeit zwischen zwei Ausfällen eines reparierbaren Geräts.|Kein MTBF ohne Definition des Ausfalls fordern.
+fr|MTBF (temps moyen entre pannes)|Durée moyenne de fonctionnement entre deux pannes d'un équipement réparable.|N'exigez pas de MTBF sans définir la panne.
+es|MTBF (tiempo medio entre fallos)|Tiempo medio de funcionamiento entre dos fallos de un equipo reparable.|No pida MTBF sin definir qué es fallo.
+ar|MTBF (متوسط الزمن بين الأعطال)|متوسط زمن التشغيل بين عطلين في معدة قابلة للإصلاح.|لا تطلب قيمة MTBF دون تعريف العطل.
+ru|MTBF (наработка на отказ)|Среднее время работы между двумя отказами ремонтируемого оборудования.|Не требуйте MTBF без определения отказа.
+@mttr asrs/sistem mttr
+tr|MTTR (ortalama onarım süresi)|Arızanın bildirilmesinden ekipmanın yeniden çalışmasına kadar geçen ortalama süredir.|Süreye bekleme ve parça tedarikinin girip girmediğini yazın.
+en|MTTR (mean time to repair)|Average time from fault report until the equipment runs again.|State whether waiting and parts supply are included.
+de|MTTR (mittlere Reparaturzeit)|Mittlere Zeit von der Störungsmeldung bis zum Wiederanlauf.|Festlegen, ob Warten und Teilebeschaffung zählen.
+fr|MTTR (temps moyen de réparation)|Durée moyenne entre le signalement et la remise en marche.|Précisez si attente et approvisionnement comptent.
+es|MTTR (tiempo medio de reparación)|Tiempo medio desde el aviso hasta que el equipo vuelve a funcionar.|Indique si cuentan la espera y el suministro.
+ar|MTTR (متوسط زمن الإصلاح)|متوسط الزمن من الإبلاغ عن العطل حتى عودة المعدة إلى العمل.|حدد هل يدخل الانتظار وتوريد القطع.
+ru|MTTR (среднее время ремонта)|Среднее время от сообщения об отказе до возобновления работы.|Укажите, входят ли ожидание и поставка деталей.
+@oee asrs/sistem oee
+tr|OEE (toplam ekipman etkinliği)|Kullanılabilirlik, hız ve kalite oranlarının çarpımıyla bulunan etkinlik göstergesidir.|Üç oranı ayrı ayrı görmeden tek sayıya bakmayın.
+en|OEE (overall equipment effectiveness)|An effectiveness figure obtained by multiplying availability, speed and quality rates.|Do not read one number without seeing the three rates.
+de|OEE (Gesamtanlageneffektivität)|Kennzahl aus Verfügbarkeit mal Leistung mal Qualität.|Nie nur die Gesamtzahl ohne die drei Faktoren lesen.
+fr|TRS / OEE (taux de rendement global)|Indicateur obtenu en multipliant disponibilité, cadence et qualité.|Ne lisez pas le chiffre sans les trois taux.
+es|OEE (eficiencia general de equipos)|Indicador que multiplica disponibilidad, velocidad y calidad.|No lea la cifra sin ver las tres tasas.
+ar|OEE (الفعالية الكلية للمعدات)|مؤشر ينتج من ضرب نسب الإتاحة والسرعة والجودة.|لا تقرأ الرقم الإجمالي دون النسب الثلاث.
+ru|OEE (общая эффективность оборудования)|Показатель, равный произведению готовности, скорости и качества.|Не смотрите на итог без трёх составляющих.
+@kpi asrs/sistem kpi
+tr|KPI (temel performans göstergesi)|İşin hedefe göre nasıl gittiğini gösteren seçilmiş ölçüdür.|Her göstergeye bir sorumlu ve hedef yazın.
+en|KPI (key performance indicator)|A chosen measure showing how work goes against a target.|Give every indicator an owner and a target.
+de|KPI (Leistungskennzahl)|Ausgewählte Messgröße, die den Stand gegenüber dem Ziel zeigt.|Jeder Kennzahl Verantwortlichen und Ziel geben.
+fr|KPI (indicateur clé)|Mesure choisie qui montre l'avancement par rapport à l'objectif.|Donnez à chaque indicateur un responsable et une cible.
+es|KPI (indicador clave)|Medida elegida que muestra cómo va el trabajo frente a la meta.|Asigne responsable y meta a cada indicador.
+ar|KPI (مؤشر الأداء الرئيسي)|مقياس مختار يبين سير العمل مقارنة بالهدف.|حدد لكل مؤشر مسؤولًا وهدفًا.
+ru|KPI (ключевой показатель)|Выбранная величина, показывающая ход работы относительно цели.|Назначьте каждому показателю ответственного и цель.
+@urs asrs/sistem user-requirements-specification
+tr|URS (kullanıcı gereksinim şartnamesi)|İşverenin sistemden ne beklediğini ölçülebilir biçimde yazdığı belgedir.|Çözümü değil ihtiyacı yazın.
+en|URS (user requirements specification)|The document in which the client states measurably what the system must do.|Write the need, not the solution.
+de|URS (Lastenheft)|Dokument, in dem der Auftraggeber messbar festlegt, was die Anlage leisten muss.|Den Bedarf beschreiben, nicht die Lösung.
+fr|URS (cahier des besoins)|Document où le client écrit de façon mesurable ce que doit faire le système.|Écrivez le besoin, pas la solution.
+es|URS (requisitos de usuario)|Documento en que el cliente fija de forma medible qué debe hacer el sistema.|Escriba la necesidad, no la solución.
+ar|URS (وثيقة متطلبات المستخدم)|وثيقة يكتب فيها المالك بشكل قابل للقياس ما يجب أن يفعله النظام.|اكتب الحاجة لا الحل.
+ru|URS (требования пользователя)|Документ, где заказчик измеримо описывает, что должна делать система.|Пишите потребность, а не решение.
+@fds asrs/sistem functional-design-specification
+tr|FDS (fonksiyonel tasarım tarifi)|Sistemin her durumda nasıl davranacağını anlatan yüklenici belgesidir.|Arıza senaryoları yazılmamış FDS’i onaylamayın.
+en|FDS (functional design specification)|The contractor’s document describing how the system behaves in every situation.|Do not approve an FDS without fault scenarios.
+de|FDS (Pflichtenheft)|Dokument des Auftragnehmers, wie sich die Anlage in jeder Lage verhält.|Kein FDS ohne Störfälle freigeben.
+fr|FDS (spécification fonctionnelle)|Document du fournisseur décrivant le comportement du système dans chaque situation.|N'approuvez pas sans scénarios de panne.
+es|FDS (especificación funcional)|Documento del contratista que describe cómo actúa el sistema en cada situación.|No apruebe sin escenarios de fallo.
+ar|FDS (وثيقة التوصيف الوظيفي)|وثيقة المقاول التي تصف سلوك النظام في كل حالة.|لا تعتمدها دون سيناريوهات الأعطال.
+ru|FDS (функциональная спецификация)|Документ подрядчика о поведении системы в каждой ситуации.|Не утверждайте без сценариев отказов.
+@icd asrs/sistem interface-control-document
+tr|ICD (arayüz kontrol belgesi)|İki sistem ya da iki yüklenici arasındaki bağlantının kurallarını sabitleyen belgedir.|Her arayüzün tek bir sahibi olsun.
+en|ICD (interface control document)|The document that fixes the rules of the connection between two systems or contractors.|Give every interface one owner.
+de|ICD (Schnittstellendokument)|Dokument, das die Regeln der Verbindung zwischen zwei Systemen oder Firmen festlegt.|Jede Schnittstelle braucht einen Verantwortlichen.
+fr|ICD (maîtrise des interfaces)|Document fixant les règles de liaison entre deux systèmes ou entreprises.|Un seul responsable par interface.
+es|ICD (control de interfaces)|Documento que fija las reglas de unión entre dos sistemas o contratistas.|Un responsable por interfaz.
+ar|ICD (وثيقة ضبط الواجهات)|وثيقة تثبت قواعد الربط بين نظامين أو مقاولين.|لكل واجهة مسؤول واحد.
+ru|ICD (документ по интерфейсам)|Документ, закрепляющий правила стыковки двух систем или подрядчиков.|У каждого интерфейса — один ответственный.
+@itp asrs/sistem inspection-and-test-plan
+tr|ITP (muayene ve test planı)|Hangi işin ne zaman, hangi ölçütle ve kim tarafından kontrol edileceğini gösteren plandır.|Kabul ölçütü boş satır bırakmayın.
+en|ITP (inspection and test plan)|A plan showing what is checked, when, by which criterion and by whom.|Leave no line without an acceptance criterion.
+de|ITP (Prüfplan)|Plan, was wann, nach welchem Kriterium und von wem geprüft wird.|Keine Zeile ohne Abnahmekriterium.
+fr|ITP (plan de contrôle)|Plan indiquant quoi contrôler, quand, avec quel critère et par qui.|Aucune ligne sans critère d'acceptation.
+es|ITP (plan de inspección y ensayo)|Plan de qué se revisa, cuándo, con qué criterio y quién.|Ninguna línea sin criterio de aceptación.
+ar|ITP (خطة الفحص والاختبار)|خطة تبين ماذا يفحص ومتى وبأي معيار ومن يفحصه.|لا تترك سطرًا دون معيار قبول.
+ru|ITP (план контроля и испытаний)|План: что, когда, по какому критерию и кем проверяется.|Ни одной строки без критерия приёмки.
+@capex asrs/sistem capital-expenditure
+tr|CAPEX (ilk yatırım gideri)|Sistemi kurup çalışır hale getirmek için yapılan tek seferlik harcamadır.|Bina ve zemin işlerini CAPEX dışında bırakmayın.
+en|CAPEX (capital expenditure)|One-off spending to build the system and put it into operation.|Do not leave building and floor work outside CAPEX.
+de|CAPEX (Investitionsausgaben)|Einmalige Ausgaben, um die Anlage zu errichten und in Betrieb zu nehmen.|Gebäude- und Bodenarbeiten nicht weglassen.
+fr|CAPEX (dépenses d'investissement)|Dépense unique pour construire le système et le mettre en service.|N'oubliez pas bâtiment et dallage.
+es|CAPEX (gasto de inversión)|Gasto único para construir el sistema y ponerlo en marcha.|No deje fuera nave y solera.
+ar|CAPEX (النفقات الرأسمالية)|إنفاق لمرة واحدة لبناء النظام وتشغيله.|لا تترك أعمال المبنى والأرضية خارجه.
+ru|CAPEX (капитальные затраты)|Разовые расходы на создание системы и ввод в работу.|Не забывайте здание и пол.
+@opex asrs/sistem operating-expenditure
+tr|OPEX (işletme gideri)|Sistemin çalışmaya devam etmesi için her yıl yapılan harcamadır.|Yazılım desteği ve enerjiyi unutmayın.
+en|OPEX (operating expenditure)|Spending made every year to keep the system running.|Do not forget software support and energy.
+de|OPEX (Betriebsausgaben)|Jährliche Ausgaben, damit die Anlage läuft.|Softwaresupport und Energie nicht vergessen.
+fr|OPEX (dépenses d'exploitation)|Dépense annuelle pour que le système continue de fonctionner.|N'oubliez ni support logiciel ni énergie.
+es|OPEX (gasto operativo)|Gasto anual para que el sistema siga funcionando.|No olvide soporte de software y energía.
+ar|OPEX (مصاريف التشغيل)|إنفاق سنوي ليستمر النظام في العمل.|لا تنس دعم البرمجيات والطاقة.
+ru|OPEX (операционные расходы)|Ежегодные расходы на то, чтобы система работала.|Не забывайте поддержку ПО и энергию.
+@tco asrs/sistem total-cost-of-ownership
+tr|TCO (toplam sahip olma maliyeti)|İlk yatırım ile ömür boyu işletme giderlerinin toplamıdır.|Analiz süresini tüm tekliflerde aynı tutun.
+en|TCO (total cost of ownership)|The sum of initial investment and lifetime running costs.|Use the same period for all bids.
+de|TCO (Gesamtbetriebskosten)|Summe aus Investition und Betriebskosten über die Lebensdauer.|Für alle Angebote denselben Zeitraum nehmen.
+fr|TCO (coût total de possession)|Somme de l'investissement et des coûts d'exploitation sur la durée de vie.|Même durée d'analyse pour toutes les offres.
+es|TCO (coste total de propiedad)|Suma de la inversión y los gastos durante la vida útil.|Mismo plazo para todas las ofertas.
+ar|TCO (التكلفة الكلية للملكية)|مجموع الاستثمار الأولي ومصاريف التشغيل طوال العمر.|وحد مدة التحليل لكل العروض.
+ru|TCO (совокупная стоимость владения)|Сумма вложений и эксплуатационных расходов за весь срок.|Берите один срок анализа для всех предложений.
+@roi asrs/sistem return-on-investment
+tr|ROI (yatırımın geri dönüşü)|Yatırımın sağladığı net kazancın yatırım tutarına oranıdır.|Kazancı tek iyimser senaryoyla hesaplamayın.
+en|ROI (return on investment)|The net gain from an investment divided by its amount.|Do not compute gain on one optimistic scenario.
+de|ROI (Kapitalrendite)|Nettogewinn der Investition im Verhältnis zum Einsatz.|Nicht nur mit dem optimistischen Fall rechnen.
+fr|ROI (retour sur investissement)|Gain net de l'investissement rapporté à son montant.|Ne calculez pas sur un seul scénario optimiste.
+es|ROI (retorno de la inversión)|Ganancia neta de la inversión dividida por su importe.|No calcule con un solo escenario optimista.
+ar|ROI (العائد على الاستثمار)|صافي ربح الاستثمار مقسومًا على مبلغه.|لا تحسب بسيناريو متفائل واحد.
+ru|ROI (окупаемость инвестиций)|Чистая выгода от вложения, делённая на его сумму.|Не считайте по одному оптимистичному сценарию.

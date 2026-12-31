@@ -301,3 +301,6 @@ mini-load: Kutu ; Palet yerine kutu taşır, toplama istasyonunu besler ; Mini-l
 direk: Direk ; Yük arabası ; Üst kılavuz rayı ; Koridor tamponu ; Emniyet tertibatı ; Enkoder ; İstif makinesi koridorda ray üstünde yürür ; İstif makinesi düzeni
 erp: ERP ; Sipariş ve muhasebe ; WMS ; Stok ve görev ; WCS ; Ekipman trafiği ; PLC ; Makine kumandası ; SCADA ; HMI ; Her katman bir altına görev verir ; Yazılım katmanları
 fat: FAT ; Fabrikada ; SAT ; Sahada ; Kullanılabilirlik ; İşletmede ; Testler ayrı ayrı kayda geçer ; Kabul testleri
+mtbf: MTBF ; İki arıza arasındaki ortalama süre ; MTTR ; Ortalama onarım süresi ; OEE ; Kullanım × hız × kalite ; KPI ; İzlenen ana gösterge ; Önce tanım, sonra ölçüm ; Bakım ölçütleri
+urs: URS ; Kullanıcının istedikleri ; FDS ; Sistemin nasıl çalışacağı ; ICD ; Sistemler arası arayüz ; ITP ; Neyin ne zaman denetleneceği ; Her belge bir öncekine dayanır ; Proje belgeleri
+tco: CAPEX ; İlk yatırım ; OPEX ; Yıllık işletme gideri ; TCO ; Ömür boyu toplam maliyet ; ROI ; Yatırımın geri dönüşü ; Karar ömür maliyetiyle verilir ; Maliyet terimleri

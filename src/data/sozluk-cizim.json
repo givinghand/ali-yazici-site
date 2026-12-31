@@ -341,5 +341,8 @@
  "mini-load": "Küçük kutu ve kolileri taşıyan hafif istif makinesiyle otomatik depo",
  "direk": "Koridorda ray üstünde yürüyen istif makinesi: direk, yük arabası, üst kılavuz rayı, tampon, emniyet tertibatı ve enkoder",
  "erp": "Otomatik depoda ERP, WMS, WCS ve PLC katmanları ile HMI ve SCADA ekranları",
- "fat": "Fabrikada FAT, sahada SAT ve işletmede kullanılabilirlik testi sırası"
+ "fat": "Fabrikada FAT, sahada SAT ve işletmede kullanılabilirlik testi sırası",
+ "mtbf": "Arıza aralığı, onarım süresi, ekipman etkinliği ve performans göstergesi",
+ "urs": "Gereksinimden muayeneye belge sırası",
+ "tco": "İlk yatırım, işletme gideri, toplam sahip olma maliyeti ve geri dönüş"
 }

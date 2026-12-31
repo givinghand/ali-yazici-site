@@ -301,3 +301,6 @@ mini-load: Tote ; Carries totes instead of pallets and feeds picking stations ; 
 direk: Mast ; Lift carriage ; Top guide rail ; Aisle buffer ; Safety gear ; Encoder ; The stacker crane travels on a rail in the aisle ; Stacker crane layout
 erp: ERP ; Orders and accounting ; WMS ; Stock and tasks ; WCS ; Equipment traffic ; PLC ; Machine control ; SCADA ; HMI ; Each layer gives tasks to the one below ; Software layers
 fat: FAT ; At the factory ; SAT ; On site ; Availability ; In operation ; Each test is recorded separately ; Acceptance tests
+mtbf: MTBF ; Average time between two failures ; MTTR ; Average repair time ; OEE ; Availability × speed × quality ; KPI ; Main indicator tracked ; Define first, then measure ; Maintenance measures
+urs: URS ; What the user needs ; FDS ; How the system will behave ; ICD ; Interfaces between systems ; ITP ; What is checked and when ; Each document builds on the one before ; Project documents
+tco: CAPEX ; Initial investment ; OPEX ; Yearly running cost ; TCO ; Total cost over the life ; ROI ; Return on investment ; Decide on lifetime cost ; Cost terms

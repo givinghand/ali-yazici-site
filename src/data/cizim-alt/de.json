@@ -341,5 +341,8 @@
  "mini-load": "Mini-Load: Behälter, Trägt Behälter statt Paletten und versorgt Kommissionierplätze",
  "direk": "Aufbau des Regalbediengeräts: Mast, Hubwagen, Obere Führungsschiene, Gassenpuffer, Fangvorrichtung, Drehgeber, Das Regalbediengerät fährt auf einer Schiene in der Gasse",
  "erp": "Softwareebenen: ERP, Aufträge und Buchhaltung, WMS, Bestand und Aufgaben, WCS, Geräteverkehr, SPS, Maschinensteuerung",
- "fat": "Abnahmeprüfungen: FAT, Im Werk, SAT, Auf der Baustelle, Verfügbarkeit, Im Betrieb, Jeder Test wird getrennt protokolliert"
+ "fat": "Abnahmeprüfungen: FAT, Im Werk, SAT, Auf der Baustelle, Verfügbarkeit, Im Betrieb, Jeder Test wird getrennt protokolliert",
+ "mtbf": "Instandhaltungskennzahlen: MTBF, Mittlere Zeit zwischen zwei Ausfällen, MTTR, Mittlere Reparaturzeit, OEE, Verfügbarkeit × Leistung × Qualität, KPI, Verfolgte Hauptkennzahl",
+ "urs": "Projektdokumente: URS, Was der Nutzer braucht, FDS, Wie die Anlage arbeitet, ICD, Schnittstellen zwischen Systemen, ITP, Was wann geprüft wird",
+ "tco": "Kostenbegriffe: CAPEX, Anfangsinvestition, OPEX, Jährliche Betriebskosten, TCO, Kosten über die Lebensdauer, ROI, Kapitalrendite"
 }

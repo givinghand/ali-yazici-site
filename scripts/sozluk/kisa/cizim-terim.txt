@@ -350,3 +350,6 @@ mini-load: mini-load
 direk: direk yuk-arabasi ust-kilavuz-rayi koridor-tamponu emniyet-tertibati enkoder
 erp: erp wms wcs plc scada hmi
 fat: fat sat kullanilabilirlik
+mtbf: mtbf mttr oee kpi
+urs: urs fds icd itp
+tco: capex opex tco roi

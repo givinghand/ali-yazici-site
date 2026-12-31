@@ -341,5 +341,8 @@
  "mini-load": "Mini-load: Bac, Porte des bacs au lieu de palettes et alimente la préparation",
  "direk": "Schéma du transstockeur: Mât, Chariot de levage, Rail de guidage haut, Butoir d’allée, Parachute, Codeur, Le transstockeur roule sur un rail dans l’allée",
  "erp": "Couches logicielles: ERP, Commandes et comptabilité, WMS, Stock et tâches, WCS, Trafic des équipements, Automate, Commande machine",
- "fat": "Essais de réception: FAT, En usine, SAT, Sur site, Disponibilité, En exploitation, Chaque essai est enregistré à part"
+ "fat": "Essais de réception: FAT, En usine, SAT, Sur site, Disponibilité, En exploitation, Chaque essai est enregistré à part",
+ "mtbf": "Indicateurs de maintenance: MTBF, Temps moyen entre deux pannes, MTTR, Temps moyen de réparation, TRS, Disponibilité × cadence × qualité, KPI, Principal indicateur suivi",
+ "urs": "Documents de projet: URS, Ce que veut l'utilisateur, FDS, Comment le système fonctionne, ICD, Interfaces entre systèmes, ITP, Quoi contrôler et quand",
+ "tco": "Termes de coût: CAPEX, Investissement initial, OPEX, Coût d'exploitation annuel, TCO, Coût total sur la durée de vie, ROI, Retour sur investissement"
 }

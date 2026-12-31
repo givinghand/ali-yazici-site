@@ -1,0 +1,936 @@
+@mtbf
+tr
+U MTBF toplam çalışma süresinin arıza sayısına bölünmesiyle bulunur. Uzun değer daha seyrek arıza demektir.
+N Süreyi takvim değil çalışma saatiyle tutun.
+N Her arızaya neden kodu verin.
+N En az birkaç aylık veriyle yorumlayın.
+H Katalog değerini saha garantisi saymak.
+O CMMS ve WCS kayıtları aynı saatle eşleşmeli.
+T En sık arızalanan parçaya odaklanmak yedek giderini düşürür.
+Q MTBF ömür demek mi? | Hayır; ortalama arıza aralığıdır.
+Q 1.000 saat çalışıp 4 arıza olursa? | MTBF 250 saattir.
+S Arabayla iki tamirci ziyareti arasındaki ortalama yol gibi.
+en
+U MTBF is operating time divided by the number of failures. A longer value means rarer faults.
+N Count operating hours, not calendar time.
+N Give each fault a cause code.
+N Judge on several months of data.
+H Treating a catalogue value as a site guarantee.
+O CMMS and WCS logs must share the same clock.
+T Focusing on the most failing part cuts spare cost.
+Q Is MTBF service life? | No; it is the average gap between failures.
+Q 1,000 hours with 4 failures? | MTBF is 250 hours.
+S Like the average distance between two garage visits.
+de
+U MTBF ist Betriebszeit geteilt durch Ausfälle. Ein höherer Wert heißt seltenere Störungen.
+N Betriebsstunden statt Kalenderzeit zählen.
+N Jeder Störung einen Ursachencode geben.
+N Mehrere Monate Daten bewerten.
+H Katalogwert als Garantie ansehen.
+O CMMS- und WCS-Protokolle brauchen dieselbe Uhr.
+T Auf das häufigste Ausfallteil zu zielen senkt Ersatzteilkosten.
+Q Ist MTBF die Lebensdauer? | Nein, der mittlere Ausfallabstand.
+Q 1.000 Stunden mit 4 Ausfällen? | MTBF 250 Stunden.
+S Wie der mittlere Abstand zwischen zwei Werkstattbesuchen.
+fr
+U Le MTBF est le temps de marche divisé par le nombre de pannes. Plus il est long, plus les pannes sont rares.
+N Comptez les heures de marche, pas le calendrier.
+N Codez la cause de chaque panne.
+N Jugez sur plusieurs mois.
+H Prendre la valeur catalogue pour une garantie.
+O Journaux GMAO et WCS à la même horloge.
+T Traiter la pièce la plus défaillante réduit les rechanges.
+Q Est-ce la durée de vie ? | Non, l'intervalle moyen entre pannes.
+Q 1.000 heures et 4 pannes ? | MTBF de 250 heures.
+S Comme la distance moyenne entre deux passages au garage.
+es
+U El MTBF es tiempo de operación dividido por número de fallos. Un valor largo indica fallos raros.
+N Cuente horas de marcha, no de calendario.
+N Codifique la causa de cada fallo.
+N Juzgue con varios meses de datos.
+H Tomar el valor de catálogo como garantía.
+O Registros GMAO y WCS con el mismo reloj.
+T Atacar la pieza que más falla reduce repuestos.
+Q ¿Es la vida útil? | No, es el intervalo medio entre fallos.
+Q ¿1.000 horas y 4 fallos? | MTBF de 250 horas.
+S Como la distancia media entre dos visitas al taller.
+ar
+U هو زمن التشغيل مقسومًا على عدد الأعطال، والقيمة الأطول تعني أعطالًا أقل.
+N احسب ساعات التشغيل لا أيام التقويم.
+N أعط كل عطل رمز سبب.
+N قيّم ببيانات عدة أشهر.
+H عد قيمة الكتالوج ضمانًا للموقع.
+O سجلات CMMS وWCS بساعة واحدة.
+T التركيز على أكثر القطع عطلًا يقلل قطع الغيار.
+Q هل هو عمر المعدة؟ | لا، هو متوسط الفاصل بين الأعطال.
+Q 1000 ساعة و4 أعطال؟ | القيمة 250 ساعة.
+S مثل متوسط المسافة بين زيارتين للورشة.
+ru
+U Это наработка, делённая на число отказов. Чем больше значение, тем реже поломки.
+N Считайте часы работы, а не календарь.
+N Каждому отказу давайте код причины.
+N Судите по данным за несколько месяцев.
+H Считать каталожное значение гарантией.
+O Журналы CMMS и WCS — по одним часам.
+T Работа с самой частой деталью снижает расходы на запчасти.
+Q Это срок службы? | Нет, средний интервал между отказами.
+Q 1.000 часов и 4 отказа? | MTBF 250 часов.
+S Как средний пробег между визитами в сервис.
+@mttr
+tr
+U MTTR duruşun ne kadar sürdüğünü gösterir. Teşhis, parça, onarım ve test aşamalarına ayrılırsa darboğaz görünür.
+N Başlangıç ve bitiş anını tanımlayın.
+N Kritik yedekleri sahada tutun.
+N Arıza kartlarını koridora asın.
+H Parça beklemeyi onarım süresinden saklamak.
+O Her arızada 4 zaman damgası alın.
+T Teşhisi hızlandıran uzaktan destek duruşu kısaltır.
+Q Yüksek MTTR neyi gösterir? | Yedek, erişim ya da bilgi eksikliğini.
+Q MTBF ile ilişkisi? | İkisi birlikte kullanılabilirliği belirler.
+S Lastik patlayınca stepne bagajdaysa yol kısa, yoksa gün gider.
+en
+U MTTR shows how long a stop lasts. Splitting it into diagnosis, parts, repair and test reveals the bottleneck.
+N Define start and end points.
+N Keep critical spares on site.
+N Post fault cards at the aisle.
+H Hiding parts waiting from repair time.
+O Take 4 time stamps for each fault.
+T Remote support that speeds diagnosis shortens stops.
+Q What does a high MTTR show? | Lack of spares, access or knowledge.
+Q Link to MTBF? | Together they set availability.
+S With a spare wheel a puncture costs minutes, without it a day.
+de
+U MTTR zeigt die Stillstandsdauer. Aufgeteilt in Diagnose, Teil, Reparatur und Test wird der Engpass sichtbar.
+N Beginn und Ende definieren.
+N Kritische Ersatzteile vor Ort halten.
+N Störungskarten an der Gasse aushängen.
+H Wartezeit auf Teile ausblenden.
+O Je Störung 4 Zeitstempel erfassen.
+T Fernsupport bei der Diagnose verkürzt Stillstände.
+Q Was zeigt ein hoher Wert? | Fehlende Teile, Zugang oder Wissen.
+Q Bezug zu MTBF? | Zusammen bestimmen sie die Verfügbarkeit.
+S Mit Ersatzrad kostet die Panne Minuten, ohne einen Tag.
+fr
+U Le MTTR mesure la durée d'arrêt. Découpé en diagnostic, pièce, réparation et essai, il montre le goulet.
+N Définissez début et fin.
+N Gardez les rechanges critiques sur site.
+N Affichez les fiches de panne.
+H Masquer l'attente de pièces.
+O Relevez 4 horodatages par panne.
+T Le télédiagnostic raccourcit les arrêts.
+Q Que montre un MTTR élevé ? | Manque de pièces, d'accès ou de savoir.
+Q Lien avec le MTBF ? | Ensemble ils fixent la disponibilité.
+S Avec une roue de secours la crevaison coûte des minutes, sans, une journée.
+es
+U El MTTR mide cuánto dura la parada. Separado en diagnóstico, pieza, reparación y prueba muestra el cuello.
+N Defina inicio y fin.
+N Tenga repuestos críticos en planta.
+N Cuelgue fichas de avería.
+H Ocultar la espera de piezas.
+O Anote 4 marcas de tiempo por avería.
+T El soporte remoto acorta paradas.
+Q ¿Qué indica un MTTR alto? | Falta de repuesto, acceso o conocimiento.
+Q ¿Relación con MTBF? | Juntos fijan la disponibilidad.
+S Con rueda de repuesto el pinchazo son minutos; sin ella, un día.
+ar
+U يبين مدة التوقف، وتقسيمه إلى تشخيص وقطعة وإصلاح واختبار يكشف عنق الزجاجة.
+N عرف البداية والنهاية.
+N احتفظ بالقطع الحرجة في الموقع.
+N علق بطاقات الأعطال عند الممر.
+H إخفاء انتظار القطع من زمن الإصلاح.
+O سجل 4 أوقات لكل عطل.
+T الدعم عن بعد يسرع التشخيص ويقصر التوقف.
+Q ماذا تعني قيمة عالية؟ | نقص قطع أو وصول أو معرفة.
+Q علاقته بـ MTBF؟ | معًا يحددان الإتاحة.
+S بعجلة احتياطية يكلف الثقب دقائق ودونها يومًا.
+ru
+U Показывает длительность простоя. Разделив на диагностику, деталь, ремонт и проверку, видят узкое место.
+N Определите начало и конец.
+N Держите критические запчасти на месте.
+N Вывесите карты отказов у прохода.
+H Прятать ожидание деталей.
+O Фиксируйте 4 отметки времени.
+T Удалённая поддержка сокращает простои.
+Q О чём говорит большой MTTR? | О нехватке деталей, доступа или знаний.
+Q Связь с MTBF? | Вместе они задают готовность.
+S С запаской прокол стоит минут, без неё — дня.
+@oee
+tr
+U OEE ekipmanın planlanan sürede ne kadar iyi iş çıkardığını özetler. Depoda hatalı okuma ve reddedilen palet kalite tarafını etkiler.
+N Planlı duruşu tanımlayın.
+N Teorik hızı sözleşmeye yazın.
+N Red nedenlerini kaydedin.
+H Farklı tesisleri tek OEE ile kıyaslamak.
+O Veri WCS kaydından otomatik alınmalı.
+T En düşük çarpanı iyileştirmek yeni ekipmandan ucuzdur.
+Q %90 × %90 × %90 kaç eder? | Yaklaşık %73.
+Q Depoda anlamlı mı? | Evet, tanımlar net ise.
+S Sınav notunu üç dersin çarpımıyla vermek gibi: biri zayıfsa sonuç düşer.
+en
+U OEE sums up how well equipment performs in planned time. In a warehouse misreads and rejected pallets affect quality.
+N Define planned stops.
+N Write the theoretical speed into the contract.
+N Record reject reasons.
+H Comparing different plants by one OEE.
+O Data should come automatically from WCS logs.
+T Improving the lowest factor is cheaper than new equipment.
+Q What is 90% × 90% × 90%? | About 73%.
+Q Meaningful in a warehouse? | Yes, with clear definitions.
+S Like multiplying three exam marks: one weak subject drags the result down.
+de
+U OEE fasst zusammen, wie gut die Anlage in der Planzeit arbeitet. Fehllesungen und abgewiesene Paletten zählen zur Qualität.
+N Geplante Stillstände definieren.
+N Sollleistung vertraglich festlegen.
+N Abweisgründe erfassen.
+H Verschiedene Werke mit einer OEE vergleichen.
+O Daten automatisch aus dem WCS ziehen.
+T Den schwächsten Faktor zu verbessern ist billiger als neue Technik.
+Q 90 % × 90 % × 90 %? | Etwa 73 %.
+Q Sinnvoll im Lager? | Ja, bei klaren Definitionen.
+S Wie drei Noten multipliziert: eine schwache zieht alles herunter.
+fr
+U Il résume la performance sur le temps prévu. Lectures ratées et palettes rejetées pèsent sur la qualité.
+N Définissez les arrêts planifiés.
+N Écrivez la cadence théorique au contrat.
+N Notez les causes de rejet.
+H Comparer des sites sur un seul TRS.
+O Données tirées automatiquement du WCS.
+T Améliorer le facteur le plus faible coûte moins qu'un équipement.
+Q 90 % × 90 % × 90 % ? | Environ 73 %.
+Q Utile en entrepôt ? | Oui, avec des définitions claires.
+S Comme trois notes multipliées : une faible tire tout vers le bas.
+es
+U Resume cómo rinde el equipo en el tiempo previsto. Lecturas fallidas y palés rechazados afectan la calidad.
+N Defina paradas planificadas.
+N Ponga la velocidad teórica en contrato.
+N Registre motivos de rechazo.
+H Comparar plantas distintas con una sola OEE.
+O Datos automáticos del WCS.
+T Mejorar el factor más bajo es más barato que comprar equipo.
+Q ¿90 % × 90 % × 90 %? | Cerca del 73 %.
+Q ¿Sirve en almacén? | Sí, con definiciones claras.
+S Como multiplicar tres notas: una floja hunde el resultado.
+ar
+U يلخص أداء المعدة في الوقت المخطط، وأخطاء القراءة والطبليات المرفوضة تمس الجودة.
+N عرف التوقفات المخططة.
+N اكتب السرعة النظرية في العقد.
+N سجل أسباب الرفض.
+H مقارنة مواقع مختلفة برقم واحد.
+O تؤخذ البيانات آليًا من WCS.
+T تحسين أضعف عامل أرخص من معدة جديدة.
+Q كم 90% × 90% × 90%؟ | نحو 73%.
+Q هل يفيد في المستودع؟ | نعم مع تعريفات واضحة.
+S مثل ضرب ثلاث درجات: الضعيفة تخفض النتيجة.
+ru
+U Показывает, насколько хорошо оборудование работает в плановое время. Ошибки считывания и отбракованные паллеты влияют на качество.
+N Определите плановые остановы.
+N Теоретическую скорость впишите в договор.
+N Фиксируйте причины брака.
+H Сравнивать разные объекты по одному OEE.
+O Данные берут автоматически из WCS.
+T Поднять слабый множитель дешевле новой техники.
+Q 90 % × 90 % × 90 %? | Около 73 %.
+Q Полезен ли на складе? | Да, при чётких определениях.
+S Как перемножить три оценки: слабая тянет всё вниз.
+@kpi
+tr
+U KPI az ve karar aldıran olmalıdır. Depoda saatlik çevrim, sipariş doğruluğu ve duruş süresi sık kullanılır.
+N Göstergeyi ölçüm yöntemiyle tanımlayın.
+N Haftalık aynı gün bakın.
+N Hedef sapınca kim ne yapacak yazın.
+H Onlarca gösterge toplayıp hiçbirine bakmamak.
+O Veri kaynağı tek olmalı.
+T Ölçülen duruş nedeni hedefli bakımla maliyeti düşürür.
+Q Kaç KPI yeterli? | Genelde 5 civarı.
+Q Hedef olmadan olur mu? | O zaman yalnız sayıdır.
+S Arabadaki hız göstergesi gibi: sınırı bilmiyorsanız rakam bir şey söylemez.
+en
+U KPIs should be few and lead to decisions. Hourly cycles, order accuracy and downtime are common in warehouses.
+N Define each with its method.
+N Review on the same day weekly.
+N Write who acts when it drifts.
+H Collecting dozens and reading none.
+O Use one data source.
+T Measured stop causes allow targeted maintenance and lower cost.
+Q How many KPIs? | Around 5 is usually enough.
+Q Without a target? | Then it is just a number.
+S Like a speedometer: without knowing the limit the figure says little.
+de
+U Wenige Kennzahlen, die Entscheidungen auslösen. Üblich sind Spiele je Stunde, Auftragsgenauigkeit und Stillstand.
+N Mit Messmethode definieren.
+N Wöchentlich am selben Tag prüfen.
+N Festlegen, wer bei Abweichung handelt.
+H Dutzende sammeln und keine lesen.
+O Eine Datenquelle nutzen.
+T Gemessene Störursachen ermöglichen gezielte, günstigere Wartung.
+Q Wie viele? | Meist genügen etwa 5.
+Q Ohne Ziel? | Dann nur eine Zahl.
+S Wie ein Tacho: ohne Tempolimit sagt die Zahl wenig.
+fr
+U Peu d'indicateurs, qui déclenchent des décisions. Cycles par heure, justesse des commandes et arrêts sont courants.
+N Définissez la méthode.
+N Revoyez le même jour chaque semaine.
+N Écrivez qui agit en cas d'écart.
+H En collecter des dizaines sans les lire.
+O Une seule source de données.
+T Connaître les causes d'arrêt cible la maintenance et réduit les coûts.
+Q Combien ? | Environ 5 suffisent.
+Q Sans cible ? | Ce n'est qu'un chiffre.
+S Comme un compteur de vitesse : sans la limite, il dit peu.
+es
+U Pocos y que provoquen decisiones. Son comunes ciclos por hora, exactitud de pedidos y paradas.
+N Defina el método de medida.
+N Revise cada semana el mismo día.
+N Escriba quién actúa ante desvíos.
+H Reunir decenas y no mirar ninguno.
+O Una sola fuente de datos.
+T Medir causas de parada dirige el mantenimiento y ahorra.
+Q ¿Cuántos? | Unos 5 bastan.
+Q ¿Sin meta? | Entonces es solo un número.
+S Como el velocímetro: sin saber el límite dice poco.
+ar
+U تكون المؤشرات قليلة وتقود إلى قرار، ومنها الدورات بالساعة ودقة الطلبات ومدة التوقف.
+N عرف كل مؤشر بطريقة قياسه.
+N راجعه أسبوعيًا في يوم ثابت.
+N اكتب من يتصرف عند الانحراف.
+H جمع عشرات المؤشرات دون قراءتها.
+O مصدر بيانات واحد.
+T معرفة أسباب التوقف توجه الصيانة وتخفض الكلفة.
+Q كم مؤشرًا يكفي؟ | نحو 5 غالبًا.
+Q دون هدف؟ | يصبح مجرد رقم.
+S مثل عداد السرعة: دون معرفة الحد لا يقول شيئًا.
+ru
+U Показателей должно быть мало, и они должны вести к решениям: циклы в час, точность заказов, простои.
+N Определите методику.
+N Смотрите еженедельно в один день.
+N Пропишите, кто действует при отклонении.
+H Собирать десятки и не читать.
+O Один источник данных.
+T Зная причины простоев, обслуживают точечно и дешевле.
+Q Сколько нужно? | Обычно около 5.
+Q Без цели? | Тогда это просто число.
+S Как спидометр: не зная ограничения, цифра мало говорит.
+@urs
+tr
+U URS yük birimi, kapasite, saatlik akış, ortam ve büyüme payını tarif eder. Teklifler ve testler bu belgeye göre ölçülür.
+N Her maddeyi numaralandırın.
+N Ölçülebilir değer verin.
+N Onay ve revizyon tarihini yazın.
+H İstekleri sözlü bırakmak.
+O Değişiklikler kayıtlı onayla işlenir.
+T Net gereksinim sonradan ek işi azaltır.
+Q Kim yazar? | İşveren ya da danışmanı.
+Q Ne zaman donar? | İhaleden önce.
+S Ev yaptırırken kaç oda istediğinizi yazmak gibi; boruyu nereden geçireceğini ustaya bırakırsınız.
+en
+U It describes load unit, capacity, hourly flow, environment and growth. Bids and tests are measured against it.
+N Number each item.
+N Give measurable values.
+N Record approval and revision dates.
+H Leaving wishes verbal.
+O Changes go through recorded approval.
+T Clear requirements reduce later variations.
+Q Who writes it? | The client or consultant.
+Q When is it frozen? | Before tendering.
+S Like saying how many rooms you want and leaving the pipe routes to the builder.
+de
+U Es beschreibt Ladeeinheit, Kapazität, Durchsatz, Umgebung und Wachstum. Angebote und Tests werden daran gemessen.
+N Jeden Punkt nummerieren.
+N Messbare Werte angeben.
+N Freigabe- und Revisionsdatum festhalten.
+H Wünsche mündlich lassen.
+O Änderungen nur mit dokumentierter Freigabe.
+T Klarer Bedarf senkt Nachträge.
+Q Wer schreibt es? | Auftraggeber oder Berater.
+Q Wann eingefroren? | Vor der Ausschreibung.
+S Wie beim Hausbau: Zimmerzahl vorgeben, Rohrwege dem Fachmann lassen.
+fr
+U Il décrit unité de charge, capacité, flux, environnement et croissance. Offres et essais s'y mesurent.
+N Numérotez chaque point.
+N Donnez des valeurs mesurables.
+N Notez approbation et révision.
+H Laisser des souhaits oraux.
+O Toute modification est approuvée par écrit.
+T Un besoin clair réduit les avenants.
+Q Qui l'écrit ? | Le client ou son conseil.
+Q Quand le figer ? | Avant la consultation.
+S Comme dire combien de pièces on veut et laisser le passage des tuyaux au maçon.
+es
+U Describe unidad de carga, capacidad, flujo, ambiente y crecimiento. Ofertas y pruebas se miden con él.
+N Numere cada punto.
+N Dé valores medibles.
+N Anote aprobación y revisión.
+H Dejar deseos de palabra.
+O Los cambios se aprueban por escrito.
+T Requisitos claros reducen adicionales.
+Q ¿Quién lo redacta? | El cliente o su consultor.
+Q ¿Cuándo se congela? | Antes de licitar.
+S Como decir cuántas habitaciones quiere y dejar las tuberías al albañil.
+ar
+U تصف وحدة الحمل والسعة والتدفق والبيئة والنمو، وتقاس عليها العروض والاختبارات.
+N رقم كل بند.
+N أعط قيمًا قابلة للقياس.
+N سجل تاريخ الاعتماد والمراجعة.
+H ترك الطلبات شفهية.
+O التغييرات باعتماد مسجل.
+T وضوح المتطلبات يقلل الأعمال الإضافية.
+Q من يكتبها؟ | المالك أو استشاريه.
+Q متى تثبت؟ | قبل الطرح.
+S مثل تحديد عدد الغرف وترك مسار الأنابيب للمعلم.
+ru
+U Описывает грузовую единицу, вместимость, потоки, среду и рост. По нему оценивают предложения и испытания.
+N Нумеруйте пункты.
+N Давайте измеримые значения.
+N Фиксируйте утверждение и редакцию.
+H Оставлять пожелания устными.
+O Изменения — только письменно.
+T Чёткие требования уменьшают допработы.
+Q Кто пишет? | Заказчик или консультант.
+Q Когда замораживают? | До тендера.
+S Как сказать, сколько нужно комнат, а трубы оставить мастеру.
+@fds
+tr
+U FDS akışları, modları, alarmları ve istisnaları tarif eder. Yazılım ve test senaryoları buradan çıkar.
+N URS maddeleriyle eşleştirin.
+N Hata ve toparlanma akışlarını isteyin.
+N Onaydan önce operatörle okuyun.
+H Yalnız normal akışı yazmak.
+O Onaylı sürüm kayda geçer.
+T Erken netleşen davranış sahada yazılım değişikliğini azaltır.
+Q URS ile farkı? | URS ne istendiğini, FDS nasıl yapılacağını yazar.
+Q Kim onaylar? | İşveren.
+S Yemek tarifi gibi: malzeme listesi yetmez, fırın bozulursa ne yapılacağı da yazmalı.
+en
+U It describes flows, modes, alarms and exceptions. Software and test cases come from it.
+N Map it to URS items.
+N Ask for fault and recovery flows.
+N Read it with operators before approval.
+H Writing only the normal flow.
+O The approved version is recorded.
+T Behaviour settled early means fewer software changes on site.
+Q Difference from URS? | URS says what, FDS how.
+Q Who approves? | The client.
+S Like a recipe: ingredients are not enough, it should say what to do if the oven fails.
+de
+U Es beschreibt Abläufe, Betriebsarten, Meldungen und Ausnahmen. Daraus entstehen Software und Testfälle.
+N Den URS-Punkten zuordnen.
+N Stör- und Wiederanlaufabläufe verlangen.
+N Vor Freigabe mit Bedienern lesen.
+H Nur den Normalfall beschreiben.
+O Freigegebene Fassung dokumentieren.
+T Früh geklärtes Verhalten spart Änderungen vor Ort.
+Q Unterschied zum URS? | URS sagt was, FDS wie.
+Q Wer gibt frei? | Der Auftraggeber.
+S Wie ein Rezept: Zutaten reichen nicht, auch der Ofenausfall gehört dazu.
+fr
+U Il décrit flux, modes, alarmes et exceptions. Le logiciel et les essais en découlent.
+N Reliez-le aux points de l'URS.
+N Exigez pannes et reprises.
+N Relisez avec les opérateurs.
+H Ne décrire que le flux normal.
+O La version approuvée est consignée.
+T Un comportement fixé tôt évite des reprises logicielles.
+Q Différence avec l'URS ? | L'URS dit quoi, la FDS comment.
+Q Qui approuve ? | Le client.
+S Comme une recette : les ingrédients ne suffisent pas, il faut aussi le plan si le four lâche.
+es
+U Describe flujos, modos, alarmas y excepciones. De él salen software y pruebas.
+N Relaciónelo con la URS.
+N Pida flujos de fallo y recuperación.
+N Léalo con los operarios.
+H Describir solo el flujo normal.
+O La versión aprobada queda registrada.
+T Definir pronto evita cambios en obra.
+Q ¿Diferencia con URS? | URS dice qué, FDS cómo.
+Q ¿Quién aprueba? | El cliente.
+S Como una receta: no bastan los ingredientes, también qué hacer si falla el horno.
+ar
+U تصف المسارات والأنماط والإنذارات والاستثناءات، ومنها يخرج البرنامج والاختبارات.
+N اربطها ببنود URS.
+N اطلب مسارات العطل والتعافي.
+N اقرأها مع المشغلين قبل الاعتماد.
+H وصف المسار العادي فقط.
+O تسجل النسخة المعتمدة.
+T حسم السلوك مبكرًا يقلل التعديلات في الموقع.
+Q ما الفرق عن URS؟ | تلك تقول ماذا وهذه كيف.
+Q من يعتمدها؟ | المالك.
+S مثل وصفة الطبخ: المكونات لا تكفي، ويجب ذكر ما يفعل إن تعطل الفرن.
+ru
+U Описывает потоки, режимы, тревоги и исключения. Из него делают ПО и тесты.
+N Свяжите с пунктами URS.
+N Требуйте сценарии отказа и восстановления.
+N Прочтите с операторами.
+H Описывать только штатный поток.
+O Утверждённую версию фиксируют.
+T Ранняя ясность сокращает переделки ПО.
+Q Отличие от URS? | URS — что, FDS — как.
+Q Кто утверждает? | Заказчик.
+S Как рецепт: мало списка продуктов, нужно и что делать, если сломалась духовка.
+@icd
+tr
+U ICD mesajları, sinyalleri, fiziksel bağlantı noktalarını ve sorumluları yazar. Sistemlerin birleştiği yerde çıkan boşlukları kapatır.
+N Arayüz listesini erken açın.
+N İki tarafın imzasını alın.
+N Değişikliği sürümleyin.
+H Arayüzü karşı tarafın işi saymak.
+O Toplantı kararı belgeye işlenir.
+T Kapsam boşluğu kalmaması ek iş pazarlığını önler.
+Q Yalnız yazılım için mi? | Hayır; mekanik ve elektrik için de.
+Q Kim tutar? | Ana yüklenici ya da entegratör.
+S İki ustanın boruyu nerede birleştireceğini baştan kâğıda yazmak gibi.
+en
+U It lists messages, signals, physical connection points and responsibilities, closing gaps where systems meet.
+N Open the interface list early.
+N Get both signatures.
+N Version every change.
+H Treating the interface as the other side’s job.
+O Meeting decisions are written in.
+T No scope gap means no variation bargaining.
+Q Only for software? | No, also mechanical and electrical.
+Q Who keeps it? | The main contractor or integrator.
+S Like two plumbers writing down beforehand where their pipes meet.
+de
+U Es nennt Meldungen, Signale, Anschlusspunkte und Zuständigkeiten und schließt Lücken.
+N Schnittstellenliste früh anlegen.
+N Beide unterschreiben.
+N Änderungen versionieren.
+H Die Schnittstelle dem anderen überlassen.
+O Besprechungsbeschlüsse einarbeiten.
+T Ohne Lücke keine Nachtragsdiskussion.
+Q Nur für Software? | Nein, auch Mechanik und Elektrik.
+Q Wer führt es? | Generalunternehmer oder Integrator.
+S Wie zwei Installateure, die vorher festhalten, wo sich die Rohre treffen.
+fr
+U Il liste messages, signaux, points physiques et responsabilités, et comble les vides.
+N Ouvrez tôt la liste.
+N Faites signer les deux parties.
+N Versionnez chaque changement.
+H Laisser l'interface à l'autre.
+O Les décisions de réunion y sont reportées.
+T Sans vide de périmètre, pas d'avenant.
+Q Seulement logiciel ? | Non, aussi mécanique et électrique.
+Q Qui le tient ? | Le titulaire principal ou l'intégrateur.
+S Comme deux plombiers qui notent d'avance où leurs tuyaux se rejoignent.
+es
+U Recoge mensajes, señales, puntos físicos y responsables, y cierra huecos.
+N Abra pronto la lista.
+N Firmen ambas partes.
+N Versione cada cambio.
+H Dar la interfaz por cosa del otro.
+O Se anotan los acuerdos de reunión.
+T Sin huecos de alcance no hay adicionales.
+Q ¿Solo software? | No, también mecánica y electricidad.
+Q ¿Quién lo lleva? | El contratista principal o integrador.
+S Como dos fontaneros que apuntan antes dónde se unen sus tubos.
+ar
+U تذكر الرسائل والإشارات ونقاط الربط والمسؤوليات وتسد الثغرات.
+N افتح قائمة الواجهات مبكرًا.
+N وقعها من الطرفين.
+N رقم إصدار كل تغيير.
+H عد الواجهة عمل الطرف الآخر.
+O تدون قرارات الاجتماعات فيها.
+T غياب ثغرات النطاق يمنع مساومة الأعمال الإضافية.
+Q هل للبرمجيات فقط؟ | لا، وللميكانيك والكهرباء.
+Q من يتولاها؟ | المقاول الرئيسي أو المتكامل.
+S مثل سباكين يكتبان مسبقًا أين تلتقي أنابيبهما.
+ru
+U Перечисляет сообщения, сигналы, точки подключения и ответственных, закрывая пробелы.
+N Заведите список интерфейсов рано.
+N Подписи обеих сторон.
+N Версионируйте изменения.
+H Считать стык делом другой стороны.
+O Решения совещаний вносят в документ.
+T Без пробелов в объёме нет торга по допработам.
+Q Только для ПО? | Нет, и для механики и электрики.
+Q Кто ведёт? | Генподрядчик или интегратор.
+S Как два сантехника, заранее записавшие, где сойдутся трубы.
+@itp
+tr
+U ITP her kontrol noktasını referans, yöntem, sıklık ve kayıtla listeler. Durdurma noktaları imzasız geçilmez.
+N H, W ve R noktalarını işaretleyin.
+N Ölçüm cihazını yazın.
+N İmalattan önce onaylatın.
+H Planı iş bittikten sonra doldurmak.
+O Kayıtlar iş paketine bağlanır.
+T Hatayı kaynağında yakalamak sahadaki düzeltme bedelini önler.
+Q H noktası nedir? | İmzasız geçilmeyen durdurma.
+Q Kim hazırlar? | Yüklenici, işveren onaylar.
+S Pasta yaparken fırını açmadan önceki kontrol listesi gibi.
+en
+U It lists each check with reference, method, frequency and record. Hold points are not passed without signature.
+N Mark H, W and R points.
+N Name the measuring device.
+N Approve before fabrication.
+H Filling the plan after the work.
+O Records are tied to the work package.
+T Catching faults at source avoids site rework.
+Q What is an H point? | A hold that needs signature.
+Q Who prepares it? | The contractor, the client approves.
+S Like the checklist before the cake goes into the oven.
+de
+U Er führt jede Prüfung mit Referenz, Methode, Häufigkeit und Nachweis. Haltepunkte nur mit Unterschrift.
+N H-, W- und R-Punkte markieren.
+N Messgerät benennen.
+N Vor der Fertigung freigeben.
+H Den Plan nachträglich ausfüllen.
+O Nachweise dem Arbeitspaket zuordnen.
+T Fehler an der Quelle zu finden erspart Nacharbeit.
+Q Was ist ein H-Punkt? | Ein Haltepunkt mit Unterschrift.
+Q Wer erstellt ihn? | Auftragnehmer, Bauherr gibt frei.
+S Wie die Checkliste, bevor der Kuchen in den Ofen kommt.
+fr
+U Il liste chaque contrôle avec référence, méthode, fréquence et enregistrement. Un point d'arrêt ne se franchit pas sans signature.
+N Marquez les points H, W, R.
+N Nommez l'instrument.
+N Faites approuver avant fabrication.
+H Remplir le plan après coup.
+O Enregistrements liés au lot.
+T Détecter à la source évite les reprises.
+Q Qu'est un point H ? | Un arrêt à signer.
+Q Qui le rédige ? | L'entreprise, le client approuve.
+S Comme la liste à cocher avant d'enfourner le gâteau.
+es
+U Lista cada control con referencia, método, frecuencia y registro. Un punto de parada no se pasa sin firma.
+N Marque puntos H, W y R.
+N Indique el instrumento.
+N Apruébelo antes de fabricar.
+H Rellenar el plan al final.
+O Registros ligados al paquete.
+T Cazar el fallo en origen evita rehacer en obra.
+Q ¿Qué es un punto H? | Parada que exige firma.
+Q ¿Quién lo prepara? | El contratista; aprueba el cliente.
+S Como la lista antes de meter el pastel al horno.
+ar
+U تدرج كل فحص بمرجعه وطريقته وتكراره وسجله، ولا تتجاوز نقاط التوقف دون توقيع.
+N علم نقاط H وW وR.
+N اذكر جهاز القياس.
+N اعتمدها قبل التصنيع.
+H تعبئة الخطة بعد انتهاء العمل.
+O تربط السجلات بحزمة العمل.
+T كشف الخطأ في منبعه يمنع إعادة العمل في الموقع.
+Q ما نقطة H؟ | توقف يحتاج توقيعًا.
+Q من يعدها؟ | المقاول ويعتمدها المالك.
+S مثل قائمة التحقق قبل إدخال الكعكة إلى الفرن.
+ru
+U Перечисляет проверки с основанием, методом, периодичностью и записью. Точку остановки без подписи не проходят.
+N Отметьте точки H, W, R.
+N Укажите прибор.
+N Утвердите до производства.
+H Заполнять план задним числом.
+O Записи привязывают к пакету работ.
+T Дефект, найденный у источника, не переделывают на площадке.
+Q Что такое точка H? | Остановка с подписью.
+Q Кто готовит? | Подрядчик, заказчик утверждает.
+S Как список проверок перед тем, как поставить пирог в духовку.
+@capex
+tr
+U CAPEX makine, raf, yazılım, bina, montaj ve devreye almayı içerir. Teklifler aynı kalem listesiyle toplanır.
+N Kalemleri ayrı yazdırın.
+N Kapsam dışını ekleyin.
+N Ödeme takvimini teslime bağlayın.
+H Yalnız ekipman bedeline bakmak.
+O Her kalemin teklif tarihi yazılır.
+T Modüler kurulum ilk yatırımı aşamalara yayar.
+Q Yedek parça CAPEX mi? | İlk paket genelde evet.
+Q Eğitim girer mi? | İlk eğitim girer.
+S Ev alırken yalnız satış bedelini değil tapu ve tadilatı da saymak gibi.
+en
+U It includes machines, racks, software, building, erection and commissioning. Bids are summed on the same item list.
+N Have items priced separately.
+N Add exclusions.
+N Tie payments to delivery.
+H Looking only at equipment price.
+O Record the quote date of each item.
+T Modular build spreads investment in stages.
+Q Are spares CAPEX? | The first package usually is.
+Q Training? | Initial training is.
+S Like counting fees and renovation as well as the house price.
+de
+U Dazu gehören Geräte, Regal, Software, Gebäude, Montage und Inbetriebnahme. Angebote nach gleicher Liste summieren.
+N Positionen getrennt bepreisen.
+N Ausschlüsse ergänzen.
+N Zahlungen an Lieferung binden.
+H Nur den Technikpreis sehen.
+O Angebotsdatum je Position notieren.
+T Modularer Ausbau verteilt die Investition.
+Q Sind Ersatzteile CAPEX? | Das Erstpaket meist ja.
+Q Schulung? | Die Erstschulung ja.
+S Wie beim Haus: auch Nebenkosten und Umbau zählen.
+fr
+U Il comprend machines, racks, logiciel, bâtiment, montage et mise en service. Offres totalisées sur la même liste.
+N Postes chiffrés à part.
+N Ajoutez les exclusions.
+N Liez paiements et livraisons.
+H Ne voir que le prix du matériel.
+O Datez chaque chiffrage.
+T Une construction modulaire étale l'investissement.
+Q Les rechanges en font partie ? | Le premier lot, oui.
+Q La formation ? | La formation initiale, oui.
+S Comme compter les frais et travaux en plus du prix d'une maison.
+es
+U Incluye máquinas, estantería, software, nave, montaje y puesta en marcha. Sume ofertas con la misma lista.
+N Partidas separadas.
+N Añada lo excluido.
+N Ligue pagos a entregas.
+H Mirar solo el precio del equipo.
+O Feche cada partida.
+T Construir por módulos reparte la inversión.
+Q ¿Repuestos es CAPEX? | El primer paquete, sí.
+Q ¿Formación? | La inicial, sí.
+S Como sumar gastos y reforma al precio de una casa.
+ar
+U يشمل الآلات والرفوف والبرمجيات والمبنى والتركيب والتشغيل، وتجمع العروض بقائمة بنود واحدة.
+N سعر كل بند منفصلًا.
+N أضف المستثنيات.
+N اربط الدفعات بالتسليم.
+H النظر إلى سعر المعدات فقط.
+O سجل تاريخ سعر كل بند.
+T البناء المرحلي يوزع الاستثمار.
+Q هل قطع الغيار منه؟ | الحزمة الأولى غالبًا.
+Q والتدريب؟ | التدريب الأولي نعم.
+S مثل حساب الرسوم والترميم مع سعر البيت.
+ru
+U Включает машины, стеллажи, ПО, здание, монтаж и пуск. Предложения суммируют по одному перечню.
+N Статьи оценивают отдельно.
+N Добавьте исключения.
+N Платежи привяжите к поставкам.
+H Смотреть только на цену техники.
+O Датируйте каждую оценку.
+T Модульное строительство растягивает вложения.
+Q Запчасти входят? | Первый комплект обычно да.
+Q Обучение? | Начальное — да.
+S Как считать к цене дома ещё оформление и ремонт.
+@opex
+tr
+U OPEX enerji, bakım, yazılım lisansı, yedek parça ve personel giderlerini kapsar. Yıllar içinde ilk yatırım kadar önemli olabilir.
+N Yıllık bütçeyi kalem kalem yazın.
+N Fiyat artış tavanını sözleşmeye koyun.
+N Enerjiyi ölçün.
+H İlk yıl garantisine bakıp sonrasını saymamak.
+O Gerçekleşen gider aylık izlenir.
+T Rejeneratif sürücü ve doğru bakım yıllık gideri azaltır.
+Q Bakım hangi aralıkta? | Yatırımın %2–4’ü sık kullanılan bir kabuldür.
+Q Personel dahil mi? | Evet.
+S Arabayı almak ayrı, benzin ve bakım her ay ayrı.
+en
+U It covers energy, maintenance, licences, spares and staff. Over the years it can matter as much as the investment.
+N Budget each item yearly.
+N Cap price rises in the contract.
+N Meter energy.
+H Looking at the warranty year and ignoring the rest.
+O Track actual spend monthly.
+T Regenerative drives and good maintenance cut yearly cost.
+Q Maintenance range? | 2–4% of investment is a common assumption.
+Q Are staff included? | Yes.
+S Buying the car is one thing, fuel and service come every month.
+de
+U Dazu gehören Energie, Wartung, Lizenzen, Ersatzteile und Personal. Über Jahre so wichtig wie die Investition.
+N Jährlich je Position planen.
+N Preissteigerung vertraglich deckeln.
+N Energie messen.
+H Nur das Garantiejahr betrachten.
+O Ist-Kosten monatlich verfolgen.
+T Rückspeisung und gute Wartung senken die Kosten.
+Q Wartungsansatz? | Oft 2–4 % der Investition.
+Q Personal dabei? | Ja.
+S Das Auto kaufen ist eins, Sprit und Service kommen jeden Monat.
+fr
+U Énergie, maintenance, licences, pièces et personnel. Sur la durée il pèse autant que l'investissement.
+N Budgétez chaque poste.
+N Plafonnez les hausses au contrat.
+N Mesurez l'énergie.
+H Ne voir que l'année de garantie.
+O Suivez le réalisé chaque mois.
+T Régénération et bon entretien réduisent la facture.
+Q Part maintenance ? | 2–4 % de l'investissement est courant.
+Q Le personnel ? | Oui.
+S Acheter la voiture est une chose, carburant et entretien reviennent chaque mois.
+es
+U Energía, mantenimiento, licencias, repuestos y personal. Con los años pesa tanto como la inversión.
+N Presupueste cada partida.
+N Limite las subidas en contrato.
+N Mida la energía.
+H Mirar solo el año de garantía.
+O Siga el gasto real cada mes.
+T Variadores regenerativos y buen mantenimiento ahorran.
+Q ¿Mantenimiento? | Suele preverse 2–4 % de la inversión.
+Q ¿Incluye personal? | Sí.
+S Comprar el coche es una cosa; gasolina y taller llegan cada mes.
+ar
+U يشمل الطاقة والصيانة والتراخيص وقطع الغيار والعاملين، وقد يعادل الاستثمار أهمية مع السنين.
+N ضع ميزانية لكل بند.
+N حدد سقف الزيادة في العقد.
+N قس الطاقة.
+H النظر إلى سنة الضمان فقط.
+O تابع المصروف الفعلي شهريًا.
+T الكبح المتجدد والصيانة الجيدة يخفضان المصروف.
+Q نسبة الصيانة؟ | يشيع تقدير 2–4% من الاستثمار.
+Q هل يشمل العاملين؟ | نعم.
+S شراء السيارة شيء والوقود والصيانة كل شهر شيء آخر.
+ru
+U Энергия, обслуживание, лицензии, запчасти и персонал. За годы важны не меньше вложений.
+N Планируйте по статьям.
+N Ограничьте рост цен в договоре.
+N Измеряйте энергию.
+H Смотреть только на гарантийный год.
+O Следите за фактом ежемесячно.
+T Рекуперация и хорошее обслуживание снижают расходы.
+Q Доля обслуживания? | Часто 2–4 % вложений.
+Q Входит ли персонал? | Да.
+S Купить машину — одно, бензин и сервис — каждый месяц.
+@tco
+tr
+U TCO satın alma, enerji, bakım, yenileme ve söküm giderlerini birlikte görür. Ucuz teklif pahalı çıkabilir.
+N En az 10 yıl hesaplayın.
+N Akü ve kontrol yenilemesini ekleyin.
+N İskonto oranını yazın.
+H Yalnız satın alma fiyatıyla karar vermek.
+O Varsayımlar ayrı sayfada tutulur.
+T Düşük enerji ve yerli yedek uzun vadede tasarruf sağlar.
+Q Neden 10 yıl? | Ana yenilemeler bu dönemde görülür.
+Q NPV ile ilişkisi? | Giderler bugünkü değere indirilir.
+S Ucuz yazıcının pahalı kartuşu gibi.
+en
+U It takes purchase, energy, maintenance, renewal and removal together. The cheap bid may prove dear.
+N Calculate at least 10 years.
+N Add battery and control renewal.
+N State the discount rate.
+H Deciding on purchase price alone.
+O Keep assumptions on a separate sheet.
+T Low energy and local spares save in the long run.
+Q Why 10 years? | Major renewals appear then.
+Q Link to NPV? | Costs are discounted to today.
+S Like a cheap printer with expensive cartridges.
+de
+U Kauf, Energie, Wartung, Erneuerung und Rückbau gemeinsam. Das billige Angebot kann teuer werden.
+N Mindestens 10 Jahre rechnen.
+N Batterie und Steuerung ergänzen.
+N Zinssatz angeben.
+H Nur nach Kaufpreis entscheiden.
+O Annahmen auf eigenem Blatt.
+T Wenig Energie und lokale Ersatzteile sparen langfristig.
+Q Warum 10 Jahre? | Dann fallen große Erneuerungen an.
+Q Bezug zum Kapitalwert? | Kosten werden abgezinst.
+S Wie der billige Drucker mit teuren Patronen.
+fr
+U Achat, énergie, entretien, renouvellement et dépose réunis. L'offre bon marché peut coûter cher.
+N Calculez au moins 10 ans.
+N Ajoutez batteries et commande.
+N Indiquez le taux d'actualisation.
+H Décider sur le seul prix d'achat.
+O Hypothèses sur une feuille à part.
+T Faible consommation et pièces locales économisent.
+Q Pourquoi 10 ans ? | Les gros renouvellements y tombent.
+Q Lien avec la VAN ? | Les coûts sont actualisés.
+S Comme une imprimante pas chère aux cartouches coûteuses.
+es
+U Une compra, energía, mantenimiento, renovación y retirada. La oferta barata puede salir cara.
+N Calcule al menos 10 años.
+N Añada baterías y control.
+N Indique la tasa de descuento.
+H Decidir solo por precio de compra.
+O Hipótesis en hoja aparte.
+T Poco consumo y repuesto local ahorran a la larga.
+Q ¿Por qué 10 años? | Caen las renovaciones grandes.
+Q ¿Relación con VAN? | Los costes se descuentan a hoy.
+S Como la impresora barata con cartuchos caros.
+ar
+U تجمع الشراء والطاقة والصيانة والتجديد والإزالة، وقد يظهر العرض الرخيص غاليًا.
+N احسب 10 سنوات على الأقل.
+N أضف تجديد البطاريات والتحكم.
+N اذكر معدل الخصم.
+H القرار بسعر الشراء وحده.
+O تحفظ الافتراضات في صفحة مستقلة.
+T قلة الطاقة وقطع الغيار المحلية توفر على المدى البعيد.
+Q لماذا 10 سنوات؟ | فيها تقع التجديدات الكبيرة.
+Q علاقته بصافي القيمة الحالية؟ | تخصم المصاريف إلى اليوم.
+S مثل طابعة رخيصة بحبر غال.
+ru
+U Учитывает покупку, энергию, обслуживание, обновление и демонтаж. Дешёвое может выйти дорого.
+N Считайте не меньше 10 лет.
+N Добавьте замену батарей и управления.
+N Укажите ставку дисконтирования.
+H Решать только по цене покупки.
+O Допущения — на отдельном листе.
+T Малое потребление и местные запчасти экономят.
+Q Почему 10 лет? | В этот срок приходят крупные замены.
+Q Связь с NPV? | Расходы приводят к сегодняшней стоимости.
+S Как дешёвый принтер с дорогими картриджами.
+@roi
+tr
+U ROI işçilik, alan, hata ve enerji tasarrufunu yatırımla karşılaştırır. Geri ödeme süresiyle birlikte okunur.
+N Bugünkü gideri ölçün.
+N Tasarrufu kalem kalem yazın.
+N Kötü senaryo ekleyin.
+H Personel tasarrufunu tam varsaymak.
+O Varsayım sahibi belirtilir.
+T Doğru ölçekli otomasyon geri dönüşü hızlandırır.
+Q Geri ödeme süresi nedir? | Yatırımın yıllık net kazanca bölümüdür.
+Q ROI yeterli mi? | NPV ile birlikte bakılır.
+S Ağaç dikmek gibi: kaç yılda meyve verdiği de ne kadar verdiği de önemlidir.
+en
+U It compares savings in labour, space, errors and energy with the investment, read with payback time.
+N Measure today’s cost.
+N List savings item by item.
+N Add a bad case.
+H Assuming full staff savings.
+O Name who owns each assumption.
+T Right-sized automation speeds the return.
+Q What is payback? | Investment divided by yearly net gain.
+Q Is ROI enough? | Read it with NPV.
+S Like planting a tree: when it fruits and how much both matter.
+de
+U Vergleicht Einsparungen bei Personal, Fläche, Fehlern und Energie mit der Investition, zusammen mit der Amortisation.
+N Heutige Kosten messen.
+N Einsparungen einzeln aufführen.
+N Schlechtfall ergänzen.
+H Volle Personaleinsparung annehmen.
+O Verantwortliche je Annahme nennen.
+T Passend dimensionierte Automatik rechnet sich schneller.
+Q Was ist Amortisation? | Investition durch jährlichen Nettogewinn.
+Q Reicht ROI? | Mit dem Kapitalwert lesen.
+S Wie ein Obstbaum: wann er trägt und wie viel, beides zählt.
+fr
+U Compare les économies de main-d'œuvre, surface, erreurs et énergie à l'investissement, avec le délai de retour.
+N Mesurez le coût actuel.
+N Détaillez les économies.
+N Ajoutez un cas défavorable.
+H Supposer toute l'économie de personnel.
+O Nommez le porteur de chaque hypothèse.
+T Une automatisation bien dimensionnée rentabilise plus vite.
+Q Le délai de retour ? | Investissement divisé par gain net annuel.
+Q Le ROI suffit-il ? | À lire avec la VAN.
+S Comme planter un arbre : quand il donne et combien comptent.
+es
+U Compara ahorros de personal, espacio, errores y energía con la inversión, junto al plazo de recuperación.
+N Mida el coste actual.
+N Detalle los ahorros.
+N Añada un caso malo.
+H Dar por hecho todo el ahorro de personal.
+O Indique quién responde de cada hipótesis.
+T Automatizar en la escala justa recupera antes.
+Q ¿Plazo de recuperación? | Inversión dividida por ganancia anual.
+Q ¿Basta el ROI? | Léalo con el VAN.
+S Como plantar un árbol: importa cuándo da fruto y cuánto.
+ar
+U يقارن وفر العمالة والمساحة والأخطاء والطاقة بالاستثمار، ويقرأ مع مدة الاسترداد.
+N قس تكلفة اليوم.
+N فصل بنود التوفير.
+N أضف حالة سيئة.
+H افتراض توفير كامل في العمالة.
+O حدد صاحب كل افتراض.
+T أتمتة بالحجم المناسب تسرع العائد.
+Q ما مدة الاسترداد؟ | الاستثمار مقسومًا على الربح السنوي.
+Q هل يكفي ROI؟ | يقرأ مع صافي القيمة الحالية.
+S مثل غرس شجرة: يهم متى تثمر وكم.
+ru
+U Сравнивает экономию на труде, площади, ошибках и энергии с вложениями; читают вместе со сроком окупаемости.
+N Измерьте нынешние расходы.
+N Распишите экономию по статьям.
+N Добавьте плохой сценарий.
+H Закладывать полную экономию персонала.
+O Назовите автора каждого допущения.
+T Автоматизация нужного масштаба окупается быстрее.
+Q Что такое срок окупаемости? | Вложения, делённые на годовую выгоду.
+Q Достаточно ли ROI? | Смотрят вместе с NPV.
+S Как посадить дерево: важно и когда даст плоды, и сколько.

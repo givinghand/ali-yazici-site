@@ -352,5 +352,7 @@
  "vlm": "Vertical and sorting equipment: VLM, Vertical tower that brings trays, VRC, Goods lift between floors, Sorter, Line that splits parcels by destination, MHE, General name for handling equipment",
  "vfd": "Power and drives: VFD, Sets motor speed by frequency, AFE, Feeds braking energy back to the grid, UPS, Keeps critical loads alive in an outage, LFP, Long-life lithium battery type",
  "estop": "Safety functions: E-stop, Cuts motion when pressed, LOTO, Locks and tags energy off, Watchdog, Detects a control that stops responding, Handshake, Two machines confirm a transfer",
- "ip": "Field electronics: PROFINET, Industrial Ethernet network, IP67, Dust tight and short immersion safe, ZPA, Zoned contact-free accumulation, LPN, Label number of a handling unit"
+ "ip": "Field electronics: PROFINET, Industrial Ethernet network, IP67, Dust tight and short immersion safe, ZPA, Zoned contact-free accumulation, LPN, Label number of a handling unit",
+ "fem": "Warehouse standards: FEM, Rules for handling and storage machines, EN 15620, Rack tolerances and clearances, DIN 15185, Narrow aisle floor and operation, EN 1090, Conformity in steel fabrication",
+ "yangin": "Warehouse fire: ESFR, Early suppression ceiling sprinklers, VESDA, Air sampling smoke detection, NFPA 13, Sprinkler design standard, FM Global, Insurer loss prevention sheets"
 }

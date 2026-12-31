@@ -1,0 +1,624 @@
+@fem
+tr
+U İstif makinesinde çevrim süresi, kullanılabilirlik ve toleranslar çoğunlukla FEM belgeleriyle tarif edilir. Yasal zorunluluk değil, sözleşmeyle bağlayıcı olur.
+N Hangi belgenin geçerli olduğunu listeleyin.
+N Test yöntemini aynı belgeden alın.
+N Çelişki halinde öncelik sırası yazın.
+H Yalnız “FEM’e uygun” demek.
+O Teklifler aynı referanslarla karşılaştırılır.
+T Ortak ölçü, kapasite pazarlığını ve sonradan anlaşmazlığı azaltır.
+Q FEM yasa mı? | Hayır, sektör kuralıdır.
+Q 9.851 ne için? | İstif makinesi çevrim süreleri.
+S Maçta kural kitabı gibi: iki taraf da aynısını açar.
+en
+U Cycle time, availability and tolerances of cranes are usually defined with FEM papers. They are not law but bind through the contract.
+N List which documents apply.
+N Take the test method from the same paper.
+N State precedence in conflicts.
+H Writing only “FEM compliant”.
+O Bids are compared on the same references.
+T A common yardstick cuts disputes.
+Q Is FEM law? | No, an industry rule.
+Q What is 9.851 for? | Cycle times of cranes.
+S Like a rulebook both teams open.
+de
+U Spielzeit, Verfügbarkeit und Toleranzen werden meist nach FEM beschrieben. Kein Gesetz, bindend durch Vertrag.
+N Geltende Dokumente auflisten.
+N Prüfmethode aus demselben Papier.
+N Rangfolge bei Widerspruch festlegen.
+H Nur „FEM-konform“ schreiben.
+O Angebote nach gleichen Regeln vergleichen.
+T Gemeinsamer Maßstab verringert Streit.
+Q Ist FEM Gesetz? | Nein, eine Verbandsregel.
+Q Wofür 9.851? | Spielzeiten der RBG.
+S Wie ein Regelbuch, das beide Seiten aufschlagen.
+fr
+U Temps de cycle, disponibilité et tolérances sont souvent définis par la FEM. Pas une loi, contractuelle si citée.
+N Listez les documents applicables.
+N Essai selon le même document.
+N Fixez l'ordre de priorité.
+H Écrire seulement « conforme FEM ».
+O Offres comparées sur les mêmes bases.
+T Une référence commune évite les litiges.
+Q Est-ce une loi ? | Non.
+Q Le 9.851 ? | Temps de cycle des transstockeurs.
+S Comme un règlement de match que les deux ouvrent.
+es
+U Tiempo de ciclo, disponibilidad y tolerancias suelen definirse con FEM. No es ley; obliga por contrato.
+N Liste documentos aplicables.
+N Ensayo según el mismo.
+N Fije prioridad en conflictos.
+H Poner solo «conforme FEM».
+O Ofertas comparadas igual.
+T Una vara común evita pleitos.
+Q ¿Es ley? | No.
+Q ¿Para qué 9.851? | Ciclos de transelevadores.
+S Como el reglamento que ambos equipos abren.
+ar
+U تعرّف عادة زمن الدورة والإتاحة والتفاوتات، وهي ليست قانونًا بل تلزم بالعقد.
+N اذكر الوثائق السارية.
+N خذ طريقة الاختبار من الوثيقة نفسها.
+N حدد الأولوية عند التعارض.
+H الاكتفاء بعبارة «مطابق لـ FEM».
+O تقارن العروض بالمراجع نفسها.
+T المعيار المشترك يقلل الخلاف.
+Q هل هي قانون؟ | لا.
+Q ما غرض 9.851؟ | أزمنة دورة رافعات التخزين.
+S مثل كتاب قواعد يفتحه الطرفان.
+ru
+U Цикл, готовность и допуски штабелёров часто задают по FEM. Не закон, но обязательны по договору.
+N Перечислите действующие документы.
+N Метод испытаний — из того же.
+N Задайте приоритет при противоречии.
+H Писать только «по FEM».
+O Предложения сравнимы по одним ссылкам.
+T Общая мерка уменьшает споры.
+Q Это закон? | Нет.
+Q Для чего 9.851? | Циклы штабелёров.
+S Как правила игры, открытые обеим сторонам.
+@en-15620
+tr
+U Sınıf, makine tipine göre seçilir; otomatik istif makinesi en sıkı toleransı ister. Zemin, raf ve makine toleransı birlikte düşünülür.
+N Sınıfı yerleşimle birlikte seçin.
+N Montajda ölçüm raporu isteyin.
+N Zemin sınıfıyla uyumu kontrol edin.
+H Forklift sınıfı rafı otomatik depoda kullanmak.
+O Ölçüm kayıtları teslim dosyasına girer.
+T Doğru sınıf sonradan ayar masrafını önler.
+Q Sınıf 100 nedir? | Yüksek raflı otomatik depo için en sıkı sınıf.
+Q Ölçümü kim yapar? | Montaj ekibi, işveren doğrular.
+S Kapı menteşesinin şakulde olması gibi: milimetre kayarsa kapı sürter.
+en
+U The class follows the machine type; automated cranes need the tightest. Floor, rack and machine tolerances are considered together.
+N Choose class with the layout.
+N Require a survey report.
+N Check against the floor class.
+H Using a forklift-class rack in an automated store.
+O Survey records go in the handover file.
+T The right class avoids later adjustment cost.
+Q What is class 100? | The tightest, for high-bay automated stores.
+Q Who measures? | Erector, client verifies.
+S Like a door hinge: a few millimetres off and the door drags.
+de
+U Die Klasse richtet sich nach dem Gerät; RBG brauchen die engste. Boden, Regal und Gerät gemeinsam betrachten.
+N Klasse mit dem Layout wählen.
+N Messprotokoll fordern.
+N Mit Bodenklasse abgleichen.
+H Staplerklasse im Automatiklager verwenden.
+O Messungen zur Übergabe.
+T Richtige Klasse spart Nacharbeit.
+Q Was ist Klasse 100? | Die engste, für Hochregallager.
+Q Wer misst? | Monteur, Bauherr prüft.
+S Wie eine Türangel: wenige Millimeter, und die Tür schleift.
+fr
+U La classe suit la machine ; les transstockeurs exigent la plus stricte. Sol, rack et machine ensemble.
+N Choisir avec le plan.
+N Exigez un relevé.
+N Vérifiez avec la classe du sol.
+H Mettre un rack classe chariot en automatique.
+O Relevés au dossier.
+T La bonne classe évite les réglages.
+Q La classe 100 ? | La plus serrée, grande hauteur.
+Q Qui mesure ? | Le monteur, le client contrôle.
+S Comme une charnière : quelques millimètres et la porte frotte.
+es
+U La clase depende de la máquina; el transelevador exige la más estricta. Suelo, estantería y máquina juntos.
+N Elija con el plano.
+N Exija informe de medición.
+N Compruebe con la clase del suelo.
+H Usar clase de carretilla en automático.
+O Mediciones al expediente.
+T La clase correcta evita ajustes.
+Q ¿Clase 100? | La más estricta, gran altura.
+Q ¿Quién mide? | El montador; el cliente verifica.
+S Como una bisagra: milímetros fuera y la puerta roza.
+ar
+U تختار الفئة حسب الآلة، ورافعة التخزين الآلية تحتاج الأشد. تدرس الأرضية والرف والآلة معًا.
+N اختر الفئة مع المخطط.
+N اطلب تقرير قياس.
+N طابقها مع فئة الأرضية.
+H استعمال فئة الرافعة الشوكية في مخزن آلي.
+O تحفظ القياسات في ملف التسليم.
+T الفئة الصحيحة تمنع كلفة الضبط لاحقًا.
+Q ما الفئة 100؟ | الأشد للمستودعات العالية الآلية.
+Q من يقيس؟ | المركب ويتحقق المالك.
+S مثل مفصلة الباب: ميليمترات خطأ فيحتك الباب.
+ru
+U Класс зависит от машины; штабелёру нужен самый строгий. Пол, стеллаж и машину рассматривают вместе.
+N Класс выбирают с планировкой.
+N Требуйте протокол замеров.
+N Сверьте с классом пола.
+H Ставить класс для погрузчиков в автоматику.
+O Замеры — в сдаточное досье.
+T Верный класс избавляет от переделок.
+Q Класс 100? | Самый строгий, для высотных.
+Q Кто измеряет? | Монтажник, заказчик проверяет.
+S Как дверная петля: пара миллимеров — и дверь трёт.
+@din-15185
+tr
+U VNA araçları zemindeki küçük farklardan büyük yanal salınım yapar. Standart, ölçüm hattı ve sınır değerleri tarif eder.
+N Zemin dökülmeden sınıfı yazın.
+N Ölçümü yük yokken ve yüklenince tekrarlayın.
+N Aşımları taşlamayla düzeltin.
+H Genel zemin toleransını yeterli sanmak.
+O Ölçüm raporu tarihlenir.
+T Doğru zemin, taşlama ve araç arızası giderini önler.
+Q Hangi araçlar için? | Dar koridor istif araçları.
+Q TR34 ile farkı? | TR34 İngiliz kılavuzudur, amaç benzerdir.
+S Dar koridorda zemin raydır; tümsek, bisikletin ön tekerinden dümene vurur.
+en
+U Small floor differences make VNA trucks sway widely. The standard sets measuring lines and limits.
+N State the class before pouring.
+N Measure empty and loaded.
+N Grind away exceedances.
+H Assuming general floor tolerance is enough.
+O Date the survey report.
+T Right floor avoids grinding and truck faults.
+Q For which trucks? | Narrow aisle stackers.
+Q Difference from TR34? | TR34 is the UK guide with a similar aim.
+S In a narrow aisle the floor is the track; a bump goes straight to the mast.
+de
+U Kleine Unebenheiten lassen VNA-Geräte stark pendeln. Die Norm legt Messlinien und Grenzwerte fest.
+N Klasse vor dem Betonieren festlegen.
+N Leer und beladen messen.
+N Überschreitungen schleifen.
+H Allgemeine Toleranz für ausreichend halten.
+O Protokoll datieren.
+T Richtiger Boden spart Schleifen und Störungen.
+Q Für welche Geräte? | Schmalgangstapler.
+Q Unterschied zu TR34? | Britische Richtlinie mit ähnlichem Ziel.
+S Im Schmalgang ist der Boden die Schiene; eine Welle geht direkt in den Mast.
+fr
+U De petits écarts font osciller fortement les chariots. La norme fixe lignes de mesure et limites.
+N Classe fixée avant coulage.
+N Mesurer à vide et chargé.
+N Rectifier les dépassements.
+H Croire la tolérance générale suffisante.
+O Datez le relevé.
+T Un bon sol évite rectification et pannes.
+Q Pour quels engins ? | Chariots d'allées étroites.
+Q Différence avec TR34 ? | Guide britannique au même but.
+S En allée étroite, le sol sert de rail ; une bosse monte jusqu'au mât.
+es
+U Pequeñas diferencias hacen oscilar mucho las máquinas. La norma fija líneas de medida y límites.
+N Clase antes de hormigonar.
+N Mida vacío y cargado.
+N Pula los excesos.
+H Creer suficiente la tolerancia general.
+O Feche el informe.
+T Buen suelo evita pulidos y averías.
+Q ¿Qué máquinas? | Carretillas de pasillo estrecho.
+Q ¿Frente a TR34? | Guía británica con fin parecido.
+S En pasillo estrecho el suelo es el carril; un bache sube al mástil.
+ar
+U الفروق الصغيرة تجعل الرافعات تتمايل كثيرًا، ويحدد المعيار خطوط القياس وحدودها.
+N حدد الفئة قبل الصب.
+N قس فارغًا ومحملًا.
+N جلخ التجاوزات.
+H الظن أن التفاوت العام يكفي.
+O يؤرخ تقرير القياس.
+T الأرضية الصحيحة تمنع الجلخ وأعطال المركبة.
+Q لأي مركبات؟ | رافعات الممرات الضيقة.
+Q ما الفرق عن TR34؟ | دليل بريطاني بهدف مماثل.
+S في الممر الضيق الأرضية هي السكة، والنتوء يصل إلى السارية.
+ru
+U Малые перепады сильно раскачивают штабелёры. Норма задаёт линии замера и пределы.
+N Класс задают до бетонирования.
+N Мерьте пустым и под нагрузкой.
+N Превышения шлифуют.
+H Считать общий допуск достаточным.
+O Датируйте отчёт.
+T Верный пол избавляет от шлифовки и отказов.
+Q Для каких машин? | Узкопроходных штабелёров.
+Q Отличие от TR34? | Британское руководство с той же целью.
+S В узком проходе пол — это рельс, и бугор отдаётся в мачту.
+@en-1090
+tr
+U Raf taşıyıcılı binada çelik imalatçısının fabrika üretim kontrol belgesi istenir. Sınıf yükseldikçe kaynak ve muayene şartları sıkılaşır.
+N Sertifikayı ve kapsamını isteyin.
+N Malzeme belgelerini döküm numarasıyla eşleyin.
+N Kaynakçı belgelerini kontrol edin.
+H Sertifika süresine bakmamak.
+O Belgeler teslim dosyasına konur.
+T Onaylı imalatçı sonradan söküm ve onarımı azaltır.
+Q EXC3 ne demek? | Yorulma ya da yüksek sonuç sınıfı yapılarda kullanılan sıkı sınıf.
+Q CE zorunlu mu? | Avrupa pazarına konan taşıyıcı parçalarda evet.
+S Elektrik tesisatçısının ehliyeti gibi: işin kimin yaptığı belli olmalı.
+en
+U For a rack-supported building the fabricator needs a factory production control certificate. Higher classes tighten welding and inspection.
+N Ask for certificate and scope.
+N Match material certificates to heat numbers.
+N Check welder approvals.
+H Not checking certificate validity.
+O Certificates go into the handover file.
+T An approved fabricator reduces later repair.
+Q What is EXC3? | A strict class for fatigue or high consequence structures.
+Q Is CE mandatory? | Yes for structural parts placed on the EU market.
+S Like an electrician’s licence: it shows who is allowed to do the job.
+de
+U Beim Silolager braucht der Stahlbauer eine WPK-Zertifizierung. Höhere Klassen verschärfen Schweißen und Prüfung.
+N Zertifikat und Geltungsbereich prüfen.
+N Werkszeugnisse den Chargen zuordnen.
+N Schweißerzeugnisse prüfen.
+H Gültigkeit nicht prüfen.
+O Nachweise zur Übergabe.
+T Zertifizierte Fertigung senkt Nacharbeit.
+Q Was ist EXC3? | Strenge Klasse für ermüdungsbeanspruchte oder wichtige Bauten.
+Q CE Pflicht? | Ja, für tragende Teile im EU-Markt.
+S Wie der Meisterbrief: man sieht, wer das darf.
+fr
+U En autoportant, le fabricant doit avoir un certificat de contrôle de production.
+N Demandez certificat et portée.
+N Rattachez les certificats aux coulées.
+N Contrôlez les soudeurs.
+H Ne pas vérifier la validité.
+O Dossier de remise.
+T Un fabricant certifié limite les reprises.
+Q EXC3 ? | Classe stricte pour fatigue ou conséquences élevées.
+Q CE obligatoire ? | Oui pour les éléments porteurs.
+S Comme un permis : on sait qui a le droit de faire.
+es
+U En autoportante el fabricante necesita certificado de control de producción.
+N Pida certificado y alcance.
+N Vincule certificados a coladas.
+N Revise soldadores.
+H No mirar la vigencia.
+O Al expediente de entrega.
+T Un taller certificado evita reparaciones.
+Q ¿EXC3? | Clase estricta por fatiga o consecuencias altas.
+Q ¿CE obligatorio? | Sí en piezas portantes.
+S Como un carné: muestra quién puede hacerlo.
+ar
+U في المبنى المحمول على الرفوف يلزم المصنع شهادة ضبط إنتاج، وتشتد الاشتراطات مع ارتفاع الفئة.
+N اطلب الشهادة ونطاقها.
+N اربط شهادات المواد بأرقام الصبات.
+N تحقق من اعتماد اللحامين.
+H عدم فحص صلاحية الشهادة.
+O توضع الوثائق في ملف التسليم.
+T المصنع المعتمد يقلل الإصلاح لاحقًا.
+Q ما EXC3؟ | فئة مشددة للتعب أو العواقب العالية.
+Q هل CE إلزامية؟ | نعم للأجزاء الحاملة في السوق الأوروبية.
+S مثل رخصة الفني: تبين من يحق له العمل.
+ru
+U В стеллажно-несущем здании изготовителю нужен сертификат производственного контроля.
+N Запросите сертификат и область.
+N Свяжите сертификаты с плавками.
+N Проверьте сварщиков.
+H Не смотреть срок действия.
+O Документы — в досье.
+T Аттестованный завод снижает переделки.
+Q EXC3? | Строгий класс при усталости или высокой ответственности.
+Q CE обязательна? | Да, для несущих деталей.
+S Как допуск электрика: видно, кто вправе работать.
+@esfr
+tr
+U ESFR bazı depolarda raf içi sprinklere gerek bırakmaz; sınırı aşan yüksekliklerde raf içi koruma eklenir. Su ve pompa ihtiyacı büyüktür.
+N Debi ve basıncı erken hesaplayın.
+N Engel mesafelerine uyun.
+N Su deposu yerini ayırın.
+H Raf içi koruma gerekirken yalnız tavana güvenmek.
+O Tasarım sigortacıyla onaylanır.
+T Erken karar, sonradan pompa ve boru değişikliğini önler.
+Q Raf içi sprinkler yerine geçer mi? | Yalnız izin verilen yükseklik ve malda.
+Q En büyük risk? | Üst engel ve yetersiz su.
+S Yangını kibrit alevindeyken bol suyla bastırmak gibi.
+en
+U In some stores it removes the need for in-rack sprinklers; above limits in-rack protection is added. Water and pump demand are large.
+N Calculate flow and pressure early.
+N Keep obstruction distances.
+N Reserve space for a tank.
+H Relying on the ceiling where in-rack is needed.
+O Approve the design with the insurer.
+T Early decisions avoid pump and pipe changes.
+Q Replaces in-rack? | Only within permitted height and goods.
+Q Main risk? | Obstructions and too little water.
+S Like drowning a match flame before it grows.
+de
+U Kann in manchen Lagern Regalsprinkler ersetzen; darüber kommen Regalsprinkler hinzu. Großer Wasser- und Pumpenbedarf.
+N Menge und Druck früh berechnen.
+N Hindernisabstände einhalten.
+N Platz für Tank reservieren.
+H Nur auf die Decke setzen, wo Regalschutz nötig ist.
+O Mit dem Versicherer abstimmen.
+T Frühe Entscheidung spart Umbau.
+Q Ersetzt er Regalsprinkler? | Nur innerhalb der Grenzen.
+Q Größtes Risiko? | Hindernisse und Wassermangel.
+S Wie ein Streichholz sofort kräftig löschen.
+fr
+U Il peut éviter les sprinklers en rack ; au-delà des limites on les ajoute. Besoins en eau élevés.
+N Calculez tôt débit et pression.
+N Respectez les distances aux obstacles.
+N Réservez la bâche.
+H Compter sur le plafond seul quand le rack l'exige.
+O Validez avec l'assureur.
+T Décider tôt évite de changer pompes et tuyaux.
+Q Remplace-t-il le rack ? | Seulement dans les limites.
+Q Principal risque ? | Obstacles et manque d'eau.
+S Comme noyer une allumette avant qu'elle grandisse.
+es
+U Puede evitar rociadores en estantería; fuera de límites se añaden. Pide mucha agua y bombeo.
+N Calcule caudal y presión pronto.
+N Respete distancias a obstáculos.
+N Reserve depósito.
+H Confiar solo en el techo donde hace falta en estantería.
+O Valídelo con el seguro.
+T Decidir pronto evita cambios de bombas.
+Q ¿Sustituye los de estantería? | Solo dentro de límites.
+Q ¿Mayor riesgo? | Obstáculos y poca agua.
+S Como ahogar una cerilla antes de que crezca.
+ar
+U قد يغني عن رشاشات الرف في بعض المستودعات، وفوق الحدود تضاف الحماية داخل الرف، وحاجته للماء كبيرة.
+N احسب التدفق والضغط مبكرًا.
+N التزم بمسافات العوائق.
+N احجز مكان خزان الماء.
+H الاعتماد على السقف حيث يلزم داخل الرف.
+O يعتمد التصميم مع شركة التأمين.
+T القرار المبكر يمنع تغيير المضخات والأنابيب.
+Q هل يغني عن رشاشات الرف؟ | ضمن الحدود فقط.
+Q أكبر خطر؟ | العوائق ونقص الماء.
+S مثل إطفاء عود ثقاب بغزارة قبل أن يكبر.
+ru
+U Иногда заменяет стеллажные спринклеры; выше пределов их добавляют. Нужно много воды и насосы.
+N Расход и давление считайте заранее.
+N Соблюдайте расстояния до препятствий.
+N Оставьте место под резервуар.
+H Полагаться на потолок там, где нужны стеллажные.
+O Согласуйте со страховщиком.
+T Раннее решение избавляет от замены насосов.
+Q Заменяет стеллажные? | Только в пределах.
+Q Главный риск? | Препятствия и нехватка воды.
+S Как залить спичку, пока не разгорелась.
+@vesda
+tr
+U Yüksek tavanlı depoda nokta dedektörü geç algılayabilir; VESDA raf arasından hava toplar. Ön alarm kademeleri vardır. VESDA bir ürün adıdır, genel adı ASD’dir.
+N Delik yerlerini projede gösterin.
+N Filtreyi bakım planına alın.
+N Alarm kademelerini senaryoya bağlayın.
+H Soğuk depoda yoğuşma tuzağı koymamak.
+O Test sonucu dumanla belgelenir.
+T Erken uyarı büyük hasarı ve duruşu azaltır.
+Q Sprinkler yerine geçer mi? | Hayır, yalnız algılar.
+Q Nerede kullanılır? | Yüksek raf, soğuk depo, sunucu odası.
+S Burnu çok hassas bir bekçi gibi: alevden önce kokuyu alır.
+en
+U In tall stores point detectors may be late; aspirating pipes collect air between racks. It has pre-alarm levels. VESDA is a product name; the general term is ASD.
+N Show hole positions in the design.
+N Put the filter in the maintenance plan.
+N Tie alarm levels to the scenario.
+H No condensate trap in a cold store.
+O Document tests with smoke.
+T Early warning limits damage and downtime.
+Q Replaces sprinklers? | No, it only detects.
+Q Where used? | High racks, cold stores, server rooms.
+S Like a guard with a keen nose who smells before the flame.
+de
+U In hohen Lagern melden Punktmelder spät; Rohre sammeln Luft zwischen den Regalen. Mehrere Voralarmstufen. VESDA ist ein Produktname, allgemein ASD.
+N Lochlage im Plan zeigen.
+N Filter in den Wartungsplan.
+N Alarmstufen ins Szenario.
+H Ohne Kondensatfalle im Kühlhaus.
+O Prüfung mit Rauch dokumentieren.
+T Frühwarnung begrenzt Schäden.
+Q Ersetzt Sprinkler? | Nein.
+Q Wo? | Hochregal, Kühlhaus, Serverraum.
+S Wie ein Wächter mit feiner Nase.
+fr
+U En grande hauteur les détecteurs ponctuels tardent ; les tubes prélèvent entre les racks. VESDA est une marque, le terme général est ASD.
+N Positionnez les orifices au plan.
+N Filtre au plan d'entretien.
+N Niveaux d'alarme au scénario.
+H Pas de piège à condensat en froid.
+O Essais à la fumée consignés.
+T L'alerte précoce limite les dégâts.
+Q Remplace les sprinklers ? | Non.
+Q Où ? | Grande hauteur, froid, salles serveurs.
+S Comme un veilleur au nez fin.
+es
+U En naves altas los puntuales tardan; los tubos toman aire entre estanterías. VESDA es marca; el término es ASD.
+N Indique orificios en plano.
+N Filtro en mantenimiento.
+N Niveles de alarma en el escenario.
+H Sin trampa de condensados en frío.
+O Pruebe con humo y registre.
+T El aviso temprano limita daños.
+Q ¿Sustituye rociadores? | No.
+Q ¿Dónde? | Altas cargas, frío, salas de servidores.
+S Como un vigilante de olfato fino.
+ar
+U قد تتأخر الكواشف النقطية في المستودعات العالية، فتجمع الأنابيب الهواء بين الرفوف. VESDA اسم منتج والاسم العام ASD.
+N بين مواضع الفتحات في المخطط.
+N أدرج المرشح في خطة الصيانة.
+N اربط مستويات الإنذار بالسيناريو.
+H غياب مصيدة التكاثف في المبرد.
+O يوثق الاختبار بالدخان.
+T الإنذار المبكر يقلل الضرر والتوقف.
+Q هل يغني عن الرشاشات؟ | لا.
+Q أين يستعمل؟ | الرفوف العالية والمبردات وغرف الخوادم.
+S مثل حارس حاد الشم يشم قبل اللهب.
+ru
+U В высоких складах точечные датчики запаздывают; трубки берут воздух между стеллажами. VESDA — марка, общее название ASD.
+N Отверстия укажите в проекте.
+N Фильтр — в план обслуживания.
+N Уровни тревоги — в сценарий.
+H Без конденсатоотводчика на холоде.
+O Испытания дымом оформляют.
+T Раннее предупреждение снижает ущерб.
+Q Заменяет спринклеры? | Нет.
+Q Где применяют? | Высотные склады, холод, серверные.
+S Как сторож с чутким носом.
+@nfpa-13
+tr
+U Mal sınıfı, ambalaj ve depolama yüksekliği su yoğunluğunu belirler. Türkiye’de yerel yönetmelikle birlikte sigortacı şartı da bakılır.
+N Mal sınıfını yazılı alın.
+N Plastik ambalajı ayrıca belirtin.
+N Değişen stokta tasarımı gözden geçirin.
+H Mal değişince sistemi aynı saymak.
+O Hesap dosyası onay için saklanır.
+T Baştan doğru sınıf, sonradan boru büyütmeyi önler.
+Q Yerel mevzuatın yerine geçer mi? | Hayır.
+Q Raf içi sprinklerden bahseder mi? | Evet, gerekli olduğu durumları tanımlar.
+S Elbise bedeni gibi: depodaki mala göre ölçü alınır.
+en
+U Commodity class, packaging and storage height set the water density. Local codes and insurer terms also apply.
+N Get the class in writing.
+N Declare plastic packaging.
+N Review the design when stock changes.
+H Keeping the system after goods change.
+O Keep the calculation for approval.
+T The right class early avoids pipe upsizing.
+Q Replaces local law? | No.
+Q Covers in-rack? | Yes, it states when needed.
+S Like a clothing size: measured for what you store.
+de
+U Warenklasse, Verpackung und Lagerhöhe bestimmen die Wasserdichte; dazu lokale Vorschriften und Versicherer.
+N Klasse schriftlich festhalten.
+N Kunststoffverpackung angeben.
+N Bei Sortimentswechsel prüfen.
+H Anlage trotz neuer Ware unverändert lassen.
+O Berechnung zur Freigabe ablegen.
+T Richtige Klasse spart spätere Rohre.
+Q Ersetzt sie örtliches Recht? | Nein.
+Q Regalsprinkler? | Ja, mit Anforderungen.
+S Wie eine Kleidergröße: nach dem Lagergut bemessen.
+fr
+U Classe, emballage et hauteur fixent la densité d'eau ; règles locales et assureur s'ajoutent.
+N Obtenez la classe par écrit.
+N Signalez les plastiques.
+N Revoyez si le stock change.
+H Garder l'installation après changement.
+O Conservez la note de calcul.
+T La bonne classe évite d'agrandir les tuyaux.
+Q Remplace-t-elle la loi ? | Non.
+Q Sprinklers en rack ? | Oui.
+S Comme une taille de vêtement : sur mesure du stock.
+es
+U Clase, embalaje y altura fijan la densidad de agua; además normas locales y aseguradora.
+N Clase por escrito.
+N Declare plásticos.
+N Revise si cambia el stock.
+H Mantener el sistema tras cambiar mercancía.
+O Guarde el cálculo.
+T La clase correcta evita ampliar tuberías.
+Q ¿Sustituye la ley local? | No.
+Q ¿Rociadores en estantería? | Sí.
+S Como una talla: a medida de lo almacenado.
+ar
+U تحدد الفئة والتغليف وارتفاع التخزين كثافة الماء، وتضاف الأنظمة المحلية وشروط التأمين.
+N خذ الفئة كتابيًا.
+N صرح بالتغليف البلاستيكي.
+N راجع التصميم عند تغير المخزون.
+H إبقاء النظام بعد تغير البضاعة.
+O يحفظ ملف الحساب.
+T الفئة الصحيحة تمنع توسيع الأنابيب لاحقًا.
+Q هل يغني عن الأنظمة المحلية؟ | لا.
+Q هل يذكر رشاشات الرف؟ | نعم.
+S مثل مقاس الثوب: يقاس على ما تخزنه.
+ru
+U Класс, упаковка и высота задают интенсивность; действуют и местные нормы, и страховщик.
+N Класс — письменно.
+N Пластик укажите отдельно.
+N При смене товара пересмотрите.
+H Оставить систему при новом товаре.
+O Храните расчёт.
+T Верный класс избавляет от замены труб.
+Q Заменяет местные нормы? | Нет.
+Q Стеллажные спринклеры? | Да, описаны.
+S Как размер одежды: по тому, что храните.
+@fm-global
+tr
+U Depo yangını, çatı ve sprinkler için veri föyleri yayımlar; FM Approved ürünler listelenir. Şartları NFPA’dan farklı olabilir.
+N Geçerli föy numarasını yazın.
+N Onaylı ürünleri teyit edin.
+N Sigortacı yorumunu kayıtlı alın.
+H Proje bitince sigortacıya sormak.
+O Yazışmalar dosyada tutulur.
+T Erken uyum poliçe ve revizyon maliyetini düşürür.
+Q Zorunlu mu? | Poliçe şartıysa evet.
+Q NFPA ile farkı? | Sigortacının kendi kurallarıdır.
+S Banka kredisinin şartları gibi: kredi isteyen, bankanın listesine uyar.
+en
+U It issues data sheets on warehouse fire, roofs and sprinklers and lists FM Approved items. Terms may differ from NFPA.
+N Name the data sheet numbers.
+N Verify approved products.
+N Get insurer comments in writing.
+H Asking the insurer after the design is finished.
+O File the correspondence.
+T Early alignment lowers premium and rework.
+Q Mandatory? | If the policy requires.
+Q Difference from NFPA? | They are the insurer’s own rules.
+S Like loan terms: whoever wants the loan follows the bank’s list.
+de
+U Datenblätter zu Lagerbrand, Dach und Sprinkler; FM-Approved-Produkte. Abweichungen zu NFPA möglich.
+N Datenblattnummern nennen.
+N Zulassungen prüfen.
+N Stellungnahme schriftlich.
+H Versicherer erst nach Planung fragen.
+O Schriftverkehr ablegen.
+T Frühe Abstimmung senkt Prämie und Umbau.
+Q Pflicht? | Wenn die Police es verlangt.
+Q Unterschied zu NFPA? | Eigene Regeln des Versicherers.
+S Wie Kreditbedingungen der Bank.
+fr
+U Fiches sur incendie d'entrepôt, toiture et sprinklers. Peut différer de NFPA.
+N Citez les numéros de fiches.
+N Vérifiez les agréments.
+N Avis par écrit.
+H Consulter après la conception.
+O Archivez les échanges.
+T S'aligner tôt réduit prime et reprises.
+Q Obligatoire ? | Si la police l'exige.
+Q Différence avec NFPA ? | Règles propres à l'assureur.
+S Comme les conditions d'un prêt bancaire.
+es
+U Fichas sobre incendio de almacén, cubierta y rociadores. Puede diferir de NFPA.
+N Indique números de ficha.
+N Verifique aprobados.
+N Comentarios por escrito.
+H Consultar al terminar el diseño.
+O Archive la correspondencia.
+T Alinearse pronto baja prima y retrabajo.
+Q ¿Obligatorio? | Si la póliza lo exige.
+Q ¿Frente a NFPA? | Reglas propias.
+S Como las condiciones de un préstamo.
+ar
+U تصدر نشرات لحريق المستودعات والسقف والرشاشات، وقد تختلف عن NFPA.
+N اذكر أرقام النشرات.
+N تحقق من المنتجات المعتمدة.
+N خذ رأي المؤمن كتابيًا.
+H سؤال المؤمن بعد انتهاء التصميم.
+O تحفظ المراسلات.
+T التنسيق المبكر يخفض القسط وإعادة العمل.
+Q هل هي إلزامية؟ | إن اشترطتها البوليصة.
+Q ما الفرق عن NFPA؟ | قواعد المؤمن نفسه.
+S مثل شروط قرض البنك.
+ru
+U Листы по пожару на складах, кровле и спринклерам; может отличаться от NFPA.
+N Укажите номера листов.
+N Проверьте одобренные изделия.
+N Замечания письменно.
+H Спрашивать после проекта.
+O Храните переписку.
+T Раннее согласование снижает премию и переделки.
+Q Обязательно? | Если требует полис.
+Q Отличие от NFPA? | Собственные правила страховщика.
+S Как условия банковского кредита.

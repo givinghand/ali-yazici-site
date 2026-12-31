@@ -352,5 +352,7 @@
  "vlm": "Vertikal- und Sortiertechnik: VLM, Vertikallift mit Tablaren, VRC, Lastenaufzug zwischen Etagen, Sorter, Anlage, die Pakete nach Ziel trennt, MHE, Oberbegriff für Fördertechnik",
  "vfd": "Antrieb und Strom: FU, Stellt die Drehzahl über die Frequenz, AFE, Speist Bremsenergie ins Netz zurück, USV, Versorgt kritische Lasten bei Ausfall, LFP, Langlebiger Lithiumakku",
  "estop": "Sicherheitsfunktionen: Not-Halt, Stoppt die Bewegung auf Druck, LOTO, Energie sperren und kennzeichnen, Watchdog, Erkennt eine stumme Steuerung, Handshake, Zwei Maschinen bestätigen die Übergabe",
- "ip": "Feldelektronik: PROFINET, Industrielles Ethernet, IP67, Staubdicht, kurz tauchfest, ZPA, Berührungsloses Stauen in Zonen, LPN, Etikettnummer der Ladeeinheit"
+ "ip": "Feldelektronik: PROFINET, Industrielles Ethernet, IP67, Staubdicht, kurz tauchfest, ZPA, Berührungsloses Stauen in Zonen, LPN, Etikettnummer der Ladeeinheit",
+ "fem": "Lagernormen: FEM, Regeln für Förder- und Lagertechnik, EN 15620, Regaltoleranzen und Freimaße, DIN 15185, Schmalgang: Boden und Betrieb, EN 1090, Konformität im Stahlbau",
+ "yangin": "Brandschutz im Lager: ESFR, Schnell löschende Deckensprinkler, VESDA, Ansaugrauchmelder, NFPA 13, Norm für Sprinklerplanung, FM Global, Merkblätter des Versicherers"
 }

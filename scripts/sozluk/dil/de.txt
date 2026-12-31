@@ -312,3 +312,5 @@ vlm: VLM ; Vertikallift mit Tablaren ; VRC ; Lastenaufzug zwischen Etagen ; Sort
 vfd: FU ; Stellt die Drehzahl über die Frequenz ; AFE ; Speist Bremsenergie ins Netz zurück ; USV ; Versorgt kritische Lasten bei Ausfall ; LFP ; Langlebiger Lithiumakku ; Erst die Netzqualität messen ; Antrieb und Strom
 estop: Not-Halt ; Stoppt die Bewegung auf Druck ; LOTO ; Energie sperren und kennzeichnen ; Watchdog ; Erkennt eine stumme Steuerung ; Handshake ; Zwei Maschinen bestätigen die Übergabe ; Sicherheitskreise nie brücken ; Sicherheitsfunktionen
 ip: PROFINET ; Industrielles Ethernet ; IP67 ; Staubdicht, kurz tauchfest ; ZPA ; Berührungsloses Stauen in Zonen ; LPN ; Etikettnummer der Ladeeinheit ; Schutzart zum Ort wählen ; Feldelektronik
+fem: FEM ; Regeln für Förder- und Lagertechnik ; EN 15620 ; Regaltoleranzen und Freimaße ; DIN 15185 ; Schmalgang: Boden und Betrieb ; EN 1090 ; Konformität im Stahlbau ; Ausgabejahr in den Vertrag ; Lagernormen
+yangin: ESFR ; Schnell löschende Deckensprinkler ; VESDA ; Ansaugrauchmelder ; NFPA 13 ; Norm für Sprinklerplanung ; FM Global ; Merkblätter des Versicherers ; Brandkonzept vor dem Layout ; Brandschutz im Lager

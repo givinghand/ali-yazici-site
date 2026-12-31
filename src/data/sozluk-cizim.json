@@ -352,5 +352,7 @@
  "vlm": "Yüksekliği kullanan ve yönlendiren makineler",
  "vfd": "Motor hızı, enerji geri kazanımı ve kesintisiz güç",
  "estop": "Durdurma, kilitleme ve haberleşme denetimi",
- "ip": "Ağ, koruma sınıfı ve konveyör biriktirme"
+ "ip": "Ağ, koruma sınıfı ve konveyör biriktirme",
+ "fem": "Makine, raf toleransı, zemin ve çelik imalatı",
+ "yangin": "Söndürme, erken algılama ve sigorta kuralı"
 }

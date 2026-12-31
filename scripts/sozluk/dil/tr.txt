@@ -312,3 +312,5 @@ vlm: VLM ; Tepsi getiren dikey depolama kulesi ; VRC ; Katlar arası yük asans�
 vfd: VFD ; Motor hızını frekansla ayarlar ; AFE ; Fren enerjisini şebekeye verir ; UPS ; Kesintide kritik yükü besler ; LFP ; Uzun ömürlü lityum akü tipi ; Güç kalitesi ölçülerek seçilir ; Güç ve sürücü
 estop: E-stop ; Basınca hareketi keser ; LOTO ; Enerjiyi kilitler ve etiketler ; Watchdog ; Yanıt vermeyen kontrolü fark eder ; Handshake ; İki makine devri onaylar ; Emniyet devresi köprülenmez ; Emniyet işlemleri
 ip: PROFINET ; Endüstriyel Ethernet ağı ; IP67 ; Toza ve kısa süre suya kapalı ; ZPA ; Bölgeli, temassız biriktirme ; Lpn ; Taşıma biriminin etiket numarası ; Ortama uygun sınıf seçin ; Saha elektroniği
+fem: FEM ; Taşıma ve istif makinesi kuralları ; EN 15620 ; Raf toleransları ve boşluklar ; DIN 15185 ; Dar koridor zemin ve işletme ; EN 1090 ; Çelik imalatında uygunluk ; Sürüm yılı sözleşmeye yazılır ; Depo standartları
+yangin: ESFR ; Erken bastıran tavan sprinkleri ; VESDA ; Hava örnekleyen duman algılama ; NFPA 13 ; Sprinkler tasarım standardı ; FM Global ; Sigortacı kayıp önleme föyleri ; Yangın kararı mimariden önce verilir ; Depoda yangın

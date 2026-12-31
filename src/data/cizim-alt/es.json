@@ -352,5 +352,7 @@
  "vlm": "Equipos verticales y de clasificación: VLM, Torre vertical que entrega bandejas, VRC, Montacargas entre plantas, Clasificador, Línea que separa bultos por destino, MHE, Nombre general del equipo de manutención",
  "vfd": "Potencia y variadores: VFD, Regula la velocidad por frecuencia, AFE, Devuelve la energía de frenado a la red, SAI, Alimenta cargas críticas en un corte, LFP, Batería de litio de larga vida",
  "estop": "Funciones de seguridad: Paro de emergencia, Corta el movimiento al pulsarlo, LOTO, Bloquea y etiqueta la energía, Watchdog, Detecta un control que no responde, Handshake, Dos máquinas confirman la entrega",
- "ip": "Electrónica de campo: PROFINET, Ethernet industrial, IP67, Estanco al polvo e inmersión breve, ZPA, Acumulación sin contacto por zonas, LPN, Número de etiqueta de la unidad"
+ "ip": "Electrónica de campo: PROFINET, Ethernet industrial, IP67, Estanco al polvo e inmersión breve, ZPA, Acumulación sin contacto por zonas, LPN, Número de etiqueta de la unidad",
+ "fem": "Normas de almacén: FEM, Reglas de equipos de manutención, EN 15620, Tolerancias y holguras, DIN 15185, Pasillo estrecho: suelo y uso, EN 1090, Conformidad en fabricación de acero",
+ "yangin": "Incendio en almacén: ESFR, Rociadores de supresión temprana, VESDA, Detección por aspiración, NFPA 13, Norma de diseño de rociadores, FM Global, Fichas de prevención de la aseguradora"
 }

@@ -352,5 +352,7 @@
  "vlm": "Équipements verticaux et de tri: VLM, Tour verticale qui présente des plateaux, VRC, Monte-charge entre niveaux, Trieur, Ligne qui sépare les colis par destination, MHE, Nom générique des engins de manutention",
  "vfd": "Puissance et variateurs: VFD, Règle la vitesse par la fréquence, AFE, Réinjecte l'énergie de freinage, UPS, Alimente les charges critiques en coupure, LFP, Batterie lithium à longue durée",
  "estop": "Fonctions de sécurité: Arrêt d'urgence, Coupe le mouvement à la pression, LOTO, Consigne et étiquette l'énergie, Watchdog, Détecte une commande muette, Handshake, Deux machines confirment le transfert",
- "ip": "Électronique de terrain: PROFINET, Ethernet industriel, IP67, Étanche aux poussières, immersion brève, ZPA, Accumulation sans contact par zones, LPN, Numéro d'étiquette de l'unité"
+ "ip": "Électronique de terrain: PROFINET, Ethernet industriel, IP67, Étanche aux poussières, immersion brève, ZPA, Accumulation sans contact par zones, LPN, Numéro d'étiquette de l'unité",
+ "fem": "Normes d'entrepôt: FEM, Règles des engins de manutention, EN 15620, Tolérances et jeux des racks, DIN 15185, Allées étroites : sol et exploitation, EN 1090, Conformité de la fabrication acier",
+ "yangin": "Incendie en entrepôt: ESFR, Sprinklers à suppression précoce, VESDA, Détection par aspiration, NFPA 13, Norme de conception des sprinklers, FM Global, Fiches de prévention de l'assureur"
 }

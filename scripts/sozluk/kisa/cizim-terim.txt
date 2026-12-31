@@ -361,3 +361,5 @@ vlm: vrc crossbelt-sorter mhe
 vfd: vfd active-front-end ups lfp
 estop: e-stop loto watchdog handshake
 ip: profinet ip67 zpa lpn
+fem: fem en-15620 din-15185 en-1090
+yangin: esfr vesda nfpa-13 fm-global

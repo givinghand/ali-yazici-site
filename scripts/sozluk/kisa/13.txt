@@ -1,0 +1,64 @@
+@fem asrs/sistem fem-handling-standards
+tr|FEM (Avrupa taşıma ekipmanı federasyonu kuralları)|Kaldırma, taşıma ve depolama makineleri için sektörün yayımladığı tasarım ve test kurallarıdır.|Kural numarasını ve yılını birlikte yazın.
+en|FEM (European materials handling rules)|Design and test rules published by the industry for lifting, conveying and storage machines.|Write the rule number together with its year.
+de|FEM (europäische Fördertechnik-Regeln)|Vom Verband veröffentlichte Auslegungs- und Prüfregeln für Förder- und Lagertechnik.|Regelnummer mit Jahr nennen.
+fr|FEM (règles européennes de manutention)|Règles de conception et d'essai publiées par la profession.|Indiquez numéro et année.
+es|FEM (reglas europeas de manutención)|Reglas de diseño y ensayo publicadas por el sector.|Indique número y año.
+ar|FEM (قواعد المناولة الأوروبية)|قواعد تصميم واختبار تصدرها الصناعة لآلات الرفع والنقل والتخزين.|اكتب رقم القاعدة وسنتها.
+ru|FEM (европейские правила подъёмно-транспортной техники)|Отраслевые правила проектирования и испытаний.|Указывайте номер и год.
+@en-15620 asrs/sistem en-15620
+tr|EN 15620 (raf toleransları)|Ayarlanabilir palet raflarında imalat, montaj ve boşluk toleranslarını tanımlayan Avrupa standardıdır.|Raf sınıfını (100, 200, 300, 400) teklife yazdırın.
+en|EN 15620 (rack tolerances)|European standard for fabrication, erection and clearance tolerances of adjustable pallet racking.|Have the rack class (100, 200, 300, 400) written in the bid.
+de|EN 15620 (Regaltoleranzen)|Europäische Norm für Fertigungs-, Montage- und Freimaßtoleranzen verstellbarer Palettenregale.|Regalklasse (100–400) im Angebot nennen.
+fr|EN 15620 (tolérances de rayonnage)|Norme européenne des tolérances de fabrication, montage et jeux des racks à palettes.|Faites inscrire la classe (100 à 400).
+es|EN 15620 (tolerancias de estantería)|Norma europea de tolerancias de fabricación, montaje y holguras de estanterías paletizables.|Pida la clase (100–400) en la oferta.
+ar|EN 15620 (تفاوتات الرفوف)|معيار أوروبي لتفاوتات تصنيع وتركيب رفوف الطبليات وخلوصاتها.|اطلب كتابة فئة الرف (100–400) في العرض.
+ru|EN 15620 (допуски стеллажей)|Европейская норма допусков изготовления, монтажа и зазоров паллетных стеллажей.|Требуйте класс (100–400) в предложении.
+@din-15185 asrs/sistem din-15185
+tr|DIN 15185 (dar koridor standardı)|Dar koridorlu depolarda zemin toleransı ve işletme koşullarına ilişkin Alman standardıdır.|Zemin ölçüsünü tekerlek izinde yaptırın.
+en|DIN 15185 (narrow aisle standard)|German standard on floor tolerance and operation in narrow aisle warehouses.|Have floor measured along the wheel tracks.
+de|DIN 15185 (Schmalgang)|Deutsche Norm zu Bodentoleranzen und Betrieb in Schmalganglagern.|Boden in den Fahrspuren messen.
+fr|DIN 15185 (allées étroites)|Norme allemande sur la planéité du sol et l'exploitation en allées étroites.|Mesurez dans les traces de roues.
+es|DIN 15185 (pasillo estrecho)|Norma alemana sobre tolerancia del suelo y uso en pasillos estrechos.|Mida en las huellas de rueda.
+ar|DIN 15185 (الممرات الضيقة)|معيار ألماني لتفاوتات الأرضية والتشغيل في مستودعات الممرات الضيقة.|قس الأرضية على مسار العجلات.
+ru|DIN 15185 (узкие проходы)|Немецкий стандарт по допускам пола и эксплуатации узкопроходных складов.|Замеряйте по колее колёс.
+@en-1090 asrs/sistem en-1090
+tr|EN 1090 (çelik yapı uygunluğu)|Taşıyıcı çelik elemanların imalatı ve CE işareti için Avrupa standardıdır.|Uygulama sınıfını (EXC) projede belirtin.
+en|EN 1090 (steel structure conformity)|European standard for fabricating load-bearing steel and CE marking.|State the execution class (EXC) in the design.
+de|EN 1090 (Stahlbau-Konformität)|Europäische Norm für tragende Stahlbauteile und CE-Kennzeichnung.|Ausführungsklasse (EXC) festlegen.
+fr|EN 1090 (conformité acier)|Norme européenne de fabrication des structures acier porteuses et marquage CE.|Fixez la classe d'exécution (EXC).
+es|EN 1090 (conformidad del acero)|Norma europea de fabricación de estructuras portantes de acero y marcado CE.|Defina la clase de ejecución (EXC).
+ar|EN 1090 (مطابقة المنشآت الفولاذية)|معيار أوروبي لتصنيع العناصر الحاملة وعلامة CE.|حدد فئة التنفيذ (EXC) في المشروع.
+ru|EN 1090 (соответствие стальных конструкций)|Европейский стандарт изготовления несущих стальных элементов и маркировки CE.|Задайте класс исполнения (EXC).
+@esfr asrs/sistem esfr-sprinkler
+tr|ESFR (erken bastırma, hızlı tepki sprinkleri)|Yangını büyümeden bastırmak için yüksek debi veren hızlı tepkili tavan sprinkleridir.|Tavan yüksekliği ve depo yüksekliği sınırını kontrol edin.
+en|ESFR (early suppression fast response)|A fast-acting ceiling sprinkler delivering high flow to suppress a fire early.|Check ceiling and storage height limits.
+de|ESFR-Sprinkler|Schnell ansprechende Deckensprinkler mit hoher Wassermenge zur frühen Unterdrückung.|Höhengrenzen für Dach und Lagerung prüfen.
+fr|ESFR (suppression précoce)|Sprinkler de toiture à réaction rapide et fort débit.|Vérifiez les limites de hauteur.
+es|ESFR (supresión temprana)|Rociador de techo de respuesta rápida y gran caudal.|Revise límites de altura.
+ar|ESFR (الإخماد المبكر)|رشاش سقف سريع الاستجابة بتدفق عال لإخماد الحريق مبكرًا.|تحقق من حدود ارتفاع السقف والتخزين.
+ru|ESFR (раннее подавление)|Быстродействующий потолочный спринклер с большим расходом воды.|Проверьте пределы высоты.
+@vesda asrs/sistem vesda-smoke-detection
+tr|VESDA (hava örneklemeli duman algılama)|Borulardan sürekli hava çekip dumanı çok erken evrede yakalayan sistemdir.|Örnekleme deliklerini toz ve buzdan koruyun.
+en|VESDA (aspirating smoke detection)|A system that draws air through pipes continuously and finds smoke very early.|Protect sampling holes from dust and ice.
+de|VESDA (Ansaugrauchmelder)|System, das ständig Luft ansaugt und Rauch sehr früh erkennt.|Ansauglöcher vor Staub und Eis schützen.
+fr|VESDA (détection par aspiration)|Système qui aspire en continu et détecte la fumée très tôt.|Protégez les orifices de la poussière et du givre.
+es|VESDA (detección por aspiración)|Sistema que aspira aire continuamente y detecta humo muy pronto.|Proteja los orificios de polvo y hielo.
+ar|VESDA (كشف الدخان بالسحب)|نظام يسحب الهواء باستمرار عبر أنابيب ويكشف الدخان مبكرًا جدًا.|احم فتحات السحب من الغبار والجليد.
+ru|VESDA (аспирационное обнаружение дыма)|Система, постоянно забирающая воздух и находящая дым очень рано.|Берегите отверстия от пыли и льда.
+@nfpa-13 asrs/sistem nfpa-13
+tr|NFPA 13|Sprinkler sisteminin tasarım ve montaj kurallarını veren ABD standardıdır.|Depo için hangi mal sınıfına göre hesaplandığını sorun.
+en|NFPA 13|The US standard for designing and installing sprinkler systems.|Ask which commodity class the calculation assumed.
+de|NFPA 13|US-Norm für Planung und Einbau von Sprinkleranlagen.|Angenommene Warenklasse erfragen.
+fr|NFPA 13|Norme américaine de conception et pose des sprinklers.|Demandez la classe de marchandise retenue.
+es|NFPA 13|Norma estadounidense de diseño e instalación de rociadores.|Pregunte la clase de mercancía supuesta.
+ar|NFPA 13|معيار أمريكي لتصميم وتركيب أنظمة الرشاشات.|اسأل عن فئة البضاعة المفترضة في الحساب.
+ru|NFPA 13|Американский стандарт проектирования и монтажа спринклеров.|Уточните принятый класс товара.
+@fm-global asrs/sistem fm-global
+tr|FM Global|Kayıp önleme kuralları ve onaylı ürün listesi yayımlayan bir sigorta kuruluşudur.|Sigortacı FM ise şartları tasarımdan önce isteyin.
+en|FM Global|An insurer that publishes loss prevention rules and a list of approved products.|If FM insures, get its terms before design.
+de|FM Global|Versicherer, der Regeln zur Schadenverhütung und eine Liste zugelassener Produkte veröffentlicht.|Bei FM als Versicherer Bedingungen vor der Planung holen.
+fr|FM Global|Assureur qui publie des règles de prévention et une liste de produits approuvés.|Si FM assure, demandez ses exigences avant.
+es|FM Global|Aseguradora que publica reglas de prevención y productos aprobados.|Si asegura FM, pida condiciones antes.
+ar|FM Global|شركة تأمين تنشر قواعد منع الخسائر وقائمة منتجات معتمدة.|إن كانت هي المؤمن فاطلب شروطها قبل التصميم.
+ru|FM Global|Страховщик, публикующий правила предотвращения убытков и список одобренной продукции.|Если страхует FM, запросите условия до проекта.

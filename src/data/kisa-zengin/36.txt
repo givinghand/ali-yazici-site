@@ -1,0 +1,1014 @@
+@single-cycle
+tr
+U Makine başlangıçtan hedefe gider, işi yapar, boş döner. Yalnız giriş ya da yalnız çıkış olan saatlerde yaşanır.
+N Saatlik akış profilini çıkarın.
+N Boş dönüşü hesaba katın.
+N Teklifte çevrim türünü yazdırın.
+H Tek ve çift çevrim sayısını karıştırmak.
+O Testte her tür ayrı ölçülür.
+T İşleri eşleştirmek boş yolu azaltır.
+Q Ne zaman olur? | Yalnız mal kabul ya da sevkiyat varken.
+Q Hesabı? | FEM 9.851 yöntemiyle.
+S Eli boş dönen garson gibi.
+en
+U The crane travels, does one job and returns empty. It happens in hours with only inbound or outbound.
+N Draw the hourly flow profile.
+N Count empty return.
+N State cycle type in the bid.
+H Mixing single and dual counts.
+O Measure each type in the test.
+T Pairing jobs cuts empty travel.
+Q When? | Only inbound or dispatch.
+Q Calculated how? | With FEM 9.851.
+S Like a waiter walking back empty-handed.
+de
+U Fahren, ein Auftrag, leer zurück; in Stunden mit nur Ein- oder Ausgang.
+N Stundenprofil erstellen.
+N Leerfahrt zählen.
+N Spielart im Angebot.
+H Einzel- und Doppelspiel verwechseln.
+O Im Test getrennt messen.
+T Paaren senkt Leerwege.
+Q Wann? | Nur Ein- oder Ausgang.
+Q Berechnung? | FEM 9.851.
+S Wie der Kellner, der leer zurückgeht.
+fr
+U Aller, une tâche, retour à vide ; aux heures à sens unique.
+N Profil horaire.
+N Comptez le retour à vide.
+N Précisez au devis.
+H Confondre simple et combiné.
+O Mesurez chaque type.
+T Apparier réduit le vide.
+Q Quand ? | Réception ou expédition seule.
+Q Calcul ? | FEM 9.851.
+S Comme un serveur qui revient les mains vides.
+es
+U Va, hace una tarea y vuelve vacío; en horas de un solo sentido.
+N Perfil horario.
+N Cuente el retorno vacío.
+N Indíquelo en la oferta.
+H Mezclar simple y doble.
+O Mida cada tipo.
+T Emparejar reduce vacío.
+Q ¿Cuándo? | Solo entrada o salida.
+Q ¿Cálculo? | FEM 9.851.
+S Como el camarero que vuelve sin nada.
+ar
+U تذهب وتنفذ مهمة وتعود فارغة، وتحدث في ساعات الاتجاه الواحد.
+N ارسم ملف التدفق بالساعة.
+N احسب العودة الفارغة.
+N اذكر نوع الدورة في العرض.
+H خلط أعداد المفردة والمزدوجة.
+O يقاس كل نوع في الاختبار.
+T دمج المهام يقلل المسير الفارغ.
+Q متى تحدث؟ | عند الاستلام فقط أو الشحن فقط.
+Q كيف تحسب؟ | بطريقة FEM 9.851.
+S مثل نادل يعود خالي اليدين.
+ru
+U Едет, делает одно задание, возвращается пустым; в часы одностороннего потока.
+N Постройте почасовой профиль.
+N Учтите холостой ход.
+N Тип цикла — в предложении.
+H Путать одинарные и двойные.
+O Мерьте каждый тип.
+T Парные задания уменьшают холостой ход.
+Q Когда? | Только приход или только отгрузка.
+Q Как считают? | По FEM 9.851.
+S Как официант с пустыми руками.
+@dual-cycle
+tr
+U Boş yol azaldığı için saatte taşınan yük artar. WCS giriş ve çıkış emirlerini eşleştirir.
+N Eşleştirme kuralını tanımlayın.
+N İş yokken tek çevrim varsayın.
+N Kabul testinde senaryoyu yazın.
+H Her seferin çift olacağını varsaymak.
+O Gerçekleşen oran raporlanır.
+T Yüksek çift çevrim oranı daha az makine gerektirir.
+Q Ne kadar artırır? | Yerleşime göre; hesapla bulunur.
+Q Kim eşleştirir? | WCS.
+S Markete giderken çöpü de götürmek gibi.
+en
+U Less empty travel means more loads per hour. The WCS pairs inbound and outbound orders.
+N Define pairing rules.
+N Assume single when a queue is empty.
+N Write the scenario into the test.
+H Assuming every trip is dual.
+O Report the achieved share.
+T A high dual share needs fewer machines.
+Q How much gain? | Depends on layout; calculate it.
+Q Who pairs? | The WCS.
+S Like taking the rubbish out on the way to the shop.
+de
+U Weniger Leerweg, mehr Einheiten je Stunde. Das WCS paart Aufträge.
+N Paarungsregel definieren.
+N Ohne Auftrag Einzelspiel ansetzen.
+N Szenario in die Abnahme.
+H Jede Fahrt als Doppelspiel rechnen.
+O Quote berichten.
+T Hohe Quote spart Geräte.
+Q Gewinn? | Je nach Layout.
+Q Wer paart? | Das WCS.
+S Wie den Müll auf dem Weg mitnehmen.
+fr
+U Moins de vide, plus de charges par heure. Le WCS apparie.
+N Règle d'appariement.
+N File vide : cycle simple.
+N Scénario à la réception.
+H Supposer tout combiné.
+O Suivez le taux réel.
+T Un taux élevé évite des machines.
+Q Gain ? | Selon l'implantation.
+Q Qui apparie ? | Le WCS.
+S Comme sortir la poubelle en allant au magasin.
+es
+U Menos vacío, más cargas por hora. El SCA empareja órdenes.
+N Regla de emparejado.
+N Sin cola, ciclo simple.
+N Escenario en la aceptación.
+H Suponer todo doble.
+O Informe la proporción.
+T Alta proporción ahorra máquinas.
+Q ¿Ganancia? | Según el plano.
+Q ¿Quién empareja? | El SCA.
+S Como tirar la basura de camino a la tienda.
+ar
+U يقل المسير الفارغ فتزيد الأحمال بالساعة، ويقرن WCS الأوامر.
+N عرف قاعدة الإقران.
+N عند خلو الطابور افترض المفردة.
+N اكتب السيناريو في القبول.
+H افتراض أن كل رحلة مزدوجة.
+O تبلغ النسبة المحققة.
+T النسبة العالية تغني عن آلات.
+Q كم الزيادة؟ | حسب المخطط.
+Q من يقرن؟ | WCS.
+S مثل إخراج القمامة في طريقك إلى البقالة.
+ru
+U Меньше холостого хода — больше грузов в час. WCS сводит задания.
+N Правило сведения.
+N Без очереди считайте одинарный.
+N Сценарий — в приёмку.
+H Считать все рейсы двойными.
+O Отчёт о фактической доле.
+T Высокая доля экономит машины.
+Q Выигрыш? | Зависит от планировки.
+Q Кто сводит? | WCS.
+S Как вынести мусор по пути в магазин.
+@p-d
+tr
+U Giriş ve çıkış istasyonları makine beklemesin diye birkaç yuvalı tasarlanır; yük kontrolü de burada yapılır.
+N Akışa göre tampon sayısı seçin.
+N Konum toleransını yazın.
+N Erişimi çitle kapatın.
+H Forklift ve makineyi aynı alanda korumasız bırakmak.
+O Devir noktası sensörleri test edilir.
+T Yeterli tampon pahalı makinenin boş beklemesini önler.
+Q Konveyörsüz olur mu? | Konsol raf üstüne bırakma da yapılır.
+Q Kaç yuva? | Akış hesabıyla bulunur.
+S Kargo şubesindeki teslim tezgâhı gibi.
+en
+U Inbound and outbound stations hold several places so the crane never waits; load checks happen here.
+N Size buffers by flow.
+N State position tolerance.
+N Fence the access.
+H Forklift and crane in one unguarded area.
+O Test handover sensors.
+T Enough buffer keeps the costly crane busy.
+Q Without conveyor? | Loads may be set on brackets.
+Q How many places? | From the flow calculation.
+S Like the counter at a parcel office.
+de
+U Mehrere Plätze, damit das Gerät nicht wartet; dort auch Konturenkontrolle.
+N Puffer nach Durchsatz.
+N Toleranz festlegen.
+N Zugang absichern.
+H Stapler und RBG ungeschützt.
+O Sensoren testen.
+T Genug Puffer hält das teure Gerät beschäftigt.
+Q Ohne Förderer? | Auf Konsolen möglich.
+Q Wie viele Plätze? | Aus der Rechnung.
+S Wie der Paketschalter.
+fr
+U Plusieurs places pour que la machine n'attende pas ; contrôle gabarit ici.
+N Tampons selon le flux.
+N Tolérance de position.
+N Accès clôturé.
+H Chariot et machine sans protection.
+O Testez les capteurs.
+T Un bon tampon évite l'attente.
+Q Sans convoyeur ? | Sur consoles possible.
+Q Combien ? | Selon le calcul.
+S Comme le guichet des colis.
+es
+U Varios huecos para que la máquina no espere; aquí se controla el gálibo.
+N Colas según flujo.
+N Tolerancia de posición.
+N Acceso vallado.
+H Carretilla y máquina sin protección.
+O Pruebe sensores.
+T Buena cola evita esperas.
+Q ¿Sin transportador? | Puede ir sobre ménsulas.
+Q ¿Cuántos? | Según cálculo.
+S Como el mostrador de paquetería.
+ar
+U تصمم بعدة أماكن كي لا تنتظر الآلة، ويتم فيها فحص أبعاد الحمل.
+N حدد الأماكن حسب التدفق.
+N اذكر تفاوت الموضع.
+N سيج المنفذ.
+H ترك الشوكية والرافعة دون حماية.
+O تختبر حساسات التسليم.
+T الانتظار الكافي يبقي الآلة المكلفة عاملة.
+Q دون سير؟ | يمكن الوضع على حوامل.
+Q كم مكانًا؟ | من حساب التدفق.
+S مثل منضدة استلام الطرود.
+ru
+U Несколько мест, чтобы машина не ждала; здесь же контроль габарита.
+N Буфер по потоку.
+N Задайте допуск позиции.
+N Оградите доступ.
+H Погрузчик и машина без защиты.
+O Проверяют датчики передачи.
+T Достаточный буфер не даёт машине простаивать.
+Q Без конвейера? | Можно на консоли.
+Q Сколько мест? | Из расчёта.
+S Как стойка выдачи посылок.
+@bin-grooming
+tr
+U Küp depoda derindeki kutuyu kazmak zaman alır; sipariş tahmini ile gece öne alınır.
+N Sipariş tahminini sisteme verin.
+N Robot şarjıyla çakıştırmayın.
+N Sonucu erişim süresiyle ölçün.
+H Tahmini güncellemeden aynı kutuları taşımak.
+O Günlük erişim süresi izlenir.
+T Daha kısa pik erişimi daha az robot gerektirir.
+Q Hangi sistemde? | Küp depo ve shuttle.
+Q Otomatik mi? | Yazılım yapar.
+S Sabah kullanılacak malzemeyi akşamdan tezgâha dizmek gibi.
+en
+U In cube storage digging a deep tote takes time; forecasts bring it up overnight.
+N Feed order forecasts.
+N Do not clash with charging.
+N Measure by access time.
+H Moving the same totes without updating forecasts.
+O Track daily access time.
+T Faster peak access needs fewer robots.
+Q Which systems? | Cube and shuttle.
+Q Automatic? | The software does it.
+S Like laying out tomorrow’s ingredients the night before.
+de
+U Im Würfellager kostet tiefes Graben Zeit; Prognosen holen Behälter nachts hoch.
+N Auftragsprognose liefern.
+N Nicht mit Laden kollidieren.
+N Über Zugriffszeit messen.
+H Ohne Prognose dieselben Behälter bewegen.
+O Zugriffszeit verfolgen.
+T Schneller Zugriff spart Roboter.
+Q Welche Systeme? | Würfel und Shuttle.
+Q Automatisch? | Ja, per Software.
+S Wie Zutaten am Vorabend bereitlegen.
+fr
+U En stockage cubique, creuser prend du temps ; les prévisions remontent les bacs la nuit.
+N Fournissez les prévisions.
+N Pas pendant la charge.
+N Mesurez le temps d'accès.
+H Déplacer les mêmes bacs sans mise à jour.
+O Suivez l'accès chaque jour.
+T Accès rapide, moins de robots.
+Q Quels systèmes ? | Cube et navettes.
+Q Automatique ? | Par logiciel.
+S Comme préparer la veille les ingrédients.
+es
+U En almacén cúbico excavar tarda; la previsión las sube de noche.
+N Alimente previsiones.
+N No choque con la carga.
+N Mida tiempo de acceso.
+H Mover siempre las mismas.
+O Siga el acceso diario.
+T Acceso rápido, menos robots.
+Q ¿Qué sistemas? | Cúbico y shuttle.
+Q ¿Automático? | Lo hace el software.
+S Como preparar la víspera los ingredientes.
+ar
+U في التخزين المكعب يستغرق الحفر للصندوق العميق وقتًا، فيرفعه التوقع ليلًا.
+N غذ النظام بتوقع الطلبات.
+N لا تتعارض مع الشحن.
+N قس بزمن الوصول.
+H نقل الصناديق نفسها دون تحديث التوقع.
+O يتابع زمن الوصول يوميًا.
+T الوصول الأسرع يغني عن روبوتات.
+Q أي الأنظمة؟ | المكعب والشاتل.
+Q هل هو آلي؟ | يقوم به البرنامج.
+S مثل تجهيز مكونات الغد من الليلة.
+ru
+U В кубическом складе раскопка долгая; по прогнозу поднимают ночью.
+N Давайте прогноз заказов.
+N Не совмещайте с зарядкой.
+N Измеряйте время доступа.
+H Таскать те же ящики без обновления прогноза.
+O Следите за временем доступа.
+T Быстрый доступ — меньше роботов.
+Q Какие системы? | Куб и шаттлы.
+Q Автоматически? | Да, ПО.
+S Как с вечера разложить продукты.
+@cpr
+tr
+U İstif makinesi aracı kanala bırakır; araç paleti en derine götürür ya da getirir. Derin raflarda yoğunluk sağlar.
+N Palet kalitesini standartlayın.
+N Kanal boyunu akışa göre seçin.
+N Akü ya da kablo beslemesini netleştirin.
+H Kırık paletle kanala girmek.
+O Araç arıza kurtarma yöntemi teslim edilir.
+T Derin istif aynı arsada daha çok palet verir.
+Q Shuttle’dan farkı? | Benzer görevdir; tahrik biçimi değişir.
+Q FIFO olur mu? | İki uçtan yükleme ile.
+S Tünelde paleti sırtlayıp götüren küçük taşıyıcı gibi.
+en
+U The crane places it in the lane; it takes the pallet deep or brings it out. It gives dense storage.
+N Standardise pallet quality.
+N Set lane depth by flow.
+N Clarify battery or cable power.
+H Entering a lane with a broken pallet.
+O Hand over the recovery method.
+T Deep lanes give more pallets on the same plot.
+Q Versus shuttle? | Similar job, different drive.
+Q FIFO possible? | With two-end loading.
+S Like a small carrier piggybacking pallets in a tunnel.
+de
+U Das RBG setzt es in den Kanal; es bringt die Palette tief hinein oder heraus.
+N Palettenqualität normen.
+N Kanaltiefe nach Durchsatz.
+N Stromversorgung klären.
+H Mit defekter Palette einfahren.
+O Bergungsverfahren übergeben.
+T Tiefe Kanäle bringen mehr Plätze.
+Q Zum Shuttle? | Ähnliche Aufgabe.
+Q FIFO? | Mit Beschickung von beiden Seiten.
+S Wie ein Träger im Tunnel.
+fr
+U Le transstockeur la pose dans le canal ; elle amène la palette au fond ou la ramène.
+N Qualité palette normalisée.
+N Profondeur selon le flux.
+N Précisez l'alimentation.
+H Entrer avec une palette cassée.
+O Remettez la procédure de récupération.
+T Les canaux profonds densifient.
+Q Et la navette ? | Même mission.
+Q FIFO ? | Chargement aux deux bouts.
+S Comme un porteur dans un tunnel.
+es
+U El transelevador lo deja en el canal; lleva el palé al fondo o lo trae.
+N Calidad de palé estándar.
+N Fondo según flujo.
+N Aclare la alimentación.
+H Entrar con palé roto.
+O Entregue el método de rescate.
+T Canales profundos dan más huecos.
+Q ¿Frente a shuttle? | Función parecida.
+Q ¿FIFO? | Cargando por ambos extremos.
+S Como un porteador en un túnel.
+ar
+U تضعها الرافعة في القناة فتحمل الطبلية إلى العمق أو تعيدها، وتعطي كثافة تخزين.
+N وحد جودة الطبليات.
+N حدد عمق القناة حسب التدفق.
+N وضح مصدر الطاقة.
+H الدخول بطبلية مكسورة.
+O تسلم طريقة الإنقاذ.
+T القنوات العميقة تعطي مواقع أكثر.
+Q ما الفرق عن الشاتل؟ | مهمة مشابهة.
+Q هل يمكن FIFO؟ | بالتحميل من الطرفين.
+S مثل حمال صغير في نفق.
+ru
+U Штабелёр ставит её в канал; она увозит паллету вглубь или выводит.
+N Стандартизируйте паллеты.
+N Глубина — по потоку.
+N Уточните питание.
+H Заезжать со сломанной паллетой.
+O Передайте порядок эвакуации.
+T Глубокие каналы дают больше мест.
+Q А шаттл? | Задача схожа.
+Q FIFO? | Загрузка с двух концов.
+S Как носильщик в тоннеле.
+@ems
+tr
+U Zemin boş kalır; taşıyıcılar istasyonlar arasında palet ya da parça götürür. Otomotivde yaygındır.
+N Askı noktalarını projede gösterin.
+N Makas ve viraj yarıçapını kontrol edin.
+N Bakım platformu planlayın.
+H Mevcut çatıya hesap yapmadan asmak.
+O Askı ve ray kontrolleri kayıt altında.
+T Zemin alanını boşaltmak yeni yatırım ihtiyacını azaltabilir.
+Q RGV ile farkı? | RGV zeminde, EMS yukarıda çalışır.
+Q Yük düşerse? | Altına koruma ağı ve emniyet konur.
+S Teleferik kabinleri gibi tepeden gider.
+en
+U The floor stays free; carriers move pallets or parts between stations. Common in automotive.
+N Show hang points in the design.
+N Check switches and curve radii.
+N Plan maintenance access.
+H Hanging from an existing roof without calculation.
+O Record hanger and rail checks.
+T Freeing floor area may delay new building.
+Q Versus RGV? | RGV runs on the floor, EMS overhead.
+Q If a load falls? | Guards and nets go below.
+S Like cable car cabins travelling above.
+de
+U Der Boden bleibt frei; verbreitet im Fahrzeugbau.
+N Aufhängepunkte planen.
+N Weichen und Radien prüfen.
+N Wartungszugang vorsehen.
+H Ohne Nachweis ans Dach hängen.
+O Prüfungen dokumentieren.
+T Freie Fläche spart Neubau.
+Q Zum RGV? | Oben statt am Boden.
+Q Absturz? | Netze darunter.
+S Wie Seilbahnkabinen.
+fr
+U Le sol reste libre ; courant dans l'automobile.
+N Points de suspension au plan.
+N Aiguillages et rayons.
+N Accès d'entretien.
+H Suspendre sans calcul.
+O Contrôles consignés.
+T Libérer le sol évite d'agrandir.
+Q Et le RGV ? | Au sol, l'EMS en l'air.
+Q Chute ? | Filets dessous.
+S Comme un téléphérique.
+es
+U El suelo queda libre; común en automoción.
+N Puntos de cuelgue en plano.
+N Agujas y radios.
+N Acceso de mantenimiento.
+H Colgar sin cálculo.
+O Revisiones registradas.
+T Liberar suelo evita ampliar.
+Q ¿Frente a RGV? | Aéreo en vez de suelo.
+Q ¿Caída? | Redes debajo.
+S Como un teleférico.
+ar
+U تبقى الأرضية خالية، وتشيع في صناعة السيارات.
+N بين نقاط التعليق في المشروع.
+N تحقق من التحويلات وأنصاف الأقطار.
+N خطط لوصول الصيانة.
+H التعليق على سقف قائم دون حساب.
+O تسجل فحوص التعليق والسكة.
+T تحرير الأرضية قد يغني عن توسعة.
+Q ما الفرق عن RGV؟ | ذاك أرضي وهذا علوي.
+Q وإن سقط الحمل؟ | توضع شباك حماية.
+S مثل مقصورات التلفريك.
+ru
+U Пол свободен; распространён в автопроме.
+N Точки подвеса — в проекте.
+N Стрелки и радиусы.
+N Доступ для ТО.
+H Подвешивать без расчёта.
+O Проверки фиксируют.
+T Свободный пол откладывает новое здание.
+Q А RGV? | Тот на полу.
+Q Если груз упадёт? | Внизу сетки.
+S Как кабинки канатной дороги.
+@ghost-divert
+tr
+U Kayan koli, kirli sensör ya da gecikmeli sinyal takip penceresini bozar. Sonuç yanlış çıkış ve sıkışmadır.
+N Sensörleri temizleyin.
+N Koliler arası boşluk bırakın.
+N Takip parametresini kaydedin.
+H Sorunu yalnız hız düşürerek gizlemek.
+O Alarm sayısı haftalık izlenir.
+T Doğru takip yeniden elleçleme işçiliğini azaltır.
+Q Sebebi? | Takip kaybı.
+Q Nasıl anlaşılır? | Boş hareket ve yanlış sevk.
+S Kimse yokken açılıp kapanan otomatik kapı gibi.
+en
+U Sliding cartons, dirty sensors or late signals break the tracking window, causing wrong chutes and jams.
+N Clean sensors.
+N Keep gaps between cartons.
+N Record tracking parameters.
+H Hiding it by slowing the line.
+O Track alarm counts weekly.
+T Good tracking cuts rehandling.
+Q Cause? | Lost tracking.
+Q How seen? | Empty strokes and misroutes.
+S Like an automatic door opening with nobody there.
+de
+U Rutschende Kartons, schmutzige Sensoren oder späte Signale stören das Fenster.
+N Sensoren reinigen.
+N Abstände halten.
+N Parameter festhalten.
+H Nur Tempo drosseln.
+O Alarme wöchentlich prüfen.
+T Gute Verfolgung spart Nacharbeit.
+Q Ursache? | Verlorene Verfolgung.
+Q Erkennbar? | Leerhübe.
+S Wie eine Tür, die ohne Person öffnet.
+fr
+U Cartons qui glissent, capteurs sales ou signaux tardifs faussent la fenêtre.
+N Nettoyez les capteurs.
+N Espacez les cartons.
+N Notez les paramètres.
+H Ralentir seulement.
+O Suivez les alarmes.
+T Bon suivi, moins de reprises.
+Q Cause ? | Perte de suivi.
+Q Signes ? | Coups à vide.
+S Comme une porte qui s'ouvre sans personne.
+es
+U Cajas que resbalan, sensores sucios o señales tardías rompen la ventana.
+N Limpie sensores.
+N Deje separación.
+N Registre parámetros.
+H Solo bajar la velocidad.
+O Vigile alarmas.
+T Buen seguimiento evita remanipular.
+Q ¿Causa? | Pérdida de seguimiento.
+Q ¿Señales? | Golpes en vacío.
+S Como una puerta que se abre sola.
+ar
+U الكراتين المنزلقة أو الحساس المتسخ أو الإشارة المتأخرة تفسد نافذة التتبع.
+N نظف الحساسات.
+N اترك مسافة بين الكراتين.
+N سجل معاملات التتبع.
+H إخفاؤه بخفض السرعة فقط.
+O تتابع الإنذارات أسبوعيًا.
+T التتبع الصحيح يقلل إعادة المناولة.
+Q السبب؟ | فقدان التتبع.
+Q كيف يعرف؟ | بحركات فارغة وتحويل خاطئ.
+S مثل باب آلي يفتح دون أحد.
+ru
+U Скользящие коробки, грязный датчик или поздний сигнал сбивают окно.
+N Чистите датчики.
+N Держите интервалы.
+N Записывайте параметры.
+H Только снижать скорость.
+O Следите за тревогами.
+T Верное слежение снижает переборку.
+Q Причина? | Потеря слежения.
+Q Признаки? | Холостые ходы.
+S Как дверь, открывающаяся без людей.
+@fem-9-831
+tr
+U Makinenin çatalının göze güvenle girmesi için toleranslar toplanır; boşluklar buna göre bırakılır.
+N Sistem sınıfını teklife yazın.
+N Montajda ölçüm alın.
+N Sehim ve oturmayı ekleyin.
+H Her parçanın toleransını ayrı ayrı yeterli saymak.
+O Ölçüm tutanakları teslimde verilir.
+T Doğru açıklık boş hacim ve sonradan ayar masrafını dengeler.
+Q EN 15620 ile ilişkisi? | EN raf tarafını, bu kural makineyle sistemi ele alır.
+Q Kim kullanır? | Raf ve makine tasarımcısı.
+S Garaj kapısına arabanın aynaları dahil pay bırakmak gibi.
+en
+U Tolerances add up, and gaps are set so the fork enters the slot safely.
+N State the system class in the bid.
+N Survey at erection.
+N Add deflection and settlement.
+H Judging each part alone as enough.
+O Hand over survey records.
+T Right clearance balances volume and adjustment cost.
+Q Versus EN 15620? | EN covers racking, this covers the crane system.
+Q Who uses it? | Rack and crane designers.
+S Like leaving room for mirrors at a garage door.
+de
+U Toleranzen addieren sich; Spalte so wählen, dass die Gabel sicher einfährt.
+N Systemklasse angeben.
+N Bei Montage messen.
+N Durchbiegung und Setzung einrechnen.
+H Jedes Teil einzeln für ausreichend halten.
+O Messprotokolle übergeben.
+T Richtiges Freimaß spart Raum und Nacharbeit.
+Q Zu EN 15620? | Regal dort, System hier.
+Q Wer nutzt? | Regal- und Geräteplaner.
+S Wie Platz für die Spiegel an der Garage.
+fr
+U Les tolérances se cumulent ; les jeux garantissent l'entrée de fourche.
+N Classe au devis.
+N Relevez au montage.
+N Ajoutez flèche et tassement.
+H Juger chaque pièce seule.
+O Remettez les relevés.
+T Bon jeu : volume et réglages maîtrisés.
+Q Et EN 15620 ? | Elle traite le rack.
+Q Qui ? | Concepteurs rack et machine.
+S Comme la marge des rétroviseurs au garage.
+es
+U Las tolerancias se suman; las holguras aseguran la entrada de horquilla.
+N Clase en la oferta.
+N Mida en montaje.
+N Sume flecha y asiento.
+H Juzgar cada pieza aparte.
+O Entregue mediciones.
+T La holgura correcta equilibra coste.
+Q ¿Frente a EN 15620? | Esta cubre estantería.
+Q ¿Quién? | Diseñadores.
+S Como dejar sitio a los espejos en el garaje.
+ar
+U تتراكم التفاوتات، وتترك الخلوصات كي تدخل الشوكة بأمان.
+N اذكر فئة النظام في العرض.
+N قس عند التركيب.
+N أضف الترخيم والهبوط.
+H الحكم على كل جزء وحده بأنه كاف.
+O تسلم محاضر القياس.
+T الخلوص الصحيح يوازن الحجم والضبط.
+Q ما علاقتها بـ EN 15620؟ | ذاك للرف وهذه للنظام.
+Q من يستعملها؟ | مصمم الرف والآلة.
+S مثل ترك مسافة لمرايا السيارة عند باب الكراج.
+ru
+U Допуски суммируются; зазоры обеспечивают безопасный ввод вил.
+N Класс — в предложении.
+N Замеры при монтаже.
+N Добавьте прогиб и осадку.
+H Оценивать детали по отдельности.
+O Передайте протоколы.
+T Верный зазор экономит объём и наладку.
+Q А EN 15620? | Он про стеллажи.
+Q Кто пользуется? | Проектировщики.
+S Как запас под зеркала в гараже.
+@lu
+tr
+U Ölçü, ağırlık, taban yapısı ve ağırlık merkezi raf, makine ve konveyör tasarımını belirler.
+N Gerçek paletleri ölçün.
+N Taşan ambalajı hesaba katın.
+N Girişte kontur kontrolü koyun.
+H Katalog palet ölçüsüne göre tasarlamak.
+O Ölçü değişikliği onayla yapılır.
+T Tek tip yük birimi raf ve makine maliyetini düşürür.
+Q Koli de LU olur mu? | Evet.
+Q Ağırlık yanlışsa? | Raf ve makine zorlanır, kontrol noktası red eder.
+S Taşınırken her eşyayı aynı boy koliye koymak gibi.
+en
+U Size, weight, base and centre of gravity drive rack, crane and conveyor design.
+N Measure real pallets.
+N Include bulging wrap.
+N Add contour checks at inbound.
+H Designing to catalogue pallet size.
+O Size changes need approval.
+T One load type lowers rack and machine cost.
+Q Can a carton be one? | Yes.
+Q If weight is wrong? | Rack and crane suffer; the check rejects it.
+S Like packing a move into boxes of one size.
+de
+U Maße, Gewicht, Boden und Schwerpunkt bestimmen Regal, Gerät und Förderer.
+N Echte Paletten messen.
+N Bauchige Folie einrechnen.
+N Konturenkontrolle im Eingang.
+H Nach Katalogmaß planen.
+O Änderungen freigeben.
+T Ein Typ senkt Kosten.
+Q Auch Karton? | Ja.
+Q Falsches Gewicht? | Die Kontrolle weist ab.
+S Wie beim Umzug gleiche Kisten.
+fr
+U Dimensions, masse, semelle et centre de gravité dictent la conception.
+N Mesurez les vraies palettes.
+N Comptez le film bombé.
+N Contrôle gabarit à l'entrée.
+H Concevoir sur la cote catalogue.
+O Changements approuvés.
+T Un seul type réduit les coûts.
+Q Un carton aussi ? | Oui.
+Q Poids faux ? | Le contrôle rejette.
+S Comme des cartons identiques au déménagement.
+es
+U Medidas, peso, base y centro de gravedad definen el diseño.
+N Mida palés reales.
+N Cuente el film abombado.
+N Control de gálibo en entrada.
+H Diseñar con medida de catálogo.
+O Cambios aprobados.
+T Un solo tipo abarata.
+Q ¿Una caja? | Sí.
+Q ¿Peso mal? | El control rechaza.
+S Como cajas iguales en una mudanza.
+ar
+U القياس والوزن والقاعدة ومركز الثقل تحدد تصميم الرف والآلة والسير.
+N قس الطبليات الحقيقية.
+N احسب انتفاخ التغليف.
+N ضع فحص الأبعاد عند الدخول.
+H التصميم على قياس الكتالوج.
+O تعتمد تغييرات القياس.
+T نوع واحد يخفض كلفة الرف والآلة.
+Q هل الكرتون وحدة؟ | نعم.
+Q وإن كان الوزن خطأ؟ | يرفضه الفحص.
+S مثل صناديق بحجم واحد عند الانتقال.
+ru
+U Размеры, масса, основание и центр тяжести определяют конструкцию.
+N Мерьте реальные паллеты.
+N Учтите выпуклую плёнку.
+N Контроль габарита на входе.
+H Проектировать по каталожной паллете.
+O Изменения согласуют.
+T Один тип снижает стоимость.
+Q Коробка тоже? | Да.
+Q Неверный вес? | Контроль отклонит.
+S Как одинаковые коробки при переезде.
+@thd
+tr
+U Sürücüler ve güç kaynakları harmonik üretir; kablo ve trafo ısınır, hassas cihazlar etkilenir.
+N Sınır değeri şartnameye yazın.
+N Filtre ya da AFE değerlendirin.
+N Trafo yükünü kontrol edin.
+H Harmoniği hesaba katmadan kompanzasyon kurmak.
+O Ölçüm raporu saklanır.
+T Doğru filtre arıza ve ceza riskini azaltır.
+Q Yüzde kaç kabul? | Şebeke şartı ve standart belirler.
+Q Kim ölçer? | Elektrik ölçüm firması.
+S Temiz müziğe karışan cızırtı gibi.
+en
+U Drives and power supplies create harmonics that heat cables and transformers and disturb devices.
+N State the limit.
+N Consider filters or AFE.
+N Check transformer loading.
+H Adding compensation without considering harmonics.
+O Keep the report.
+T The right filter cuts faults and penalties.
+Q Acceptable percentage? | Set by grid rules and standards.
+Q Who measures? | A power quality firm.
+S Like crackle mixed into clean music.
+de
+U Umrichter erzeugen Oberschwingungen, die Kabel und Trafo erwärmen.
+N Grenzwert festlegen.
+N Filter oder AFE prüfen.
+N Trafolast prüfen.
+H Kompensation ohne Oberschwingungen planen.
+O Bericht aufbewahren.
+T Richtiger Filter senkt Störungen.
+Q Zulässig? | Laut Netzvorgaben.
+Q Wer misst? | Ein Messdienst.
+S Wie Knistern in der Musik.
+fr
+U Les variateurs créent des harmoniques qui chauffent câbles et transformateur.
+N Limite au cahier.
+N Filtres ou AFE.
+N Charge du transformateur.
+H Compenser sans tenir compte.
+O Gardez le rapport.
+T Le bon filtre réduit pannes et pénalités.
+Q Quel taux ? | Selon le réseau.
+Q Qui mesure ? | Un spécialiste.
+S Comme un grésillement dans la musique.
+es
+U Los variadores generan armónicos que calientan cables y transformador.
+N Ponga el límite.
+N Filtros o AFE.
+N Carga del transformador.
+H Compensar sin considerarlos.
+O Guarde el informe.
+T El filtro correcto reduce fallos.
+Q ¿Qué porcentaje? | Según red y normas.
+Q ¿Quién mide? | Una firma de calidad.
+S Como un ruido en la música.
+ar
+U تنتج المغيرات توافقيات تسخن الكبلات والمحول وتزعج الأجهزة.
+N اكتب الحد في المواصفة.
+N قيّم المرشحات أو AFE.
+N تحقق من تحميل المحول.
+H تركيب التعويض دون حساب التوافقيات.
+O يحفظ تقرير القياس.
+T المرشح المناسب يقلل الأعطال والغرامات.
+Q كم النسبة المقبولة؟ | تحددها الشبكة والمعايير.
+Q من يقيس؟ | شركة قياس جودة القدرة.
+S مثل تشويش في موسيقى صافية.
+ru
+U Приводы создают гармоники, греющие кабели и трансформатор.
+N Пропишите предел.
+N Фильтры или AFE.
+N Проверьте загрузку трансформатора.
+H Ставить компенсацию без учёта гармоник.
+O Храните отчёт.
+T Верный фильтр снижает отказы и штрафы.
+Q Допустимо сколько? | По требованиям сети.
+Q Кто меряет? | Служба качества электроэнергии.
+S Как треск в чистой музыке.
+@clad-rack
+tr
+U Raf aynı zamanda binanın taşıyıcısıdır; rüzgâr, deprem ve kar yükü rafa iner. Sonradan değişiklik zordur.
+N Zemin ve temeli birlikte hesaplayın.
+N Cephe montaj sırasını planlayın.
+N Ruhsat yaklaşımını erken sorun.
+H Raf firmasına yalnız palet yükü vermek.
+O Tek statik sorumlu yazılır.
+T Yüksek depoda ayrı bina çeliği ortadan kalkabilir.
+Q Ne zaman avantajlı? | Yüksek ve büyük otomatik depoda.
+Q Sonradan büyür mü? | Baştan planlanırsa.
+S Kitaplığın aynı zamanda evin duvarını taşıması gibi.
+en
+U The rack is the building structure; wind, seismic and snow loads go into it, so later change is hard.
+N Design floor and foundation together.
+N Plan cladding sequence.
+N Ask about permits early.
+H Giving the rack maker only pallet loads.
+O Name one structural engineer of record.
+T In tall stores a separate frame can be avoided.
+Q When attractive? | Tall large automated stores.
+Q Expandable? | If planned from the start.
+S Like a bookcase that also holds up the house.
+de
+U Wind-, Erdbeben- und Schneelasten gehen ins Regal; spätere Änderungen sind schwer.
+N Boden und Fundament gemeinsam.
+N Fassadenfolge planen.
+N Genehmigung früh klären.
+H Dem Regalbauer nur Palettenlasten nennen.
+O Ein verantwortlicher Statiker.
+T Bei großer Höhe entfällt Gebäudestahl.
+Q Wann günstig? | Hohe große Automatiklager.
+Q Erweiterbar? | Wenn geplant.
+S Wie ein Regal, das das Haus trägt.
+fr
+U Vent, séisme et neige vont dans le rack ; modifier ensuite est difficile.
+N Dallage et fondations ensemble.
+N Phasage du bardage.
+N Permis tôt.
+H Ne donner que les charges palettes.
+O Un seul responsable structure.
+T En grande hauteur, pas de charpente.
+Q Quand ? | Grands entrepôts automatisés.
+Q Extensible ? | Si prévu.
+S Comme une bibliothèque qui porte la maison.
+es
+U Viento, sismo y nieve van a la estantería; cambiar después es difícil.
+N Solera y cimentación juntas.
+N Secuencia de fachada.
+N Licencias pronto.
+H Dar solo cargas de palés.
+O Un responsable estructural.
+T En altura sobra estructura de nave.
+Q ¿Cuándo? | Grandes automáticos altos.
+Q ¿Ampliable? | Si se prevé.
+S Como una librería que sostiene la casa.
+ar
+U تنزل أحمال الرياح والزلزال والثلج إلى الرف، فيصعب التعديل لاحقًا.
+N احسب الأرضية والأساس معًا.
+N خطط تسلسل الواجهة.
+N اسأل عن الترخيص مبكرًا.
+H إعطاء صانع الرف أحمال الطبليات فقط.
+O يسمى مهندس إنشائي واحد مسؤول.
+T في المستودعات العالية قد يلغى هيكل المبنى.
+Q متى يفيد؟ | في المستودعات الآلية العالية الكبيرة.
+Q هل يتوسع؟ | إن خطط له.
+S مثل مكتبة تحمل جدار البيت أيضًا.
+ru
+U Ветер, сейсмика и снег идут в стеллаж; переделать потом сложно.
+N Пол и фундамент считают вместе.
+N Планируйте порядок обшивки.
+N Разрешения выясняйте рано.
+H Давать изготовителю только нагрузки паллет.
+O Один ответственный конструктор.
+T В высоких складах каркас не нужен.
+Q Когда выгодно? | Большие высотные автосклады.
+Q Расширяется? | Если заложено.
+S Как шкаф, что держит дом.
+@dc
+tr
+U Depodan farkı akış ağırlıklı olmasıdır: giriş, saklama, toplama, paketleme ve sevkiyat alanları dengelenir.
+N Sipariş profilini çıkarın.
+N Rampa sayısını akışa göre seçin.
+N İade alanını unutmayın.
+H Yalnız palet gözü sayısına bakmak.
+O Günlük satır ve sipariş kayıtları veri olur.
+T Doğru akış yerleşimi personel yürüyüşünü azaltır.
+Q Depo ile farkı? | Depo saklar, DC dağıtır.
+Q Otomasyon şart mı? | Satır sayısı ve işçilik belirler.
+S Postanenin ayrım merkezi gibi.
+en
+U Unlike a pure store it is flow driven, balancing inbound, storage, picking, packing and dispatch.
+N Profile the orders.
+N Size dock doors by flow.
+N Do not forget returns.
+H Looking only at pallet positions.
+O Daily lines and orders are the design data.
+T Good flow layout cuts walking.
+Q Versus warehouse? | A warehouse keeps, a DC distributes.
+Q Automation needed? | Lines and labour decide.
+S Like a postal sorting centre.
+de
+U Vom Fluss bestimmt: Eingang, Lager, Kommissionierung, Verpackung, Versand im Gleichgewicht.
+N Auftragsstruktur analysieren.
+N Tore nach Durchsatz.
+N Retouren nicht vergessen.
+H Nur Stellplätze zählen.
+O Tagespositionen als Datenbasis.
+T Gutes Layout spart Wege.
+Q Zum Lager? | Lager bewahrt, DC verteilt.
+Q Automatik nötig? | Positionen entscheiden.
+S Wie ein Briefzentrum.
+fr
+U Piloté par le flux : réception, stock, préparation, emballage, expédition.
+N Profil des commandes.
+N Quais selon le flux.
+N N'oubliez pas les retours.
+H Ne compter que les emplacements.
+O Lignes par jour comme données.
+T Bon flux, moins de marche.
+Q Et l'entrepôt ? | Il garde, le DC distribue.
+Q Automatiser ? | Selon lignes et main-d'œuvre.
+S Comme un centre de tri postal.
+es
+U Manda el flujo: entrada, almacén, preparación, embalaje y expedición.
+N Perfil de pedidos.
+N Muelles según flujo.
+N No olvide devoluciones.
+H Mirar solo huecos.
+O Líneas diarias como dato.
+T Buen flujo reduce recorridos.
+Q ¿Frente a almacén? | Uno guarda, otro distribuye.
+Q ¿Automatizar? | Según líneas.
+S Como un centro de clasificación postal.
+ar
+U يغلب عليه التدفق: توازن مناطق الاستلام والتخزين والتحضير والتغليف والشحن.
+N حلل ملف الطلبات.
+N حدد الأرصفة حسب التدفق.
+N لا تنس منطقة المرتجعات.
+H النظر إلى عدد المواقع فقط.
+O أسطر اليوم هي بيانات التصميم.
+T التوزيع الجيد يقلل المشي.
+Q ما الفرق عن المستودع؟ | ذاك يحفظ وهذا يوزع.
+Q هل الأتمتة لازمة؟ | يحددها عدد الأسطر والعمالة.
+S مثل مركز فرز البريد.
+ru
+U Главное — поток: приёмка, хранение, отбор, упаковка, отгрузка.
+N Профиль заказов.
+N Ворота — по потоку.
+N Не забудьте возвраты.
+H Смотреть только на места.
+O Строки в день — исходные данные.
+T Хорошая планировка сокращает ходьбу.
+Q А склад? | Склад хранит, РЦ раздаёт.
+Q Нужна автоматика? | Решают строки и труд.
+S Как сортировочный центр почты.
+@cfs
+tr
+U Raf dikmeleri ve kirişleri çoğunlukla soğuk şekillendirilir. Hafiftir ama yerel ve çarpılma burkulmasına duyarlıdır.
+N Sac kalitesini belgeleyin.
+N Delikli kesit deneylerini isteyin.
+N Taşımada ezilmeyi önleyin.
+H Sıcak haddelenmiş profil kurallarıyla hesaplamak.
+O Sac döküm belgeleri saklanır.
+T Doğru kesit çelik ağırlığını belirgin azaltır.
+Q Hangi standart? | EN 1993-1-3 ve raf standartları.
+Q Kaynak yapılır mı? | İnce sacda ısı girdisine dikkatle.
+S Kâğıdı katlayınca sertleşmesi gibi: biçim dayanımı artırır.
+en
+U Rack uprights and beams are mostly cold-formed: light but prone to local and distortional buckling.
+N Certify sheet grade.
+N Ask for perforated section tests.
+N Prevent crushing in transport.
+H Designing with hot-rolled rules.
+O Keep coil certificates.
+T The right section cuts steel weight noticeably.
+Q Which standard? | EN 1993-1-3 and rack standards.
+Q Weldable? | Yes, with care on heat.
+S Like paper stiffening when folded: shape adds strength.
+de
+U Regalstützen und Träger sind meist kaltgeformt: leicht, aber beul- und verformungsanfällig.
+N Blechgüte nachweisen.
+N Versuche am gelochten Profil.
+N Quetschen beim Transport vermeiden.
+H Nach Warmwalzregeln rechnen.
+O Coil-Zeugnisse aufbewahren.
+T Richtiger Querschnitt spart Stahl.
+Q Norm? | EN 1993-1-3 und Regalnormen.
+Q Schweißbar? | Ja, mit wenig Wärme.
+S Wie gefaltetes Papier: Form gibt Festigkeit.
+fr
+U Montants et lisses : légers mais sensibles au voilement local.
+N Nuance certifiée.
+N Essais sur section perforée.
+N Évitez l'écrasement au transport.
+H Calculer comme du laminé.
+O Certificats de bobine.
+T La bonne section allège.
+Q Quelle norme ? | EN 1993-1-3 et normes racks.
+Q Soudable ? | Oui, peu de chaleur.
+S Comme un papier plié qui devient rigide.
+es
+U Puntales y largueros: ligeros pero sensibles a abolladura local.
+N Certifique la chapa.
+N Ensayos del perfil perforado.
+N Evite aplastar en transporte.
+H Calcular como laminado.
+O Certificados de bobina.
+T La sección correcta ahorra acero.
+Q ¿Norma? | EN 1993-1-3 y de estanterías.
+Q ¿Se suelda? | Sí, con poco calor.
+S Como el papel doblado que se vuelve rígido.
+ar
+U أعمدة الرفوف وكمراتها غالبًا منه، خفيفة لكنها حساسة للانبعاج الموضعي.
+N وثق درجة الصاج.
+N اطلب اختبارات المقطع المثقوب.
+N امنع السحق في النقل.
+H حسابه بقواعد المدرفل على الساخن.
+O تحفظ شهادات اللفائف.
+T المقطع الصحيح يخفف وزن الفولاذ.
+Q أي معيار؟ | EN 1993-1-3 ومعايير الرفوف.
+Q هل يلحم؟ | نعم مع ضبط الحرارة.
+S مثل ورقة تقسو حين تطوى.
+ru
+U Стойки и балки стеллажей: лёгкие, но чувствительны к местной устойчивости.
+N Подтвердите марку листа.
+N Испытания перфорированного профиля.
+N Берегите от смятия в пути.
+H Считать по нормам горячекатаных.
+O Сертификаты рулонов — в дело.
+T Верное сечение экономит сталь.
+Q Норма? | EN 1993-1-3 и стеллажные.
+Q Сваривают? | Да, осторожно с нагревом.
+S Как сложенная бумага: форма даёт жёсткость.

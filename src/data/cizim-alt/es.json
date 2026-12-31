@@ -366,5 +366,9 @@
  "tedarik": "Términos de compra: BOM, Lista de materiales y piezas, OEM, Fabricante original, JIT, La pieza llega cuando se necesita, ACR, Robot autónomo de cajas",
  "yazilim": "Capas de control: WES, Ordena el trabajo, MFC, Dirige el flujo, GMAO, Sigue las tareas, OT, Tecnología de planta",
  "devre": "Circuito de seguridad: ISO 13849, Norma de circuitos de seguridad, PL, Nivel requerido, STO, Quita el par con seguridad, MCC, Centro de control de motores",
- "okuma": "Lectura, medida y accionamiento: ACK, Acuse de recibo, RFID, Lectura sin contacto, DWS, Medir, pesar, leer, MDR, Motor dentro del rodillo"
+ "okuma": "Lectura, medida y accionamiento: ACK, Acuse de recibo, RFID, Lectura sin contacto, DWS, Medir, pesar, leer, MDR, Motor dentro del rodillo",
+ "cevrim": "Ciclos y ubicación: Ciclo simple, Guardar o sacar por viaje, Ciclo doble, Guardar y sacar en un viaje, P&D, Punto de entrega en cabecera, Bin grooming, Subir cajas frecuentes en horas tranquilas",
+ "arac2": "Transporte de palés y cajas: Transelevador, Guarda y saca en el pasillo, CPR, Carro de cadenas para palés, EMS, Monorraíl aéreo, Desvío fantasma, Desviar sin carga",
+ "olcut": "Cálculo y conceptos: FEM 9.831, Tolerancias y holguras, FEM 9.851, Cálculo del tiempo de ciclo, UC, Unidad manipulada, THD, Distorsión armónica total",
+ "depotur": "Almacén y material: Autoportante, La estantería sostiene la nave, DC, Centro que prepara y envía, CFS, Acero fino conformado en frío, Elija pronto la estructura"
 }

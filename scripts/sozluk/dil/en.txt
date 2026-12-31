@@ -326,3 +326,7 @@ tedarik: BOM ; List of materials and parts ; OEM ; Original maker of the product
 yazilim: WES ; Runs work in order ; MFC ; Routes material flow ; CMMS ; Tracks maintenance jobs ; OT ; Technology running the floor ; Separate the networks ; Control layers
 devre: ISO 13849 ; Standard for safety circuits ; PL ; Required safety level ; STO ; Removes motor torque safely ; MCC ; Motor control centre ; Hand over the safety calculation ; Safety circuit and power
 okuma: ACK ; Received confirmation ; RFID ; Contactless tag reading ; DWS ; Dimension, weigh, scan ; MDR ; Motor inside the roller ; Test read rate at acceptance ; Reading, measuring and drive
+cevrim: Single cycle ; Store or retrieve per trip ; Dual cycle ; Store and retrieve in one trip ; P&D ; Handover point at aisle end ; Bin grooming ; Move frequent totes up in quiet hours ; Cycle time sets capacity ; Cycles and slotting
+arac2: SRM ; Crane storing and retrieving in the aisle ; CPR ; Chain pallet runner ; EMS ; Overhead monorail ; Ghost divert ; Diverting when no load is there ; Each needs its maintenance plan ; Pallet and tote transport
+olcut: FEM 9.831 ; Rule for tolerances and clearances ; FEM 9.851 ; Cycle time calculation ; LU ; Unit handled and stored ; THD ; Total harmonic distortion on the grid ; Define the load unit first ; Calculation and terms
+depotur: Clad-rack ; Store where racks carry the building ; DC ; Centre that picks and ships orders ; CFS ; Cold-formed thin steel ; Choose the structure type early ; Warehouse and material

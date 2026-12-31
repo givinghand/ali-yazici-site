@@ -375,3 +375,7 @@ tedarik: bom oem jit acr
 yazilim: wes mfc cmms ot
 devre: iso-13849 pl sto mcc
 okuma: ack rfid dws mdr
+cevrim: single-cycle dual-cycle p-d bin-grooming
+arac2: cpr ems ghost-divert
+olcut: fem-9-831 lu thd
+depotur: clad-rack dc cfs

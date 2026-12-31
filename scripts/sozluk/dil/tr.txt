@@ -326,3 +326,7 @@ tedarik: BOM ; Malzeme ve parça listesi ; OEM ; Ürünü tasarlayan asıl üret
 yazilim: WES ; İşi sırayla yürütür ; MFC ; Malzeme akışını yönlendirir ; CMMS ; Bakım işlerini izler ; OT ; Sahayı çalıştıran teknoloji ; Ağlar ayrılmazsa risk büyür ; Kontrol katmanları
 devre: ISO 13849 ; Emniyet devresi standardı ; PL ; Gerekli emniyet seviyesi ; STO ; Motor torkunu güvenle keser ; MCC ; Motor kontrol panosu ; Emniyet hesabı belgeyle teslim edilir ; Emniyet devresi ve güç
 okuma: ACK ; Alındı onayı ; RFID ; Temassız etiket okuma ; DWS ; Ölç, tart, oku ; MDR ; İçinden motorlu makara ; Okuma oranı kabulde ölçülür ; Okuma, ölçme ve tahrik
+cevrim: Tek çevrim ; Seferde yalnız koyma ya da alma ; Çift çevrim ; Aynı seferde koyup alma ; P&D ; Koridor başı teslim alma noktası ; Bin grooming ; Sık kutuları sakin saatte öne alma ; Çevrim süresi kapasiteyi belirler ; Çevrim ve yerleşim
+arac2: SRM ; Koridorda koyan ve alan istif makinesi ; CPR ; Zincirle palet taşıyan araç ; EMS ; Tavandan giden monoray ; Ghost divert ; Yük yokken yapılan ayırma ; Her araç ayrı bakım planı ister ; Palet ve kutu taşıma
+olcut: FEM 9.831 ; Tolerans ve açıklık kuralı ; FEM 9.851 ; Çevrim süresi hesabı ; LU ; Taşınan ve depolanan birim ; THD ; Şebekedeki toplam harmonik bozulma ; Yük birimi belli olmadan tasarım olmaz ; Hesap ve tanımlar
+depotur: Clad-rack ; Rafın binayı da taşıdığı depo ; DC ; Siparişin toplanıp dağıtıldığı merkez ; CFS ; Soğuk şekillendirilmiş ince çelik ; Yapı tipi erken seçilmelidir ; Depo ve malzeme

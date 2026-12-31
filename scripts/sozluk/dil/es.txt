@@ -326,3 +326,7 @@ tedarik: BOM ; Lista de materiales y piezas ; OEM ; Fabricante original ; JIT ; 
 yazilim: WES ; Ordena el trabajo ; MFC ; Dirige el flujo ; GMAO ; Sigue las tareas ; OT ; Tecnología de planta ; Separe las redes ; Capas de control
 devre: ISO 13849 ; Norma de circuitos de seguridad ; PL ; Nivel requerido ; STO ; Quita el par con seguridad ; MCC ; Centro de control de motores ; Entregue el cálculo ; Circuito de seguridad
 okuma: ACK ; Acuse de recibo ; RFID ; Lectura sin contacto ; DWS ; Medir, pesar, leer ; MDR ; Motor dentro del rodillo ; Pruebe la tasa de lectura ; Lectura, medida y accionamiento
+cevrim: Ciclo simple ; Guardar o sacar por viaje ; Ciclo doble ; Guardar y sacar en un viaje ; P&D ; Punto de entrega en cabecera ; Bin grooming ; Subir cajas frecuentes en horas tranquilas ; El ciclo fija la capacidad ; Ciclos y ubicación
+arac2: Transelevador ; Guarda y saca en el pasillo ; CPR ; Carro de cadenas para palés ; EMS ; Monorraíl aéreo ; Desvío fantasma ; Desviar sin carga ; Cada uno con su plan ; Transporte de palés y cajas
+olcut: FEM 9.831 ; Tolerancias y holguras ; FEM 9.851 ; Cálculo del tiempo de ciclo ; UC ; Unidad manipulada ; THD ; Distorsión armónica total ; Defina primero la unidad de carga ; Cálculo y conceptos
+depotur: Autoportante ; La estantería sostiene la nave ; DC ; Centro que prepara y envía ; CFS ; Acero fino conformado en frío ; Elija pronto la estructura ; Almacén y material

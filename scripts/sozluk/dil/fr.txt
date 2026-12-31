@@ -326,3 +326,7 @@ tedarik: BOM ; Liste des matières et pièces ; OEM ; Fabricant d'origine ; JIT 
 yazilim: WES ; Ordonne le travail ; MFC ; Oriente le flux ; GMAO ; Suit les travaux d'entretien ; OT ; Technologie du terrain ; Séparer les réseaux ; Couches de commande
 devre: ISO 13849 ; Norme des circuits de sécurité ; PL ; Niveau exigé ; STO ; Supprime le couple en sécurité ; MCC ; Armoire de commande moteurs ; Remettre le calcul de sécurité ; Circuit de sécurité
 okuma: ACK ; Accusé de réception ; RFID ; Lecture sans contact ; DWS ; Dimensionner, peser, lire ; MDR ; Moteur dans le rouleau ; Tester le taux de lecture ; Lecture, mesure et entraînement
+cevrim: Cycle simple ; Ranger ou sortir par trajet ; Cycle combiné ; Ranger et sortir en un trajet ; P&D ; Point de transfert en bout d'allée ; Bin grooming ; Remonter les bacs fréquents au calme ; Le temps de cycle fixe la capacité ; Cycles et rangement
+arac2: Transstockeur ; Range et sort en allée ; CPR ; Navette à chaînes pour palettes ; EMS ; Monorail suspendu ; Ghost divert ; Aiguillage sans charge ; Chacun a son plan d'entretien ; Transport de palettes et bacs
+olcut: FEM 9.831 ; Tolérances et jeux ; FEM 9.851 ; Calcul du temps de cycle ; UC ; Unité manutentionnée ; THD ; Distorsion harmonique totale ; Définir d'abord l'unité de charge ; Calculs et notions
+depotur: Autoportant ; Le rack porte aussi le bâtiment ; DC ; Centre de préparation et d'expédition ; CFS ; Acier mince formé à froid ; Choisir tôt la structure ; Entrepôt et matériau

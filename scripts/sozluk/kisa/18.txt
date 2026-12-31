@@ -1,0 +1,104 @@
+@single-cycle asrs/sistem single-command-cycle
+tr|Tek çevrim|İstif makinesinin bir seferde yalnız koyma ya da yalnız alma yaptığı harekettir.|Kapasiteyi yalnız tek çevrime göre söylemeyin.
+en|Single cycle|A crane trip doing only a storage or only a retrieval.|Do not quote capacity on single cycles alone.
+de|Einzelspiel|Fahrt, die nur ein- oder nur auslagert.|Leistung nicht nur mit Einzelspielen angeben.
+fr|Cycle simple|Trajet qui ne fait qu'un rangement ou une sortie.|N'annoncez pas la capacité sur le seul cycle simple.
+es|Ciclo simple|Viaje que solo guarda o solo saca.|No declare capacidad solo con ciclo simple.
+ar|الدورة المفردة|رحلة تقوم فيها الرافعة بإيداع فقط أو سحب فقط.|لا تذكر السعة بالدورة المفردة وحدها.
+ru|Одинарный цикл|Рейс только с укладкой или только с выдачей.|Не называйте производительность по одним одинарным.
+@dual-cycle asrs/sistem dual-command-cycle
+tr|Çift çevrim|Makinenin aynı seferde bir yük koyup dönüşte başka bir yük aldığı harekettir.|Çift çevrim için giriş ve çıkış kuyruğunda iş olmalı.
+en|Dual cycle|One trip that stores a load and retrieves another on the way back.|Dual cycles need work in both queues.
+de|Doppelspiel|Eine Fahrt lagert ein und holt auf dem Rückweg aus.|Dafür braucht es Aufträge in beiden Warteschlangen.
+fr|Cycle combiné|Un trajet range une charge et en rapporte une autre.|Il faut du travail dans les deux files.
+es|Ciclo doble|Un viaje guarda una carga y trae otra al volver.|Necesita trabajo en ambas colas.
+ar|الدورة المزدوجة|رحلة تودع حملًا وتسحب آخر في العودة.|تحتاج عملًا في طابوري الدخول والخروج.
+ru|Двойной цикл|За один рейс ставят груз и на обратном пути берут другой.|Нужна работа в обеих очередях.
+@p-d asrs/sistem pick-and-deposit-station
+tr|P&D (teslim alma noktası)|Koridor başında istif makinesi ile konveyör ya da forkliftin yük değiştirdiği yerdir.|Tampon yerini tek paletlik bırakmayın.
+en|P&D (pick and deposit station)|The place at aisle end where crane and conveyor or forklift exchange loads.|Do not leave a single-pallet buffer.
+de|P&D (Übergabeplatz)|Ort am Gassenende, an dem RBG und Förderer oder Stapler Lasten tauschen.|Nicht nur einen Pufferplatz vorsehen.
+fr|P&D (poste de prise et dépose)|Lieu en bout d'allée où transstockeur et convoyeur ou chariot échangent les charges.|Pas un seul emplacement tampon.
+es|P&D (puesto de entrega)|Lugar en cabecera donde transelevador y transportador o carretilla intercambian cargas.|No deje un solo hueco de cola.
+ar|P&D (نقطة التسليم والاستلام)|موضع عند رأس الممر تتبادل فيه الرافعة والسير أو الشوكية الأحمال.|لا تكتف بمكان انتظار واحد.
+ru|P&D (место приёма-передачи)|Место в торце прохода, где штабелёр и конвейер или погрузчик меняются грузом.|Не оставляйте одно буферное место.
+@bin-grooming asrs/sistem bin-grooming
+tr|Bin grooming (kutu hazırlama)|Sık istenecek kutuları sakin saatte istasyona yakın ya da üst katmana taşıma işidir.|Yoğun saat başlamadan hazırlığı bitirin.
+en|Bin grooming|Moving soon-needed totes near the station or to upper layers in quiet hours.|Finish preparation before the peak.
+de|Bin Grooming (Vorbereitung)|Bald benötigte Behälter in Ruhezeit nach vorn oder oben holen.|Vor der Spitze abschließen.
+fr|Bin grooming|Rapprocher ou remonter aux heures calmes les bacs bientôt demandés.|Terminez avant la pointe.
+es|Bin grooming|Acercar o subir en horas tranquilas las cajas que pronto se pedirán.|Termine antes del pico.
+ar|ترتيب الصناديق المسبق|تقريب الصناديق المطلوبة قريبًا أو رفعها في ساعات الهدوء.|أنهِ التحضير قبل الذروة.
+ru|Bin grooming (подготовка ящиков)|Перемещение скоро нужных ящиков ближе или наверх в тихие часы.|Закончите до пика.
+@cpr asrs/sistem chain-pallet-runner
+tr|CPR (zincirli palet aracı)|Derin raf kanalında paleti zincir tahrikiyle taşıyan araçtır.|Palet alt tahtasının araçla uyumunu test edin.
+en|CPR (chain pallet runner)|A vehicle carrying pallets by chain drive in a deep rack lane.|Test pallet bottom boards with the vehicle.
+de|CPR (Kettenfahrzeug)|Fahrzeug, das Paletten per Kette im tiefen Kanal trägt.|Palettenboden mit dem Fahrzeug testen.
+fr|CPR (navette à chaînes)|Véhicule qui porte les palettes par chaînes dans un canal profond.|Testez le dessous des palettes.
+es|CPR (carro de cadenas)|Vehículo que mueve palés con cadenas en un canal profundo.|Pruebe la base del palé.
+ar|CPR (عربة الطبليات المسلسلة)|مركبة تنقل الطبلية بسلاسل داخل قناة رف عميقة.|اختبر أسفل الطبلية مع المركبة.
+ru|CPR (цепная паллетная тележка)|Тележка, перевозящая паллеты цепями в глубоком канале.|Проверьте днище паллеты.
+@ems asrs/sistem electric-monorail-system
+tr|EMS (elektrikli monoray)|Tavana asılı ray üzerinde kendi motoruyla giden taşıyıcılardan oluşan sistemdir.|Askı yüklerini çatı hesabına baştan verin.
+en|EMS (electric monorail system)|Self-powered carriers running on an overhead rail.|Give hanger loads to the roof design early.
+de|EHB (Elektrohängebahn)|Angetriebene Fahrwerke auf einer an der Decke hängenden Schiene.|Aufhängelasten früh an die Dachstatik geben.
+fr|EMS (monorail électrique)|Chariots motorisés sur rail suspendu.|Donnez les charges de suspension à la charpente.
+es|EMS (monorraíl eléctrico)|Carros autopropulsados sobre carril colgado.|Dé las cargas de cuelgue a la cubierta.
+ar|EMS (السكة المعلقة الكهربائية)|عربات ذاتية الدفع تسير على سكة معلقة بالسقف.|أعط أحمال التعليق لحساب السقف مبكرًا.
+ru|EMS (электрический монорельс)|Самоходные тележки на подвесном рельсе.|Нагрузки подвесов заранее дайте в расчёт кровли.
+@ghost-divert asrs/sistem ghost-divert
+tr|Ghost divert (boş ayırma)|Ayırıcının önünde yük yokken ya da yanlış yükte çalışmasıdır.|Sensör ve takip mesafesini birlikte ayarlayın.
+en|Ghost divert|A sorter firing when no load is there or on the wrong one.|Tune sensor and tracking distance together.
+de|Ghost Divert (Fehlausschleusung)|Ausschleuser arbeitet ohne Gut oder beim falschen.|Sensor und Verfolgung gemeinsam einstellen.
+fr|Ghost divert (aiguillage fantôme)|Le trieur agit sans charge ou sur la mauvaise.|Réglez capteur et suivi ensemble.
+es|Desvío fantasma|El desviador actúa sin carga o con la equivocada.|Ajuste sensor y seguimiento juntos.
+ar|التحويل الوهمي|يعمل المحول دون حمل أو على حمل خاطئ.|اضبط الحساس ومسافة التتبع معًا.
+ru|Ghost divert (ложное отклонение)|Отклонитель срабатывает без груза или на чужом.|Настраивайте датчик и слежение вместе.
+@fem-9-831 asrs/sistem fem-9-831
+tr|FEM 9.831 (tolerans ve açıklık kuralı)|İstif makineli yüksek raflı depoda imalat, montaj toleranslarını ve çalışma açıklıklarını tarif eden kuraldır.|Zemin, raf ve makine toleransını aynı tabloda toplayın.
+en|FEM 9.831 (tolerance and clearance rule)|A rule on fabrication and erection tolerances and working clearances in crane-served high-bay stores.|Put floor, rack and crane tolerances in one table.
+de|FEM 9.831 (Toleranzen und Freimaße)|Regel zu Fertigungs- und Montagetoleranzen und Freiräumen im Hochregallager mit RBG.|Boden, Regal und Gerät in eine Tabelle.
+fr|FEM 9.831 (tolérances et jeux)|Règle sur les tolérances et jeux des entrepôts grande hauteur à transstockeurs.|Sol, rack et machine dans un même tableau.
+es|FEM 9.831 (tolerancias y holguras)|Regla de tolerancias y holguras en almacenes de gran altura con transelevador.|Suelo, estantería y máquina en una tabla.
+ar|FEM 9.831 (التفاوتات والخلوصات)|قاعدة لتفاوتات التصنيع والتركيب وخلوصات التشغيل في المستودعات العالية برافعات التخزين.|اجمع تفاوت الأرضية والرف والآلة في جدول واحد.
+ru|FEM 9.831 (допуски и зазоры)|Правило допусков изготовления, монтажа и рабочих зазоров высотных складов со штабелёрами.|Пол, стеллаж и машину сведите в одну таблицу.
+@lu asrs/sistem load-unit
+tr|LU (yük birimi)|Depoda tek parça olarak taşınan ve saklanan palet, kutu ya da kasadır.|En büyük ölçüyü taşma payıyla yazın.
+en|LU (load unit)|A pallet, tote or container moved and stored as one piece.|State the largest size including overhang.
+de|LE (Ladeeinheit)|Palette oder Behälter, als Einheit bewegt und gelagert.|Größtmaß mit Überstand angeben.
+fr|UC (unité de charge)|Palette ou bac déplacé et stocké d'un bloc.|Indiquez le maximum avec débord.
+es|UC (unidad de carga)|Palé o caja que se mueve y almacena como un todo.|Indique el máximo con vuelo.
+ar|LU (وحدة الحمل)|طبلية أو صندوق ينقل ويخزن قطعة واحدة.|اذكر أكبر قياس مع البروز.
+ru|ГЕ (грузовая единица)|Паллета или ящик, перемещаемые и хранимые целиком.|Укажите максимум с выступами.
+@thd asrs/sistem total-harmonic-distortion
+tr|THD (toplam harmonik bozulma)|Şebeke akımı ya da geriliminin ideal sinüsten ne kadar saptığını gösteren orandır.|Sürücü sayısı çoksa ölçümü işletmede yapın.
+en|THD (total harmonic distortion)|The ratio showing how far grid current or voltage departs from a pure sine.|With many drives, measure in operation.
+de|THD (Oberschwingungsverzerrung)|Maß, wie stark Strom oder Spannung vom Sinus abweichen.|Bei vielen Umrichtern im Betrieb messen.
+fr|THD (distorsion harmonique totale)|Écart du courant ou de la tension à la sinusoïde pure.|Avec beaucoup de variateurs, mesurez en service.
+es|THD (distorsión armónica total)|Cuánto se aleja la corriente o tensión de la senoide pura.|Con muchos variadores mida en servicio.
+ar|THD (التشوه التوافقي الكلي)|نسبة تبين بعد التيار أو الجهد عن الموجة الجيبية النقية.|عند كثرة المغيرات قس أثناء التشغيل.
+ru|THD (суммарный коэффициент гармоник)|Насколько ток или напряжение отличаются от чистой синусоиды.|При многих приводах меряйте в работе.
+@clad-rack asrs/sistem clad-rack-warehouse
+tr|Clad-rack (raf taşıyıcılı depo)|Rafların çatı ve cephe yükünü de taşıdığı, ayrı bina iskeleti olmayan depodur.|Yerleşimi inşaattan önce dondurun.
+en|Clad-rack|A warehouse where the racks also carry roof and walls, with no separate building frame.|Freeze the layout before construction.
+de|Silobauweise|Lager, in dem das Regal auch Dach und Wand trägt.|Layout vor Baubeginn festschreiben.
+fr|Entrepôt autoportant|Les racks portent aussi toiture et façades, sans charpente séparée.|Figez l'implantation avant travaux.
+es|Almacén autoportante|Las estanterías sostienen también cubierta y fachadas.|Cierre el plano antes de construir.
+ar|Clad-rack (المستودع المحمول على الرفوف)|مستودع تحمل فيه الرفوف السقف والواجهات أيضًا دون هيكل مبنى منفصل.|ثبت المخطط قبل البناء.
+ru|Clad-rack (стеллажно-несущий склад)|Стеллажи несут также кровлю и стены, отдельного каркаса нет.|Планировку замораживают до стройки.
+@dc asrs/sistem distribution-center
+tr|DC (dağıtım merkezi)|Ürünlerin kabul edilip kısa süre tutulduğu, siparişe göre toplanıp sevk edildiği tesistir.|Tasarımı ortalama güne değil yoğun güne göre yapın.
+en|DC (distribution centre)|A facility where goods are received, held briefly, picked by order and shipped.|Design for the peak day, not the average.
+de|DC (Verteilzentrum)|Anlage, die Waren annimmt, kurz lagert, kommissioniert und versendet.|Auf den Spitzentag auslegen.
+fr|DC (centre de distribution)|Site qui reçoit, stocke peu, prépare et expédie.|Dimensionnez pour le jour de pointe.
+es|DC (centro de distribución)|Instalación que recibe, guarda poco, prepara y expide.|Diseñe para el día punta.
+ar|DC (مركز التوزيع)|منشأة تستقبل البضائع وتحفظها مدة قصيرة وتحضر الطلبات وتشحنها.|صمم ليوم الذروة لا لليوم المتوسط.
+ru|РЦ (распределительный центр)|Объект, где товар принимают, недолго хранят, отбирают и отгружают.|Проектируйте на пиковый день.
+@cfs asrs/sistem cold-formed-steel
+tr|CFS (soğuk şekillendirilmiş çelik)|İnce sacın oda sıcaklığında bükülerek profil haline getirildiği çeliktir.|İnce cidarda burkulmayı ve delik zayıflığını hesaba katın.
+en|CFS (cold-formed steel)|Steel sections made by bending thin sheet at room temperature.|Account for buckling and perforation in thin walls.
+de|CFS (Kaltprofil)|Profile aus dünnem Blech, bei Raumtemperatur gebogen.|Beulen und Lochschwächung beachten.
+fr|CFS (acier formé à froid)|Profils obtenus en pliant une tôle mince à froid.|Tenez compte du voilement et des perforations.
+es|CFS (acero conformado en frío)|Perfiles doblando chapa fina a temperatura ambiente.|Considere abolladura y perforaciones.
+ar|CFS (الفولاذ المشكل على البارد)|مقاطع تصنع بثني صاج رقيق بدرجة حرارة الغرفة.|احسب الانبعاج وإضعاف الثقوب.
+ru|CFS (холодногнутая сталь)|Профили из тонкого листа, согнутого без нагрева.|Учитывайте потерю устойчивости и отверстия.

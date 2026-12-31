@@ -366,5 +366,9 @@
  "tedarik": "Beschaffungsbegriffe: BOM, Liste der Teile und Werkstoffe, OEM, Ursprünglicher Hersteller, JIT, Teil kommt genau bei Bedarf, ACR, Autonomer Behälterroboter",
  "yazilim": "Steuerungsebenen: WES, Steuert die Auftragsfolge, MFR, Lenkt den Materialfluss, IPS, Verfolgt Wartungsaufträge, OT, Technik auf dem Hallenboden",
  "devre": "Sicherheitskreis und Leistung: ISO 13849, Norm für Sicherheitssteuerungen, PL, Gefordertes Sicherheitsniveau, STO, Nimmt das Motormoment sicher weg, MCC, Motorsteuerzentrale",
- "okuma": "Lesen, Messen, Antreiben: ACK, Empfangsbestätigung, RFID, Berührungsloses Lesen, DWS, Messen, Wiegen, Lesen, MDR, Motor in der Rolle"
+ "okuma": "Lesen, Messen, Antreiben: ACK, Empfangsbestätigung, RFID, Berührungsloses Lesen, DWS, Messen, Wiegen, Lesen, MDR, Motor in der Rolle",
+ "cevrim": "Spiele und Platzierung: Einzelspiel, Je Fahrt ein- oder auslagern, Doppelspiel, Ein- und auslagern in einer Fahrt, P&D, Übergabepunkt am Gassenende, Bin Grooming, Häufige Behälter in Ruhezeit vorziehen",
+ "arac2": "Paletten- und Behälterförderung: RBG, Lagert in der Gasse ein und aus, CPR, Kettenfahrzeug für Paletten, EHB, Hängebahn an der Decke, Ghost Divert, Ausschleusen ohne Gut",
+ "olcut": "Berechnung und Begriffe: FEM 9.831, Regel für Toleranzen und Freimaße, FEM 9.851, Spielzeitberechnung, LE, Geförderte und gelagerte Einheit, THD, Gesamte Oberschwingungsverzerrung",
+ "depotur": "Lager und Werkstoff: Silobauweise, Das Regal trägt auch das Gebäude, DC, Zentrum für Kommissionierung und Versand, CFS, Kaltgeformter Dünnstahl, Bauart früh wählen"
 }

@@ -366,5 +366,9 @@
  "tedarik": "Termes d'achat: BOM, Liste des matières et pièces, OEM, Fabricant d'origine, JIT, La pièce arrive au bon moment, ACR, Robot autonome porteur de bacs",
  "yazilim": "Couches de commande: WES, Ordonne le travail, MFC, Oriente le flux, GMAO, Suit les travaux d'entretien, OT, Technologie du terrain",
  "devre": "Circuit de sécurité: ISO 13849, Norme des circuits de sécurité, PL, Niveau exigé, STO, Supprime le couple en sécurité, MCC, Armoire de commande moteurs",
- "okuma": "Lecture, mesure et entraînement: ACK, Accusé de réception, RFID, Lecture sans contact, DWS, Dimensionner, peser, lire, MDR, Moteur dans le rouleau"
+ "okuma": "Lecture, mesure et entraînement: ACK, Accusé de réception, RFID, Lecture sans contact, DWS, Dimensionner, peser, lire, MDR, Moteur dans le rouleau",
+ "cevrim": "Cycles et rangement: Cycle simple, Ranger ou sortir par trajet, Cycle combiné, Ranger et sortir en un trajet, P&D, Point de transfert en bout d'allée, Bin grooming, Remonter les bacs fréquents au calme",
+ "arac2": "Transport de palettes et bacs: Transstockeur, Range et sort en allée, CPR, Navette à chaînes pour palettes, EMS, Monorail suspendu, Ghost divert, Aiguillage sans charge",
+ "olcut": "Calculs et notions: FEM 9.831, Tolérances et jeux, FEM 9.851, Calcul du temps de cycle, UC, Unité manutentionnée, THD, Distorsion harmonique totale",
+ "depotur": "Entrepôt et matériau: Autoportant, Le rack porte aussi le bâtiment, DC, Centre de préparation et d'expédition, CFS, Acier mince formé à froid, Choisir tôt la structure"
 }

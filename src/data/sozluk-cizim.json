@@ -366,5 +366,9 @@
  "tedarik": "Parça listesi, üretici, teslim zamanı ve kutu robotu",
  "yazilim": "Depo yürütme, akış kontrolü, bakım yazılımı ve saha ağı",
  "devre": "Performans seviyesi, güvenli tork kesme ve motor panosu",
- "okuma": "Onay mesajı, etiket okuma, ölçüm istasyonu ve motorlu makara"
+ "okuma": "Onay mesajı, etiket okuma, ölçüm istasyonu ve motorlu makara",
+ "cevrim": "Tek ve çift çevrim, teslim noktası ve kutu hazırlığı",
+ "arac2": "İstif makinesi, zincirli taşıyıcı, monoray ve yanlış ayırma",
+ "olcut": "İstif makinesi kuralları, yük birimi ve harmonik",
+ "depotur": "Raf binası, dağıtım merkezi ve ince çelik"
 }

@@ -4,7 +4,7 @@ seo: "Qu’est-ce qu’un AS/RS ? En clair"
 description: "Suivez une palette de la réception à son emplacement et voyez ce que font WMS, WCS, convoyeurs et transstockeur."
 answer: "Un AS/RS (ASRS) est un système automatisé de stockage et de déstockage : des transstockeurs ou des navettes sur rail, et non des chariots, rangent les charges à des emplacements attribués et les ressortent à la demande. Ses parties principales sont le rayonnage de grande hauteur, les machines, les convoyeurs et le logiciel. Les allées étroites logent plus de palettes sur le même terrain et réduisent la manutention ; pannes, maintenance et attentes jouent sur la disponibilité."
 date: 2026-11-13
-updated: 2026-12-26
+updated: 2026-12-31
 tags: [AS/RS, entrepôt automatisé, transstockeur, entrepôt, bases]
 ---
 
@@ -67,6 +67,8 @@ Si le même entrepôt demande 4 allées pour 12 000 palettes, cette implantati
 | **Miniload** | Bacs, cartons, boîtes | Version légère et rapide pour petites pièces ; courante en e-commerce et pièces détachées. |
 | **Système à navettes** | Palettes ou bacs | Petits véhicules (navettes) sur rails à chaque niveau, avec des élévateurs entre niveaux. Choisi quand les mouvements horaires sont nombreux. |
 | **AS/RS frigorifique** | Palettes | À des températures comme −25 °C, il réduit le temps passé par les personnes dans les allées. |
+
+Tous les types dans un tableau : [guide des entrepôts automatisés](/fr/posts/automated-warehouse-types). Pour la machine : [pièces du transstockeur](/fr/posts/stacker-crane-parts).
 
 ## Pour quels entrepôts ?
 

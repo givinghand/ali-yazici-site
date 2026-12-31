@@ -635,3 +635,15 @@ y:izmir-kentsel-donusum-destegi-2027|S|Document the existing number and area of 
 y:bina-yikiminda-yonetmelik-sarti-esenyurt|T|When asking for a demolition quote, have the method and sequence written down; looking only at the total can leave damage and stoppage costs with you.
 y:bina-yikiminda-yonetmelik-sarti-esenyurt|H|Weakening the lower floor and letting the building come down looks faster. The structure can tip the wrong way.
 y:bina-yikiminda-yonetmelik-sarti-esenyurt|S|Before demolishing beside a road, measure the safety zone; if the fall distance reaches the road, ask for traffic measures.
+y:akilli-depo-sistemleri-tipleri|T|Cut pallet types to 1 or 2. Racks, forks and conveyors get simpler and the custom-made share falls.
+y:akilli-depo-sistemleri-tipleri|O|Ask for bids with the same load list, the same peak hour and the same failure case. Without shared data prices cannot be compared.
+y:akilli-depo-sistemleri-tipleri|P|Measure and weigh pallet and tote samples before choosing. The catalogue size and the overhanging load on site are often different.
+y:istif-makinesi-parcalari|T|Ask for wear parts in open catalogue sizes. Maker-specific rollers and sensors raise lifetime spare cost.
+y:istif-makinesi-parcalari|O|Have rail survey records, brake test and arrest test added to the handover file. A test without a document counts as not done.
+y:istif-makinesi-parcalari|P|Have the rail surveyed by laser before the crane goes on it. Correcting later means stopping the crane and adjusting again.
+y:robotlu-kutu-depolama|T|Plan slow and fast movers separately. Keeping slow items on plain shelving instead of robot slots lowers the investment.
+y:robotlu-kutu-depolama|O|Make the floor survey report and the Wi-Fi coverage map conditions of robot delivery.
+y:robotlu-kutu-depolama|P|Have the robot count simulated for the busiest hour, not the average, with the stations in the same model.
+y:dikey-depolama-asansoru|T|Group the most requested parts on the same trays. Tray cycles drop and the need for another module is delayed.
+y:dikey-depolama-asansoru|O|Have the floor load approved by structural calculation before placing the module and attach the report to the bid file.
+y:dikey-depolama-asansoru|P|Lay out trays with real part heights; one tall part sets the height of the whole tray.

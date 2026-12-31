@@ -635,3 +635,15 @@ y:izmir-kentsel-donusum-destegi-2027|S|Antes de demoler, documente número y sup
 y:bina-yikiminda-yonetmelik-sarti-esenyurt|T|Al pedir presupuesto de demolición, exija por escrito método y orden; mirar solo el precio puede dejarle los daños y las paradas.
 y:bina-yikiminda-yonetmelik-sarti-esenyurt|H|Debilitar abajo y dejar caer el edificio parece más rápido. Puede volcar hacia donde no debe.
 y:bina-yikiminda-yonetmelik-sarti-esenyurt|S|Antes de demoler junto a una vía, mida la zona de seguridad; si la caída la alcanza, pida medidas de tráfico.
+y:akilli-depo-sistemleri-tipleri|T|Reduzca los tipos de palé a 1 o 2. Estanterías, horquillas y transportadores se simplifican y baja la fabricación a medida.
+y:akilli-depo-sistemleri-tipleri|O|Pida ofertas con la misma lista de cargas, la misma hora punta y la misma avería supuesta. Sin datos comunes los precios no se comparan.
+y:akilli-depo-sistemleri-tipleri|P|Mida y pese muestras antes de elegir. La medida de catálogo y la carga que sobresale en obra suelen diferir.
+y:istif-makinesi-parcalari|T|Pida piezas de desgaste en medidas de catálogo. Rodillos y sensores propietarios elevan el coste de repuestos.
+y:istif-makinesi-parcalari|O|Exija en el dosier de entrega la medición de raíles, el ensayo de freno y el de paracaídas. Un ensayo sin documento cuenta como no hecho.
+y:istif-makinesi-parcalari|P|Mida el raíl con láser antes de montar la máquina. Corregir después supone parar y reajustar.
+y:robotlu-kutu-depolama|T|Planifique por separado rotación lenta y rápida. Dejar lo lento en estantería simple reduce la inversión.
+y:robotlu-kutu-depolama|O|Ponga como condición de entrega el informe del suelo y el mapa de cobertura Wi-Fi.
+y:robotlu-kutu-depolama|P|Haga simular el número de robots para la hora punta, no la media, con los puestos en el mismo modelo.
+y:dikey-depolama-asansoru|T|Agrupe las piezas más pedidas en las mismas bandejas. Bajan los ciclos y se aplaza otro módulo.
+y:dikey-depolama-asansoru|O|Haga aprobar la carga sobre el suelo con cálculo estructural antes de instalar y adjunte el informe.
+y:dikey-depolama-asansoru|P|Distribuya las bandejas con alturas reales; una sola pieza alta fija la altura de toda la bandeja.

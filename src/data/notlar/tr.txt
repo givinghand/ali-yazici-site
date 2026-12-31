@@ -635,3 +635,15 @@ y:izmir-kentsel-donusum-destegi-2027|S|Yıkımdan önce mevcut bağımsız böl�
 y:bina-yikiminda-yonetmelik-sarti-esenyurt|T|Yıkım teklifi alırken yöntemi ve sırayı yazdırın; yalnız toplam fiyata bakmak, hasar ve durma maliyetini sizin üstünüze bırakabilir.
 y:bina-yikiminda-yonetmelik-sarti-esenyurt|H|Alt katı zayıflatıp binanın kendiliğinden inmesini beklemek süreyi kısaltır gibi görünür. Yapı istenmeyen yöne devrilebilir.
 y:bina-yikiminda-yonetmelik-sarti-esenyurt|S|Yola bakan yıkımda işe başlamadan güvenlik alanını ölçün; devrilme mesafesi yola ulaşıyorsa trafik tedbiri isteyin.
+y:akilli-depo-sistemleri-tipleri|T|Palet tipini 1 ya da 2'ye indirin. Raf, çatal ve konveyör sadeleşir, özel imalat payı düşer.
+y:akilli-depo-sistemleri-tipleri|O|Teklifleri aynı yük listesi, aynı yoğun saat ve aynı arıza senaryosuyla isteyin. Ortak veri yoksa fiyatlar karşılaştırılamaz.
+y:akilli-depo-sistemleri-tipleri|P|Palet ve kasa numunelerini seçimden önce ölçüp tartın. Katalog ölçüsü ile sahadaki taşmalı yük çoğu zaman aynı değildir.
+y:istif-makinesi-parcalari|T|Aşınan parçaları açık katalog ölçüsünde isteyin. Üreticiye özel makara ve sensör, ömür boyu yedek maliyetini yükseltir.
+y:istif-makinesi-parcalari|O|Teslim dosyasına ray ölçüm tutanağını, fren testini ve yakalama testini ekletin. Belgesi olmayan test yapılmamış sayılır.
+y:istif-makinesi-parcalari|P|Makineyi raya koymadan önce rayı lazerle ölçtürün. Sonradan düzeltme, makineyi durdurup yeniden ayar demektir.
+y:robotlu-kutu-depolama|T|Yavaş ve hızlı ürünleri ayrı planlayın. Her kaleme robotlu yer ayırmak yerine yavaşları basit rafta tutmak yatırımı düşürür.
+y:robotlu-kutu-depolama|O|Zemin ölçüm raporunu ve kablosuz ağ kapsama haritasını robot teslim şartı yapın.
+y:robotlu-kutu-depolama|P|Robot sayısını ortalamaya değil en yoğun saate göre simüle ettirin; istasyon sayısını da aynı modele koyun.
+y:dikey-depolama-asansoru|T|En sık istenen parçaları aynı tepsi grubunda toplayın. Tepsi çevrimi azalır, ek modül ihtiyacı gecikir.
+y:dikey-depolama-asansoru|O|Modülü koymadan önce döşeme yükünü statik hesapla onaylatın ve raporu teklif dosyasına ekleyin.
+y:dikey-depolama-asansoru|P|Tepsi yerleşimini gerçek parça yükseklikleriyle yapın; tek bir uzun parça bütün tepsinin yüksekliğini belirler.

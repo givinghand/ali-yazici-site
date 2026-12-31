@@ -57,6 +57,10 @@ function gorseller(html: string, lang: Lang) {
   const im = (ad: string) => `<div data-gorsel="${ad}"></div>`;
   return html
     .replace(new RegExp(`${im('kontrol-ac')}([\\s\\S]*?)${im('kontrol-kapa')}`), (_, ic: string) => `<div data-kl-bar></div>${ic.replace(/<ul>/g, '<ul class="kl">').replace(/<li>([\s\S]*?)<\/li>/g, `<li><label><input type="checkbox"><span>$1</span></label><span class="kl-ony" aria-hidden="true">${tt(lang)('Evet ☐ Hayır ☐ Paraf', 'Yes ☐ No ☐ Initials')}</span></li>`)}`)
+    // <div data-foto="dosya" data-alt="açıklama"></div>: 820×613 fotoğraf, altında açıklaması
+    .replace(/<div data-foto="([\w-]+)" data-alt="([^"]+)"><\/div>/g, (_, f: string, alt: string) => `<figure class="pimg pfoto" data-noix><div class="pimg-f"><img src="/gorseller/yazilar/${f}.webp" alt="${alt}" width="820" height="613" loading="lazy" decoding="async"></div><figcaption>${alt}</figcaption></figure>`)
+    // <div data-sema="ad"></div>: src/data/cizim-alt içindeki dilsiz SVG çizimi (numaraların karşılığı yazıda)
+    .replace(/<div data-sema="([\w-]+)"><\/div>/g, (_, ad: string) => `<figure class="sema sema-no" data-noix>${fs.readFileSync(`src/data/sema/${ad}.svg`, 'utf8')}</figure>`)
     .replace(/<div data-gorsel="([\w-]+)"><\/div>/g, (_, ad: string) => {
       if (YAZI_SVG[ad]) return YAZI_SVG[ad](t, lang);
       if (YAZI_GORSEL[ad]) return gorselHtml(YAZI_GORSEL[ad], t);

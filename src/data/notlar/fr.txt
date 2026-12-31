@@ -635,3 +635,15 @@ y:izmir-kentsel-donusum-destegi-2027|S|Avant démolition, documentez le nombre e
 y:bina-yikiminda-yonetmelik-sarti-esenyurt|T|Pour un devis de démolition, faites écrire la méthode et l’ordre ; ne regarder que le prix peut vous laisser les dégâts et les arrêts.
 y:bina-yikiminda-yonetmelik-sarti-esenyurt|H|Affaiblir le bas pour faire tomber l’immeuble paraît plus rapide. Il peut basculer du mauvais côté.
 y:bina-yikiminda-yonetmelik-sarti-esenyurt|S|Avant de démolir près d’une route, mesurez la zone de sécurité ; si la chute l’atteint, demandez des mesures de circulation.
+y:akilli-depo-sistemleri-tipleri|T|Réduisez les types de palettes à 1 ou 2. Rayonnage, fourches et convoyeurs se simplifient et le sur-mesure diminue.
+y:akilli-depo-sistemleri-tipleri|O|Demandez les offres avec la même liste de charges, la même pointe et la même panne simulée. Sans données communes, les prix ne se comparent pas.
+y:akilli-depo-sistemleri-tipleri|P|Mesurez et pesez des échantillons avant de choisir. La cote catalogue et la charge débordante sur site diffèrent souvent.
+y:istif-makinesi-parcalari|T|Exigez des pièces d'usure aux cotes catalogue. Galets et capteurs propriétaires alourdissent le coût des rechanges.
+y:istif-makinesi-parcalari|O|Faites joindre relevé des rails, essai de frein et essai de parachute au dossier. Un essai sans document est considéré non fait.
+y:istif-makinesi-parcalari|P|Faites relever le rail au laser avant de poser la machine. Corriger après signifie arrêt et nouveau réglage.
+y:robotlu-kutu-depolama|T|Planifiez à part rotations lentes et rapides. Garder les lents sur étagères simples réduit l'investissement.
+y:robotlu-kutu-depolama|O|Faites du relevé de sol et de la carte Wi-Fi des conditions de livraison des robots.
+y:robotlu-kutu-depolama|P|Faites simuler le nombre de robots sur l'heure de pointe, pas sur la moyenne, avec les postes dans le même modèle.
+y:dikey-depolama-asansoru|T|Regroupez les pièces les plus demandées sur les mêmes plateaux. Moins de cycles et un module de plus plus tard.
+y:dikey-depolama-asansoru|O|Faites valider la charge au sol par calcul avant la pose et joignez la note au dossier.
+y:dikey-depolama-asansoru|P|Implantez les plateaux avec les hauteurs réelles ; une seule pièce haute fixe la hauteur du plateau.

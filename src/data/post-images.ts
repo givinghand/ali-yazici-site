@@ -5,11 +5,12 @@ import elle from './post-images.json';
 import OTO from './otomatik.json' with { type: 'json' };
 import { tt, type Lang } from '../i18n';
 
-type Img = { f: string; w: number; h: number; tr?: string; en?: string; alt?: Partial<Record<Lang, string>> };
+type Img = { f: string; w: number; h: number; tr?: string; en?: string; alt?: Partial<Record<Lang, string>>; sabit?: boolean };
+// sabit: görsel yazı metninde <div data-foto> ile yerleştirilmiştir; burada yalnız kapak ve liste için tutulur, tek dosyadır
 // Haftalık içerik üretiminin yazıları: görselin üstünde yazı olduğu için her dilin kendi dosyası vardır (alt metni de)
 const data: Record<string, Img[]> = { ...elle, ...Object.fromEntries((OTO.yazilar as { slug: string; resim: Img[] }[]).map((y) => [y.slug, y.resim])) };
 const altMetin = (im: Img, lang: Lang) => (im.alt ? im.alt[lang]! : tt(lang)(im.tr!, im.en || im.tr!));
-const dosya = (im: Img, lang: Lang) => `/gorseller/yazilar/${im.alt && lang !== 'tr' ? `${lang}/` : ''}${im.f}`;
+const dosya = (im: Img, lang: Lang) => `/gorseller/yazilar/${im.alt && !im.sabit && lang !== 'tr' ? `${lang}/` : ''}${im.f}`;
 const adi = (id: string) => id.replace(/^[a-z]{2}\//, '');
 const FX = ['wipe', 'iris', 'rise', 'blinds'];
 const hash = (s: string) => [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
@@ -25,8 +26,8 @@ export function postImageList(id: string, lang: Lang) {
 
 export function withPostImages(html: string, id: string, lang: Lang) {
   const slug = adi(id);
-  const imgs = data[slug];
-  if (!imgs?.length) return html;
+  const imgs = (data[slug] || []).filter((im) => !im.sabit);
+  if (!imgs.length) return html;
   const slots = [...html.matchAll(/<h2[\s>]/g)].map((m) => m.index!);
   slots.push(html.length);
   const n = imgs.length, k = slots.length, pick: number[] = [];

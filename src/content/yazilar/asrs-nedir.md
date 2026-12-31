@@ -4,7 +4,7 @@ seo: "ASRS nedir? Otomatik depo, en basit haliyle"
 description: "Otomatik depoda bir paletin girişten raf gözüne yolunu izleyin. WMS, WCS, konveyör ve istif makinesinin görevlerini öğrenin."
 answer: "AS/RS (ASRS), otomatik depolama ve geri alma sistemidir: ürünü rafa koyma ve raftan alma işini forklift yerine raylı istif makineleri ya da mekikler yapar. Temel parçaları yüksek raf, istif makinesi, konveyörler ve depo yazılımıdır. Dar koridorla aynı arsaya daha çok palet sığar ve manuel taşıma ihtiyacı azalır; arıza, bakım ve beklemeler ise sistemin kullanılabilirliğini etkiler."
 date: 2026-11-13
-updated: 2026-12-29
+updated: 2026-12-31
 tags: [AS/RS, otomatik-depo, stacker-crane, depo, temel-bilgi]
 ---
 
@@ -68,6 +68,8 @@ Aynı depoda 12.000 palet için 4 koridor gerekiyorsa bu yerleşimde 4 koridor i
 | **Miniload** | Kasa, koli, kutu | Küçük parçalar için hafif ve hızlı versiyon. E-ticaret ve yedek parça depolarında sık görülür. |
 | **Mekikli (shuttle) sistem** | Palet veya kasa | Her katta raylar üzerinde koşan küçük arabalar (mekikler) ve bunları kat arasında taşıyan asansörler. Saatlik hareket sayısı yüksek olduğunda tercih edilir. |
 | **Soğuk hava AS/RS** | Palet | −25 °C gibi sıcaklıklarda personelin koridorda çalışma süresini azaltır. |
+
+Bütün tipleri tek tabloda görmek için [akıllı depo sistemleri rehberine](/yazilar/akilli-depo-sistemleri-tipleri), makinenin içi için [istif makinesinin parçalarına](/yazilar/istif-makinesi-parcalari) bakın.
 
 ## Hangi depoya uygun?
 

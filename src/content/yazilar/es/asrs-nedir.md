@@ -4,7 +4,7 @@ seo: "¿Qué es un AS/RS? Explicado fácil"
 description: "Siga un palé desde la entrada hasta su ubicación y vea qué hacen el WMS, el WCS, los transportadores y el transelevador."
 answer: "Un AS/RS (ASRS) es un sistema automático de almacenamiento y recuperación: transelevadores o shuttles sobre carril, y no carretillas, guardan las cargas en ubicaciones asignadas y las sacan cuando se piden. Sus partes principales son la estantería de gran altura, las máquinas, los transportadores y el software. Los pasillos estrechos dan más palés en la misma parcela y menos manipulación; averías, mantenimiento y esperas afectan a la disponibilidad."
 date: 2026-11-13
-updated: 2026-12-26
+updated: 2026-12-31
 tags: [AS/RS, almacén automático, transelevador, almacén, conceptos básicos]
 ---
 
@@ -67,6 +67,8 @@ Si el mismo almacén necesita 4 pasillos para 12.000 palés, esta distribución 
 | **Miniload** | Cubetas, cartones, cajas | Versión ligera y rápida para piezas pequeñas; habitual en comercio electrónico y recambios. |
 | **Sistema de shuttles** | Palés o cubetas | Vehículos pequeños (shuttles) sobre carriles en cada nivel, con elevadores entre niveles. Se elige cuando hay muchos movimientos por hora. |
 | **AS/RS frigorífico** | Palés | A temperaturas como −25 °C reduce el tiempo que las personas pasan en los pasillos. |
+
+Todos los tipos en una tabla: [guía de almacenes automáticos](/es/posts/automated-warehouse-types). Sobre la máquina: [partes del transelevador](/es/posts/stacker-crane-parts).
 
 ## ¿A qué almacenes conviene?
 

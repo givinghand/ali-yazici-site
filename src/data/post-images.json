@@ -1147,5 +1147,149 @@
    "tr": "Teslime hazır daire koridoru",
    "en": "Hallway of a flat ready for handover"
   }
+ ],
+ "akilli-depo-sistemleri-tipleri": [
+  {
+   "f": "giydirme-raf-deposu-insaati",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Raf taşıyıcılı depoda raf, binanın taşıyıcı sistemidir",
+    "en": "In a rack-supported warehouse the rack is the structure of the building",
+    "de": "Im Silolager ist das Regal das Tragwerk des Gebäudes",
+    "fr": "Dans un entrepôt autoportant, le rayonnage est la structure du bâtiment",
+    "es": "En un almacén autoportante la estantería es la estructura del edificio",
+    "ar": "في المستودع المحمول على الأرفف يكون الرف هيكل المبنى",
+    "ru": "В самонесущем складе стеллаж является каркасом здания"
+   },
+   "sabit": true,
+   "tr": "Raf taşıyıcılı depoda raf, binanın taşıyıcı sistemidir",
+   "en": "In a rack-supported warehouse the rack is the structure of the building"
+  },
+  {
+   "f": "cok-katli-kutu-mekigi",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Çok katlı kutu mekiği: her kat kendi aracıyla çalışır",
+    "en": "Multi-level tote shuttle: every level has its own vehicle",
+    "de": "Behältershuttle: jede Ebene hat ihr eigenes Fahrzeug",
+    "fr": "Navettes multiniveaux : chaque niveau a son véhicule",
+    "es": "Shuttle multinivel: cada nivel tiene su vehículo",
+    "ar": "مكوك متعدد الطوابق: لكل طابق مركبته",
+    "ru": "Многоярусный шаттл: на каждом ярусе своя машина"
+   },
+   "sabit": true,
+   "tr": "Çok katlı kutu mekiği: her kat kendi aracıyla çalışır",
+   "en": "Multi-level tote shuttle: every level has its own vehicle"
+  }
+ ],
+ "istif-makinesi-parcalari": [
+  {
+   "f": "istif-makinesi-disli-kayis-tahriki",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Kayış tahrikinde motor, kasnaklar ve gergi",
+    "en": "Motor, pulleys and tensioner of a belt drive",
+    "de": "Motor, Scheiben und Spanner eines Riementriebs",
+    "fr": "Moteur, poulies et tendeur d'une transmission par courroie",
+    "es": "Motor, poleas y tensor de una transmisión por correa",
+    "ar": "المحرك والبكرات والشداد في إدارة بالسير",
+    "ru": "Двигатель, шкивы и натяжитель ременной передачи"
+   },
+   "sabit": true,
+   "tr": "Kayış tahrikinde motor, kasnaklar ve gergi",
+   "en": "Motor, pulleys and tensioner of a belt drive"
+  },
+  {
+   "f": "istif-makinesi-ust-kilavuz-rayi",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Üst kılavuz rayı ve bağlantı konsolu",
+    "en": "Upper guide rail and its connection bracket",
+    "de": "Obere Führungsschiene mit Konsole",
+    "fr": "Rail de guidage supérieur et sa console",
+    "es": "Raíl guía superior y su ménsula",
+    "ar": "قضيب التوجيه العلوي وحامله",
+    "ru": "Верхний направляющий рельс и кронштейн"
+   },
+   "sabit": true,
+   "tr": "Üst kılavuz rayı ve bağlantı konsolu",
+   "en": "Upper guide rail and its connection bracket"
+  }
+ ],
+ "robotlu-kutu-depolama": [
+  {
+   "f": "kup-depolama-robotu-izgara",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Küp depolama robotu alüminyum ızgaranın üstünde çalışır",
+    "en": "A cube storage robot works on top of the aluminium grid",
+    "de": "Ein Würfellagerroboter arbeitet oben auf dem Aluminiumraster",
+    "fr": "Un robot de stockage en cube travaille au-dessus de la grille",
+    "es": "Un robot del almacén en cubo trabaja sobre la retícula",
+    "ar": "روبوت التخزين المكعبي يعمل فوق الشبكة",
+    "ru": "Робот кубического хранения работает поверх решётки"
+   },
+   "sabit": true,
+   "tr": "Küp depolama robotu alüminyum ızgaranın üstünde çalışır",
+   "en": "A cube storage robot works on top of the aluminium grid"
+  },
+  {
+   "f": "rafa-tirmanan-kutu-robotu",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Rafa tırmanan robot kutuyu raftan sırtındaki tablaya alır",
+    "en": "A rack-climbing robot takes a tote from the shelf onto its back",
+    "de": "Ein Kletterroboter übernimmt den Behälter vom Fachboden",
+    "fr": "Un robot grimpeur prend un bac sur la tablette",
+    "es": "Un robot trepador toma una caja del estante",
+    "ar": "روبوت متسلق يأخذ صندوقًا من الرف",
+    "ru": "Лазающий робот снимает лоток с полки"
+   },
+   "sabit": true,
+   "tr": "Rafa tırmanan robot kutuyu raftan sırtındaki tablaya alır",
+   "en": "A rack-climbing robot takes a tote from the shelf onto its back"
+  }
+ ],
+ "dikey-depolama-asansoru": [
+  {
+   "f": "iki-dikey-depolama-modulu",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Yan yana 2 dikey asansörlü modül: biri hazırlarken diğerinden toplanır",
+    "en": "2 vertical lift modules side by side: pick from one while the other prepares",
+    "de": "2 Vertikallifte nebeneinander: während einer vorbereitet, wird am anderen entnommen",
+    "fr": "2 ascenseurs côte à côte : on prélève sur l'un pendant que l'autre prépare",
+    "es": "2 elevadores juntos: se toma de uno mientras el otro prepara",
+    "ar": "وحدتان متجاورتان: يلتقط من واحدة بينما تجهز الأخرى",
+    "ru": "2 лифта рядом: пока один готовит поддон, отбирают из другого"
+   },
+   "sabit": true,
+   "tr": "Yan yana 2 dikey asansörlü modül: biri hazırlarken diğerinden toplanır",
+   "en": "2 vertical lift modules side by side: pick from one while the other prepares"
+  },
+  {
+   "f": "dikey-karusel-kucuk-parca",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Dikey karusel: raflar kapalı döngüde birlikte döner",
+    "en": "Vertical carousel: shelves rotate together in a closed loop",
+    "de": "Paternosterregal: die Böden laufen in einer Schleife um",
+    "fr": "Carrousel vertical : les tablettes tournent en boucle",
+    "es": "Carrusel vertical: las baldas giran en circuito cerrado",
+    "ar": "دوار عمودي: تدور الأرفف في حلقة مغلقة",
+    "ru": "Вертикальная карусель: полки вращаются по замкнутому контуру"
+   },
+   "sabit": true,
+   "tr": "Dikey karusel: raflar kapalı döngüde birlikte döner",
+   "en": "Vertical carousel: shelves rotate together in a closed loop"
+  }
  ]
 }

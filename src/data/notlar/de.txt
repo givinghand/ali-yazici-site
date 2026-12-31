@@ -635,3 +635,15 @@ y:izmir-kentsel-donusum-destegi-2027|S|Vor dem Abriss Zahl und Fläche der Besta
 y:bina-yikiminda-yonetmelik-sarti-esenyurt|T|Beim Abrissangebot Verfahren und Reihenfolge schriftlich verlangen; wer nur auf den Preis schaut, trägt Schäden und Stillstand oft selbst.
 y:bina-yikiminda-yonetmelik-sarti-esenyurt|H|Unten zu schwächen und das Haus fallen zu lassen wirkt schneller. Es kann in die falsche Richtung kippen.
 y:bina-yikiminda-yonetmelik-sarti-esenyurt|S|Vor dem Abriss an der Straße die Sicherheitszone messen; reicht die Fallweite bis zur Fahrbahn, Verkehrsmaßnahmen verlangen.
+y:akilli-depo-sistemleri-tipleri|T|Palettentypen auf 1 oder 2 senken. Regal, Gabel und Fördertechnik werden einfacher, Sonderanfertigungen weniger.
+y:akilli-depo-sistemleri-tipleri|O|Angebote mit gleicher Lastliste, gleicher Spitzenstunde und gleichem Ausfallszenario anfragen. Ohne gemeinsame Daten sind Preise nicht vergleichbar.
+y:akilli-depo-sistemleri-tipleri|P|Paletten- und Behältermuster vor der Wahl messen und wiegen. Katalogmaß und überstehende Last vor Ort weichen oft ab.
+y:istif-makinesi-parcalari|T|Verschleißteile in Katalogmaßen verlangen. Herstellerspezifische Rollen und Sensoren erhöhen die Ersatzteilkosten über die Lebensdauer.
+y:istif-makinesi-parcalari|O|Schienenprotokoll, Brems- und Fangprüfung in die Abnahmeakte aufnehmen lassen. Eine Prüfung ohne Dokument gilt als nicht erfolgt.
+y:istif-makinesi-parcalari|P|Die Schiene vor dem Aufsetzen mit Laser vermessen. Spätere Korrektur heißt Stillstand und Neujustage.
+y:robotlu-kutu-depolama|T|Langsam- und Schnelldreher getrennt planen. Langsame Artikel im einfachen Regal senken die Investition.
+y:robotlu-kutu-depolama|O|Bodenmessbericht und WLAN-Abdeckungsplan zur Bedingung der Roboterlieferung machen.
+y:robotlu-kutu-depolama|P|Die Roboterzahl für die stärkste Stunde simulieren lassen, nicht für den Mittelwert, mit den Stationen im selben Modell.
+y:dikey-depolama-asansoru|T|Häufig verlangte Teile auf gemeinsamen Tablaren bündeln. Weniger Zyklen, das nächste Modul kommt später.
+y:dikey-depolama-asansoru|O|Bodenlast vor Aufstellung statisch freigeben lassen und den Nachweis der Angebotsakte beilegen.
+y:dikey-depolama-asansoru|P|Tablare mit echten Teilehöhen planen; ein hohes Teil bestimmt die Höhe des ganzen Tablars.

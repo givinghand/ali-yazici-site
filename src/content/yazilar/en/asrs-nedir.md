@@ -4,7 +4,7 @@ seo: "What is an ASRS? Automated storage, simply"
 description: "Follow a pallet from goods-in to its rack location. See what the WMS, WCS, conveyors and stacker crane each do in an automated warehouse."
 answer: "An AS/RS (ASRS) is an automated storage and retrieval system: rail-guided stacker cranes or shuttles, rather than forklifts, store loads in assigned locations and retrieve them on request. Its main parts are high-bay racking, the cranes, conveyors and warehouse software. Narrow aisles fit more pallets on the same plot and reduce manual handling; breakdowns, maintenance and waiting affect the availability of the system."
 date: 2026-11-13
-updated: 2026-12-26
+updated: 2026-12-31
 tags: [AS/RS, automated-warehouse, stacker-crane, warehouse, basics]
 ---
 
@@ -67,6 +67,8 @@ If the same warehouse needs 4 aisles to store 12,000 pallets, this layout needs 
 | **Miniload** | Totes, cartons, boxes | A light, fast version for small parts; common in e-commerce and spare-parts warehouses. |
 | **Shuttle system** | Pallets or totes | Small vehicles (shuttles) running on rails on each level, with lifts moving loads between levels. Chosen when hourly movements are high. |
 | **Cold-store AS/RS** | Pallets | At temperatures such as −25 °C it reduces the time people spend in the aisles. |
+
+For all types in one table see the [automated warehouse guide](/en/posts/automated-warehouse-types); for the machine itself see [stacker crane parts](/en/posts/stacker-crane-parts).
 
 ## Which warehouses suit it?
 

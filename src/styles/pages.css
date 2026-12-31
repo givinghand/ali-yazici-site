@@ -345,6 +345,8 @@ main details.how > summary:hover { color: var(--acc-ink); padding-left: 6px }
    Görsel her zaman tamamıyla görünür (kutu görselin oranını alır, kırpma yok).
    Ekrana girince dört efektten biriyle açılır (data-fx), üzerine gelince olduğu yerde biraz büyür. */
 .prose > figure.pimg { margin: 2.4em 0; position: relative; --kr: var(--kose) }
+.pfoto figcaption { margin-top: .7em; font-size: .92rem; color: var(--ink-2); text-align: center }
+.prose > figure.sema-no svg { display: block; width: 100%; max-width: 520px; height: auto; margin: 0 auto; border-radius: var(--kose) }
 .pimg-f { position: relative; overflow: hidden; border-radius: var(--kose); background: var(--paper-2); isolation: isolate; transition: transform .6s var(--ease), box-shadow .6s }
 .pimg-f img { display: block; width: 100%; height: auto; margin: 0; border-radius: inherit; transition: filter 1.2s var(--ease) }
 /* köşe işaretleri: görselin yuvarlak köşesini izleyen iki yay */

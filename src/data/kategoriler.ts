@@ -86,6 +86,10 @@ export const YERLER: Record<string, string[]> = {
   // Çelik yapılar
   'eksik-parca-ve-raf-modulu': ['santiye/celik'],
   // Otomatik depo
+  'akilli-depo-sistemleri-tipleri': ['santiye/asrs'],
+  'istif-makinesi-parcalari': ['santiye/asrs'],
+  'robotlu-kutu-depolama': ['santiye/asrs'],
+  'dikey-depolama-asansoru': ['santiye/asrs'],
   'asrs-nedir': ['santiye/asrs'],
   'depo-raf-sistemleri-cesitleri': ['santiye/asrs'],
   'asrs-palet-istif-makineli': ['santiye/asrs'],

@@ -4,7 +4,7 @@ seo: "Was ist ein AS/RS? Einfach erklärt"
 description: "Folgen Sie einer Palette vom Wareneingang bis zum Regalplatz und sehen Sie, was WMS, WCS, Förderer und Regalbediengerät tun."
 answer: "Ein AS/RS ist ein automatisches Lager- und Bereitstellungssystem: Schienengeführte Regalbediengeräte oder Shuttles statt Stapler lagern Ladungen auf zugewiesene Plätze ein und holen sie auf Anforderung wieder. Die Hauptteile sind Hochregal, Geräte, Fördertechnik und Lagersoftware. Schmale Gassen bringen mehr Paletten auf dieselbe Fläche und sparen Handarbeit; Störungen, Wartung und Wartezeit beeinflussen die Verfügbarkeit."
 date: 2026-11-13
-updated: 2026-12-26
+updated: 2026-12-31
 tags: [AS/RS, Automatiklager, Regalbediengerät, Lager, Grundlagen]
 ---
 
@@ -67,6 +67,8 @@ Braucht dasselbe Lager für 12.000 Paletten 4 Gassen, sind es in dieser Anordnun
 | **Miniload** | Behälter, Kartons, Kisten | Leichte, schnelle Form für Kleinteile; verbreitet im Onlinehandel und bei Ersatzteilen. |
 | **Shuttle-System** | Paletten oder Behälter | Kleine Fahrzeuge (Shuttles) auf Schienen je Ebene, Heber bewegen Ladungen zwischen den Ebenen. Gewählt bei vielen Bewegungen je Stunde. |
 | **Tiefkühl-AS/RS** | Paletten | Bei Temperaturen wie −25 °C verkürzt es die Zeit, die Menschen in den Gassen verbringen. |
+
+Alle Typen in einer Tabelle: [Überblick Lagerautomation](/de/posts/automated-warehouse-types). Zur Maschine selbst: [Bauteile des Regalbediengeräts](/de/posts/stacker-crane-parts).
 
 ## Für welche Lager?
 

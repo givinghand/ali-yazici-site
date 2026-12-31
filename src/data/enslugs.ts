@@ -4,6 +4,10 @@ import OTO from './otomatik.json' with { type: 'json' };
 // eklenmezse Türkçe adla yayınlanır. Eski (Türkçe adlı) İngilizce adresler yeni adrese yönlendirilir.
 export const EN_SLUG: Record<string, string> = {
   'asrs-depo-maliyetini-ne-belirler': 'what-drives-asrs-warehouse-cost',
+  'akilli-depo-sistemleri-tipleri': 'automated-warehouse-types',
+  'dikey-depolama-asansoru': 'vertical-lift-module-and-carousel',
+  'istif-makinesi-parcalari': 'stacker-crane-parts',
+  'robotlu-kutu-depolama': 'robotic-tote-storage-cube-climbing-robots',
   'asrs-nedir': 'what-is-asrs-automated-warehouse',
   'asrs-standartlari-fem-en-rehberi': 'asrs-standards-guide-fem-en-vdi',
   'bim-ile-metraj-ve-5d-maliyet': 'bim-quantity-takeoff-and-5d-cost',

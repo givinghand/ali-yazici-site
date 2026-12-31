@@ -366,3 +366,6 @@ yangin: esfr vesda nfpa-13 fm-global
 galvaniz: hdg white-rust acid-weeping sweep-blasting
 kaynak: wps iso-3834 haz ndt
 bulon: dti slip-critical camber en-10204-3-1
+soguk: heat-trace ice-bridging hvac tr34
+davranis: tbdy-2018 sway skewing l10h
+malzeme2: hold-point lamellar-tearing shore-a pitch

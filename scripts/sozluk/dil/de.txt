@@ -317,3 +317,6 @@ yangin: ESFR ; Schnell löschende Deckensprinkler ; VESDA ; Ansaugrauchmelder ; 
 galvaniz: HDG ; Tauchen in flüssiges Zink ; Weißrost ; Weißer Belag auf neuem Zink ; Säureaustritt ; Säureflecken aus Spalten ; Sweepen ; Leichtes Strahlen vor Farbe ; Entlüftungslöcher einplanen ; Verzinkung
 kaynak: WPS ; Schriftliche Schweißanweisung ; ISO 3834 ; Qualitätsanforderungen beim Schweißen ; WEZ ; Wärmeeinflusszone ; ZfP ; Prüfen ohne Zerstören ; Nur freigegebene Parameter ; Schweißqualität
 bulon: DTI ; Scheibe zeigt Vorspannung ; Gleitfest ; Verbindung ohne Schlupf ; Überhöhung ; Längskrümmung eines Profils ; 3.1 ; Werkszeugnis des Herstellers ; Zeugnis passt zur Schmelzennummer ; Stahlverbindungen und Qualität
+soguk: Begleitheizung ; Heizkabel gegen Einfrieren ; Eisbrücke ; Eis verbindet Bauteile ; HLK ; Heizung, Lüftung, Klima ; TR34 ; Richtlinie zur Bodenebenheit ; Kältedetails früh klären ; Kühlhausbegriffe
+davranis: TBDY 2018 ; Türkische Erdbebenvorschrift ; Schwingen ; Mast pendelt nach dem Halt ; Schräglauf ; Brücke läuft schief ; L10h ; Nominelle Lagerlebensdauer ; Schwingungsmessung warnt früh ; Bauwerk und Maschine
+malzeme2: Haltepunkt ; Nicht ohne Freigabe weiter ; Terrassenbruch ; Schichtriss im Dickblech ; Shore A ; Härteskala für Gummi ; Teilung ; Abstand von Löchern oder Rollen ; Wert in der Zeichnung angeben ; Prüfpunkte der Fertigung

@@ -1,0 +1,936 @@
+@heat-trace
+tr
+U Soğuk depoda kapı eşiği, drenaj borusu ve sprinkler hattı ısıtılabilir. Termostat ya da kendinden ayarlı kablo kullanılır.
+N Akım kontrolü ekleyin.
+N Yalıtımı kablonun üstüne yapın.
+N Kış öncesi test edin.
+H Kabloyu çapraz sarıp üst üste bindirmek.
+O Ölçülen akım kayda alınır.
+T Donan hattın açma ve onarım bedeli kablodan büyüktür.
+Q Ne zaman gerekir? | Sıfırın altına inen su taşıyan ya da eşik olan yerde.
+Q Enerji çok mu? | Termostatla sınırlanır.
+S Kışın borunun üstüne sarılan atkı gibi, üstelik sıcak.
+en
+U In cold stores door thresholds, drain and sprinkler lines may be traced, with thermostat or self-regulating cable.
+N Add current monitoring.
+N Insulate over the cable.
+N Test before winter.
+H Crossing and overlapping the cable.
+O Record measured current.
+T A frozen line costs more than the cable.
+Q When needed? | Where water or a threshold goes below zero.
+Q Much energy? | Limited by thermostat.
+S Like a warm scarf around the pipe.
+de
+U Im Kühlhaus Türschwellen, Abläufe und Sprinklerleitungen; Thermostat oder selbstregelnd.
+N Stromüberwachung.
+N Dämmung über das Band.
+N Vor dem Winter prüfen.
+H Band kreuzen und überlappen.
+O Strom protokollieren.
+T Eingefrorene Leitung kostet mehr.
+Q Wann nötig? | Wo Wasser unter null kommt.
+Q Viel Energie? | Thermostat begrenzt.
+S Wie ein warmer Schal ums Rohr.
+fr
+U En froid : seuils de porte, évacuations, sprinklers ; thermostat ou autorégulant.
+N Surveillez le courant.
+N Isolez par-dessus.
+N Testez avant l'hiver.
+H Croiser et superposer le câble.
+O Notez le courant.
+T Une conduite gelée coûte plus.
+Q Quand ? | Eau ou seuil sous zéro.
+Q Beaucoup d'énergie ? | Limité par thermostat.
+S Comme une écharpe chaude sur le tuyau.
+es
+U En cámaras: umbrales, desagües y rociadores; termostato o autorregulable.
+N Vigile la corriente.
+N Aísle por encima.
+N Pruebe antes del invierno.
+H Cruzar y solapar el cable.
+O Registre la corriente.
+T Una tubería helada cuesta más.
+Q ¿Cuándo? | Donde agua o umbral bajan de cero.
+Q ¿Gasta mucho? | Lo limita el termostato.
+S Como una bufanda caliente en la tubería.
+ar
+U في المبرد تسخن عتبات الأبواب وأنابيب التصريف وخطوط الرشاشات بمنظم حرارة أو كبل ذاتي التنظيم.
+N راقب التيار.
+N اعزل فوق الكبل.
+N اختبر قبل الشتاء.
+H تقاطع الكبل وتراكبه.
+O يسجل التيار المقيس.
+T تكلف الأنابيب المتجمدة أكثر من الكبل.
+Q متى يلزم؟ | حيث ينزل الماء أو العتبة تحت الصفر.
+Q هل يستهلك كثيرًا؟ | يحده منظم الحرارة.
+S مثل وشاح دافئ يلف الأنبوب.
+ru
+U В холодном складе греют пороги, дренаж и спринклерные линии; термостат или саморегулирующийся.
+N Контролируйте ток.
+N Утепляйте поверх кабеля.
+N Проверяйте перед зимой.
+H Перекрещивать и накладывать кабель.
+O Записывайте ток.
+T Замёрзшая труба дороже кабеля.
+Q Когда нужен? | Где вода или порог ниже нуля.
+Q Много ли энергии? | Ограничивает термостат.
+S Как тёплый шарф на трубе.
+@ice-bridging
+tr
+U Sensör önünde, ray üstünde ya da kapı kenarında buz birikir; sinyal kaybı ve sıkışma yapar. Kaynağı nemli hava girişidir.
+N Giriş önüne hava kilidi koyun.
+N Buz temizliğini bakım planına yazın.
+N Sensörleri ısıtmalı seçin.
+H Buzu metal aletle kazımak.
+O Fotoğrafla konum kaydedilir.
+T Kapı disiplini ve doğru nem kontrolü duruşu azaltır.
+Q Nerede en çok? | Kapı ve geçiş bölgelerinde.
+Q Sebebi? | Sıcak nemli hava.
+S Buzluk kapağının açık kalınca buz tutması gibi.
+en
+U Ice grows before sensors, on rails or door edges, causing signal loss and jamming. Humid air entry is the source.
+N Add an air lock.
+N Plan de-icing.
+N Choose heated sensors.
+H Chipping ice with metal tools.
+O Record location with photos.
+T Door discipline and humidity control cut downtime.
+Q Where most? | Doors and passages.
+Q Cause? | Warm humid air.
+S Like frost building when the freezer lid stays open.
+de
+U Eis vor Sensoren, auf Schienen oder Torkanten führt zu Signalverlust und Klemmen. Ursache ist feuchte Luft.
+N Luftschleuse.
+N Enteisung einplanen.
+N Beheizte Sensoren.
+H Eis mit Metall abschlagen.
+O Ort mit Foto erfassen.
+T Torordnung und Feuchteregelung senken Stillstände.
+Q Wo? | An Toren.
+Q Ursache? | Warme feuchte Luft.
+S Wie Reif bei offener Truhe.
+fr
+U La glace se forme devant capteurs, sur rails, aux portes : pertes de signal et blocages.
+N Sas d'entrée.
+N Dégivrage au plan.
+N Capteurs chauffés.
+H Casser la glace au métal.
+O Notez le lieu en photo.
+T Discipline des portes et humidité réduisent les arrêts.
+Q Où ? | Portes et passages.
+Q Cause ? | Air chaud humide.
+S Comme le givre d'un congélateur ouvert.
+es
+U El hielo ante sensores, en carriles o puertas causa pérdida de señal y atascos.
+N Esclusa de aire.
+N Planifique el deshielo.
+N Sensores calefactados.
+H Romper hielo con metal.
+O Registre con foto.
+T Disciplina de puertas y humedad reducen paradas.
+Q ¿Dónde? | En puertas.
+Q ¿Causa? | Aire caliente húmedo.
+S Como la escarcha del arcón abierto.
+ar
+U يتكون الجليد أمام الحساسات وعلى السكك وحواف الأبواب فيضيع الإشارة ويعلق الحركة، ومصدره الهواء الرطب.
+N ضع غرفة هوائية.
+N أدرج إزالة الجليد في الصيانة.
+N اختر حساسات مدفأة.
+H كشط الجليد بأداة معدنية.
+O يسجل الموقع بالصور.
+T انضباط الأبواب وضبط الرطوبة يقللان التوقف.
+Q أين يكثر؟ | عند الأبواب والممرات.
+Q السبب؟ | الهواء الدافئ الرطب.
+S مثل الجليد عند ترك غطاء الفريزر مفتوحًا.
+ru
+U Лёд растёт перед датчиками, на рельсах и кромках ворот: потеря сигнала и заклинивание.
+N Тамбур-шлюз.
+N Очистку от льда — в план.
+N Датчики с подогревом.
+H Скалывать лёд металлом.
+O Фиксируйте место фото.
+T Дисциплина ворот и контроль влажности снижают простои.
+Q Где чаще? | У ворот.
+Q Причина? | Тёплый влажный воздух.
+S Как иней в открытом морозильнике.
+@hvac
+tr
+U Depoda ürün şartı ısı ve nem sınırını belirler. Kanallar, sprinkler ve makine koridoru aynı modelde kontrol edilir.
+N Ürün sıcaklık aralığını yazın.
+N Haritalama ölçümü yapın.
+N Kanalları koridordan uzak tutun.
+H Yalnız tavan sıcaklığını ölçmek.
+O Devreye alma ölçümleri saklanır.
+T Doğru boyutlandırma yıllık enerji giderini düşürür.
+Q Mühendisi kim? | Mekanik tasarımcı.
+Q Haritalama nedir? | Depodaki sıcaklık farklarını noktalarla ölçmek.
+S Evde klimanın her odayı aynı soğutmaması gibi.
+en
+U Product requirements set temperature and humidity limits. Ducts, sprinklers and aisles are checked in one model.
+N State the product temperature range.
+N Do temperature mapping.
+N Keep ducts out of aisles.
+H Measuring only at ceiling.
+O Keep commissioning readings.
+T Right sizing lowers yearly energy.
+Q Who designs it? | The mechanical engineer.
+Q What is mapping? | Measuring differences at many points.
+S Like air conditioning cooling rooms unevenly at home.
+de
+U Die Ware bestimmt Grenzen; Kanäle, Sprinkler und Gassen in einem Modell prüfen.
+N Temperaturbereich angeben.
+N Temperaturmapping.
+N Kanäle aus den Gassen halten.
+H Nur an der Decke messen.
+O Messwerte der Inbetriebnahme aufbewahren.
+T Richtige Auslegung senkt Energie.
+Q Wer plant? | Der TGA-Ingenieur.
+Q Mapping? | Messen an vielen Punkten.
+S Wie die Klimaanlage, die Zimmer ungleich kühlt.
+fr
+U Le produit fixe les limites ; gaines, sprinklers et allées dans un même modèle.
+N Indiquez la plage.
+N Cartographiez la température.
+N Gaines hors allées.
+H Mesurer seulement au plafond.
+O Gardez les relevés.
+T Bon dimensionnement, moins d'énergie.
+Q Qui conçoit ? | L'ingénieur fluides.
+Q Cartographie ? | Mesures en de nombreux points.
+S Comme une clim inégale d'une pièce à l'autre.
+es
+U El producto marca límites; conductos, rociadores y pasillos en un modelo.
+N Indique el rango.
+N Haga mapeo térmico.
+N Conductos fuera de pasillos.
+H Medir solo en el techo.
+O Guarde las mediciones.
+T Buen dimensionado ahorra energía.
+Q ¿Quién? | El ingeniero mecánico.
+Q ¿Mapeo? | Medir en muchos puntos.
+S Como el aire que enfría desigual en casa.
+ar
+U يحدد المنتج حدود الحرارة والرطوبة، وتفحص المجاري والرشاشات والممرات في نموذج واحد.
+N اكتب مدى الحرارة.
+N أجر خريطة حرارية.
+N أبعد المجاري عن الممرات.
+H القياس عند السقف فقط.
+O تحفظ قراءات التشغيل.
+T التصميم الصحيح يخفض الطاقة.
+Q من يصممه؟ | المهندس الميكانيكي.
+Q ما الخريطة الحرارية؟ | قياس الفروق في نقاط كثيرة.
+S مثل مكيف لا يبرد الغرف بالتساوي.
+ru
+U Пределы задаёт продукт; воздуховоды, спринклеры и проходы проверяют в одной модели.
+N Укажите диапазон.
+N Сделайте температурное картирование.
+N Воздуховоды — вне проходов.
+H Мерить только под потолком.
+O Храните замеры пуска.
+T Верный расчёт снижает энергию.
+Q Кто проектирует? | Инженер-механик.
+Q Картирование? | Замеры во многих точках.
+S Как кондиционер, неравномерно охлаждающий комнаты.
+@tr34
+tr
+U Serbest hareket ve tanımlı hareket alanları için ayrı sınıflar verir. Otomatik ve dar koridor depoda sık başvurulur.
+N Ölçümü döküm sonrası yapın.
+N Derzleri yük yollarının dışına alın.
+N Kabul ölçüsünü tekerlek izinde isteyin.
+H Düzlüğü yalnız göz ile kabul etmek.
+O Ölçüm raporu zemin dosyasına konur.
+T Doğru zemin sonradan taşlamayı önler.
+Q DIN 15185 ile farkı? | İkisi de zemin ölçer, sınıf ve yöntemleri farklıdır.
+Q Kim ölçer? | Uzman ölçüm firması.
+S Bilardo masasının düz olması gibi: top kendiliğinden yuvarlanmamalı.
+en
+U It gives separate classes for free and defined movement areas, often used in automated and narrow aisle stores.
+N Survey after pouring.
+N Keep joints off load paths.
+N Ask for acceptance along wheel tracks.
+H Accepting flatness by eye.
+O File the survey with the floor records.
+T Right floor avoids grinding.
+Q Versus DIN 15185? | Both measure floors with different classes and methods.
+Q Who measures? | A specialist surveyor.
+S Like a billiard table: the ball must not roll by itself.
+de
+U Getrennte Klassen für freie und festgelegte Bewegung; häufig im Automatik- und Schmalganglager.
+N Nach dem Einbau messen.
+N Fugen aus Lastwegen.
+N Abnahme in Fahrspuren.
+H Nach Augenmaß abnehmen.
+O Messbericht zur Bodenakte.
+T Richtiger Boden spart Schleifen.
+Q Zu DIN 15185? | Ähnliches Ziel, andere Klassen.
+Q Wer misst? | Ein Fachbüro.
+S Wie ein Billardtisch.
+fr
+U Classes distinctes pour circulation libre et guidée.
+N Mesurez après coulage.
+N Joints hors chemins de charge.
+N Réception dans les traces.
+H Accepter à l'œil.
+O Relevé au dossier.
+T Un bon dallage évite la rectification.
+Q Et DIN 15185 ? | Même but, méthodes différentes.
+Q Qui mesure ? | Un spécialiste.
+S Comme un billard parfaitement plan.
+es
+U Clases distintas para tránsito libre y definido.
+N Mida tras el vertido.
+N Juntas fuera de las huellas.
+N Recepción en las huellas.
+H Aceptar a ojo.
+O Informe al expediente.
+T Buena solera evita pulidos.
+Q ¿Frente a DIN 15185? | Fin parecido, métodos distintos.
+Q ¿Quién mide? | Un especialista.
+S Como una mesa de billar.
+ar
+U يعطي فئات مختلفة لمناطق الحركة الحرة والمحددة.
+N قس بعد الصب.
+N أبعد الفواصل عن مسارات الحمل.
+N اقبل على مسار العجلات.
+H قبول الاستواء بالنظر.
+O يحفظ التقرير في ملف الأرضية.
+T الأرضية الصحيحة تمنع الجلخ.
+Q ما الفرق عن DIN 15185؟ | هدف متقارب وفئات مختلفة.
+Q من يقيس؟ | شركة قياس مختصة.
+S مثل طاولة بلياردو لا تتدحرج الكرة عليها وحدها.
+ru
+U Отдельные классы для свободного и фиксированного движения.
+N Замеряйте после укладки.
+N Швы вне путей нагрузки.
+N Приёмка по колее.
+H Принимать на глаз.
+O Отчёт — в досье пола.
+T Верный пол без шлифовки.
+Q А DIN 15185? | Цель схожа, методы разные.
+Q Кто меряет? | Специализированная фирма.
+S Как бильярдный стол.
+@tbdy-2018
+tr
+U Zemin sınıfı, spektrum ve taşıyıcı sistem katsayıları tasarımı belirler. Raf ve bina aynı hesapta görülüyorsa yük ve sünme birlikte ele alınır.
+N AFAD haritasından değerleri alın.
+N Zemin raporunu güncel tutun.
+N Raf için uygulanacak esasları belirleyin.
+H Depolanan yükün kütlesini eksik almak.
+O Hesap raporu onay dosyasına konur.
+T Baştan doğru esas, sonradan güçlendirme bedelini önler.
+Q Raf için ayrı standart var mı? | FEM 10.2.08 ve EN 16681 raf deprem tasarımında kullanılır.
+Q Kim imzalar? | Sorumlu inşaat mühendisi.
+S Evi sağlam temel üstüne kurmak gibi, deprem yükü temele iner.
+en
+U Soil class, spectrum and structural system factors drive design. When rack and building are one, stored mass and creep are considered together.
+N Take values from the AFAD hazard map.
+N Keep the soil report current.
+N Decide which rules apply to racks.
+H Underestimating stored mass.
+O File the calculation report.
+T Right basis early avoids strengthening.
+Q Separate rack standards? | FEM 10.2.08 and EN 16681 are used for rack seismic design.
+Q Who signs? | The responsible civil engineer.
+S Like building on a sound foundation: the quake load goes down into it.
+de
+U Bodenklasse, Spektrum und Systembeiwerte bestimmen die Auslegung; Lagergut-Masse mit ansetzen.
+N Werte aus der AFAD-Karte.
+N Baugrundgutachten aktuell halten.
+N Regeln für Regale festlegen.
+H Lagermasse zu klein ansetzen.
+O Statik zur Genehmigung.
+T Richtige Basis spart Verstärkung.
+Q Eigene Regalnormen? | FEM 10.2.08 und EN 16681.
+Q Wer unterzeichnet? | Der verantwortliche Ingenieur.
+S Wie ein gutes Fundament.
+fr
+U Sol, spectre et coefficients guident ; la masse stockée compte.
+N Valeurs de la carte AFAD.
+N Étude de sol à jour.
+N Règles applicables aux racks.
+H Sous-estimer la masse stockée.
+O Note de calcul au dossier.
+T Bonne base, pas de renforcement.
+Q Normes racks ? | FEM 10.2.08 et EN 16681.
+Q Qui signe ? | L'ingénieur responsable.
+S Comme une bonne fondation.
+es
+U Suelo, espectro y coeficientes guían el diseño; cuente la masa almacenada.
+N Valores del mapa AFAD.
+N Geotécnico actualizado.
+N Reglas para estanterías.
+H Subestimar la masa almacenada.
+O Memoria al expediente.
+T Base correcta evita refuerzos.
+Q ¿Normas de estantería? | FEM 10.2.08 y EN 16681.
+Q ¿Quién firma? | El ingeniero responsable.
+S Como un buen cimiento.
+ar
+U تحدد فئة التربة والطيف ومعاملات النظام التصميم، وتحسب كتلة المخزون معها.
+N خذ القيم من خريطة AFAD.
+N حدث تقرير التربة.
+N حدد قواعد الرفوف.
+H التقليل من كتلة المخزون.
+O يحفظ تقرير الحساب.
+T الأساس الصحيح يمنع التقوية لاحقًا.
+Q هل للرفوف معايير خاصة؟ | FEM 10.2.08 وEN 16681.
+Q من يوقع؟ | المهندس المدني المسؤول.
+S مثل أساس متين ينزل إليه حمل الزلزال.
+ru
+U Грунт, спектр и коэффициенты системы определяют расчёт; массу товара учитывают.
+N Значения — по карте AFAD.
+N Актуальный отчёт по грунтам.
+N Правила для стеллажей.
+H Занижать массу хранения.
+O Расчёт — в досье.
+T Верная основа избавляет от усиления.
+Q Нормы для стеллажей? | FEM 10.2.08 и EN 16681.
+Q Кто подписывает? | Ответственный инженер.
+S Как дом на крепком фундаменте.
+@sway
+tr
+U Salınım çatalın göze girişini geciktirir ve çevrim süresini uzatır. Sönümleme yazılımı ve yumuşak rampa ile azaltılır.
+N Rampa ayarını test edin.
+N Direk üstü kılavuzu kontrol edin.
+N Salınımı ölçüp kaydedin.
+H Hızı artırıp bekleme süresini sıfır saymak.
+O Ayar değerleri yedeklenir.
+T Doğru sönümleme aynı makineyle daha çok çevrim verir.
+Q Nerede belirgin? | Yüksek ve hafif direkte.
+Q Nasıl ölçülür? | İvme ölçer ya da konum kaydıyla.
+S Uzun bir olta kamışının durunca titremesi gibi.
+en
+U It delays fork entry and lengthens cycles. Damping software and soft ramps reduce it.
+N Test ramp settings.
+N Check the top guide.
+N Measure and record sway.
+H Raising speed and ignoring settle time.
+O Back up settings.
+T Good damping gives more cycles.
+Q Where strongest? | Tall light masts.
+Q How measured? | Accelerometer or position logs.
+S Like a long fishing rod quivering after you stop.
+de
+U Verzögert das Gabeleinfahren und verlängert Spiele. Dämpfung und weiche Rampen helfen.
+N Rampen testen.
+N Obere Führung prüfen.
+N Messen und dokumentieren.
+H Tempo erhöhen ohne Beruhigungszeit.
+O Parameter sichern.
+T Gute Dämpfung bringt mehr Spiele.
+Q Wo stark? | Bei hohen leichten Masten.
+Q Messung? | Beschleunigungssensor.
+S Wie eine Angelrute, die nachwippt.
+fr
+U Retarde l'entrée de fourche et allonge le cycle. Logiciel d'amortissement et rampes douces.
+N Testez les rampes.
+N Contrôlez le guide haut.
+N Mesurez.
+H Augmenter la vitesse sans temps de repos.
+O Sauvegardez les réglages.
+T Bon amortissement, plus de cycles.
+Q Où ? | Mâts hauts et légers.
+Q Mesure ? | Accéléromètre.
+S Comme une canne à pêche qui vibre.
+es
+U Retrasa la entrada de horquilla y alarga el ciclo. Amortiguación y rampas suaves.
+N Pruebe rampas.
+N Revise guía superior.
+N Mida y registre.
+H Subir velocidad sin tiempo de reposo.
+O Copie ajustes.
+T Buena amortiguación, más ciclos.
+Q ¿Dónde? | Mástiles altos y ligeros.
+Q ¿Cómo se mide? | Acelerómetro.
+S Como una caña de pescar que vibra.
+ar
+U يؤخر دخول الشوكة ويطيل الدورة، ويقل ببرنامج التخميد والمنحدرات الناعمة.
+N اختبر منحدرات السرعة.
+N افحص الموجه العلوي.
+N قس التمايل وسجله.
+H رفع السرعة دون حساب زمن الاستقرار.
+O تنسخ الإعدادات.
+T التخميد الجيد يعطي دورات أكثر.
+Q أين يظهر؟ | في السواري العالية الخفيفة.
+Q كيف يقاس؟ | بمقياس التسارع.
+S مثل اهتزاز قصبة صيد بعد التوقف.
+ru
+U Задерживает ввод вил и удлиняет цикл. Помогают демпфирование и плавные рампы.
+N Испытайте рампы.
+N Проверьте верхнюю направляющую.
+N Измерьте и запишите.
+H Повышать скорость без учёта успокоения.
+O Сохраняйте настройки.
+T Хорошее демпфирование даёт больше циклов.
+Q Где сильнее? | На высоких лёгких мачтах.
+Q Чем меряют? | Акселерометром.
+S Как дрожит длинная удочка.
+@skewing
+tr
+U Teker çapı farkı, ray açıklığı hatası ya da tahrik senkronu yengeçleme yapar. Flanş raya sürter, ses ve aşınma artar.
+N Ray açıklığını ölçün.
+N Teker çaplarını karşılaştırın.
+N Tahrik senkronunu kontrol edin.
+H Sürtmeyi yağlayarak gizlemek.
+O Aşınma ölçümleri tarihle saklanır.
+T Erken ayar ray ve teker değişimini önler.
+Q Neye benzer? | Arabanın direksiyonu çekmesine.
+Q Nasıl anlaşılır? | Flanş izi ve sesle.
+S Alışveriş arabasının bir tekeri takılınca yana gitmesi gibi.
+en
+U Wheel diameter differences, rail gauge error or drive sync cause it. The flange rubs, noise and wear rise.
+N Measure rail gauge.
+N Compare wheel diameters.
+N Check drive sync.
+H Hiding rubbing with grease.
+O Keep wear readings with dates.
+T Early adjustment avoids wheel and rail replacement.
+Q What is it like? | A car pulling to one side.
+Q How noticed? | Flange marks and noise.
+S Like a trolley veering when one wheel sticks.
+de
+U Ursachen: Raddurchmesser, Spurweite, Antriebssynchronität. Spurkranz reibt, Lärm steigt.
+N Spurweite messen.
+N Raddurchmesser vergleichen.
+N Antriebe prüfen.
+H Reiben durch Fett verdecken.
+O Verschleiß datiert erfassen.
+T Früh justieren spart Räder.
+Q Wie? | Wie ein Auto, das zieht.
+Q Erkennbar? | Spuren und Geräusch.
+S Wie ein Einkaufswagen mit klemmender Rolle.
+fr
+U Diamètres de galets, écartement ou synchronisation. Frottement, bruit et usure.
+N Mesurez l'écartement.
+N Comparez les diamètres.
+N Contrôlez la synchro.
+H Masquer par graissage.
+O Relevés datés.
+T Réglage précoce, moins de pièces.
+Q À quoi ressemble ? | À une voiture qui tire.
+Q Repérage ? | Traces et bruit.
+S Comme un chariot de courses qui dévie.
+es
+U Diámetro de ruedas, ancho de vía o sincronismo. Roce, ruido y desgaste.
+N Mida el ancho de vía.
+N Compare diámetros.
+N Revise sincronismo.
+H Tapar el roce con grasa.
+O Registre desgaste con fecha.
+T Ajustar pronto evita cambios.
+Q ¿Se parece? | A un coche que tira a un lado.
+Q ¿Cómo se nota? | Marcas y ruido.
+S Como un carrito con una rueda trabada.
+ar
+U يسببه اختلاف أقطار العجلات أو خطأ عرض السكة أو تزامن السوق، فتحتك الحافة ويزيد الصوت.
+N قس عرض السكة.
+N قارن أقطار العجلات.
+N افحص تزامن السوق.
+H إخفاء الاحتكاك بالشحم.
+O تحفظ قياسات الاهتراء بالتاريخ.
+T الضبط المبكر يمنع تبديل العجلات والسكك.
+Q مثل ماذا؟ | مثل سيارة تنحرف.
+Q كيف يعرف؟ | بآثار الحافة والصوت.
+S مثل عربة تسوق تنحرف لعلوق عجلة.
+ru
+U Разные диаметры колёс, колея или рассинхрон приводов: реборда трётся, растут шум и износ.
+N Измерьте колею.
+N Сравните диаметры.
+N Проверьте синхронизацию.
+H Прятать трение смазкой.
+O Износ — с датами.
+T Ранняя регулировка бережёт колёса.
+Q На что похоже? | Машину уводит.
+Q Как заметить? | Следы и шум.
+S Как тележка с заклинившим колесом.
+@l10h
+tr
+U L10h katalog yük değeri, gerçek yük ve devirden hesaplanır. Tasarımda hedef saat, bakım planı ile birlikte yazılır.
+N Gerçek yükü doğru girin.
+N Darbe yükünü ekleyin.
+N Titreşim takibini planlayın.
+H L10h’yi garanti süresi saymak.
+O Seçim hesabı dosyada tutulur.
+T Doğru rulman beklenmedik duruşu ve yedek giderini azaltır.
+Q %10 ne olur? | Bu süreden önce yorulabilir.
+Q Hedef saat? | Uygulamaya göre seçilir.
+S 100 lambadan 90’ının en az belirtilen süre yanması gibi.
+en
+U It is computed from the catalogue rating, real load and speed. Target hours are written with the maintenance plan.
+N Enter real loads.
+N Add shock loads.
+N Plan vibration monitoring.
+H Treating L10h as a guarantee.
+O Keep the selection calculation.
+T The right bearing cuts stops and spare cost.
+Q What about 10%? | They may fail earlier.
+Q Target hours? | Chosen by application.
+S Like 90 of 100 lamps lasting at least the stated time.
+de
+U Berechnet aus Tragzahl, Last und Drehzahl; Ziel mit Wartungsplan festlegen.
+N Reale Last angeben.
+N Stöße berücksichtigen.
+N Schwingungen überwachen.
+H Als Garantie ansehen.
+O Auslegung aufbewahren.
+T Richtiges Lager spart Stillstand.
+Q Die 10 %? | Können früher ausfallen.
+Q Zielstunden? | Nach Anwendung.
+S Wie 90 von 100 Lampen, die durchhalten.
+fr
+U Calculée à partir de la charge de base, de la charge et de la vitesse.
+N Charges réelles.
+N Ajoutez les chocs.
+N Suivez les vibrations.
+H La prendre pour une garantie.
+O Gardez le calcul.
+T Bon roulement, moins d'arrêts.
+Q Les 10 % ? | Peuvent céder avant.
+Q Heures visées ? | Selon l'usage.
+S Comme 90 lampes sur 100 qui tiennent.
+es
+U Se calcula con capacidad, carga y velocidad.
+N Cargas reales.
+N Añada choques.
+N Vigile vibraciones.
+H Tomarla como garantía.
+O Guarde el cálculo.
+T Buen rodamiento, menos paradas.
+Q ¿Y el 10 %? | Puede fallar antes.
+Q ¿Horas objetivo? | Según aplicación.
+S Como 90 de 100 bombillas que aguantan.
+ar
+U يحسب من الحمولة الاسمية والحمل الفعلي والسرعة، ويكتب الهدف مع خطة الصيانة.
+N أدخل الأحمال الحقيقية.
+N أضف أحمال الصدمات.
+N خطط لمراقبة الاهتزاز.
+H عده مدة ضمان.
+O يحفظ حساب الاختيار.
+T المحمل الصحيح يقلل التوقف وقطع الغيار.
+Q وماذا عن 10%؟ | قد تتلف أبكر.
+Q كم الساعات المستهدفة؟ | حسب التطبيق.
+S مثل 90 مصباحًا من 100 تدوم المدة المذكورة.
+ru
+U Считают по грузоподъёмности, нагрузке и скорости; цель — вместе с планом ТО.
+N Вводите реальные нагрузки.
+N Добавляйте удары.
+N Планируйте вибромониторинг.
+H Считать гарантией.
+O Храните расчёт.
+T Верный подшипник снижает простои.
+Q А 10 %? | Могут выйти раньше.
+Q Целевые часы? | По применению.
+S Как 90 ламп из 100, дослуживающих срок.
+@hold-point
+tr
+U Ankraj, beton öncesi ve kritik kaynak gibi kapanacak işler tipik durdurma noktasıdır. Onay yazılı alınır.
+N Bildirimi süresinde gönderin.
+N Onay formunu hazır tutun.
+N Kapatmadan fotoğraf çekin.
+H Onay beklemeden işi kapatmak.
+O İmzalı form iş paketine bağlanır.
+T Gizlenen hatayı açıp onarma bedeli önlenir.
+Q Witness point farkı? | Witness’ta davet edilen gelmese de devam edilebilir.
+Q Kim imzalar? | Sözleşmede belirlenir.
+S Sınavda kâğıt toplanmadan salondan çıkmamak gibi, kontrolsüz geçilmez.
+en
+U Work that will be covered, like anchors, pre-pour and critical welds, is typical. Approval is written.
+N Send notice in time.
+N Keep the form ready.
+N Photograph before covering.
+H Closing work without approval.
+O Attach the signed form to the work package.
+T Avoids opening up hidden faults.
+Q Versus witness point? | A witness point may proceed if the invitee is absent.
+Q Who signs? | Set in the contract.
+S Like not leaving the exam room before papers are collected.
+de
+U Verdeckte Arbeiten wie Anker, Bewehrung und kritische Nähte. Freigabe schriftlich.
+N Rechtzeitig anmelden.
+N Formular bereithalten.
+N Vor Verschluss fotografieren.
+H Ohne Freigabe schließen.
+O Protokoll zum Arbeitspaket.
+T Erspart Öffnen verdeckter Fehler.
+Q Zum Witness-Punkt? | Dort geht es auch ohne Teilnehmer weiter.
+Q Wer zeichnet? | Laut Vertrag.
+S Wie nicht gehen, bevor eingesammelt ist.
+fr
+U Travaux cachés : ancrages, avant bétonnage, soudures critiques. Accord écrit.
+N Prévenez à temps.
+N Formulaire prêt.
+N Photographiez avant de recouvrir.
+H Fermer sans accord.
+O Formulaire signé au lot.
+T Évite d'ouvrir des défauts cachés.
+Q Et point de convocation ? | On peut continuer si l'invité est absent.
+Q Qui signe ? | Selon le contrat.
+S Comme ne pas sortir avant le ramassage des copies.
+es
+U Trabajos ocultos: anclajes, antes de hormigonar, soldaduras críticas.
+N Avise a tiempo.
+N Formulario listo.
+N Fotografíe antes de tapar.
+H Cerrar sin aprobación.
+O Acta al paquete.
+T Evita abrir defectos ocultos.
+Q ¿Y punto de presencia? | Puede seguir si el invitado falta.
+Q ¿Quién firma? | Lo fija el contrato.
+S Como no salir antes de recoger el examen.
+ar
+U الأعمال التي ستغطى كالمراسي وما قبل الصب واللحام الحرج، والموافقة كتابية.
+N أرسل الإشعار في وقته.
+N جهز النموذج.
+N صور قبل التغطية.
+H إغلاق العمل دون موافقة.
+O يربط النموذج الموقع بحزمة العمل.
+T تمنع كلفة فتح العيوب المخفية.
+Q ما الفرق عن نقطة الحضور؟ | يمكن المتابعة إن غاب المدعو.
+Q من يوقع؟ | يحدده العقد.
+S مثل عدم الخروج من الامتحان قبل جمع الأوراق.
+ru
+U Скрываемые работы: анкеры, до бетонирования, ответственные швы. Одобрение письменно.
+N Уведомляйте вовремя.
+N Форма наготове.
+N Фотографируйте до закрытия.
+H Закрыть без одобрения.
+O Подписанный акт — к пакету.
+T Не придётся вскрывать скрытые дефекты.
+Q А точка присутствия? | Можно продолжать без приглашённого.
+Q Кто подписывает? | По договору.
+S Как не выходить с экзамена до сбора работ.
+@lamellar-tearing
+tr
+U Levha kalınlık yönünde zayıftır. Büyük kaynak çekmesi o yönde çatlak açar.
+N Birleşimde kaynak hacmini küçültün.
+N Z sınıfını belirtin.
+N Ultrasonik kontrol yapın.
+H Büyük köşe kaynağını kalın levhaya zorlamak.
+O Muayene raporu levha döküm numarasıyla bağlanır.
+T Doğru detay ve malzeme büyük onarımı önler.
+Q Z kalite ne demek? | Kalınlık yönünde süneklik garantisi olan çelik.
+Q Gözle görülür mü? | Çoğu kez içtedir.
+S Kontrplağın katlarının ayrılması gibi.
+en
+U Plate is weak through thickness, and large weld shrinkage opens cracks there.
+N Reduce weld volume.
+N Specify the Z class.
+N Do ultrasonic checks.
+H Forcing a large fillet onto thick plate.
+O Tie reports to heat numbers.
+T Right detail and material avoid major repair.
+Q What is Z quality? | Steel with guaranteed through-thickness ductility.
+Q Visible? | Often internal.
+S Like plywood layers coming apart.
+de
+U Das Blech ist in Dickenrichtung schwach; die Schrumpfung reißt dort.
+N Nahtvolumen verringern.
+N Z-Klasse angeben.
+N Ultraschall prüfen.
+H Große Kehlnaht erzwingen.
+O Berichte zur Schmelze.
+T Richtiges Detail spart Reparatur.
+Q Z-Güte? | Garantierte Dickenzähigkeit.
+Q Sichtbar? | Meist innen.
+S Wie Sperrholz, das sich spaltet.
+fr
+U La tôle est faible en épaisseur ; le retrait l'ouvre.
+N Réduisez le volume soudé.
+N Précisez la classe Z.
+N Contrôlez aux ultrasons.
+H Forcer un gros cordon.
+O Rapports liés à la coulée.
+T Bon détail, pas de grosse reprise.
+Q Nuance Z ? | Ductilité garantie en épaisseur.
+Q Visible ? | Souvent interne.
+S Comme un contreplaqué qui se délamine.
+es
+U La chapa es débil en espesor; la retracción la abre.
+N Reduzca volumen de soldadura.
+N Indique clase Z.
+N Revise con ultrasonidos.
+H Forzar un gran cordón.
+O Informes ligados a la colada.
+T Buen detalle evita grandes reparaciones.
+Q ¿Calidad Z? | Ductilidad garantizada en espesor.
+Q ¿Se ve? | Suele ser interno.
+S Como capas de contrachapado que se separan.
+ar
+U اللوح ضعيف في اتجاه السماكة، فيفتح الانكماش الكبير شقوقًا.
+N قلل حجم اللحام.
+N حدد فئة Z.
+N افحص بالموجات فوق الصوتية.
+H فرض لحام زاوي كبير على لوح سميك.
+O يربط التقرير برقم الصبة.
+T التفصيل والمادة الصحيحان يمنعان إصلاحًا كبيرًا.
+Q ما جودة Z؟ | فولاذ مضمون اللدونة باتجاه السماكة.
+Q هل يرى؟ | غالبًا داخلي.
+S مثل انفصال طبقات الخشب المضغوط.
+ru
+U Лист слаб по толщине; большая усадка раскрывает трещины.
+N Уменьшайте объём шва.
+N Укажите класс Z.
+N Проверяйте УЗК.
+H Навязывать большой угловой шов.
+O Протоколы привязывайте к плавке.
+T Верный узел избавляет от ремонта.
+Q Что такое Z? | Гарантированная пластичность по толщине.
+Q Виден? | Часто внутри.
+S Как расслаивающаяся фанера.
+@shore-a
+tr
+U 0 yumuşak, 100 sert demektir. Teker ve tampon siparişinde değer yazılır; yaşlanınca sertlik değişir.
+N Sertliği ölçüm cihazıyla kontrol edin.
+N Partiden örnek alın.
+N Değişimi kayda geçin.
+H Daha sert her zaman daha uzun ömürlü sanmak.
+O Sipariş ve gelen ölçüm karşılaştırılır.
+T Doğru sertlik teker aşınması ve zemin hasarını azaltır.
+Q 90 Shore A nasıl? | Sert poliüretandır.
+Q Sıcaklık etkiler mi? | Evet, soğukta sertleşir.
+S Silginin yumuşağı ile serti arasındaki fark gibi.
+en
+U 0 is soft, 100 hard. Wheels and buffers are ordered with a value, which changes with age.
+N Check with a durometer.
+N Sample the batch.
+N Record changes.
+H Assuming harder always lasts longer.
+O Compare order and measured value.
+T Right hardness cuts wear and floor damage.
+Q What is 90 Shore A? | Firm polyurethane.
+Q Temperature? | Yes, stiffer in cold.
+S Like a soft eraser against a hard one.
+de
+U 0 weich, 100 hart. Räder und Puffer mit Wert bestellen; Alterung verändert ihn.
+N Mit Durometer prüfen.
+N Stichprobe je Los.
+N Änderungen notieren.
+H Härter hält nicht immer länger.
+O Bestellung mit Messung vergleichen.
+T Richtige Härte mindert Verschleiß.
+Q 90 Shore A? | Festes Polyurethan.
+Q Temperatur? | Kälte macht härter.
+S Wie weicher und harter Radiergummi.
+fr
+U 0 souple, 100 dur. Galets et butoirs se commandent avec une valeur qui évolue.
+N Contrôlez au duromètre.
+N Échantillonnez le lot.
+N Notez les variations.
+H Croire que plus dur dure plus.
+O Comparez commande et mesure.
+T Bonne dureté, moins d'usure.
+Q 90 Shore A ? | Polyuréthane ferme.
+Q Température ? | Le froid durcit.
+S Comme une gomme tendre et une dure.
+es
+U 0 blando, 100 duro. Ruedas y topes se piden con valor, que cambia con la edad.
+N Mida con durómetro.
+N Muestree el lote.
+N Anote cambios.
+H Creer que más duro dura más.
+O Compare pedido y medida.
+T La dureza correcta reduce desgaste.
+Q ¿90 Shore A? | Poliuretano firme.
+Q ¿Temperatura? | El frío endurece.
+S Como una goma blanda y otra dura.
+ar
+U 0 طري و100 قاس، وتطلب العجلات والمصدات بقيمة تتغير مع القدم.
+N قس بجهاز القساوة.
+N خذ عينة من الدفعة.
+N سجل التغير.
+H الظن أن الأقسى يدوم أكثر دائمًا.
+O يقارن المطلوب بالمقيس.
+T القساوة المناسبة تقلل الاهتراء.
+Q ما 90 Shore A؟ | بولي يوريثان متين.
+Q هل تؤثر الحرارة؟ | نعم، يقسو بالبرد.
+S مثل ممحاة طرية وأخرى قاسية.
+ru
+U 0 — мягко, 100 — твёрдо. Колёса и буферы заказывают с числом, оно меняется со старением.
+N Проверяйте дюрометром.
+N Берите пробу партии.
+N Фиксируйте изменения.
+H Думать, что твёрже всегда долговечнее.
+O Сверяйте заказ и замер.
+T Верная твёрдость снижает износ.
+Q 90 Shore A? | Плотный полиуретан.
+Q Температура? | На холоде твердеет.
+S Как мягкий и твёрдый ластик.
+@pitch
+tr
+U Konveyörde yükün altında en az 3 makara olacak şekilde hatve seçilir. Raf ayağında delik aralığı kiriş yerini belirler.
+N En kısa yükü esas alın.
+N Toleransı ölçü zinciriyle verin.
+N Montajdan önce mastarla kontrol edin.
+H Aralıkları tek tek toplayıp hatayı biriktirmek.
+O Ölçü resimde referanstan verilir.
+T Doğru hatve gereksiz makara ve motor maliyetini önler.
+Q Konveyörde kural? | Yük altında en az 3 makara.
+Q Zincirde hatve? | Bakla merkezleri arası.
+S Merdiven basamaklarının eşit aralığı gibi.
+en
+U On conveyors choose pitch so at least 3 rollers are under the load. On uprights the hole pitch sets beam levels.
+N Base it on the shortest load.
+N Dimension from a datum.
+N Check with a gauge before erection.
+H Adding spacings one by one so errors accumulate.
+O Dimension from a reference.
+T Right pitch avoids extra rollers and drives.
+Q Conveyor rule? | At least 3 rollers under the load.
+Q Chain pitch? | Between link centres.
+S Like equal stair steps.
+de
+U Beim Förderer so wählen, dass mindestens 3 Rollen unter dem Gut liegen. An Stützen bestimmt sie die Trägerhöhen.
+N Kürzestes Gut zugrunde legen.
+N Vom Bezug bemaßen.
+N Mit Lehre prüfen.
+H Maße aneinanderreihen und Fehler addieren.
+O Bezugsbemaßung.
+T Richtige Teilung spart Rollen.
+Q Regel? | 3 Rollen unter dem Gut.
+Q Kettenteilung? | Zwischen Gelenkmitten.
+S Wie gleiche Treppenstufen.
+fr
+U Au convoyeur, au moins 3 rouleaux sous la charge. Sur les montants, il fixe les niveaux.
+N Partez de la charge la plus courte.
+N Cotez depuis une référence.
+N Vérifiez au gabarit.
+H Cumuler les cotes.
+O Cotation de référence.
+T Bon pas, moins de rouleaux.
+Q Règle ? | 3 rouleaux sous la charge.
+Q Pas de chaîne ? | Entre axes des maillons.
+S Comme des marches égales.
+es
+U En transportadores, al menos 3 rodillos bajo la carga. En puntales fija los niveles.
+N Use la carga más corta.
+N Acote desde referencia.
+N Compruebe con plantilla.
+H Acumular cotas.
+O Cota de referencia.
+T El paso correcto ahorra rodillos.
+Q ¿Regla? | 3 rodillos bajo la carga.
+Q ¿Paso de cadena? | Entre centros de eslabón.
+S Como peldaños iguales.
+ar
+U في السير تختار بحيث تكون 3 بكرات على الأقل تحت الحمل، وفي العمود تحدد مستويات الكمرات.
+N اعتمد أقصر حمل.
+N قس من مرجع واحد.
+N تحقق بقالب قبل التركيب.
+H جمع المسافات واحدة واحدة فيتراكم الخطأ.
+O يعطى القياس من مرجع.
+T الخطوة الصحيحة توفر بكرات ومحركات.
+Q ما قاعدة السير؟ | 3 بكرات تحت الحمل.
+Q خطوة السلسلة؟ | بين مراكز الحلقات.
+S مثل تساوي درجات السلم.
+ru
+U На конвейере под грузом должно быть не менее 3 роликов. На стойках шаг задаёт уровни балок.
+N Ориентир — самый короткий груз.
+N Размеры от базы.
+N Проверяйте шаблоном.
+H Складывать размеры цепочкой.
+O Размер от базы.
+T Верный шаг экономит ролики.
+Q Правило? | 3 ролика под грузом.
+Q Шаг цепи? | Между осями звеньев.
+S Как равные ступени лестницы.

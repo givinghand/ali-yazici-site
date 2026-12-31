@@ -357,5 +357,8 @@
  "yangin": "Incendie en entrepôt: ESFR, Sprinklers à suppression précoce, VESDA, Détection par aspiration, NFPA 13, Norme de conception des sprinklers, FM Global, Fiches de prévention de l'assureur",
  "galvaniz": "Revêtement de zinc: HDG, Immersion dans le zinc fondu, Rouille blanche, Poudre blanche sur zinc neuf, Suintement acide, Tache d'acide sortant des jeux, Sablage léger, Avant peinture",
  "kaynak": "Qualité du soudage: DMOS, Recette écrite de la soudure, ISO 3834, Exigences de qualité en soudage, ZAT, Zone affectée thermiquement, CND, Contrôle non destructif",
- "bulon": "Assemblages acier et qualité: DTI, Rondelle indicatrice de précharge, Sans glissement, Assemblage qui ne doit pas glisser, Contreflèche, Courbure longitudinale d'un profil, 3.1, Certificat matière du fabricant"
+ "bulon": "Assemblages acier et qualité: DTI, Rondelle indicatrice de précharge, Sans glissement, Assemblage qui ne doit pas glisser, Contreflèche, Courbure longitudinale d'un profil, 3.1, Certificat matière du fabricant",
+ "soguk": "Termes du froid: Traçage chauffant, Câble contre le gel, Pont de glace, La glace relie des pièces, CVC, Chauffage, ventilation, climatisation, TR34, Guide de planéité des sols",
+ "davranis": "Comportement de structure et machine: TBDY 2018, Code sismique turc, Oscillation, Le mât bouge après l'arrêt, Marche en crabe, Le pont roule de travers, L10h, Durée de vie nominale",
+ "malzeme2": "Points de contrôle en fabrication: Point d'arrêt, Non franchi sans accord, Arrachement lamellaire, Déchirure en couches de tôle épaisse, Shore A, Échelle de dureté du caoutchouc, Pas, Entraxe de trous ou rouleaux"
 }

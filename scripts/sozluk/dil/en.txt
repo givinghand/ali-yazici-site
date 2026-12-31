@@ -317,3 +317,6 @@ yangin: ESFR ; Early suppression ceiling sprinklers ; VESDA ; Air sampling smoke
 galvaniz: HDG ; Dipping in molten zinc ; White rust ; White powder on new zinc ; Acid weeping ; Acid stain seeping from gaps ; Sweep blasting ; Light blast before paint ; Design vent holes ; Zinc coating
 kaynak: WPS ; Written recipe of the weld ; ISO 3834 ; Quality requirements for welding ; HAZ ; Heat-affected zone ; NDT ; Testing without destroying ; No unapproved weld settings ; Welding quality
 bulon: DTI ; Washer showing preload ; Slip-critical ; Joint that must not slip ; Camber ; Lengthwise bow of a section ; 3.1 ; Maker's material test certificate ; Certificate must match heat number ; Steel joints and quality
+soguk: Heat trace ; Cable that prevents freezing ; Ice bridging ; Ice joining parts together ; HVAC ; Heating, ventilation, air conditioning ; TR34 ; Floor flatness guide ; Solve cold details early ; Cold store terms
+davranis: TBDY 2018 ; Turkish seismic code ; Sway ; Mast swinging after stopping ; Skewing ; Bridge running crooked ; L10h ; Bearing rating life ; Vibration warns early ; Structure and machine behaviour
+malzeme2: Hold point ; Stop not passed without approval ; Lamellar tearing ; Layer tear in thick plate ; Shore A ; Rubber hardness scale ; Pitch ; Spacing of holes or rollers ; State the value on the drawing ; Fabrication checkpoints

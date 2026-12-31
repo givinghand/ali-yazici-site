@@ -357,5 +357,8 @@
  "yangin": "Incendio en almacén: ESFR, Rociadores de supresión temprana, VESDA, Detección por aspiración, NFPA 13, Norma de diseño de rociadores, FM Global, Fichas de prevención de la aseguradora",
  "galvaniz": "Recubrimiento de zinc: HDG, Inmersión en zinc fundido, Óxido blanco, Polvo blanco en zinc nuevo, Exudación ácida, Mancha de ácido desde rendijas, Chorreado ligero, Antes de pintar",
  "kaynak": "Calidad de soldadura: WPS, Receta escrita de la soldadura, ISO 3834, Requisitos de calidad del soldeo, ZAT, Zona afectada por el calor, END, Ensayo sin destruir",
- "bulon": "Uniones de acero y calidad: DTI, Arandela que indica pretensado, Sin deslizamiento, Unión que no debe resbalar, Contraflecha, Curvatura longitudinal del perfil, 3.1, Certificado de material del fabricante"
+ "bulon": "Uniones de acero y calidad: DTI, Arandela que indica pretensado, Sin deslizamiento, Unión que no debe resbalar, Contraflecha, Curvatura longitudinal del perfil, 3.1, Certificado de material del fabricante",
+ "soguk": "Términos de cámara fría: Traza calefactora, Cable contra la congelación, Puente de hielo, El hielo une piezas, HVAC, Calefacción, ventilación y aire, TR34, Guía de planitud de soleras",
+ "davranis": "Comportamiento de estructura y máquina: TBDY 2018, Código sísmico turco, Balanceo, El mástil oscila al parar, Marcha cruzada, El puente avanza torcido, L10h, Vida nominal del rodamiento",
+ "malzeme2": "Puntos de control en fabricación: Punto de parada, No se pasa sin aprobación, Desgarro laminar, Rotura en capas de chapa gruesa, Shore A, Escala de dureza del caucho, Paso, Separación de agujeros o rodillos"
 }

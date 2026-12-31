@@ -44,6 +44,8 @@ tags: [AS/RS, управление проектом, пусконаладка, �
 
 Срок для своего случая проверьте в [калькуляторе ASRS](/ru/tools/asrs-turnkey). Типы систем — в [этом обзоре](/ru/posts/automated-warehouse-types).
 
+Этапы подробно: [производство и качество](/ru/posts/automated-warehouse-manufacturing), [монтаж](/ru/posts/automated-warehouse-site-erection), [обслуживание и модернизация](/ru/posts/automated-warehouse-maintenance).
+
 ## Частые вопросы
 
 **Что такое FAT, SAT и OAT?**

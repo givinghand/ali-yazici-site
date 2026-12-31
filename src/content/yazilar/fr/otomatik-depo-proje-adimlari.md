@@ -44,6 +44,8 @@ De l'étude à la réception d'exploitation, comptez 14–24 mois : conception e
 
 Testez la durée de votre cas dans l'[outil de coût ASRS](/fr/tools/asrs-turnkey). Les types de systèmes sont dans [ce guide](/fr/posts/automated-warehouse-types).
 
+Les étapes en détail: [fabrication et qualité](/fr/posts/automated-warehouse-manufacturing), [montage](/fr/posts/automated-warehouse-site-erection), [maintenance et modernisation](/fr/posts/automated-warehouse-maintenance).
+
 ## Questions fréquentes
 
 **Que sont FAT, SAT et OAT ?**

@@ -668,3 +668,12 @@ y:otomatik-depo-proje-arsivi|P|Tomar el módulo estándar de una planta parecida
 y:otomatik-depo-kisaltmalari|T|Ponga la lista de siglas al inicio del pliego y no use 2 nombres para un concepto.
 y:otomatik-depo-kisaltmalari|O|Pida en tabla quién asume WMS, WCS y PLC.
 y:otomatik-depo-kisaltmalari|P|Capas de software claras evitan pagar dos veces.
+y:otomatik-depo-imalati|T|Pida montaje de prueba del primer kit: el error se ve en 1 módulo, no en 100.
+y:otomatik-depo-imalati|O|Cuadre cada semana los envíos con el plan de montaje a 2 semanas.
+y:otomatik-depo-imalati|P|Cargar en orden de montaje reduce manipulación y espera de grúa.
+y:otomatik-depo-santiye-montaji|T|Controle el carril con 3 mediciones: losa, placa base y carril.
+y:otomatik-depo-santiye-montaji|O|Cierre el mismo día el desplome y el par de cada módulo.
+y:otomatik-depo-santiye-montaji|P|Montar por zonas y empezar máquinas en las terminadas acorta el plazo.
+y:otomatik-depo-bakimi|T|Guarde como referencia los valores de puesta en marcha de carril, rueda y vibración.
+y:otomatik-depo-bakimi|O|Separe en el contrato tiempo de respuesta y de reparación.
+y:otomatik-depo-bakimi|P|Renovar variadores y control en vez de desmontar conserva el acero.

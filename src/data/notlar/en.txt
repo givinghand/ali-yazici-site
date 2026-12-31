@@ -668,3 +668,12 @@ y:otomatik-depo-proje-arsivi|P|Taking the standard module of a similar site lowe
 y:otomatik-depo-kisaltmalari|T|Put an abbreviation list at the start of the specification and do not use 2 names for one concept.
 y:otomatik-depo-kisaltmalari|O|Have bidders state in a table who owns WMS, WCS and PLC scope.
 y:otomatik-depo-kisaltmalari|P|Clear software layers stop the same work being priced twice.
+y:otomatik-depo-imalati|T|Ask for a trial assembly of the first kit; a hole mismatch is caught on 1 module, not on 100.
+y:otomatik-depo-imalati|O|Match the shipping plan to the site’s 2-week erection look-ahead every week.
+y:otomatik-depo-imalati|P|Loading in erection order cuts double handling and crane waiting.
+y:otomatik-depo-santiye-montaji|T|Check the rail line with 3 separate surveys: slab, base plate and rail.
+y:otomatik-depo-santiye-montaji|O|Close plumb and torque records for each module on the same day.
+y:otomatik-depo-santiye-montaji|P|Splitting erection into zones and starting cranes in finished zones shortens the programme.
+y:otomatik-depo-bakimi|T|Keep commissioning values of rail, wheel and vibration as the reference for drift.
+y:otomatik-depo-bakimi|O|State response time and repair time separately in the service contract.
+y:otomatik-depo-bakimi|P|Renewing drives and controls instead of dismantling keeps the steel in place.

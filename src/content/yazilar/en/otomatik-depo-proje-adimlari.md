@@ -44,6 +44,8 @@ Discovery to operational acceptance typically takes 14–24 months: design and p
 
 Try the duration for your own case in the [ASRS cost tool](/en/tools/asrs-turnkey). System types are in [this guide](/en/posts/automated-warehouse-types).
 
+The stages in detail: [manufacturing and quality](/en/posts/automated-warehouse-manufacturing), [site erection](/en/posts/automated-warehouse-site-erection), [maintenance and modernisation](/en/posts/automated-warehouse-maintenance).
+
 ## Frequently asked questions
 
 **What are FAT, SAT and OAT?**

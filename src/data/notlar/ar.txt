@@ -668,3 +668,12 @@ y:otomatik-depo-proje-arsivi|P|أخذ الوحدة القياسية لمنشأة
 y:otomatik-depo-kisaltmalari|T|ضع قائمة الاختصارات في أول المواصفات ولا تستعمل اسمين لمفهوم واحد.
 y:otomatik-depo-kisaltmalari|O|اطلب في العروض جدولًا يبين من يتولى WMS وWCS وPLC.
 y:otomatik-depo-kisaltmalari|P|وضوح طبقات البرمجيات يمنع تسعير العمل نفسه مرتين.
+y:otomatik-depo-imalati|T|اطلب تركيبًا تجريبيًا للطقم الأول ليظهر خطأ الثقوب في وحدة واحدة لا في 100.
+y:otomatik-depo-imalati|O|طابق خطة الشحن أسبوعيًا مع برنامج التركيب لأسبوعين.
+y:otomatik-depo-imalati|P|التحميل بترتيب التركيب يقلل المناولة المزدوجة وانتظار الرافعة.
+y:otomatik-depo-santiye-montaji|T|افحص خط السكة بثلاثة قياسات منفصلة: البلاطة وصفيحة القاعدة والسكة.
+y:otomatik-depo-santiye-montaji|O|أغلق سجل الشاقول والشد لكل وحدة في اليوم نفسه.
+y:otomatik-depo-santiye-montaji|P|تقسيم التركيب إلى مناطق وبدء الرافعات في المنتهية يقصر المدة.
+y:otomatik-depo-bakimi|T|احتفظ بقيم السكة والعجلة والاهتزاز عند التشغيل مرجعًا للانحراف.
+y:otomatik-depo-bakimi|O|افصل في عقد الصيانة بين زمن الاستجابة وزمن الإصلاح.
+y:otomatik-depo-bakimi|P|تجديد المشغلات والتحكم بدل الفك يبقي الفولاذ مكانه.

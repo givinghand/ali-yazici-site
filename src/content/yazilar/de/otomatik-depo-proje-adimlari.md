@@ -44,6 +44,8 @@ Von der Aufnahme bis zur Betriebsabnahme vergehen typisch 14–24 Monate: Planun
 
 Die Dauer für Ihren Fall zeigt das [ASRS-Kostenwerkzeug](/de/tools/asrs-turnkey). Systemtypen in [diesem Überblick](/de/posts/automated-warehouse-types).
 
+Die Phasen im Detail: [Fertigung und Qualität](/de/posts/automated-warehouse-manufacturing), [Montage](/de/posts/automated-warehouse-site-erection), [Wartung und Modernisierung](/de/posts/automated-warehouse-maintenance).
+
 ## Häufige Fragen
 
 **Was sind FAT, SAT und OAT?**

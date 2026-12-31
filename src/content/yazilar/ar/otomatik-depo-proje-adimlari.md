@@ -44,6 +44,8 @@ tags: [AS/RS, إدارة المشاريع, التشغيل, التركيب, FAT S
 
 جرّب المدة لحالتك في [أداة تكلفة ASRS](/ar/tools/asrs-turnkey)، وأنواع الأنظمة في [هذا الدليل](/ar/posts/automated-warehouse-types).
 
+المراحل بالتفصيل: [التصنيع والجودة](/ar/posts/automated-warehouse-manufacturing), [التركيب](/ar/posts/automated-warehouse-site-erection), [الصيانة والتحديث](/ar/posts/automated-warehouse-maintenance).
+
 ## أسئلة شائعة
 
 **ما FAT وSAT وOAT؟**

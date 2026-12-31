@@ -44,6 +44,8 @@ Del estudio a la recepción operativa suelen pasar 14–24 meses: diseño y lice
 
 Pruebe el plazo de su caso en la [herramienta de coste ASRS](/es/tools/asrs-turnkey). Los tipos de sistema están en [esta guía](/es/posts/automated-warehouse-types).
 
+Las fases en detalle: [fabricación y calidad](/es/posts/automated-warehouse-manufacturing), [montaje](/es/posts/automated-warehouse-site-erection), [mantenimiento y modernización](/es/posts/automated-warehouse-maintenance).
+
 ## Preguntas frecuentes
 
 **¿Qué son FAT, SAT y OAT?**

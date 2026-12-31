@@ -44,6 +44,8 @@ Keşiften işletme kabulüne tipik süre 14–24 aydır: tasarım ve ruhsat 3–
 
 Süreyi kendi projeniz için [ASRS maliyet aracında](/araclar/asrs-anahtar-teslim) deneyebilirsiniz. Sistem tipleri [bu rehberde](/yazilar/akilli-depo-sistemleri-tipleri).
 
+Aşamaların ayrıntısı: [imalat ve kalite](/yazilar/otomatik-depo-imalati), [şantiye montajı](/yazilar/otomatik-depo-santiye-montaji), [bakım ve modernizasyon](/yazilar/otomatik-depo-bakimi).
+
 ## Sık sorulan sorular
 
 **FAT, SAT ve OAT nedir?**

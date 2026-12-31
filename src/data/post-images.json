@@ -1424,5 +1424,62 @@
    "tr": "İstif makinesinin üst kılavuz rayı",
    "en": "Top guide rail of a stacker crane"
   }
+ ],
+ "otomatik-depo-imalati": [
+  {
+   "f": "otomatik-depo-roll-form-hatti",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Raf profili büken roll form hattı",
+    "en": "Roll forming line shaping rack profiles",
+    "de": "Rollformanlage für Regalprofile",
+    "fr": "Ligne de profilage des montants",
+    "es": "Línea de perfilado de puntales",
+    "ar": "خط تشكيل مقاطع الرفوف",
+    "ru": "Линия профилирования стоек"
+   },
+   "sabit": true,
+   "tr": "Raf profili büken roll form hattı",
+   "en": "Roll forming line shaping rack profiles"
+  }
+ ],
+ "otomatik-depo-santiye-montaji": [
+  {
+   "f": "giydirme-depo-cephe-montaji",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Raf taşıyıcılı deponun cephe montajı",
+    "en": "Cladding of a rack-supported warehouse",
+    "de": "Fassadenmontage am regalgetragenen Lager",
+    "fr": "Bardage d'un entrepôt autoporté",
+    "es": "Fachada de un almacén autoportante",
+    "ar": "تركيب واجهة مستودع محمول على الرفوف",
+    "ru": "Монтаж облицовки стеллажного склада"
+   },
+   "sabit": true,
+   "tr": "Raf taşıyıcılı deponun cephe montajı",
+   "en": "Cladding of a rack-supported warehouse"
+  }
+ ],
+ "otomatik-depo-bakimi": [
+  {
+   "f": "bakim-atolyesi-yedek-parca",
+   "w": 820,
+   "h": 613,
+   "alt": {
+    "tr": "Yedek parça rafları ve tezgâhı olan bakım atölyesi",
+    "en": "Maintenance workshop with spare part shelves",
+    "de": "Instandhaltungswerkstatt mit Ersatzteilregalen",
+    "fr": "Atelier avec étagères de pièces",
+    "es": "Taller con estantes de repuestos",
+    "ar": "ورشة صيانة برفوف قطع الغيار",
+    "ru": "Ремонтная мастерская со стеллажами запчастей"
+   },
+   "sabit": true,
+   "tr": "Yedek parça rafları ve tezgâhı olan bakım atölyesi",
+   "en": "Maintenance workshop with spare part shelves"
+  }
  ]
 }

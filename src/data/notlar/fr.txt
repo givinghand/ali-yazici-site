@@ -668,3 +668,12 @@ y:otomatik-depo-proje-arsivi|P|Reprendre le module standard d'un site proche ré
 y:otomatik-depo-kisaltmalari|T|Placez une liste de sigles en tête du cahier des charges, sans 2 noms pour une notion.
 y:otomatik-depo-kisaltmalari|O|Faites préciser en tableau qui porte WMS, WCS et automate.
 y:otomatik-depo-kisaltmalari|P|Des couches logicielles claires évitent de payer deux fois.
+y:otomatik-depo-imalati|T|Exigez un montage à blanc du premier kit : l'erreur se voit sur 1 module, pas sur 100.
+y:otomatik-depo-imalati|O|Recalez chaque semaine les expéditions sur le planning de montage à 2 semaines.
+y:otomatik-depo-imalati|P|Charger dans l'ordre de montage évite les reprises et l'attente de grue.
+y:otomatik-depo-santiye-montaji|T|Contrôlez la ligne de rail par 3 relevés : radier, platine, rail.
+y:otomatik-depo-santiye-montaji|O|Clôturez le jour même aplomb et couples de chaque module.
+y:otomatik-depo-santiye-montaji|P|Monter par zones et démarrer les machines dans les zones finies raccourcit le délai.
+y:otomatik-depo-bakimi|T|Conservez les valeurs de mise en service du rail, des galets et vibrations.
+y:otomatik-depo-bakimi|O|Séparez délai d'intervention et délai de réparation au contrat.
+y:otomatik-depo-bakimi|P|Renouveler variateurs et commande plutôt que démonter garde l'acier en place.

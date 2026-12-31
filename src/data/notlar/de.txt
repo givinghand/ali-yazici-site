@@ -668,3 +668,12 @@ y:otomatik-depo-proje-arsivi|P|Das Standardmodul einer ähnlichen Anlage senkt S
 y:otomatik-depo-kisaltmalari|T|Ein Abkürzungsverzeichnis an den Anfang des Lastenhefts stellen; nicht 2 Namen für einen Begriff.
 y:otomatik-depo-kisaltmalari|O|Im Angebot tabellarisch angeben lassen, wer WMS, WCS und SPS liefert.
 y:otomatik-depo-kisaltmalari|P|Klare Softwareebenen verhindern doppelte Bepreisung.
+y:otomatik-depo-imalati|T|Probemontage des ersten Satzes verlangen; Lochfehler fallen an 1 Modul auf, nicht an 100.
+y:otomatik-depo-imalati|O|Versandplan wöchentlich mit der 2-Wochen-Montagevorschau abgleichen.
+y:otomatik-depo-imalati|P|Laden in Montagefolge spart Umschlag und Kranwartezeit.
+y:otomatik-depo-santiye-montaji|T|Die Schienenachse mit 3 getrennten Aufmaßen prüfen: Platte, Fußplatte, Schiene.
+y:otomatik-depo-santiye-montaji|O|Lot- und Drehmomentprotokoll je Modul am selben Tag schließen.
+y:otomatik-depo-santiye-montaji|P|Zonenweise montieren und Geräte in fertigen Zonen beginnen verkürzt die Bauzeit.
+y:otomatik-depo-bakimi|T|Inbetriebnahmewerte von Schiene, Rad und Schwingung als Referenz aufbewahren.
+y:otomatik-depo-bakimi|O|Reaktions- und Reparaturzeit im Wartungsvertrag getrennt nennen.
+y:otomatik-depo-bakimi|P|Antriebe und Steuerung erneuern statt abbauen erhält den Stahlbau.

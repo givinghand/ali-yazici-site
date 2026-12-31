@@ -347,5 +347,7 @@
  "tco": "Kostenbegriffe: CAPEX, Anfangsinvestition, OPEX, Jährliche Betriebskosten, TCO, Kosten über die Lebensdauer, ROI, Kapitalrendite",
  "sku": "Bestandskennungen: SKU, Artikelnummer im Bestand, Charge, Gleiche Fertigungsmenge, SSCC, Nummer einer Palette oder eines Kartons, ASN, Lieferavis",
  "abc-xyz": "Bestandsklassen: ABC, Klasse nach Umschlaghäufigkeit, XYZ, Klasse nach Bedarfsstetigkeit, FEFO, Frühestes Verfallsdatum zuerst, AX, Schnell und stetig: Fach nahe Ausgabe",
- "gtp": "Kommissionierung: GTP, Ware kommt zum Kommissionierer, Pick-to-Light, Licht zeigt das Entnahmefach, Put-to-Light, Licht zeigt die Zielkiste, Batch, Mehrere Aufträge zusammen"
+ "gtp": "Kommissionierung: GTP, Ware kommt zum Kommissionierer, Pick-to-Light, Licht zeigt das Entnahmefach, Put-to-Light, Licht zeigt die Zielkiste, Batch, Mehrere Aufträge zusammen",
+ "rgv": "Palettenfahrzeuge: RGV, Verschiebewagen auf Schiene, STV, Ringfahrzeug für viele Stationen, LGV, Lasergeführtes fahrerloses Fahrzeug, VNA, Schmalgangstapler",
+ "vlm": "Vertikal- und Sortiertechnik: VLM, Vertikallift mit Tablaren, VRC, Lastenaufzug zwischen Etagen, Sorter, Anlage, die Pakete nach Ziel trennt, MHE, Oberbegriff für Fördertechnik"
 }

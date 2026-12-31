@@ -356,3 +356,5 @@ tco: capex opex tco roi
 sku: sku lot-numarasi sscc asn
 abc-xyz: abc-analizi xyz-analizi fefo
 gtp: goods-to-person pick-to-light put-to-light batch-picking
+rgv: rgv stv lgv vna
+vlm: vrc crossbelt-sorter mhe

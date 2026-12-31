@@ -1,0 +1,546 @@
+@rgv
+tr
+U RGV konveyör yerine geçerek koridor ağızlarını besler. Rota sabittir, konum barkod ya da lazerle okunur.
+N Araç sayısını yoğun saate göre seçin.
+N Geçiş noktalarını çitle kapatın.
+N Enerji rayını toza karşı koruyun.
+H Tek araçla tüm hattı durma riskine açmak.
+O Fren mesafesi devreye almada ölçülür.
+T Uzun düz akışta konveyörden az ekipman ister.
+Q AGV’den farkı? | RGV raya bağlıdır.
+Q Ne zaman seçilir? | Uzun ve doğrusal palet akışında.
+S Tramvay gibi: yolu belli, hızlı ama raydan çıkamaz.
+en
+U It replaces long conveyors to feed aisle ends. The route is fixed; position is read by barcode or laser.
+N Size the fleet for peak hour.
+N Fence crossing points.
+N Protect the power rail from dust.
+H One car that stops the whole line.
+O Braking distance is measured at commissioning.
+T On long straight flows it needs less equipment than conveyors.
+Q Difference from AGV? | An RGV is bound to the rail.
+Q When chosen? | Long straight pallet flows.
+S Like a tram: fast on a known path but cannot leave the rails.
+de
+U Es ersetzt lange Förderer an den Gassenenden. Der Weg ist fest, die Position liest Barcode oder Laser.
+N Flotte nach Spitzenstunde auslegen.
+N Querungen einzäunen.
+N Stromschiene vor Staub schützen.
+H Ein Wagen, der alles lahmlegt.
+O Bremsweg bei Inbetriebnahme messen.
+T Bei langen Geraden weniger Technik als Förderer.
+Q Unterschied zum AGV? | RGV ist schienengebunden.
+Q Wann gewählt? | Lange gerade Palettenströme.
+S Wie die Straßenbahn: schnell auf festem Weg, aber nicht neben die Schiene.
+fr
+U Il remplace de longs convoyeurs en bout d'allées. Trajet fixe, position lue par code ou laser.
+N Dimensionnez pour l'heure de pointe.
+N Clôturez les passages.
+N Protégez le rail électrique.
+H Un seul chariot qui arrête tout.
+O La distance de freinage se mesure à la mise en service.
+T Sur de longues lignes droites, moins de matériel.
+Q Différence avec l'AGV ? | Le RGV est lié au rail.
+Q Quand ? | Flux de palettes longs et droits.
+S Comme un tramway : rapide sur sa voie, incapable d'en sortir.
+es
+U Sustituye transportadores largos en las cabeceras. Ruta fija; la posición se lee por código o láser.
+N Flota según hora punta.
+N Valle los cruces.
+N Proteja el carril eléctrico.
+H Un solo carro que para todo.
+O La frenada se mide en la puesta en marcha.
+T En rectas largas pide menos equipo.
+Q ¿Diferencia con AGV? | El RGV depende del carril.
+Q ¿Cuándo? | Flujos rectos y largos de palés.
+S Como un tranvía: rápido por su vía, no puede salirse.
+ar
+U تحل محل السيور الطويلة عند رؤوس الممرات، ومسارها ثابت ويقرأ موقعها بالباركود أو الليزر.
+N حدد العدد حسب ساعة الذروة.
+N سيج نقاط العبور.
+N احم قضيب الطاقة من الغبار.
+H عربة واحدة توقف الخط كله.
+O تقاس مسافة الفرملة عند التشغيل.
+T في المسارات المستقيمة الطويلة تحتاج معدات أقل.
+Q ما الفرق عن AGV؟ | مقيدة بالسكة.
+Q متى تختار؟ | تدفق طبليات طويل ومستقيم.
+S مثل الترام: سريع على طريقه ولا يخرج عن سكته.
+ru
+U Заменяет длинные конвейеры у торцов проходов. Маршрут постоянный, позиция читается штрихкодом или лазером.
+N Число тележек — по пиковому часу.
+N Оградите переходы.
+N Берегите шинопровод от пыли.
+H Одна тележка, останавливающая всё.
+O Тормозной путь измеряют при пуске.
+T На длинной прямой нужно меньше оборудования.
+Q Отличие от AGV? | Привязана к рельсу.
+Q Когда выбирают? | Длинные прямые потоки паллет.
+S Как трамвай: быстр на своём пути, но с рельсов не сойдёт.
+@stv
+tr
+U Araçlar aynı yönde döner, boşta olan yükü alır. İstasyon sayısı arttıkça konveyöre göre esneklik sağlar.
+N Araçlar arası mesafeyi yazılımda sınırlayın.
+N İstasyon önlerine tampon koyun.
+N Ray eklerini düzenli kontrol edin.
+H Arızalı aracı hatta bırakacak tasarım.
+O Trafik kuralları WCS’de tanımlanır.
+T Araç ekleyerek kapasite artışı ilk yatırımı aşamalara böler.
+Q RGV ile farkı? | STV döngüde çok araçla çalışır.
+Q Tek araç bozulursa? | Bakım kolundan çıkarılır.
+S Lunaparktaki vagonlar gibi aynı rayda sırayla döner.
+en
+U Cars run one way and the free one takes the load. With many stations it is more flexible than conveyors.
+N Limit car spacing in software.
+N Buffer in front of stations.
+N Check rail joints regularly.
+H A design where a failed car stays on the loop.
+O Traffic rules live in the WCS.
+T Adding cars later spreads investment.
+Q Difference from RGV? | STV runs many cars in a loop.
+Q If one fails? | It goes to the service spur.
+S Like ride cars circling on one track.
+de
+U Sie fahren in einer Richtung, das freie übernimmt. Bei vielen Stationen flexibler als Förderer.
+N Abstände in der Software begrenzen.
+N Puffer vor Stationen.
+N Schienenstöße prüfen.
+H Defektes Fahrzeug bleibt im Ring.
+O Verkehrsregeln im WCS.
+T Fahrzeuge später ergänzen verteilt die Investition.
+Q Unterschied zum RGV? | Viele Wagen im Ring.
+Q Fällt einer aus? | Er geht aufs Wartungsgleis.
+S Wie Wagen, die auf einer Kirmesbahn im Kreis fahren.
+fr
+U Ils tournent dans un sens, le libre prend la charge. Plus souple qu'un convoyeur à nombreux postes.
+N Limitez l'écart dans le logiciel.
+N Tampon devant les postes.
+N Contrôlez les joints.
+H Un chariot en panne resté sur la boucle.
+O Les règles de trafic sont dans le WCS.
+T Ajouter des chariots étale l'investissement.
+Q Différence avec RGV ? | Plusieurs véhicules en boucle.
+Q Une panne ? | Il sort sur la voie de garage.
+S Comme les wagonnets d'un manège sur la même voie.
+es
+U Giran en un sentido y el libre toma la carga. Con muchas estaciones es más flexible que un transportador.
+N Limite la separación por software.
+N Colas ante las estaciones.
+N Revise las juntas.
+H Un carro averiado que queda en el bucle.
+O Las reglas de tráfico están en el WCS.
+T Añadir carros reparte la inversión.
+Q ¿Diferencia con RGV? | Muchos carros en bucle.
+Q ¿Si uno falla? | Sale al desvío.
+S Como vagonetas de feria en la misma vía.
+ar
+U تدور باتجاه واحد وتأخذ الفارغة الحمل، وهي أمرن من السير مع كثرة المحطات.
+N حدد المسافة بين العربات برمجيًا.
+N ضع طوابير أمام المحطات.
+N افحص وصلات السكة.
+H بقاء العربة المعطلة على المسار.
+O قواعد المرور في WCS.
+T إضافة العربات لاحقًا توزع الاستثمار.
+Q ما الفرق عن RGV؟ | عدة عربات في حلقة.
+Q إذا تعطلت واحدة؟ | تخرج إلى تفرع الصيانة.
+S مثل عربات الملاهي تدور على سكة واحدة.
+ru
+U Едут в одну сторону, свободная берёт груз. При многих станциях гибче конвейера.
+N Ограничьте дистанцию в ПО.
+N Буфер перед станциями.
+N Проверяйте стыки.
+H Отказавшая тележка остаётся в кольце.
+O Правила движения — в WCS.
+T Добавление тележек растягивает вложения.
+Q Отличие от RGV? | Много тележек в кольце.
+Q Одна сломалась? | Уходит в тупик.
+S Как вагончики аттракциона на одном пути.
+@lgv
+tr
+U LGV döner tarayıcıyla en az 3 yansıtıcıdan konum hesaplar. Zemine bant ya da kablo gerektirmez, rota yazılımdan değişir.
+N Zemin düzgünlüğünü ölçtürün.
+N Şarj yerini akışa yakın koyun.
+N Yaya geçişlerini işaretleyin.
+H Rotayı insan trafiğiyle çakıştırmak.
+O Emniyet tarayıcısı her vardiya kontrol edilir.
+T Sabit ray yatırımı olmadan akış değiştirilebilir.
+Q AGV ile aynı mı? | LGV, AGV’nin lazerle yön bulan türüdür.
+Q Forklift yerine geçer mi? | Tekrarlı taşımalarda evet.
+S Denizcinin fenerlere bakıp yerini bulması gibi.
+en
+U A rotating scanner fixes position from at least 3 reflectors. No tape or wire in the floor; routes change in software.
+N Survey floor flatness.
+N Put chargers near the flow.
+N Mark pedestrian crossings.
+H Crossing routes with foot traffic.
+O Check the safety scanner every shift.
+T Flows change without fixed rail cost.
+Q Same as AGV? | It is the laser-navigating kind of AGV.
+Q Replaces forklifts? | For repetitive moves, yes.
+S Like a sailor fixing position by lighthouses.
+de
+U Ein drehender Scanner bestimmt aus mindestens 3 Reflektoren die Position. Keine Leitlinie im Boden, Routen per Software.
+N Ebenheit messen lassen.
+N Ladeplatz nahe am Fluss.
+N Fußgängerquerungen markieren.
+H Routen mit Fußverkehr kreuzen.
+O Sicherheitsscanner je Schicht prüfen.
+T Flüsse ohne Schienenkosten änderbar.
+Q Dasselbe wie AGV? | Die lasernavigierte Art.
+Q Ersetzt Stapler? | Bei wiederkehrenden Fahrten ja.
+S Wie ein Seemann, der sich an Leuchttürmen orientiert.
+fr
+U Un scanner tournant calcule la position avec au moins 3 réflecteurs. Rien au sol, trajets modifiables au logiciel.
+N Contrôlez la planéité.
+N Chargeurs près du flux.
+N Marquez les traversées.
+H Croiser les trajets avec les piétons.
+O Scanner de sécurité vérifié à chaque poste.
+T Changer les flux sans rail fixe.
+Q Est-ce un AGV ? | La variante à navigation laser.
+Q Remplace le chariot ? | Pour les trajets répétés, oui.
+S Comme un marin qui se repère aux phares.
+es
+U Un escáner giratorio calcula la posición con 3 reflectores o más. Sin cinta ni cable; rutas por software.
+N Mida la planitud.
+N Cargadores junto al flujo.
+N Marque cruces peatonales.
+H Cruzar rutas con peatones.
+O Escáner de seguridad revisado cada turno.
+T Cambiar flujos sin coste de carril.
+Q ¿Es un AGV? | El tipo con navegación láser.
+Q ¿Sustituye carretillas? | En movimientos repetidos, sí.
+S Como el marino que se orienta por faros.
+ar
+U يحسب ماسح دوار الموقع من 3 عواكس على الأقل، دون شريط أو سلك في الأرض.
+N قس استواء الأرضية.
+N ضع الشحن قرب التدفق.
+N علم معابر المشاة.
+H تقاطع المسار مع حركة الناس.
+O يفحص ماسح الأمان كل وردية.
+T تغيير المسارات دون كلفة سكة ثابتة.
+Q هل هي AGV؟ | نوع AGV الملاح بالليزر.
+Q هل تغني عن الرافعة؟ | في النقلات المتكررة نعم.
+S مثل بحار يحدد موقعه بالمنارات.
+ru
+U Вращающийся сканер вычисляет место минимум по 3 отражателям. Ни ленты, ни провода в полу; маршруты меняют в ПО.
+N Замерьте ровность пола.
+N Зарядки у потока.
+N Обозначьте переходы.
+H Пересекать маршрут с пешеходами.
+O Сканер безопасности проверяют каждую смену.
+T Потоки меняются без затрат на рельсы.
+Q Это AGV? | Его лазерный вид.
+Q Заменяет погрузчик? | На повторяющихся перевозках да.
+S Как моряк, что определяет место по маякам.
+@vna
+tr
+U VNA aracı koridorda kılavuz ray ya da telle yönlenir, çatalı yana döner. Aynı alana daha çok palet sığar.
+N Zemin sınıfını sözleşmeye yazın.
+N Koridora yaya girişini kesin.
+N Koridor başında transfer alanı bırakın.
+H Normal depo zeminine VNA aracı koymak.
+O Yük ve araç ölçüsü yerleşimle birlikte onaylanır.
+T Alan kazancı yeni bina ihtiyacını geciktirir.
+Q AS/RS ile farkı? | VNA aracında operatör olabilir ve koridor değiştirir.
+Q Ne kadar yüksek? | Genelde 14–17 metreye kadar.
+S Dar sokakta özel küçük araçla dolaşmak gibi.
+en
+U The truck is guided by rail or wire and turns its forks sideways. More pallets fit in the same area.
+N Write the floor class into the contract.
+N Keep pedestrians out of the aisle.
+N Leave a transfer area at aisle ends.
+H Putting VNA trucks on an ordinary floor.
+O Truck and load sizes are approved with the layout.
+T Space saved delays the need for a new building.
+Q Difference from AS/RS? | A VNA truck may carry an operator and change aisles.
+Q How high? | Often up to 14–17 metres.
+S Like driving a special small car in a narrow lane.
+de
+U Das Fahrzeug wird durch Schiene oder Draht geführt und schwenkt die Gabel. Mehr Paletten auf gleicher Fläche.
+N Bodenklasse vertraglich festlegen.
+N Fußgänger aus dem Gang halten.
+N Übergabefläche am Gangende.
+H Normalen Hallenboden verwenden.
+O Fahrzeug- und Lastmaße mit dem Layout freigeben.
+T Flächengewinn verschiebt den Neubau.
+Q Unterschied zum AKL/HRL? | VNA kann bemannt sein und die Gasse wechseln.
+Q Wie hoch? | Oft bis 14–17 m.
+S Wie mit einem kleinen Spezialauto durch eine enge Gasse.
+fr
+U Le chariot est guidé par rail ou filoguidage et tourne ses fourches. Plus de palettes sur la même surface.
+N Classe de dallage au contrat.
+N Piétons exclus de l'allée.
+N Zone de transfert en bout.
+H Utiliser un dallage ordinaire.
+O Cotes engin et charge validées avec le plan.
+T Le gain de surface retarde une extension.
+Q Différence avec l'AS/RS ? | Le chariot VNA peut être conduit et changer d'allée.
+Q Quelle hauteur ? | Souvent 14 à 17 m.
+S Comme circuler en petite voiture dans une ruelle.
+es
+U La carretilla se guía por carril o hilo y gira las horquillas. Caben más palés.
+N Clase de solera en contrato.
+N Sin peatones en el pasillo.
+N Zona de transferencia en cabecera.
+H Usar una solera corriente.
+O Medidas de máquina y carga aprobadas con el plano.
+T El espacio ganado aplaza una nave nueva.
+Q ¿Diferencia con AS/RS? | La VNA puede llevar operario y cambiar de pasillo.
+Q ¿Altura? | A menudo hasta 14–17 m.
+S Como circular en un coche pequeño por un callejón.
+ar
+U توجه المركبة بسكة أو سلك وتدير شوكتها جانبًا، فتتسع المساحة لطبليات أكثر.
+N اكتب فئة الأرضية في العقد.
+N امنع المشاة من الممر.
+N اترك منطقة تبديل عند رأس الممر.
+H استعمال أرضية مستودع عادية.
+O تعتمد قياسات المركبة والحمل مع المخطط.
+T توفير المساحة يؤجل الحاجة لمبنى جديد.
+Q ما الفرق عن AS/RS؟ | قد يقودها عامل وتغير الممر.
+Q ما الارتفاع؟ | غالبًا حتى 14–17 مترًا.
+S مثل قيادة سيارة صغيرة خاصة في زقاق.
+ru
+U Машину направляет рельс или провод, вилы поворачиваются вбок. На той же площади больше паллет.
+N Класс пола пропишите в договоре.
+N Пешеходам вход в проход закрыт.
+N Оставьте зону перегрузки в торце.
+H Ставить на обычный складской пол.
+O Размеры машины и груза утверждают с планировкой.
+T Экономия площади отодвигает новое здание.
+Q Отличие от AS/RS? | Штабелёр VNA бывает с оператором и меняет проход.
+Q Высота? | Часто до 14–17 м.
+S Как на маленькой машине по узкому переулку.
+@vrc
+tr
+U VRC palet ya da koliyi mezanin ve katlar arasında indirip çıkarır. Kapılar ve ara kilitler hareket sırasında erişimi keser.
+N Net yük ölçüsünü yazın.
+N Her kata kilitli kapı koyun.
+N Konveyör devir noktasını düşünün.
+H Asansör yerine kullanıp insan taşımak.
+O Yıllık kontrol kaydı tutulur.
+T Kattan kata forklift trafiği biter.
+Q Yolcu asansöründen farkı? | İnsan taşımaz, farklı kurallara tabidir.
+Q Kapasite neye göre? | Yük ağırlığı ve saatlik sefere göre.
+S Lokantadaki yemek asansörü gibi: tabak biner, garson binmez.
+en
+U It moves pallets or cartons between mezzanine and floors. Gates and interlocks block access while moving.
+N State the clear load size.
+N Fit locked gates on each level.
+N Plan the conveyor hand-over.
+H Using it as a passenger lift.
+O Keep yearly inspection records.
+T Forklift traffic between floors ends.
+Q Difference from a passenger lift? | It carries no people and follows other rules.
+Q How sized? | By load weight and trips per hour.
+S Like a restaurant dumbwaiter: plates ride, waiters do not.
+de
+U Er hebt Paletten oder Kartons zwischen Bühne und Ebenen. Türen und Verriegelungen sperren den Zugang.
+N Lichte Lastmaße angeben.
+N Verriegelte Tore je Ebene.
+N Übergabe zur Fördertechnik planen.
+H Als Personenaufzug nutzen.
+O Jährliche Prüfung dokumentieren.
+T Kein Staplerverkehr zwischen Ebenen.
+Q Unterschied zum Aufzug? | Keine Personen, andere Regeln.
+Q Wonach ausgelegt? | Lastgewicht und Fahrten je Stunde.
+S Wie der Speiseaufzug: Teller fahren, Kellner nicht.
+fr
+U Il déplace palettes ou colis entre mezzanine et étages. Portes et verrouillages interdisent l'accès en mouvement.
+N Indiquez les cotes utiles.
+N Portes verrouillées à chaque niveau.
+N Prévoyez le transfert au convoyeur.
+H S'en servir comme ascenseur.
+O Tenez le contrôle annuel.
+T Fin du trafic de chariots entre niveaux.
+Q Différence avec l'ascenseur ? | Pas de personnes, règles distinctes.
+Q Dimensionnement ? | Poids et courses par heure.
+S Comme un monte-plats : les assiettes montent, pas le serveur.
+es
+U Sube palés o cajas entre altillo y plantas. Puertas y enclavamientos cortan el acceso.
+N Indique las medidas útiles.
+N Puertas enclavadas en cada planta.
+N Planifique la entrega al transportador.
+H Usarlo como ascensor.
+O Registre la revisión anual.
+T Se acaba el tráfico de carretillas entre plantas.
+Q ¿Diferencia con ascensor? | No lleva personas y sigue otras normas.
+Q ¿Cómo se dimensiona? | Por peso y viajes por hora.
+S Como el montaplatos: suben platos, no camareros.
+ar
+U ينقل الطبليات أو الكراتين بين الميزانين والطوابق، وتمنع الأبواب والأقفال الوصول أثناء الحركة.
+N اذكر القياس الصافي للحمل.
+N باب مقفل في كل طابق.
+N خطط لنقطة التسليم للسير.
+H استعماله مصعدًا للأشخاص.
+O يحفظ سجل الفحص السنوي.
+T تنتهي حركة الرافعات بين الطوابق.
+Q ما الفرق عن مصعد الركاب؟ | لا يحمل أشخاصًا وله قواعد أخرى.
+Q كيف يحدد؟ | بوزن الحمل وعدد الرحلات بالساعة.
+S مثل مصعد الطعام في المطعم: تصعد الأطباق لا النادل.
+ru
+U Поднимает паллеты и коробы между мезонином и этажами. Двери и блокировки закрывают доступ.
+N Укажите габариты в свету.
+N Запираемые двери на каждом уровне.
+N Продумайте передачу на конвейер.
+H Использовать как пассажирский лифт.
+O Ведите ежегодную проверку.
+T Погрузчики между этажами не нужны.
+Q Отличие от лифта? | Людей не возит, нормы другие.
+Q Как подбирают? | По массе и числу рейсов в час.
+S Как кухонный подъёмник: тарелки едут, официант нет.
+@crossbelt-sorter
+tr
+U Taşıyıcılar döngüde döner, hedef çıkışa gelince bant yana çalışır. E-ticaret ve kargo ayırmasında kullanılır.
+N Besleme istasyonunu boyutlandırın.
+N Red çıkışı bırakın.
+N Dolu çıkışı algılayın.
+H Poşetli ve yuvarlak ürünü denemeden söz vermek.
+O Ayırma doğruluğu kabul testinde sayılır.
+T Elle ayırmaya göre hata ve işçilik düşer.
+Q Ne kadar hızlı? | Saatte binlerce parça.
+Q Barkod okunmazsa? | Red çıkışına gider.
+S Havalimanında bavulu doğru banda atan sistem gibi.
+en
+U Carriers circulate; at the target chute the belt runs sideways. Used in e-commerce and parcels.
+N Size the induction stations.
+N Keep a reject chute.
+N Detect full chutes.
+H Promising bags and round items without trials.
+O Sort accuracy is counted in acceptance.
+T Fewer errors and less labour than manual sorting.
+Q How fast? | Thousands of items per hour.
+Q If the barcode fails? | It goes to reject.
+S Like the airport system that sends your bag to the right belt.
+de
+U Die Wagen laufen im Kreis; am Ziel läuft der Gurt seitwärts. Für Onlinehandel und Pakete.
+N Einschleusung bemessen.
+N Fehlerausgang vorsehen.
+N Volle Rutschen erkennen.
+H Beutel und runde Teile ungetestet zusagen.
+O Sortiergenauigkeit in der Abnahme zählen.
+T Weniger Fehler und Arbeit als von Hand.
+Q Wie schnell? | Tausende Teile je Stunde.
+Q Barcode unlesbar? | Ab in den Fehlerausgang.
+S Wie die Gepäckanlage am Flughafen.
+fr
+U Les chariots tournent ; à la sortie visée la bande avance latéralement. E-commerce et colis.
+N Dimensionnez l'injection.
+N Prévoyez un rejet.
+N Détectez les sorties pleines.
+H Promettre sachets et objets ronds sans essai.
+O La justesse se compte à la réception.
+T Moins d'erreurs et de main-d'œuvre.
+Q Quelle cadence ? | Des milliers par heure.
+Q Code illisible ? | Vers le rejet.
+S Comme le tri des bagages à l'aéroport.
+es
+U Los carros circulan; en la salida la banda avanza de lado. Comercio electrónico y paquetería.
+N Dimensione la inducción.
+N Deje salida de rechazo.
+N Detecte salidas llenas.
+H Prometer bolsas y objetos redondos sin ensayo.
+O La exactitud se cuenta en la aceptación.
+T Menos errores y mano de obra.
+Q ¿Velocidad? | Miles por hora.
+Q ¿Código ilegible? | A rechazo.
+S Como el sistema de equipajes del aeropuerto.
+ar
+U تدور العربات، وعند المخرج يتحرك السير جانبًا. يستخدم في التجارة الإلكترونية والطرود.
+N صمم محطة التغذية.
+N اترك مخرج رفض.
+N اكشف امتلاء المخارج.
+H الوعد بفرز الأكياس والأجسام المدورة دون تجربة.
+O تحسب دقة الفرز في القبول.
+T أخطاء وعمالة أقل من الفرز اليدوي.
+Q ما السرعة؟ | آلاف القطع بالساعة.
+Q إن لم يقرأ الباركود؟ | إلى مخرج الرفض.
+S مثل نظام الأمتعة في المطار.
+ru
+U Тележки идут по кругу; у цели лента движется вбок. Интернет-торговля и посылки.
+N Рассчитайте загрузку.
+N Оставьте брак-выход.
+N Контролируйте полные лотки.
+H Обещать пакеты и круглое без проб.
+O Точность считают при приёмке.
+T Меньше ошибок и ручного труда.
+Q Как быстро? | Тысячи штук в час.
+Q Штрихкод не читается? | В брак.
+S Как багажная система аэропорта.
+@mhe
+tr
+U Forklift, konveyör, istif makinesi, shuttle ve sorter bu başlığa girer. Sözleşmede kapsamı netleştirmek gerekir.
+N Ekipman listesini numaralandırın.
+N Kapasiteyi ölçü birimiyle yazın.
+N Bakım sorumlusunu belirtin.
+H Genel adla kapsam bırakmak.
+O Her ekipmanın kimlik kartı açılır.
+T Ortak yedek parça kullanan ekipman stok maliyetini azaltır.
+Q Raf MHE mi? | Genelde ayrı kalemdir.
+Q Yazılım dahil mi? | Hayır.
+S Mutfakta “alet edevat” demek gibi: hangisi olduğu yazılmazsa eksik çıkar.
+en
+U Forklifts, conveyors, cranes, shuttles and sorters fall under it. The contract should fix the scope.
+N Number the equipment list.
+N State capacity with units.
+N Name who maintains each.
+H Leaving scope under a general name.
+O Each unit gets an asset record.
+T Common spares across equipment cut stock cost.
+Q Are racks MHE? | Usually a separate item.
+Q Is software included? | No.
+S Like saying “tools” in a kitchen: unless listed, something will be missing.
+de
+U Stapler, Förderer, Regalbediengeräte, Shuttles und Sorter gehören dazu. Umfang im Vertrag festlegen.
+N Geräteliste nummerieren.
+N Leistung mit Einheit nennen.
+N Wartung zuordnen.
+H Umfang unter Sammelbegriff lassen.
+O Je Gerät eine Stammakte.
+T Gemeinsame Ersatzteile senken Lagerkosten.
+Q Gehört Regal dazu? | Meist eigene Position.
+Q Software? | Nein.
+S Wie „Küchengerät“: ohne Liste fehlt etwas.
+fr
+U Chariots, convoyeurs, transstockeurs, navettes et trieurs. Le contrat doit fixer le périmètre.
+N Numérotez la liste.
+N Capacités avec unités.
+N Désignez la maintenance.
+H Laisser un nom général au contrat.
+O Une fiche par équipement.
+T Des pièces communes réduisent le stock.
+Q Les racks ? | Souvent un poste distinct.
+Q Le logiciel ? | Non.
+S Comme dire « ustensiles » : sans liste, il en manquera.
+es
+U Carretillas, transportadores, transelevadores, shuttles y clasificadores. Fije el alcance en contrato.
+N Numere la lista.
+N Capacidad con unidades.
+N Indique quién mantiene.
+H Dejar el alcance en un nombre general.
+O Ficha por equipo.
+T Repuestos comunes reducen stock.
+Q ¿La estantería? | Suele ir aparte.
+Q ¿El software? | No.
+S Como decir «utensilios»: sin lista, faltará algo.
+ar
+U تشمل الرافعات والسيور ورافعات التخزين والشاتل والفارزات، ويجب تحديد النطاق في العقد.
+N رقم قائمة المعدات.
+N اذكر السعة بوحدتها.
+N حدد مسؤول الصيانة.
+H ترك النطاق باسم عام.
+O لكل معدة بطاقة.
+T قطع الغيار المشتركة تخفض كلفة المخزون.
+Q هل الرف منها؟ | غالبًا بند مستقل.
+Q والبرمجيات؟ | لا.
+S مثل قول «أدوات المطبخ»: دون قائمة ينقص شيء.
+ru
+U Погрузчики, конвейеры, штабелёры, шаттлы и сортеры. Объём фиксируют в договоре.
+N Нумеруйте перечень.
+N Производительность с единицами.
+N Назначьте обслуживающего.
+H Оставлять объём общим словом.
+O Карточка на каждую единицу.
+T Общие запчасти снижают запас.
+Q Стеллажи входят? | Обычно отдельно.
+Q ПО? | Нет.
+S Как слово «посуда»: без списка чего-то не хватит.

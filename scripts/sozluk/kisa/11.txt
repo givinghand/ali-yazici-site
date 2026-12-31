@@ -1,0 +1,56 @@
+@rgv asrs/sistem rail-guided-vehicle
+tr|RGV (raylı transfer aracı)|Zemine döşenen ray üzerinde istasyonlar arasında palet taşıyan araçtır.|Ray kotunu montajda ve her yıl ölçün.
+en|RGV (rail-guided vehicle)|A vehicle carrying pallets between stations on a floor rail.|Measure rail level at erection and yearly.
+de|RGV (schienengeführtes Fahrzeug)|Fahrzeug, das Paletten auf Bodenschienen zwischen Stationen bringt.|Schienenhöhe bei Montage und jährlich messen.
+fr|RGV (véhicule guidé sur rail)|Véhicule transportant des palettes entre postes sur un rail au sol.|Mesurez le niveau du rail au montage puis chaque année.
+es|RGV (vehículo guiado por carril)|Vehículo que lleva palés entre estaciones sobre un carril en el suelo.|Mida la cota del carril al montar y cada año.
+ar|RGV (مركبة على سكة)|مركبة تنقل الطبليات بين المحطات على سكة أرضية.|قس منسوب السكة عند التركيب وكل سنة.
+ru|RGV (рельсовая тележка)|Тележка, возящая паллеты между станциями по напольному рельсу.|Замеряйте отметку рельса при монтаже и ежегодно.
+@stv asrs/sistem sorting-transfer-vehicle
+tr|STV (döngü transfer aracı)|Kapalı bir ray döngüsünde birden çok aracın palet ya da kutu dağıttığı sistemdir.|Döngüde bakım için ayırma noktası isteyin.
+en|STV (sorting transfer vehicle)|A system where several cars on a closed rail loop distribute pallets or totes.|Ask for a spur to take cars out for service.
+de|STV (Verteilfahrzeug im Ring)|Mehrere Fahrzeuge verteilen auf einer Ringschiene Paletten oder Behälter.|Ein Wartungsgleis verlangen.
+fr|STV (navettes en boucle)|Plusieurs chariots distribuent palettes ou bacs sur un rail en boucle.|Exigez une voie de garage pour l'entretien.
+es|STV (vehículo de transferencia en bucle)|Varios carros reparten palés o cajas en un carril cerrado.|Pida un desvío para mantenimiento.
+ar|STV (مركبة النقل الدائرية)|عدة عربات توزع الطبليات أو الصناديق على سكة مغلقة.|اطلب تفرعًا لإخراج العربات للصيانة.
+ru|STV (кольцевые тележки)|Несколько тележек на замкнутом рельсе развозят паллеты или ящики.|Требуйте тупик для обслуживания.
+@lgv asrs/sistem laser-guided-vehicle
+tr|LGV (lazer yönlendirmeli araç)|Duvar ve kolonlardaki yansıtıcıları lazerle okuyarak konumunu bulan sürücüsüz araçtır.|Yansıtıcıların önünü istifle kapatmayın.
+en|LGV (laser-guided vehicle)|A driverless vehicle that finds its position by reading reflectors with a laser.|Do not block reflectors with stacks.
+de|LGV (lasergeführtes Fahrzeug)|Fahrerloses Fahrzeug, das sich per Laser an Reflektoren orientiert.|Reflektoren nicht zustellen.
+fr|LGV (véhicule à guidage laser)|Véhicule sans conducteur qui se repère sur des réflecteurs avec un laser.|Ne masquez pas les réflecteurs.
+es|LGV (vehículo guiado por láser)|Vehículo sin conductor que se sitúa leyendo reflectores con láser.|No tape los reflectores.
+ar|LGV (مركبة موجهة بالليزر)|مركبة دون سائق تحدد موقعها بقراءة عواكس بالليزر.|لا تحجب العواكس بالرصات.
+ru|LGV (тележка с лазерной навигацией)|Беспилотная тележка, определяющая положение по отражателям.|Не загораживайте отражатели.
+@vna asrs/sistem very-narrow-aisle
+tr|VNA (çok dar koridor)|Özel istif araçlarının yaklaşık 1,6–2 metrelik koridorda çalıştığı raf düzenidir.|Zemin düzgünlüğü VNA’nın en kritik şartıdır.
+en|VNA (very narrow aisle)|A rack layout where special trucks work in aisles of about 1.6–2 metres.|Floor flatness is the most critical condition.
+de|VNA (Schmalgang)|Regallayout, in dem Spezialstapler in etwa 1,6–2 m breiten Gängen fahren.|Die Bodenebenheit ist die kritischste Bedingung.
+fr|VNA (allées très étroites)|Implantation où des chariots spéciaux travaillent dans des allées d'environ 1,6–2 m.|La planéité du sol est la condition la plus critique.
+es|VNA (pasillo muy estrecho)|Disposición donde carretillas especiales trabajan en pasillos de unos 1,6–2 m.|La planitud del suelo es lo más crítico.
+ar|VNA (الممرات الضيقة جدًا)|ترتيب رفوف تعمل فيه رافعات خاصة في ممرات بعرض 1.6 إلى 2 متر تقريبًا.|استواء الأرضية أهم شرط.
+ru|VNA (сверхузкие проходы)|Планировка, где спецштабелёры работают в проходах около 1,6–2 м.|Ровность пола — самое критичное условие.
+@vrc asrs/sistem vertical-reciprocating-conveyor
+tr|VRC (yük asansörü)|Yalnız yük taşıyan, katlar arasında gidip gelen dikey konveyördür.|İnsan bindirmeye izin vermeyin.
+en|VRC (vertical reciprocating conveyor)|A goods-only lift that shuttles loads between floors.|Never allow riders.
+de|VRC (Lastenheber)|Nur für Lasten bestimmter Heber zwischen den Geschossen.|Personenfahrt verbieten.
+fr|VRC (monte-charge)|Élévateur réservé aux charges entre niveaux.|N'autorisez jamais de passagers.
+es|VRC (montacargas)|Elevador solo para mercancía entre plantas.|No permita pasajeros.
+ar|VRC (مصعد البضائع)|رافع للأحمال فقط بين الطوابق.|لا تسمح بركوب أحد.
+ru|VRC (грузовой подъёмник)|Подъёмник только для грузов между этажами.|Перевозку людей запрещают.
+@crossbelt-sorter asrs/sistem crossbelt-sorter
+tr|Crossbelt sorter|Her taşıyıcısında küçük bir enine bant bulunan ve ürünü doğru çıkışa bırakan ayırma döngüsüdür.|Ürün ölçü ve ağırlık aralığını testten geçirin.
+en|Crossbelt sorter|A sorting loop whose carriers each hold a small cross belt that drops items into the right chute.|Test the range of item size and weight.
+de|Quergurtsorter|Sortierkreis, dessen Wagen mit kleinem Quergurt das Gut in die Rutsche geben.|Maß- und Gewichtsbereich testen.
+fr|Trieur à bandes croisées|Boucle dont chaque chariot porte une petite bande transversale qui dépose l'article dans la bonne sortie.|Testez la plage de tailles et de poids.
+es|Clasificador de bandas cruzadas|Bucle cuyos carros llevan una pequeña banda transversal que deja el artículo en su salida.|Pruebe el rango de tamaño y peso.
+ar|فارز السيور المتقاطعة|حلقة فرز تحمل كل عربة فيها سيرًا عرضيًا صغيرًا يلقي الصنف في المخرج الصحيح.|اختبر مدى القياس والوزن.
+ru|Кросс-бельт сортер|Кольцо, где каждая тележка с поперечной лентой сбрасывает товар в нужный лоток.|Проверьте диапазон размеров и веса.
+@mhe asrs/sistem material-handling-equipment
+tr|MHE (malzeme taşıma ekipmanı)|Depoda yükü kaldıran, taşıyan ve ayıran tüm makinelerin genel adıdır.|Teklifte MHE yazıyorsa kalem listesini isteyin.
+en|MHE (material handling equipment)|The general name for all machines that lift, move and sort loads in a warehouse.|If a bid says MHE, ask for the item list.
+de|MHE (Flurförder- und Fördertechnik)|Oberbegriff für alle Geräte, die Lasten heben, fördern und sortieren.|Steht MHE im Angebot, die Liste verlangen.
+fr|MHE (matériel de manutention)|Nom général des machines qui lèvent, déplacent et trient les charges.|Si l'offre dit MHE, exigez la liste.
+es|MHE (equipos de manutención)|Nombre general de las máquinas que elevan, mueven y clasifican cargas.|Si la oferta dice MHE, pida la lista.
+ar|MHE (معدات مناولة المواد)|الاسم العام لكل آلة ترفع الأحمال وتنقلها وتفرزها.|إن ورد MHE في العرض فاطلب قائمة البنود.
+ru|MHE (подъёмно-транспортная техника)|Общее название машин, которые поднимают, перемещают и сортируют грузы.|Если в предложении MHE, требуйте перечень.

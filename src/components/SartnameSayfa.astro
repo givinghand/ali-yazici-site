@@ -1,0 +1,28 @@
+---
+// Örnek şartname sayfası: metnin tamamı sitede okunur, Word dosyası iner
+import Detay from './Detay.astro';
+import { SARTNAMELER, sartnameDosya, sartnameYol } from '../data/sartname';
+import { PUBLIC_SITE, PERSON_ID } from '../data/site';
+import { tt, href, type Lang } from '../i18n';
+interface Props { lang: Lang; id: string }
+const { lang, id } = Astro.props;
+const T = tt(lang);
+const s = SARTNAMELER.find((x) => x.id === id)!, diger = SARTNAMELER.filter((x) => x.id !== id);
+const ad = T(s.ad[0], s.ad[1]), ozet = T(s.ozet[0], s.ozet[1]), dosya = sartnameDosya(s, lang);
+const metin = s.bolum.map((b) => ({ id: b.id, ad: T(b.ad[0], b.ad[1]), m: b.m.map((m) => T(m[0], m[1])) }));
+const dk = Math.max(1, Math.round(metin.flatMap((b) => b.m).join(' ').split(/\s+/).length / 180));
+const url = PUBLIC_SITE + href(sartnameYol(s), lang) + '/';
+const ld = [{ '@type': 'DigitalDocument', '@id': url + '#dosya', name: ad, description: ozet, url, encodingFormat: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', encoding: { '@type': 'MediaObject', contentUrl: PUBLIC_SITE + dosya }, inLanguage: lang === 'tr' ? 'tr-TR' : 'en-GB', isAccessibleForFree: true, author: { '@id': PERSON_ID } }];
+const ILGILI: Record<string, [string, string][]> = {
+  kaba: [[T('Beton, donatı ve kalıp maliyeti aracı', 'Structural frame cost tool'), href('/araclar/kaba-yapi-maliyet', lang)], [T('Beton döküm onay formu', 'Concrete pour approval form'), href('/sablonlar/beton-dokum-onay-formu', lang)], [T('Eksik ve kusur listesi', 'Snag list'), href('/sablonlar/eksik-kusur-listesi', lang)]],
+  celik: [[T('Montaj teklifi karşılaştırma', 'Comparing erection bids'), href('/yazilar/montaj-teklifi-karsilastirma', lang)], [T('Hakediş icmal şablonu', 'Payment summary template'), href('/sablonlar/hakedis-icmal-sablonu', lang)]],
+};
+---
+<Detay lang={lang} variant="posts" title={ad} h1={ad} description={`${ozet} ${T('Ücretsiz Word dosyası.', 'Free Word file.')}`} lede={ozet}
+  crumbs={[[T('Mevzuat', 'Codes'), href('/mevzuat', lang)], [ad]]} meta={[[T('Proje', 'Sheet'), `F-${s.id === 'kaba' ? 101 : 102}`], [T('Tür', 'Type'), 'Word (.docx)'], [T('Bölüm', 'Sections'), String(metin.length)], [T('Dil', 'Language'), T('Türkçe', 'English')]]}
+  ld={ld} yazi={{ dk, bolum: metin.map((b) => [b.id, b.ad] as [string, string]), sss: T('Sorular', 'Questions') }}
+  yan={[{ ad: T('Mevzuat', 'Codes'), link: [...diger.map((x) => [T(x.ad[0], x.ad[1]), href(sartnameYol(x), lang)] as [string, string]), [T('Yönetmelikler ve standartlar', 'Codes and standards'), href('/mevzuat', lang)]] }, { ad: T('Birlikte okunanlar', 'Read together'), link: ILGILI[s.id] }]}>
+  <p>{T('Köşeli parantezli alanları kendi işinize göre doldurun. Metin örnektir; imzalamadan önce projenize ve sözleşmenize göre kontrol ettirin.', 'Fill in the fields in square brackets. This is a sample; have it checked against your design and contract before signing.')}</p>
+  <p class="dt-ind"><a class="btn red" href={dosya} download>{T('Word indir ↓', 'Download Word ↓')}</a><small class="dt-not">{T('Ücretsizdir. İndirilen dosya Türkçedir.', 'Free. The downloaded file is in English.')}</small></p>
+  {metin.map((b, i) => <Fragment><h2 id={b.id}>{b.ad}</h2><ol start={1}>{b.m.map((m) => <li>{m}</li>)}</ol></Fragment>)}
+</Detay>

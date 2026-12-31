@@ -14,6 +14,8 @@ import { GENEL } from '../data/genel';
 import { KISA } from '../lib/terim-kisa';
 import { SABLONLAR, sablonText } from '../data/sablonlar';
 import { tt, href, about, type Lang } from '../i18n';
+import { BOLUMLER } from '../data/mevzuat';
+import { SARTNAMELER, sartnameYol } from '../data/sartname';
 import { yazim } from '../lib/yazim';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
@@ -55,6 +57,7 @@ const bolum = [
   { h: rh('/gundem'), k: T('Gündem', 'News'), stat: [String(haber.length), T('yazı', 'posts')] },
   { h: rh('/sablonlar'), k: T('Şablonlar', 'Templates'), stat: [String(SABLONLAR.length), T('şablon', 'templates')] },
   { h: rh('/sozluk'), k: T('Sözlük', 'Glossary'), stat: [String(terimSay), T('terim', 'terms')] },
+  { h: rh('/mevzuat'), k: T('Mevzuat', 'Codes'), stat: [String(BOLUMLER.flatMap((b) => b.gruplar.flatMap((g) => g.kayit)).length), T('belge bağlantısı', 'document links')] },
   { h: rh('/yayinlar'), k: T('Yayınlar', 'Publications'), stat: [String(pubs.length), T('çalışma metni', 'working paper')] },
 ];
 // Üç ihtiyaç, üç doğrudan eylem: hesaplar (son açılanlar öne geçer, landing.ts), çok kullanılan dosyalar, konularına göre yazılar
@@ -63,10 +66,10 @@ const ihtiyac = [
     l: ['fiyat-farki', 'yapi-yaklasik-maliyet', 'kaba-yapi-maliyet', 'yapi-denetim-bedeli', 'asrs-anahtar-teslim'].map((x) => live.find((y) => y.slug === x)!).filter(Boolean).map((x) => ({ s: x.slug, h: rh(`/araclar/${x.slug}`) + (x.slug === 'fiyat-farki' ? '/#?ornek=1' : ''), n: toolText(x, lang).name, g: x.slug === 'fiyat-farki' ? T('örnekle aç', 'open with example') : '' })),
     go: [rh('/araclar'), T('Araçları karşılaştır', 'Compare the tools')] },
   { k: 'dosya', b: T('Bir dosyaya ihtiyacım var', 'I need a file'), t: T('En çok kullanılan Excel şablonları', 'The most used Excel templates'),
-    l: ['hakedis-icmal-sablonu', 'gunluk-santiye-raporu-sablonu', 'metraj-cetveli-sablonu', 'nakit-akisi-s-egrisi-sablonu'].map((x) => SABLONLAR.find((y) => sabAd(y) === x)!).map((x) => ({ s: '', h: sabHref(x), n: sablonText(x, lang)[0], g: '.xlsx' })),
+    l: ['hakedis-icmal-sablonu', 'gunluk-santiye-raporu-sablonu', 'metraj-cetveli-sablonu', 'nakit-akisi-s-egrisi-sablonu'].map((x) => SABLONLAR.find((y) => sabAd(y) === x)!).map((x) => ({ s: '', h: sabHref(x), n: sablonText(x, lang)[0], g: '.xlsx' })).concat(SARTNAMELER.map((x) => ({ s: '', h: rh(sartnameYol(x)), n: T(x.ad[0], x.ad[1]), g: '.docx' }))),
     go: [rh('/sablonlar'), T('Tüm şablonlar', 'All templates')] },
   { k: 'konu', b: T('Bir konuyu öğrenmek istiyorum', 'I want to learn a topic'), t: T('Konularına göre yazılar', 'Posts by topic'),
-    l: [...(haber.length ? [{ s: '', h: rh('/gundem'), n: T('Gündem', 'News'), g: String(haber.length) }] : []), ...dizin(HEPSI, posts, lang).flatMap((x) => [{ s: '', h: x.h, n: x.ad, g: String(x.n) }, ...x.alt.filter((a) => ['hakedis', 'metraj', 'betonarme', 'yalitim'].includes(a.id)).map((a) => ({ s: '', h: `${x.h}/#${a.id}`, n: a.ad, g: String(a.n) }))])],
+    l: [...(haber.length ? [{ s: '', h: rh('/gundem'), n: T('Gündem', 'News'), g: String(haber.length) }] : []), { s: '', h: rh('/mevzuat'), n: T('Yönetmelik ve şartnameler', 'Codes and specifications'), g: '' }, ...dizin(HEPSI, posts, lang).flatMap((x) => [{ s: '', h: x.h, n: x.ad, g: String(x.n) }, ...x.alt.filter((a) => ['hakedis', 'metraj', 'betonarme', 'yalitim'].includes(a.id)).map((a) => ({ s: '', h: `${x.h}/#${a.id}`, n: a.ad, g: String(a.n) }))])],
     go: [rh('/yazilar'), T('Tüm yazılar', 'All posts')] },
 ];
 ---

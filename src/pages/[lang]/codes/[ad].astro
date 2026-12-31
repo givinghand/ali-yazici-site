@@ -1,0 +1,7 @@
+---
+import SartnameSayfa from '../../../components/SartnameSayfa.astro';
+import { SARTNAMELER } from '../../../data/sartname';
+import { XLANGS, type XLang } from '../../../i18n';
+export const getStaticPaths = () => XLANGS.flatMap((lang) => SARTNAMELER.map((s) => ({ params: { lang, ad: s.slug[1] }, props: { id: s.id } })));
+---
+<SartnameSayfa lang={Astro.params.lang as XLang} id={Astro.props.id} />

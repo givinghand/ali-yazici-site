@@ -26,6 +26,8 @@ import { ekBul, ekBolum, ekSoru, ekBag } from '../lib/ek';
 import { kisaBaslik, kisaHarita } from '../lib/kisa';
 import { ogKey } from '../data/og';
 import fs from 'node:fs';
+import { BOLUMLER } from '../data/mevzuat';
+import { SARTNAMELER, sartnameYol } from '../data/sartname';
 import { semaTarih } from '../lib/tarih';
 interface Props { lang?: Lang; post: any; next: any; prev: any }
 const { lang = 'tr', post, next, prev } = Astro.props;
@@ -46,10 +48,17 @@ const yakin = pool.map((p) => [score(p), p] as const).filter(([s]) => s > 0).sor
 const related = yakin.slice(0, 3);
 const trYazi = (tr ? post : (await yaziListe('tr')).find((p) => p.id === adi(post.id)))?.rendered?.html || '';
 const terim = yaziTerimleri(trYazi, adi(post.id));
+// Konusu betonarme, çelik ya da otomatik depo olan yazılar ilgili yönetmelik grubuna ve örnek şartnameye bağlanır
+const MV: Record<string, [string, string]> = { 'santiye/betonarme': ['deprem-betonarme', 'kaba'], 'santiye/celik': ['celik', 'celik'], 'santiye/asrs': ['depo-raf', ''], 'santiye/yalitim': ['yangin-yalitim', ''], 'proje/sozlesme': ['bakanlik', ''] };
+const mevzuatBag = [...new Map(yerler(post.id).filter((y) => MV[y]).flatMap((y) => {
+  const [g, o] = MV[y], grup = BOLUMLER.flatMap((b) => b.gruplar).find((x) => x.id === g)!, s = SARTNAMELER.find((x) => x.id === o);
+  return [[T(grup.ad[0], grup.ad[1]), `${href('/mevzuat', lang)}#${g}`], ...(s ? [[T(s.ad[0], s.ad[1]), href(sartnameYol(s), lang)]] : [])] as [string, string][];
+}))];
 // Sağ sütun: sözlük sayfalarındaki “Birlikte okunanlar” ile aynı düzen
 const yan = [
   { ad: gundemAd, link: digerHaber.map((p) => [p.data.title, href(`/yazilar/${p.id}`, lang)] as [string, string]) },
   { ad: T('Birlikte okunanlar', 'Read together'), link: yakin.slice(0, 5).map((p) => [p.data.title, href(`/yazilar/${p.id}`, lang)] as [string, string]) },
+  { ad: T('Mevzuat', 'Codes'), link: mevzuatBag },
   { ad: T('Sözlükten', 'From the glossary'), link: terim.map((id) => [terimKart(id, lang).ad, terimKart(id, lang).h] as [string, string]) },
 ];
 const d = post.data;

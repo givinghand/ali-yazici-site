@@ -7,6 +7,7 @@ import { kisaDil, KISA } from '../lib/terim-kisa';
 import { genelDil } from '../data/genel/dil';
 import { SABLONLAR } from '../data/sablonlar';
 import { TERIM_EN, SABLON_EN } from '../data/adresler';
+import { SARTNAMELER } from '../data/sartname';
 import { enSlug } from '../data/enslugs';
 import { href } from '../i18n';
 import { HEPSI, anaKonu, konuYol, metin } from '../lib/konu';
@@ -51,6 +52,10 @@ export async function GET() {
     '', '## Free Excel templates', '',
     ...SABLONLAR.map((t) => line(t.en[0] + ' (.xlsx)', U(`/en/templates/${SABLON_EN[t.file.replace('.xlsx', '')]}`), t.en[1])),
     line('All templates', U('/en/templates'), 'Free Excel templates with formulas, in English (Turkish versions on the Turkish page).'),
+    '', '## Codes, standards and specifications (Türkiye)', '',
+    line('Codes, standards and specifications', U('/en/codes'), 'Official download links for Turkish building codes (TBDY 2018, steel, fire), TS and FEM standards, ministry and agency specifications.'),
+    line('Yönetmelik, standart ve şartnameler', U('/mevzuat'), 'TBDY 2018, çelik ve yangın yönetmelikleri, TS ve FEM standartları, bakanlık ve İLBANK şartnameleri.'),
+    ...SARTNAMELER.flatMap((s) => [line(s.ad[1], U(`/en/codes/${s.slug[1]}`), s.ozet[1]), line(s.ad[0], U(`/mevzuat/${s.slug[0]}`), s.ozet[0])]),
     '', '## Tools (free online calculators)', '',
     ...tools.filter((t) => t.status !== 'planned').flatMap((t) => [line(t.en.name, U(href(`/araclar/${t.slug}`, 'en')), t.en.text), line(t.tr.name + ' (TR)', U(`/araclar/${t.slug}`), t.tr.text)]),
     '', '## Cost figures (updated with official data)', '',

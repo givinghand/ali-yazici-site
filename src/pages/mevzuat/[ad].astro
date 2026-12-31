@@ -1,0 +1,6 @@
+---
+import SartnameSayfa from '../../components/SartnameSayfa.astro';
+import { SARTNAMELER } from '../../data/sartname';
+export const getStaticPaths = () => SARTNAMELER.map((s) => ({ params: { ad: s.slug[0] }, props: { id: s.id } }));
+---
+<SartnameSayfa lang="tr" id={Astro.props.id} />

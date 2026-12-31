@@ -37,6 +37,8 @@ import { enSlug } from '../data/enslugs';
 import { SOZLUK } from '../data/sozluk-konu';
 import { MALZEME_YOL, yerAd } from '../lib/acilir';
 import { semaTarih } from '../lib/tarih';
+import { BOLUMLER } from '../data/mevzuat';
+import { SARTNAMELER, sartnameYol } from '../data/sartname';
 import seoEk from '../data/seo-ek.json';
 import SeoEk from '../components/SeoEk.astro';
 
@@ -81,14 +83,16 @@ const links: [string, string, string, string?][] = [
   [href('/araclar', lang), T('Araçlar', 'Tools'), href('/araclar', lang), 'tools'],
   [href('/yazilar', lang), T('Yazılar', 'Posts'), href('/yazilar', lang), 'posts'],
   [href('/sozluk', lang), T('Sözlük', 'Glossary'), href('/sozluk', lang), 'sozluk'],
+  [href('/mevzuat', lang), T('Mevzuat', 'Codes'), href('/mevzuat', lang), 'mevzuat'],
   [href('/yayinlar', lang), T('Yayınlar', 'Publications'), href('/yayinlar', lang)],
 ];
 const ddTools = tools.filter((x) => x.status !== 'planned').map((x) => ({ h: href(`/araclar/${x.slug}`, lang), n: toolText(x, lang).name, g: toolText(x, lang).tags[0] }));
 const ddPosts = (await yaziListe(lang)).slice(0, 3)
   .map((p) => ({ h: href(`/yazilar/${p.id}`, lang), n: p.data.title, d: p.data.date }));
 const haber = await gundemListe(lang);
-const ddKonu = [...(haber.length ? [{ h: href('/gundem', lang), ad: T('Gündem', 'News'), n: haber.length }] : []), ...dizin(HEPSI, await yaziListe(lang), lang), { h: href('/sablonlar', lang), ad: T('Şablonlar', 'Templates'), n: SABLONLAR.length }];
+const ddKonu = [...(haber.length ? [{ h: href('/gundem', lang), ad: T('Gündem', 'News'), n: haber.length }] : []), ...dizin(HEPSI, await yaziListe(lang), lang), { h: href('/sablonlar', lang), ad: T('Şablonlar', 'Templates'), n: SABLONLAR.length }, { h: href('/mevzuat', lang), ad: T('Mevzuat', 'Codes'), n: BOLUMLER.flatMap((b) => b.gruplar.flatMap((g) => g.kayit)).length }];
 const ddSozluk = SOZLUK.map((k) => ({ h: k.id === 'malzeme' ? href(`/sozluk/${MALZEME_YOL}`, lang) : `${href('/sozluk', lang)}#k-${k.id}`, n: yerAd(k, lang), g: String(new Set(k.alt.flatMap((a) => a.t)).size) }));
+const ddMevzuat = [...BOLUMLER.map((b) => ({ h: `${href('/mevzuat', lang)}#${b.id}`, n: T(b.ad[0], b.ad[1]), g: String(b.gruplar.reduce((t, g) => t + g.kayit.length, 0)) })), ...SARTNAMELER.map((s) => ({ h: href(sartnameYol(s), lang), n: T(s.ad[0], s.ad[1]), g: 'Word' }))];
 const dfmt = new Intl.DateTimeFormat(info.locale, { day: 'numeric', month: 'short', year: 'numeric' });
 // Gündem, Yazılar'ın bir konusudur: o sayfada da menüde Yazılar işaretli kalır
 const cur = (k: string) => (k === hm ? path === k : path === k || path.startsWith(k + '/') || (k === href('/yazilar', lang) && path === href('/gundem', lang)));
@@ -218,6 +222,13 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
                 <p class="dd-k">{T('Sözlük', 'Glossary')}</p>
                 <div class="dd-l">{ddSozluk.map((x) => <a href={x.h}><span dir="auto">{x.n}</span><small>{x.g}</small></a>)}</div>
                 <p class="dd-f"><a href={h}>{T('Tüm terimler', 'All terms')} →</a></p>
+              </div>
+            )}
+            {dd === 'mevzuat' && (
+              <div class="dd" id="alt-mevzuat">
+                <p class="dd-k">{T('Mevzuat', 'Codes')}</p>
+                <div class="dd-l">{ddMevzuat.map((x) => <a href={x.h}><span>{x.n}</span><small>{x.g}</small></a>)}</div>
+                <p class="dd-f"><a href={h}>{T('Tüm belgeler', 'All documents')} →</a></p>
               </div>
             )}
             {dd === 'posts' && (

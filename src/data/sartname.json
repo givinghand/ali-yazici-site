@@ -1,0 +1,422 @@
+[
+ {
+  "id": "kaba",
+  "dosya": [
+   "Ornek_Kaba_Yapi_Teknik_Sartnamesi",
+   "Sample_Structural_Works_Specification"
+  ],
+  "ad": [
+   "Örnek kaba yapı teknik şartnamesi",
+   "Sample structural works specification"
+  ],
+  "kisa": [
+   "Betonarme",
+   "Reinforced concrete"
+  ],
+  "ozet": [
+   "Betonarme bir binanın kazı, temel, kalıp, donatı, beton ve su yalıtımı işleri için düzenlenebilir örnek metin.",
+   "An editable sample text for excavation, foundations, formwork, reinforcement, concrete and waterproofing of a reinforced concrete building."
+  ],
+  "bolum": [
+   {
+    "id": "kapsam",
+    "ad": [
+     "Kapsam",
+     "Scope"
+    ],
+    "m": [
+     [
+      "Bu şartname [proje adı] işinin kazı, temel, betonarme taşıyıcı sistem ve temel su yalıtımı imalatlarını kapsar.",
+      "This specification covers excavation, foundations, the reinforced concrete frame and foundation waterproofing for [project name]."
+     ],
+     [
+      "İşveren [İşveren], yüklenici [Yüklenici] olarak anılır. İnce işler ve tesisat bu metnin dışındadır.",
+      "The parties are the Employer [Employer] and the Contractor [Contractor]. Finishes and building services are outside this text."
+     ],
+     [
+      "Sözleşme, proje ve bu şartname arasında çelişki olursa sözleşmedeki öncelik sırası uygulanır.",
+      "Where the contract, the drawings and this specification conflict, the order of precedence in the contract applies."
+     ]
+    ]
+   },
+   {
+    "id": "dayanak",
+    "ad": [
+     "Dayanak belgeler",
+     "Reference documents"
+    ],
+    "m": [
+     [
+      "Türkiye Bina Deprem Yönetmeliği (TBDY 2018).",
+      "Turkish Building Earthquake Code (TBDY 2018)."
+     ],
+     [
+      "TS 500, TS EN 13670, TS EN 206, TS 13515 ve TS 708.",
+      "TS 500, TS EN 13670, TS EN 206, TS 13515 and TS 708."
+     ],
+     [
+      "Binalarda Su Yalıtımı Yönetmeliği ve onaylı statik, mimari ve zemin etüdü belgeleri.",
+      "The Regulation on Waterproofing of Buildings and the approved structural, architectural and soil investigation documents."
+     ],
+     [
+      "Standartların işin sözleşme tarihinde yürürlükte olan baskıları geçerlidir.",
+      "The editions of the standards in force on the contract date apply."
+     ]
+    ]
+   },
+   {
+    "id": "hazirlik",
+    "ad": [
+     "İş öncesi",
+     "Before work starts"
+    ],
+    "m": [
+     [
+      "Yüklenici iş programını, beton döküm planını ve şantiye yerleşim planını işe başlamadan önce onaya sunar.",
+      "Before starting, the Contractor submits the programme, the concrete pour plan and the site layout for approval."
+     ],
+     [
+      "Aks ve kot aplikasyonu ölçü tutanağıyla teslim alınır.",
+      "Grid lines and levels are handed over with a signed survey record."
+     ],
+     [
+      "Projede görülen uyumsuzluk imalattan önce yazılı olarak bildirilir.",
+      "Any inconsistency in the drawings is reported in writing before the work is done."
+     ]
+    ]
+   },
+   {
+    "id": "kazi",
+    "ad": [
+     "Kazı ve dolgu",
+     "Excavation and backfill"
+    ],
+    "m": [
+     [
+      "Kazı kotu ve şevler onaylı projeye ve zemin etüdü raporuna göre yapılır.",
+      "Excavation levels and slopes follow the approved drawings and the soil investigation report."
+     ],
+     [
+      "Temel tabanı, grobeton dökülmeden önce ilgili mühendis tarafından görülür ve tutanağa bağlanır.",
+      "The formation is inspected and recorded by the responsible engineer before blinding concrete is placed."
+     ],
+     [
+      "Dolgu tabakalar halinde serilip sıkıştırılır; sıkışma oranı projede verilen değerin altında kalamaz.",
+      "Backfill is placed and compacted in layers; compaction may not fall below the value given in the design."
+     ]
+    ]
+   },
+   {
+    "id": "kalip",
+    "ad": [
+     "Kalıp ve iskele",
+     "Formwork and falsework"
+    ],
+    "m": [
+     [
+      "Kalıp ve dikme sistemi döküm yüklerine göre hesaplanır; hesap ve montaj çizimi onaya sunulur.",
+      "Formwork and props are designed for the pour loads; calculations and erection drawings are submitted for approval."
+     ],
+     [
+      "Yüzeyler temiz, sızdırmaz ve ölçüsünde olmalıdır. Boyut ve düşeylik toleransları TS EN 13670'e göredir.",
+      "Surfaces must be clean, tight and true. Dimensional and plumb tolerances follow TS EN 13670."
+     ],
+     [
+      "Kalıp sökme zamanı beton dayanımına göre belirlenir; alt dikmeler onaysız alınmaz.",
+      "Striking time depends on concrete strength; back-propping is not removed without approval."
+     ]
+    ]
+   },
+   {
+    "id": "donati",
+    "ad": [
+     "Donatı",
+     "Reinforcement"
+    ],
+    "m": [
+     [
+      "Donatı B420C veya B500C sınıfı olur ve her partide üretici belgesi istenir.",
+      "Reinforcement is grade B420C or B500C, with the manufacturer's certificate for every batch."
+     ],
+     [
+      "Bindirme, kenetlenme, etriye sıklaştırması ve pas payı projeye, TS 500'e ve TBDY'ye uygun yapılır.",
+      "Laps, anchorage, confinement stirrups and cover follow the drawings, TS 500 and TBDY."
+     ],
+     [
+      "Paslanmış, yağlanmış veya projeden farklı çaptaki donatı kullanılmaz. Çap değişikliği yalnız tasarımcının yazılı onayıyla yapılır.",
+      "Badly rusted, oily or wrong-size bars are not used. Bar substitution needs the designer's written approval."
+     ],
+     [
+      "Her döküm öncesi donatı kontrol edilir ve döküm onay formu imzalanır.",
+      "Reinforcement is checked before every pour and the pour approval form is signed."
+     ]
+    ]
+   },
+   {
+    "id": "beton",
+    "ad": [
+     "Beton",
+     "Concrete"
+    ],
+    "m": [
+     [
+      "Beton sınıfı projede belirtilen sınıftır; deprem etkisindeki taşıyıcı elemanlarda C25'ten düşük olamaz.",
+      "The concrete class is as shown on the drawings and is not lower than C25 for seismic structural members."
+     ],
+     [
+      "Hazır beton TS EN 206 ve TS 13515'e uygun, irsaliyesinde sınıfı ve çıkış saati yazılı olarak gelir.",
+      "Ready-mixed concrete complies with TS EN 206 and TS 13515; the delivery note shows class and batching time."
+     ],
+     [
+      "Şantiyede betona su katılmaz. Numune alma ve değerlendirme TS EN 206 ve yapı denetim kurallarına göre yapılır.",
+      "No water is added on site. Sampling and assessment follow TS EN 206 and building inspection rules."
+     ],
+     [
+      "Beton vibratörle yerleştirilir, en az 7 gün kür edilir ve sıcak, soğuk havada ek önlem alınır.",
+      "Concrete is compacted by vibrator and cured for at least 7 days, with extra measures in hot and cold weather."
+     ]
+    ]
+   },
+   {
+    "id": "yalitim",
+    "ad": [
+     "Temel su yalıtımı",
+     "Foundation waterproofing"
+    ],
+    "m": [
+     [
+      "Yalıtım sistemi zemin suyu durumuna göre projede belirtilir ve malzeme belgeleri onaya sunulur.",
+      "The waterproofing system is specified according to groundwater conditions; material documents are submitted for approval."
+     ],
+     [
+      "Ek yerleri, köşeler ve boru geçişleri detay çizimine göre yapılır; koruma katmanı gecikmeden uygulanır.",
+      "Laps, corners and pipe penetrations follow the details; the protection layer is placed without delay."
+     ]
+    ]
+   },
+   {
+    "id": "olcu",
+    "ad": [
+     "Ölçü, hakediş ve kabul",
+     "Measurement, payment and acceptance"
+    ],
+    "m": [
+     [
+      "Beton m³, kalıp m², donatı ton olarak onaylı proje ölçülerinden hesaplanır.",
+      "Concrete is measured in m³, formwork in m² and reinforcement in tonnes from the approved drawings."
+     ],
+     [
+      "Onaylanmayan, kusurlu veya kayıt altına alınmamış imalat hakedişe girmez.",
+      "Work that is unapproved, defective or unrecorded is not certified for payment."
+     ],
+     [
+      "Geçici kabulden önce eksik ve kusur listesi düzenlenir; teslimde uygulama sonrası çizimler ve test sonuçları verilir.",
+      "A snag list is prepared before provisional acceptance; as-built drawings and test results are handed over."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "celik",
+  "dosya": [
+   "Ornek_Celik_Yapi_Teknik_Sartnamesi",
+   "Sample_Steel_Works_Specification"
+  ],
+  "ad": [
+   "Örnek çelik yapı teknik şartnamesi",
+   "Sample steel works specification"
+  ],
+  "kisa": [
+   "Çelik",
+   "Steel"
+  ],
+  "ozet": [
+   "Çelik taşıyıcı sistemin imalat, kaynak, bulon, yüzey koruma ve montaj işleri için düzenlenebilir örnek metin.",
+   "An editable sample text for fabrication, welding, bolting, surface protection and erection of a structural steel frame."
+  ],
+  "bolum": [
+   {
+    "id": "kapsam",
+    "ad": [
+     "Kapsam",
+     "Scope"
+    ],
+    "m": [
+     [
+      "Bu şartname [proje adı] işinin çelik taşıyıcı sisteminin imalat çizimi, malzeme temini, atölye imalatı, nakliye ve montajını kapsar.",
+      "This specification covers shop drawings, material supply, fabrication, transport and erection of the steel frame for [project name]."
+     ],
+     [
+      "İşveren [İşveren], yüklenici [Yüklenici] olarak anılır. Temel betonu ve ankraj yerleşimi sorumluluğu sözleşmede ayrıca yazılır.",
+      "The parties are the Employer [Employer] and the Contractor [Contractor]. Responsibility for foundations and anchor setting is stated in the contract."
+     ]
+    ]
+   },
+   {
+    "id": "dayanak",
+    "ad": [
+     "Dayanak belgeler",
+     "Reference documents"
+    ],
+    "m": [
+     [
+      "Çelik Yapıların Tasarım, Hesap ve Yapım Esaslarına Dair Yönetmelik ve TBDY 2018.",
+      "The Regulation on the Design, Calculation and Construction of Steel Structures and TBDY 2018."
+     ],
+     [
+      "TS EN 1090-2, TS EN 10025, TS EN 14399 ve TS EN ISO 12944.",
+      "TS EN 1090-2, TS EN 10025, TS EN 14399 and TS EN ISO 12944."
+     ],
+     [
+      "Uygulama sınıfı (EXC2, EXC3 gibi) projede belirtilir; imalatçının CE belgesi bu sınıfı kapsamalıdır.",
+      "The execution class (such as EXC2 or EXC3) is stated in the design; the fabricator's CE certificate must cover it."
+     ]
+    ]
+   },
+   {
+    "id": "cizim",
+    "ad": [
+     "İmalat çizimleri",
+     "Shop drawings"
+    ],
+    "m": [
+     [
+      "İmalat ve montaj çizimleri onaylanmadan kesime başlanmaz.",
+      "Cutting does not start before shop and erection drawings are approved."
+     ],
+     [
+      "Parça numarası, malzeme kalitesi, kaynak sembolü ve bulon sınıfı çizimde gösterilir.",
+      "Drawings show part marks, material grade, weld symbols and bolt class."
+     ],
+     [
+      "Onay, yüklenicinin ölçü ve montaj sorumluluğunu kaldırmaz.",
+      "Approval does not relieve the Contractor of responsibility for dimensions and fit-up."
+     ]
+    ]
+   },
+   {
+    "id": "malzeme",
+    "ad": [
+     "Malzeme",
+     "Materials"
+    ],
+    "m": [
+     [
+      "Profil ve levhalar projede verilen kalitede (S235, S275, S355) ve 3.1 muayene belgesiyle gelir.",
+      "Sections and plates are of the specified grade (S235, S275, S355) with 3.1 inspection certificates."
+     ],
+     [
+      "Her parça döküm numarasına kadar izlenebilir olmalıdır.",
+      "Every part must be traceable to its heat number."
+     ]
+    ]
+   },
+   {
+    "id": "kaynak",
+    "ad": [
+     "Kaynak",
+     "Welding"
+    ],
+    "m": [
+     [
+      "Kaynak yöntem şartnameleri (WPS) ve kaynakçı belgeleri (TS EN ISO 9606-1) imalattan önce sunulur.",
+      "Welding procedure specifications (WPS) and welder certificates (TS EN ISO 9606-1) are submitted before fabrication."
+     ],
+     [
+      "Gözle muayene bütün kaynaklarda yapılır. Tahribatsız muayene oranı uygulama sınıfına ve TS EN 1090-2'ye göre belirlenir.",
+      "All welds are visually inspected. The extent of non-destructive testing follows the execution class and TS EN 1090-2."
+     ],
+     [
+      "Ret edilen kaynak onaylı yöntemle onarılır ve yeniden muayene edilir.",
+      "Rejected welds are repaired by an approved method and retested."
+     ]
+    ]
+   },
+   {
+    "id": "bulon",
+    "ad": [
+     "Bulonlu birleşimler",
+     "Bolted connections"
+    ],
+    "m": [
+     [
+      "Bulon, somun ve pul aynı takımdan olur; sınıfı projeye göre 8.8 veya 10.9'dur.",
+      "Bolts, nuts and washers come as matched sets, class 8.8 or 10.9 as designed."
+     ],
+     [
+      "Ön germeli birleşimlerde sıkma yöntemi onaylanır ve sıkma kaydı tutulur.",
+      "For preloaded joints the tightening method is approved and records are kept."
+     ],
+     [
+      "Delik büyütme veya yerinde kesme yalnız tasarımcının yazılı onayıyla yapılır.",
+      "Enlarging holes or cutting on site needs the designer's written approval."
+     ]
+    ]
+   },
+   {
+    "id": "yuzey",
+    "ad": [
+     "Yüzey koruma ve yangın",
+     "Surface and fire protection"
+    ],
+    "m": [
+     [
+      "Yüzey hazırlığı ve boya sistemi TS EN ISO 12944'e göre ortam sınıfı esas alınarak seçilir; kuru film kalınlığı ölçülür.",
+      "Surface preparation and paint system are chosen to TS EN ISO 12944 for the corrosivity category; dry film thickness is measured."
+     ],
+     [
+      "Galvaniz istenen parçalarda TS EN ISO 1461 uygulanır.",
+      "Galvanized parts comply with TS EN ISO 1461."
+     ],
+     [
+      "Yangın dayanım süresi mimari ve yangın projesine göre sağlanır.",
+      "Fire resistance is provided as required by the architectural and fire designs."
+     ]
+    ]
+   },
+   {
+    "id": "montaj",
+    "ad": [
+     "Montaj",
+     "Erection"
+    ],
+    "m": [
+     [
+      "Montaj yöntemi, sıra planı ve geçici stabilite hesabı onaya sunulur.",
+      "The erection method, sequence and temporary stability calculation are submitted for approval."
+     ],
+     [
+      "Ankraj kotu ve yeri montajdan önce ölçülür ve tutanağa bağlanır.",
+      "Anchor positions and levels are surveyed and recorded before erection."
+     ],
+     [
+      "Düşeylik ve konum toleransları TS EN 1090-2'ye göre kontrol edilir; taban altı grout ölçü onayından sonra yapılır.",
+      "Plumb and position tolerances are checked to TS EN 1090-2; base plate grouting follows survey approval."
+     ]
+    ]
+   },
+   {
+    "id": "olcu",
+    "ad": [
+     "Ölçü, hakediş ve kabul",
+     "Measurement, payment and acceptance"
+    ],
+    "m": [
+     [
+      "Çelik ağırlığı onaylı imalat çizimlerindeki teorik ağırlıktan ton olarak hesaplanır; fire ve kaynak ağırlığının ödenip ödenmeyeceği sözleşmede yazılır.",
+      "Steel is measured in tonnes as theoretical weight from approved shop drawings; the contract states whether waste and weld metal are paid."
+     ],
+     [
+      "Ödeme aşamaları (malzeme, imalat, sevkiyat, montaj) sözleşmedeki oranlara göre belgelendirilir.",
+      "Payment stages (material, fabrication, delivery, erection) are certified at the contract percentages."
+     ],
+     [
+      "Kabulde muayene raporları, malzeme belgeleri ve uygulama sonrası çizimler teslim edilir.",
+      "Inspection reports, material certificates and as-built drawings are handed over at acceptance."
+     ]
+    ]
+   }
+  ]
+ }
+]

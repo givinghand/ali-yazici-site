@@ -1,0 +1,6 @@
+---
+import Mevzuat from '../../../components/Mevzuat.astro';
+import { XLANGS, type XLang } from '../../../i18n';
+export const getStaticPaths = () => XLANGS.map((lang) => ({ params: { lang } }));
+---
+<Mevzuat lang={Astro.params.lang as XLang} />

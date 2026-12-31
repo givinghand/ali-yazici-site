@@ -10,6 +10,8 @@ import { readMins } from '../data/site';
 import { cizimKisa, cizimYol } from './cizim';
 import { HEPSI, dizin, icinde, konuAd, konuYol, metin, yerler } from './konu';
 import { SABLONLAR, sablonDosya, sablonText } from '../data/sablonlar';
+import { BOLUMLER } from '../data/mevzuat';
+import { SARTNAMELER, sartnameYol } from '../data/sartname';
 import GORSEL from '../data/sablon-gorsel.json';
 import { adi } from './yazi';
 import { href, tt, type Lang } from '../i18n';
@@ -40,7 +42,7 @@ export function yaziKonulari(posts: any[], lang: Lang): AcilirKonu[] {
   const gundem: AcilirKonu = { id: 'gundem', ad: T('Gündem', 'News'), n: haber.length,
     soz: T('İnşaatı ilgilendiren duyurular, resmî veriler ve sahadaki gelişmeler; rakamları kaynağıyla ve kıyaslamalı.', 'Announcements, official data and site developments that matter to construction, with sources and comparisons.'),
     h: [href('/gundem', lang), sayfa], alt: [{ id: 'son', ad: T('Son haberler', 'Latest news'), kart: haber.map(kart) }] };
-  return [...(haber.length ? [gundem] : []), ...konu, sablonKonu(lang)];
+  return [...(haber.length ? [gundem] : []), ...konu, sablonKonu(lang), mevzuatKonu(lang)];
 }
 // Excel şablonları yazılar sayfasında 3. başlıktır; adresleri /sablonlar altında kalır
 function sablonKonu(lang: Lang): AcilirKonu {
@@ -57,6 +59,17 @@ function sablonKonu(lang: Lang): AcilirKonu {
       { id: 'proje', ad: T('Proje Yönetimi', 'Project Management'), kart: SABLONLAR.filter(projede).map(kart) },
       { id: 'santiye', ad: T('Şantiye Yönetimi', 'Site Management'), kart: SABLONLAR.filter((s) => !projede(s)).map(kart) },
     ] };
+}
+
+// Mevzuat yazılar sayfasında 4. başlıktır; adresleri /mevzuat altında kalır
+function mevzuatKonu(lang: Lang): AcilirKonu {
+  const T = tt(lang), kok = href('/mevzuat', lang);
+  const kart = (h: string, gorsel: string, ad: string, ust: string, soz: string): KartVeri => ({ h, img: `/mevzuat/${gorsel}.svg`, w: 800, hh: 500, alt: ad, ad, ust, soz, ara: `${ad} ${soz}`, araAd: ad });
+  const bolum = BOLUMLER.map((b) => kart(`${kok}#${b.id}`, b.id, T(b.ad[0], b.ad[1]), T('Resmî bağlantılar', 'Official links'), b.gruplar.map((g) => T(g.ad[0], g.ad[1])).join(' · ')));
+  const ornek = SARTNAMELER.map((s) => kart(href(sartnameYol(s), lang), s.id, T(s.ad[0], s.ad[1]), T('Word dosyası', 'Word file'), T(s.ozet[0], s.ozet[1])));
+  return { id: 'mevzuat', ad: T('Mevzuat', 'Codes'), soz: T('Yönetmelikler, standartlar, şartnameler ve düzenlenebilir örnek şartnameler.', 'Codes, standards, specifications and editable sample specifications.'),
+    h: [kok, T('Konunun sayfası', 'Topic page')], n: bolum.length + ornek.length, birim: [T('başlık', 'item'), T('başlık', 'items')],
+    alt: [{ id: 'belgeler', ad: T('Belgeler', 'Documents'), kart: bolum }, { id: 'ornek', ad: T('Örnek şartnameler', 'Sample specifications'), kart: ornek }] };
 }
 
 // ── Sözlük ──

@@ -1,0 +1,98 @@
+---
+// Mevzuat ana sayfası: yönetmelikler, standartlar, şartnameler ve örnek şartname dosyaları
+import Base from '../layouts/Base.astro';
+import PageStage from './PageStage.astro';
+import Crumbs from './Crumbs.astro';
+import { E } from '../lib/cumle';
+import { BOLUMLER, KONTROL_TARIHI, type Kayit } from '../data/mevzuat';
+import { SARTNAMELER, sartnameDosya, sartnameYol } from '../data/sartname';
+import { fmtDate, PUBLIC_SITE, PERSON_ID } from '../data/site';
+import { tt, href, locale, type Lang } from '../i18n';
+interface Props { lang?: Lang }
+const { lang = 'tr' } = Astro.props;
+const T = tt(lang), tr = lang === 'tr';
+const DUGME: Record<Kayit['tur'], string> = { pdf: T('PDF indir ↓', 'Download PDF ↓'), doc: T('Word indir ↓', 'Download Word ↓'), sayfa: T('Resmî sayfa ↗', 'Official page ↗'), ucretli: T('Satın alma ↗', 'How to buy ↗') };
+const say = BOLUMLER.flatMap((b) => b.gruplar.flatMap((g) => g.kayit)).length;
+const url = PUBLIC_SITE + href('/mevzuat', lang) + '/';
+const title = T('İnşaat Yönetmelikleri, Standartlar ve Şartnameler', 'Construction Codes, Standards and Specifications');
+const description = T('TBDY 2018, çelik ve yangın yönetmelikleri, TS ve FEM standartları, bakanlık ve İLBANK şartnameleri: resmî indirme bağlantıları ve örnek şartnameler.', 'Turkish building codes, TS and FEM standards, ministry and agency specifications with official download links and sample specifications.');
+const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': url, url, name: title, description, inLanguage: locale(lang), author: { '@id': PERSON_ID },
+  hasPart: SARTNAMELER.map((s) => ({ '@type': 'DigitalDocument', name: T(s.ad[0], s.ad[1]), url: PUBLIC_SITE + href(sartnameYol(s), lang) + '/', isAccessibleForFree: true })) };
+---
+<Base lang={lang} title={title} description={description} darkTop>
+  <PageStage lang={lang} variant="posts" meta={[[T('Proje', 'Sheet'), 'F-100'], [T('Bağlantı', 'Links'), String(say)], [T('Örnek şartname', 'Sample specifications'), String(SARTNAMELER.length)], [T('Derleme', 'Updated'), fmtDate(new Date(KONTROL_TARIHI), lang)]]}>
+  <header class="phead wrap">
+    <Crumbs lang={lang} items={[[T('Mevzuat', 'Codes')]]} />
+    <h1>{T('Yönetmelikler, standartlar ve şartnameler', 'Codes, standards and specifications')}</h1>
+    <p class="lede">{T('Betonarme, çelik ve otomatik depo işlerinde başvurulan belgeler tek sayfada. Bağlantılar belgeyi yayımlayan kurumun adresine gider.', 'The documents used in concrete, steel and automated warehouse works, on one page. Links go to the publisher of each document.')}</p>
+  </header>
+  </PageStage>
+  <section class="wrap mv">
+    <nav class="mv-ic" aria-label={T('İçindekiler', 'Contents')}>
+      {BOLUMLER.map((b) => <a href={`#${b.id}`}>{T(b.ad[0], b.ad[1])}</a>)}
+      <a href="#ornek">{T('Örnek şartnameler', 'Sample specifications')}</a>
+    </nav>
+    <h2 id="ornek">{T('Örnek şartnameler', 'Sample specifications')}</h2>
+    <p class="mv-not">{T('Kendi işinize göre düzenleyebileceğiniz Word dosyaları. Sitede okuyabilir ya da indirebilirsiniz.', 'Word files you can adapt to your own job. Read them here or download them.')}</p>
+    <ul class="mv-or">
+      {SARTNAMELER.map((s) => (
+        <li>
+          <img src={`/mevzuat/${s.id}.svg`} width="800" height="500" alt="" loading="lazy" decoding="async" />
+          <h3><a href={href(sartnameYol(s), lang)}>{T(s.ad[0], s.ad[1])}</a></h3>
+          <p>{T(s.ozet[0], s.ozet[1])}</p>
+          <p class="mv-d"><a class="btn red" href={sartnameDosya(s, lang)} download>{T('Word indir ↓', 'Download Word ↓')}</a><a class="btn" href={href(sartnameYol(s), lang)}>{T('Sitede oku', 'Read online')}</a></p>
+        </li>
+      ))}
+    </ul>
+    {BOLUMLER.map((b) => (
+      <Fragment>
+        <h2 id={b.id}>{T(b.ad[0], b.ad[1])}</h2>
+        {b.gruplar.map((g) => (
+          <section class="mv-g">
+            <h3 id={g.id}>{T(g.ad[0], g.ad[1])}</h3>
+            {g.not && <p class="mv-not">{T(g.not[0], g.not[1])}</p>}
+            <ul class="mv-l">
+              {g.kayit.map((k) => (
+                <li>
+                  <div>
+                    <h4>{T(k.ad[0], k.ad[1])}</h4>
+                    {!tr && k.ad[0] !== k.ad[1] && <p class="mv-as" lang="tr" dir="ltr">{k.ad[0]}</p>}
+                    <p>{T(k.acik[0], k.acik[1])}</p>
+                    <small>{T(k.kurum[0], k.kurum[1])} · {k.tur === 'ucretli' ? T('Ücretli', 'Paid') : T('Ücretsiz', 'Free')}</small>
+                  </div>
+                  <a class="btn" href={k.h} target="_blank" rel="noopener" aria-label={`${T(k.ad[0], k.ad[1])}: ${DUGME[k.tur]}`}>{DUGME[k.tur]}</a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </Fragment>
+    ))}
+    <p class="gd-end"><a class="more" href={href('/yazilar', lang)}>{T('Yazılar: metraj, hakediş, iş programı ve maliyet', 'Posts on take-off, payments, scheduling and cost')}</a></p>
+  </section>
+  <p class="fine wrap">{T(`Bağlantılar ${fmtDate(new Date(KONTROL_TARIHI), lang)} tarihinde derlendi. Sözleşme ve hesapta belgenin yürürlükteki son halini esas alın.`, E`Links were compiled on ${fmtDate(new Date(KONTROL_TARIHI), lang)}. For contracts and design, rely on the latest version in force.`)}</p>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+</Base>
+
+<style>
+  .mv { padding-bottom: clamp(48px, 7vw, 96px) }
+  .mv-ic { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px }
+  .mv-ic a { padding: 8px 16px; border: 1.5px solid var(--acc-ink); border-radius: var(--kose); background: var(--paper); text-decoration: none; font-weight: 700; font-size: 15px }
+  .mv h2 { font-size: clamp(26px, 3.2vw, 40px); margin: 48px 0 12px; scroll-margin-top: 96px }
+  .mv-g h3 { font-size: clamp(19px, 2vw, 24px); margin: 28px 0 12px; scroll-margin-top: 96px }
+  .mv-not { margin: 0 0 14px; font-size: 14.5px; line-height: 1.5; color: var(--ink-2); max-width: 80ch }
+  .mv-or, .mv-l { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px }
+  .mv-or { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .mv-or li { display: grid; align-content: start; gap: 10px; padding: 16px; border: 1px solid var(--rule); border-radius: var(--kose); background: var(--paper-2) }
+  .mv-or img { width: 100%; height: auto; border-radius: var(--kose) }
+  .mv-or h3 { margin: 0; font-size: 20px }
+  .mv-or p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--ink-2) }
+  .mv-d { display: flex; flex-wrap: wrap; gap: 8px }
+  .mv-l { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .mv-l li { display: grid; align-content: space-between; justify-items: start; gap: 12px; padding: 16px; border: 1px solid var(--rule); border-radius: var(--kose); background: var(--paper-2); overflow-wrap: anywhere }
+  .mv-l h4 { margin: 0; font: 800 16.5px/1.3 var(--display) }
+  .mv-l p { margin: 6px 0; font-size: 14.5px; line-height: 1.5; color: var(--ink-2) }
+  .mv-l .mv-as { font-size: 13px; font-style: italic; margin: 4px 0 0; text-align: start }
+  .mv-l small { font-size: 12.5px; font-weight: 600; color: var(--ink-2) }
+  @media (max-width: 800px) { .mv-or, .mv-l { grid-template-columns: minmax(0, 1fr) } }
+</style>

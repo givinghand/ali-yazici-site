@@ -74,6 +74,9 @@ const PAIRS: [string, string][] = [
   ['/sozluk', '/en/glossary'],
   ['/sozluk/yapi-malzemeleri', '/en/glossary/building-materials'],
   ['/sablonlar', '/en/templates'],
+  ['/mevzuat', '/en/codes'],
+  ['/mevzuat/ornek-kaba-yapi-sartnamesi', '/en/codes/sample-structural-works-specification'],
+  ['/mevzuat/ornek-celik-yapi-sartnamesi', '/en/codes/sample-steel-works-specification'],
 ];
 const PREFIX: [string, string][] = [['/projeler/', '/en/projects/'], ['/yazilar/', '/en/posts/'], ['/yayinlar/', '/en/publications/'], ['/insaat-maliyet-endeksi/', '/en/construction-cost-index/']];
 // Terim, şablon, maliyet ve yazı kategorisi sayfaları: Türkçe adres ↔ İngilizce adres (src/data/adresler.ts)
@@ -104,7 +107,7 @@ function toTr(p: string): string {
 }
 // Ek dillerde sayfası hazır bölümler (Türkçe adresin ilk parçası). Ek diller İngilizce adresin son parçasını kullanır: /de/glossary/column
 const HEP = ['', 'hakkimda', 'projeler'];
-const HEPSI = [...HEP, 'sozluk', 'araclar', 'yazilar', 'yayinlar', 'gundem', 'sablonlar', 'danismanlik', 'yapi-maliyeti', 'insaat-maliyet-endeksi', 'rss.xml'];
+const HEPSI = [...HEP, 'sozluk', 'araclar', 'yazilar', 'yayinlar', 'gundem', 'sablonlar', 'danismanlik', 'yapi-maliyeti', 'insaat-maliyet-endeksi', 'mevzuat', 'rss.xml'];
 export const ACIK: Record<XLang, string[]> = { de: HEPSI, fr: HEPSI, es: HEPSI, ar: HEPSI, ru: HEPSI };
 // Bir sayfanın tüm dillerdeki karşılıkları
 export function alternates(path: string, lang: Lang): Partial<Record<Lang, string>> {

@@ -358,3 +358,6 @@ abc-xyz: abc-analizi xyz-analizi fefo
 gtp: goods-to-person pick-to-light put-to-light batch-picking
 rgv: rgv stv lgv vna
 vlm: vrc crossbelt-sorter mhe
+vfd: vfd active-front-end ups lfp
+estop: e-stop loto watchdog handshake
+ip: profinet ip67 zpa lpn

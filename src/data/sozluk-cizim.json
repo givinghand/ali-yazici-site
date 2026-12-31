@@ -349,5 +349,8 @@
  "abc-xyz": "Hareket, talep düzeni ve son kullanma tarihine göre sıralama",
  "gtp": "Malın kişiye gelmesinden cep telefonuyla gelen emre",
  "rgv": "Raylı, lazerli ve dar koridor araçları",
- "vlm": "Yüksekliği kullanan ve yönlendiren makineler"
+ "vlm": "Yüksekliği kullanan ve yönlendiren makineler",
+ "vfd": "Motor hızı, enerji geri kazanımı ve kesintisiz güç",
+ "estop": "Durdurma, kilitleme ve haberleşme denetimi",
+ "ip": "Ağ, koruma sınıfı ve konveyör biriktirme"
 }

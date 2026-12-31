@@ -349,5 +349,8 @@
  "abc-xyz": "Stock classification: ABC, Class by movement rate, XYZ, Class by demand steadiness, FEFO, Earliest expiry leaves first, AX, Fast and steady: slot near the outfeed",
  "gtp": "Order picking: GTP, Goods come to the picker, Pick-to-light, A light shows which slot to take from, Put-to-light, A light shows which box to fill, Batch, Several orders picked together",
  "rgv": "Pallet carriers: RGV, Transfer car running on a rail, STV, Loop vehicle serving many stations, LGV, Laser-guided driverless vehicle, VNA, Very narrow aisle truck",
- "vlm": "Vertical and sorting equipment: VLM, Vertical tower that brings trays, VRC, Goods lift between floors, Sorter, Line that splits parcels by destination, MHE, General name for handling equipment"
+ "vlm": "Vertical and sorting equipment: VLM, Vertical tower that brings trays, VRC, Goods lift between floors, Sorter, Line that splits parcels by destination, MHE, General name for handling equipment",
+ "vfd": "Power and drives: VFD, Sets motor speed by frequency, AFE, Feeds braking energy back to the grid, UPS, Keeps critical loads alive in an outage, LFP, Long-life lithium battery type",
+ "estop": "Safety functions: E-stop, Cuts motion when pressed, LOTO, Locks and tags energy off, Watchdog, Detects a control that stops responding, Handshake, Two machines confirm a transfer",
+ "ip": "Field electronics: PROFINET, Industrial Ethernet network, IP67, Dust tight and short immersion safe, ZPA, Zoned contact-free accumulation, LPN, Label number of a handling unit"
 }

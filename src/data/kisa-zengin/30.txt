@@ -1,0 +1,936 @@
+@vfd
+tr
+U VFD yumuşak kalkış ve duruş sağlar, mekanik darbeyi azaltır. İstif makinesinde yürüme ve kaldırma eksenlerini sürer.
+N Parametreleri yedekleyin.
+N Fren direncinin yerini havalandırın.
+N Harmonik etkisini hesaplayın.
+H Sürücüyü pano içinde soğutmasız bırakmak.
+O Parametre dosyası teslim edilir.
+T Kalkış akımı düşer, mekanik aşınma azalır.
+Q Soft starter ile farkı? | VFD sürekli hız ayarlar.
+Q Arıza kodu neyi gösterir? | Aşırı akım, gerilim ya da ısınmayı.
+S Gaz pedalı gibi: motoru bir anda değil istediğiniz kadar hızlandırır.
+en
+U It gives soft start and stop and cuts shock. It drives travel and lift axes on cranes.
+N Back up parameters.
+N Ventilate the braking resistor.
+N Check harmonics.
+H Leaving the drive in an uncooled cabinet.
+O Hand over the parameter file.
+T Lower inrush and less wear.
+Q Difference from a soft starter? | A VFD controls speed continuously.
+Q What do fault codes show? | Overcurrent, voltage or heat.
+S Like a throttle: you speed up as much as you want, not all at once.
+de
+U Sanftes Anfahren und Halten, weniger Stöße. Treibt Fahr- und Hubachsen am RBG.
+N Parameter sichern.
+N Bremswiderstand belüften.
+N Oberschwingungen prüfen.
+H Umrichter im ungekühlten Schrank.
+O Parameterdatei übergeben.
+T Geringerer Anlaufstrom, weniger Verschleiß.
+Q Unterschied zum Sanftanlasser? | Der FU regelt dauerhaft.
+Q Was zeigen Fehlercodes? | Überstrom, Spannung oder Wärme.
+S Wie das Gaspedal: nicht ruckartig, sondern so schnell wie gewünscht.
+fr
+U Démarrage et arrêt progressifs, moins de chocs. Entraîne translation et levage.
+N Sauvegardez les paramètres.
+N Ventilez la résistance de freinage.
+N Vérifiez les harmoniques.
+H Laisser le variateur dans une armoire non ventilée.
+O Remettez le fichier de paramètres.
+T Moins de courant d'appel et d'usure.
+Q Différence avec un démarreur ? | Le variateur règle en continu.
+Q Que disent les codes ? | Surintensité, tension ou chaleur.
+S Comme l'accélérateur : on dose la vitesse.
+es
+U Arranque y parada suaves, menos golpes. Mueve traslación y elevación.
+N Guarde los parámetros.
+N Ventile la resistencia de frenado.
+N Revise armónicos.
+H Dejar el variador sin refrigeración.
+O Entregue el archivo de parámetros.
+T Menos corriente de arranque y desgaste.
+Q ¿Diferencia con arrancador suave? | El variador regula siempre.
+Q ¿Qué indican los códigos? | Sobrecorriente, tensión o calor.
+S Como el acelerador: se regula la velocidad a voluntad.
+ar
+U يعطي إقلاعًا وتوقفًا ناعمين ويقلل الصدمات، ويقود محوري السير والرفع.
+N انسخ المعاملات احتياطيًا.
+N هو مقاومة الكبح.
+N احسب التوافقيات.
+H ترك المغير في لوحة بلا تبريد.
+O يسلم ملف المعاملات.
+T تيار إقلاع أقل واهتراء أقل.
+Q ما الفرق عن المقلع الناعم؟ | المغير يضبط السرعة باستمرار.
+Q ماذا تعني رموز العطل؟ | تيار أو جهد زائد أو حرارة.
+S مثل دواسة الوقود: تزيد السرعة بقدر ما تريد.
+ru
+U Плавный пуск и останов, меньше ударов. Управляет передвижением и подъёмом.
+N Сохраняйте параметры.
+N Проветривайте тормозной резистор.
+N Проверьте гармоники.
+H Оставить привод в неохлаждаемом шкафу.
+O Передайте файл параметров.
+T Меньше пусковой ток и износ.
+Q Отличие от софтстартера? | ПЧ регулирует непрерывно.
+Q Что говорят коды? | Перегрузка по току, напряжению или нагрев.
+S Как педаль газа: разгоняете ровно настолько, насколько нужно.
+@active-front-end
+tr
+U İstif makinesi yük indirirken motor jeneratör gibi çalışır. AFE bu enerjiyi direnç yerine şebekeye aktarır.
+N Şebeke uygunluğunu sorun.
+N Sayaç çift yönlü olsun.
+N Pano ısısını hesaplayın.
+H Kazancı ölçmeden kataloga yazmak.
+O Ölçülen değer teslim raporuna girer.
+T Sık indirme yapan depoda enerji faturası düşer.
+Q Fren direncinden farkı? | Direnç enerjiyi ısıya çevirir.
+Q Her projede gerekir mi? | Enerji miktarı hesapla görülür.
+S Yokuş aşağı inen elektrikli aracın aküyü doldurması gibi.
+en
+U When a crane lowers a load the motor acts as a generator. AFE sends that energy to the grid, not to a resistor.
+N Ask about grid rules.
+N Use a two-way meter.
+N Allow for cabinet heat.
+H Writing a catalogue gain without measuring.
+O Put measured values in the handover report.
+T Lower bills where lowering is frequent.
+Q Difference from a braking resistor? | A resistor turns energy into heat.
+Q Always needed? | The energy calculation decides.
+S Like an electric car charging its battery downhill.
+de
+U Beim Senken wirkt der Motor als Generator. AFE speist ins Netz statt in den Widerstand.
+N Netzvorgaben klären.
+N Zweirichtungszähler.
+N Schrankwärme einplanen.
+H Katalogwerte ungemessen übernehmen.
+O Messwerte ins Abnahmeprotokoll.
+T Bei häufigem Senken sinken die Kosten.
+Q Unterschied zum Bremswiderstand? | Der macht Wärme daraus.
+Q Immer nötig? | Die Energierechnung entscheidet.
+S Wie das Elektroauto, das bergab die Batterie lädt.
+fr
+U À la descente, le moteur devient générateur. L'AFE renvoie l'énergie au réseau.
+N Vérifiez les règles du réseau.
+N Compteur bidirectionnel.
+N Prévoyez la chaleur de l'armoire.
+H Reprendre le gain catalogue sans mesure.
+O Consignez les valeurs mesurées.
+T Facture réduite si les descentes sont fréquentes.
+Q Différence avec une résistance ? | Elle transforme en chaleur.
+Q Toujours utile ? | Le calcul d'énergie le dit.
+S Comme une voiture électrique qui recharge en descente.
+es
+U Al bajar carga el motor genera. La AFE envía la energía a la red y no a una resistencia.
+N Consulte la red.
+N Contador bidireccional.
+N Calcule el calor del armario.
+H Anotar ganancias de catálogo sin medir.
+O Ponga lo medido en el acta.
+T Menos factura donde se baja mucho.
+Q ¿Diferencia con resistencia? | Esta convierte en calor.
+Q ¿Siempre? | Lo decide el cálculo.
+S Como el coche eléctrico que carga cuesta abajo.
+ar
+U عند إنزال الحمل يعمل المحرك مولدًا، فتذهب الطاقة إلى الشبكة لا إلى مقاومة.
+N اسأل عن شروط الشبكة.
+N استعمل عدادًا باتجاهين.
+N احسب حرارة اللوحة.
+H كتابة ربح الكتالوج دون قياس.
+O تدرج القيم المقيسة في محضر التسليم.
+T تنخفض الفاتورة حيث يكثر الإنزال.
+Q ما الفرق عن مقاومة الكبح؟ | تلك تحولها حرارة.
+Q هل تلزم دائمًا؟ | يقرر حساب الطاقة.
+S مثل سيارة كهربائية تشحن بطاريتها في النزول.
+ru
+U При опускании груза двигатель работает генератором; AFE отдаёт энергию в сеть, а не в резистор.
+N Узнайте требования сети.
+N Двунаправленный счётчик.
+N Учтите нагрев шкафа.
+H Переписывать каталожную выгоду без замера.
+O Замеры внесите в акт сдачи.
+T Где часто опускают, счёт меньше.
+Q Отличие от резистора? | Он превращает энергию в тепло.
+Q Всегда ли нужен? | Решает расчёт энергии.
+S Как электромобиль, заряжающийся на спуске.
+@ups
+tr
+U UPS sunucu, ağ ve kontrol panolarını besler; makine motorlarını değil. Güvenli kapanışa zaman verir.
+N Beslenen yükleri listeleyin.
+N Süreyi dakika olarak yazın.
+N Yılda bir deşarj testi yapın.
+H Motorları UPS’e bağlamak.
+O Akü değişim tarihi etikete yazılır.
+T Veri kaybı ve sayım karmaşası önlenir.
+Q Jeneratör yeterli mi? | Devreye girene kadar boşluk kalır.
+Q Ne kadar süre? | Yük ve akü kapasitesine bağlı, çoğunlukla 10–30 dakika.
+S Elektrik gidince çalışan acil ışık gibi.
+en
+U It supplies servers, network and control cabinets, not machine motors, and buys time for a safe shutdown.
+N List the fed loads.
+N State runtime in minutes.
+N Test discharge yearly.
+H Connecting motors to the UPS.
+O Write the battery change date on the unit.
+T It prevents data loss and recount work.
+Q Is a generator enough? | There is a gap until it starts.
+Q How long? | Depends on load and capacity, often 10–30 minutes.
+S Like the emergency light that comes on when power goes.
+de
+U Versorgt Server, Netz und Steuerschränke, keine Antriebe, und erlaubt geordnetes Herunterfahren.
+N Versorgte Lasten auflisten.
+N Überbrückungszeit in Minuten nennen.
+N Jährlich Entladetest.
+H Motoren an die USV hängen.
+O Wechseldatum aufkleben.
+T Verhindert Datenverlust und Nachzählen.
+Q Reicht ein Aggregat? | Bis zum Anlauf bleibt eine Lücke.
+Q Wie lange? | Je nach Last oft 10–30 Minuten.
+S Wie das Notlicht beim Stromausfall.
+fr
+U Il alimente serveurs, réseau et armoires, pas les moteurs, et permet un arrêt propre.
+N Listez les charges.
+N Indiquez l'autonomie en minutes.
+N Test de décharge annuel.
+H Brancher les moteurs dessus.
+O Notez la date de remplacement.
+T Évite pertes de données et recomptages.
+Q Un groupe suffit-il ? | Il y a un trou avant son démarrage.
+Q Quelle durée ? | Souvent 10 à 30 minutes.
+S Comme l'éclairage de secours.
+es
+U Alimenta servidores, red y armarios, no motores, y permite parar con seguridad.
+N Liste las cargas.
+N Autonomía en minutos.
+N Prueba de descarga anual.
+H Conectar motores al SAI.
+O Anote la fecha de cambio.
+T Evita pérdidas de datos y recuentos.
+Q ¿Basta el grupo? | Queda un hueco hasta arrancar.
+Q ¿Cuánto dura? | A menudo 10–30 minutos.
+S Como la luz de emergencia.
+ar
+U يغذي الخوادم والشبكة ولوحات التحكم لا المحركات، ويمنح وقتًا للإيقاف الآمن.
+N اذكر الأحمال المغذاة.
+N حدد المدة بالدقائق.
+N اختبر التفريغ سنويًا.
+H وصل المحركات بالـ UPS.
+O يكتب تاريخ تبديل البطارية على الجهاز.
+T يمنع فقد البيانات وإعادة الجرد.
+Q هل يكفي المولد؟ | تبقى ثغرة حتى يعمل.
+Q كم المدة؟ | غالبًا 10–30 دقيقة حسب الحمل.
+S مثل ضوء الطوارئ عند انقطاع التيار.
+ru
+U Питает серверы, сеть и шкафы управления, но не двигатели, давая корректно остановиться.
+N Перечислите нагрузки.
+N Время автономии — в минутах.
+N Ежегодный тест разряда.
+H Подключать двигатели к ИБП.
+O Дату замены батарей напишите на корпусе.
+T Нет потери данных и пересчёта.
+Q Хватит ли генератора? | До его пуска есть пауза.
+Q Надолго ли? | Часто 10–30 минут.
+S Как аварийный свет при отключении.
+@lfp
+tr
+U AGV, AMR ve shuttle araçlarında sık kullanılır. Ara şarja uygundur, bakım gerektirmez.
+N Çalışma sıcaklığını yazın.
+N Akü yönetim sistemini isteyin.
+N Yedek akü planı yapın.
+H Soğuk depoda ısıtmasız akü şarj etmek.
+O Çevrim sayısı kayıt altına alınır.
+T Uzun ömür yenileme giderini düşürür.
+Q Kurşun aside göre farkı? | Daha hafif ve ara şarja uygundur.
+Q Yanar mı? | Isıl kararlılığı yüksektir ama koruma yine gerekir.
+S Kahve molasında şarja takılan telefon gibi ara şarja uygundur.
+en
+U Common in AGV, AMR and shuttles. Suits opportunity charging and needs no upkeep.
+N State the temperature range.
+N Ask for a battery management system.
+N Plan spare batteries.
+H Charging an unheated battery in a freezer store.
+O Record cycle counts.
+T Long life lowers replacement cost.
+Q Difference from lead acid? | Lighter and suited to topping up.
+Q Can it burn? | Thermally stable but still needs protection.
+S Like topping up a phone at a coffee break.
+de
+U Häufig in FTS, AMR und Shuttles. Zwischenladen möglich, wartungsfrei.
+N Temperaturbereich angeben.
+N Batteriemanagement verlangen.
+N Reserveakkus planen.
+H Unbeheizten Akku im Tiefkühllager laden.
+O Zyklen protokollieren.
+T Lange Lebensdauer spart Ersatz.
+Q Unterschied zu Blei? | Leichter, zwischenladbar.
+Q Brennt er? | Stabil, aber Schutz bleibt nötig.
+S Wie das Handy, das in der Kaffeepause nachlädt.
+fr
+U Courante sur AGV, AMR et navettes. Charge d'appoint possible, sans entretien.
+N Indiquez la plage de température.
+N Exigez un BMS.
+N Prévoyez des batteries de rechange.
+H Charger à froid sans chauffage.
+O Consignez les cycles.
+T La longue durée réduit les remplacements.
+Q Différence avec le plomb ? | Plus légère, charge d'appoint.
+Q Peut-elle brûler ? | Stable mais à protéger.
+S Comme recharger son téléphone à la pause.
+es
+U Común en AGV, AMR y shuttles. Admite carga de oportunidad y no pide mantenimiento.
+N Indique rango de temperatura.
+N Exija BMS.
+N Planifique repuestos.
+H Cargar en cámara sin calefacción.
+O Registre los ciclos.
+T La larga vida ahorra reposiciones.
+Q ¿Diferencia con plomo? | Más ligera y admite cargas cortas.
+Q ¿Puede arder? | Estable, pero necesita protección.
+S Como cargar el móvil en el café.
+ar
+U شائعة في AGV وAMR والشاتل، وتقبل الشحن الجزئي ولا تحتاج صيانة.
+N اذكر مدى الحرارة.
+N اطلب نظام إدارة البطارية.
+N خطط للبطاريات الاحتياطية.
+H شحن بطارية دون تدفئة في مخزن مبرد.
+O تسجل أعداد الدورات.
+T طول العمر يقلل كلفة التبديل.
+Q ما الفرق عن الرصاص الحمضي؟ | أخف وتقبل الشحن الجزئي.
+Q هل تحترق؟ | ثابتة حراريًا لكنها تحتاج حماية.
+S مثل شحن الهاتف في استراحة القهوة.
+ru
+U Часто на AGV, AMR и шаттлах. Допускает подзарядку, не требует ухода.
+N Укажите диапазон температур.
+N Требуйте BMS.
+N Планируйте запасные батареи.
+H Заряжать без подогрева в морозильном складе.
+O Ведите счёт циклов.
+T Долгий ресурс снижает замены.
+Q Отличие от свинцовых? | Легче и подзаряжаются.
+Q Горит ли? | Термостоек, но защита нужна.
+S Как телефон, который подзаряжают в перерыв.
+@e-stop
+tr
+U Acil durdurma her erişim noktasında görünür olmalı. Devresi emniyet rölesi ya da güvenlik PLC’siyle kurulur.
+N Düğmeleri numaralandırın.
+N Aylık test listesi tutun.
+N Önünü malzemeyle kapatmayın.
+H Normal duruş için e-stop kullanmak.
+O Test sonucu imzayla kaydedilir.
+T Hızlı bulunan duruş noktası hasarı küçültür.
+Q Sıfırlayınca çalışır mı? | Hayır, ayrıca başlat gerekir.
+Q Kim basabilir? | Tehlikeyi gören herkes.
+S Trendeki imdat freni gibi: yalnız tehlikede çekilir.
+en
+U It must be visible at every access point and wired through a safety relay or safety PLC.
+N Number the buttons.
+N Keep a monthly test list.
+N Never block them.
+H Using e-stop for normal stopping.
+O Record tests with signature.
+T A stop found fast limits damage.
+Q Does reset restart? | No, a separate start is needed.
+Q Who may press? | Anyone who sees danger.
+S Like the emergency brake on a train.
+de
+U An jedem Zugang sichtbar, über Sicherheitsrelais oder Sicherheits-SPS verdrahtet.
+N Taster nummerieren.
+N Monatliche Prüfliste.
+N Nicht zustellen.
+H Not-Halt als normalen Stopp nutzen.
+O Prüfungen mit Unterschrift.
+T Schnell gefunden, weniger Schaden.
+Q Startet Entriegeln? | Nein, separater Start.
+Q Wer darf drücken? | Jeder, der Gefahr sieht.
+S Wie die Notbremse im Zug.
+fr
+U Visible à chaque accès, câblé par relais ou automate de sécurité.
+N Numérotez les boutons.
+N Liste d'essais mensuelle.
+N Ne les masquez pas.
+H S'en servir pour l'arrêt normal.
+O Essais signés.
+T Un arrêt vite trouvé limite les dégâts.
+Q Le réarmement redémarre ? | Non, il faut un départ.
+Q Qui peut appuyer ? | Quiconque voit un danger.
+S Comme le frein d'urgence d'un train.
+es
+U Visible en cada acceso y cableado con relé o PLC de seguridad.
+N Numere las setas.
+N Lista mensual de pruebas.
+N No las tape.
+H Usarlo como paro normal.
+O Pruebas firmadas.
+T Encontrarlo rápido limita daños.
+Q ¿Rearmar arranca? | No, hace falta marcha.
+Q ¿Quién puede pulsar? | Cualquiera que vea peligro.
+S Como el freno de emergencia del tren.
+ar
+U يكون ظاهرًا عند كل منفذ ويوصل بمرحل أمان أو PLC أمان.
+N رقم الأزرار.
+N احتفظ بقائمة اختبار شهرية.
+N لا تحجبها.
+H استعماله للإيقاف العادي.
+O يسجل الاختبار بتوقيع.
+T سرعة الوصول إليه تصغر الضرر.
+Q هل تعيد الإعادة التشغيل؟ | لا، يلزم أمر بدء.
+Q من يضغط؟ | كل من يرى خطرًا.
+S مثل فرامل الطوارئ في القطار.
+ru
+U Виден у каждого доступа, подключён через реле или ПЛК безопасности.
+N Нумеруйте кнопки.
+N Ежемесячный список проверок.
+N Не загораживайте.
+H Использовать для обычной остановки.
+O Проверки с подписью.
+T Быстро найденная кнопка уменьшает ущерб.
+Q Сброс запускает? | Нет, нужен отдельный пуск.
+Q Кто может нажать? | Любой, кто видит опасность.
+S Как стоп-кран в поезде.
+@loto
+tr
+U Önce enerji kesilir, kilit takılır, etiket asılır, sonra gerilimsizlik denenir. Her kişi kendi kilidini takar.
+N Enerji kaynaklarını listeleyin.
+N Basınç ve yerçekimi enerjisini unutmayın.
+N Devreye almadan herkesin çıktığını sayın.
+H Başkasının kilidini sökmek.
+O Kayıt iş iznine eklenir.
+T Plansız çalışma ve arıza riski azalır.
+Q Acil durdurma yeter mi? | Hayır, enerjiyi ayırmaz.
+Q Grup çalışmasında? | Herkes ayrı kilit takar.
+S Buzdolabını tamir ederken fişi çekip cebinize koymak gibi.
+en
+U Switch off, lock, tag, then test that it is dead. Everyone fits their own lock.
+N List energy sources.
+N Include pressure and gravity.
+N Count everyone out before restart.
+H Removing another person’s lock.
+O Attach records to the work permit.
+T Fewer unplanned restarts and faults.
+Q Is e-stop enough? | No, it does not isolate.
+Q Team work? | Each adds a lock.
+S Like unplugging the fridge you repair and pocketing the plug.
+de
+U Abschalten, sperren, Schild anbringen, Spannungsfreiheit prüfen. Jeder setzt ein eigenes Schloss.
+N Energiequellen auflisten.
+N Druck und Schwerkraft mitdenken.
+N Vor dem Start alle abzählen.
+H Fremde Schlösser entfernen.
+O Nachweis zum Arbeitserlaubnisschein.
+T Weniger ungeplante Anläufe.
+Q Reicht Not-Halt? | Nein, er trennt nicht.
+Q Im Team? | Jeder ein Schloss.
+S Wie den Stecker ziehen und in die Tasche stecken.
+fr
+U Couper, verrouiller, étiqueter, vérifier l'absence de tension. Un cadenas par personne.
+N Listez les énergies.
+N Pensez à la pression et à la gravité.
+N Comptez les présents avant relance.
+H Retirer le cadenas d'autrui.
+O Joignez au permis de travail.
+T Moins de redémarrages imprévus.
+Q L'arrêt d'urgence suffit-il ? | Non, il n'isole pas.
+Q En équipe ? | Chacun son cadenas.
+S Comme débrancher l'appareil et garder la prise en poche.
+es
+U Cortar, bloquear, etiquetar y comprobar ausencia de tensión. Un candado por persona.
+N Liste fuentes de energía.
+N Incluya presión y gravedad.
+N Cuente a todos antes de arrancar.
+H Quitar el candado de otro.
+O Adjunte al permiso de trabajo.
+T Menos arranques imprevistos.
+Q ¿Basta el paro de emergencia? | No aísla.
+Q ¿En equipo? | Cada uno su candado.
+S Como desenchufar y guardar la clavija.
+ar
+U تفصل الطاقة ثم تقفل وتعلق العلامة ويتأكد من غياب الجهد، ولكل شخص قفله.
+N اذكر مصادر الطاقة.
+N لا تنس الضغط والجاذبية.
+N عد الأشخاص قبل إعادة التشغيل.
+H نزع قفل غيرك.
+O يرفق السجل بتصريح العمل.
+T تقل حالات التشغيل المفاجئ.
+Q هل يكفي إيقاف الطوارئ؟ | لا، لا يعزل.
+Q في العمل الجماعي؟ | كل يضع قفله.
+S مثل نزع قابس الثلاجة ووضعه في جيبك.
+ru
+U Отключить, запереть, повесить бирку, проверить отсутствие напряжения. Замок у каждого свой.
+N Перечислите источники.
+N Учтите давление и гравитацию.
+N Перед пуском пересчитайте людей.
+H Снимать чужой замок.
+O Приложите к наряду-допуску.
+T Меньше случайных пусков.
+Q Хватит ли аварийного стопа? | Нет, он не отключает.
+Q Бригадой? | Каждый вешает замок.
+S Как вынуть вилку и положить в карман.
+@watchdog
+tr
+U PLC, WCS ve cihazlar arasında canlılık sinyali gider gelir. Sinyal kesilirse hareket durdurulur ve alarm verilir.
+N Zaman aşımı süresini testle belirleyin.
+N Alarmı operatöre gösterin.
+N Yeniden başlama adımını tarif edin.
+H Sinyali sahte olarak sürekli doğru göstermek.
+O Kayıtta kesilme anı yer alır.
+T Sessiz kopmaları erken yakalamak arıza süresini kısaltır.
+Q Heartbeat ile ilişkisi? | Watchdog bu sinyali izler.
+Q Süre çok kısaysa? | Gereksiz duruş olur.
+S Gece bekçisinin belirli aralıkla telefonla aranması gibi.
+en
+U A heartbeat passes between PLC, WCS and devices. If it stops, motion halts and an alarm shows.
+N Set the timeout by testing.
+N Show the alarm to operators.
+N Describe the restart steps.
+H Faking the heartbeat as always good.
+O Log the moment of loss.
+T Catching silent drops early shortens downtime.
+Q Link to heartbeat? | The watchdog monitors it.
+Q If too short? | False stops.
+S Like phoning the night guard at set intervals.
+de
+U Zwischen SPS, WCS und Geräten läuft ein Lebenszeichen. Bleibt es aus, stoppt die Bewegung mit Meldung.
+N Zeit durch Test festlegen.
+N Meldung dem Bediener zeigen.
+N Wiederanlauf beschreiben.
+H Lebenszeichen fest auf gut setzen.
+O Ausfallzeitpunkt protokollieren.
+T Stille Abbrüche früh erkennen kürzt Stillstand.
+Q Bezug zum Heartbeat? | Der Watchdog überwacht ihn.
+Q Zu kurz? | Fehlstopps.
+S Wie der Nachtwächter, den man in Abständen anruft.
+fr
+U Un signal de vie circule entre automate, WCS et appareils. S'il cesse, arrêt et alarme.
+N Réglez le délai par essais.
+N Montrez l'alarme.
+N Décrivez la reprise.
+H Forcer le signal toujours bon.
+O Horodatez la perte.
+T Détecter les coupures silencieuses raccourcit l'arrêt.
+Q Lien avec le heartbeat ? | Il le surveille.
+Q Trop court ? | Arrêts intempestifs.
+S Comme appeler le veilleur de nuit à intervalles fixes.
+es
+U Entre PLC, SCA y equipos circula una señal de vida. Si falta, se para y salta alarma.
+N Ajuste el tiempo con pruebas.
+N Muestre la alarma.
+N Describa el rearranque.
+H Forzar la señal siempre correcta.
+O Registre el momento de la pérdida.
+T Detectar cortes silenciosos acorta paradas.
+Q ¿Relación con heartbeat? | Lo vigila.
+Q ¿Muy corto? | Paradas falsas.
+S Como llamar al vigilante cada cierto tiempo.
+ar
+U تنتقل إشارة حياة بين PLC وWCS والأجهزة، فإن انقطعت توقفت الحركة وظهر إنذار.
+N حدد المهلة بالتجربة.
+N أظهر الإنذار للمشغل.
+N صف خطوات إعادة التشغيل.
+H تزييف الإشارة لتبدو سليمة دائمًا.
+O تسجل لحظة الانقطاع.
+T كشف الانقطاع الصامت مبكرًا يقصر التوقف.
+Q ما علاقته بإشارة الحياة؟ | هو يراقبها.
+Q إن كانت المهلة قصيرة؟ | توقفات زائدة.
+S مثل الاتصال بالحارس الليلي على فترات.
+ru
+U Между ПЛК, WCS и устройствами идёт сигнал «жив». Пропал — движение останавливается с тревогой.
+N Время подбирайте испытанием.
+N Покажите тревогу оператору.
+N Опишите повторный пуск.
+H Подделывать сигнал как всегда исправный.
+O Фиксируйте момент потери.
+T Ранний улов тихих обрывов сокращает простой.
+Q Связь с heartbeat? | Он его контролирует.
+Q Если слишком мало? | Ложные остановы.
+S Как звонить ночному сторожу через равные промежутки.
+@handshake
+tr
+U Konveyör hazır mı diye sorar, istif makinesi onaylar, devir sonunda her ikisi bitti der. Onay yoksa hareket olmaz.
+N Sinyal listesini ICD’ye yazın.
+N Zaman aşımı koyun.
+N Sensörle doğrulayın.
+H Yalnız yazılım bayrağına güvenmek.
+O Arızada son sinyal kayıttan okunur.
+T Net sıra, yük çarpışmasını ve bekleme süresini azaltır.
+Q Fiziksel kontak mı? | Kablolu ya da ağ üzerinden olabilir.
+Q Cevap gelmezse? | Alarm verilir.
+S Kargo teslimde imza alıp vermek gibi.
+en
+U The conveyor asks ready, the crane confirms, and both report done. No confirmation, no motion.
+N List signals in the ICD.
+N Set timeouts.
+N Verify with sensors.
+H Trusting only a software flag.
+O Read the last signal from the log on faults.
+T A clear sequence cuts collisions and waiting.
+Q Is it a physical contact? | Wired or over the network.
+Q If no reply? | An alarm.
+S Like signing for a parcel on delivery.
+de
+U Förderer fragt bereit, RBG bestätigt, beide melden fertig. Ohne Bestätigung keine Bewegung.
+N Signale im ICD führen.
+N Zeitüberwachung setzen.
+N Mit Sensor prüfen.
+H Nur einem Softwarebit trauen.
+O Bei Störung letztes Signal im Protokoll lesen.
+T Klare Folge verringert Kollisionen.
+Q Physischer Kontakt? | Draht oder Netz.
+Q Keine Antwort? | Alarm.
+S Wie die Unterschrift bei der Paketübergabe.
+fr
+U Le convoyeur demande prêt, le transstockeur confirme, puis les deux annoncent fin.
+N Listez les signaux dans l'ICD.
+N Ajoutez un délai.
+N Vérifiez par capteur.
+H Se fier à un seul drapeau logiciel.
+O Lisez le dernier signal au journal.
+T Un ordre clair évite collisions et attentes.
+Q Contact physique ? | Fil ou réseau.
+Q Sans réponse ? | Alarme.
+S Comme signer à la remise d'un colis.
+es
+U El transportador pide listo, el transelevador confirma y ambos avisan fin.
+N Liste señales en el ICD.
+N Ponga tiempos límite.
+N Verifique con sensor.
+H Fiarse solo de un bit de software.
+O Lea la última señal en el registro.
+T Un orden claro evita choques y esperas.
+Q ¿Contacto físico? | Por cable o red.
+Q ¿Sin respuesta? | Alarma.
+S Como firmar al recibir un paquete.
+ar
+U يسأل السير عن الجاهزية فتؤكد الرافعة، ثم يعلن الطرفان الانتهاء، ولا حركة دون تأكيد.
+N دوّن الإشارات في ICD.
+N ضع مهلة.
+N تحقق بحساس.
+H الاعتماد على علامة برمجية وحدها.
+O تقرأ آخر إشارة من السجل عند العطل.
+T التسلسل الواضح يقلل التصادم والانتظار.
+Q هل هو تلامس فيزيائي؟ | سلكيًا أو عبر الشبكة.
+Q إن لم يأت رد؟ | إنذار.
+S مثل التوقيع عند استلام الطرد.
+ru
+U Конвейер спрашивает готовность, штабелёр подтверждает, затем оба сообщают о завершении.
+N Сигналы — в ICD.
+N Задайте тайм-аут.
+N Проверяйте датчиком.
+H Доверять только программному флагу.
+O При отказе смотрят последний сигнал в журнале.
+T Чёткий порядок снижает столкновения и ожидание.
+Q Это физический контакт? | По проводу или сети.
+Q Нет ответа? | Тревога.
+S Как расписаться при получении посылки.
+@profinet
+tr
+U PLC, sürücü, uzak I/O ve emniyet cihazları aynı ağda konuşur. Emniyet verisi PROFIsafe ile taşınabilir.
+N IP ve cihaz adlarını listeleyin.
+N Endüstriyel switch kullanın.
+N Kabloyu güçten ayrı çekin.
+H Adres listesi tutmadan devreye almak.
+O Ağ topolojisi teslim edilir.
+T Tek ağ kablolama ve arıza arama süresini azaltır.
+Q Kimler üretir? | Birçok üretici bu standardı destekler.
+Q Internet mi gerekir? | Hayır, yerel ağdır.
+S Fabrikadaki herkesin aynı dili konuşması gibi.
+en
+U PLC, drives, remote I/O and safety devices talk on one network. Safety data can ride on PROFIsafe.
+N List IP and device names.
+N Use industrial switches.
+N Route cable away from power.
+H Commissioning without an address list.
+O Hand over the topology.
+T One network cuts cabling and fault-finding time.
+Q Who makes it? | Many makers support it.
+Q Needs internet? | No, it is local.
+S Like everyone on the floor speaking one language.
+de
+U SPS, Antriebe, Peripherie und Sicherheitsgeräte in einem Netz. Sicherheitsdaten über PROFIsafe.
+N IP- und Gerätenamen listen.
+N Industrie-Switches nutzen.
+N Kabel getrennt von Leistung.
+H Ohne Adressliste in Betrieb gehen.
+O Topologie übergeben.
+T Ein Netz spart Kabel und Fehlersuche.
+Q Wer liefert? | Viele Hersteller.
+Q Braucht es Internet? | Nein, lokal.
+S Wie wenn alle in der Halle dieselbe Sprache sprechen.
+fr
+U Automates, variateurs, E/S et sécurité sur un même réseau, avec PROFIsafe.
+N Listez IP et noms.
+N Switchs industriels.
+N Câbles éloignés de la puissance.
+H Mettre en service sans plan d'adresses.
+O Remettez la topologie.
+T Un réseau réduit câblage et dépannage.
+Q Quels fabricants ? | Nombreux.
+Q Internet requis ? | Non, réseau local.
+S Comme tout l'atelier parlant la même langue.
+es
+U PLC, variadores, E/S y seguridad en una red; PROFIsafe para seguridad.
+N Liste IP y nombres.
+N Switches industriales.
+N Cable lejos de potencia.
+H Arrancar sin lista de direcciones.
+O Entregue la topología.
+T Una red reduce cableado y averías.
+Q ¿Quién lo fabrica? | Muchos fabricantes.
+Q ¿Necesita internet? | No, es local.
+S Como si toda la planta hablara un idioma.
+ar
+U يتحدث PLC والمغيرات ووحدات الدخل وأجهزة الأمان على شبكة واحدة، وPROFIsafe لبيانات الأمان.
+N اذكر العناوين وأسماء الأجهزة.
+N استعمل مبدلات صناعية.
+N أبعد الكبل عن القدرة.
+H التشغيل دون قائمة عناوين.
+O تسلم خريطة الشبكة.
+T شبكة واحدة تقلل الكبلات ووقت كشف الأعطال.
+Q من يصنعه؟ | مصنعون كثيرون.
+Q هل يلزم إنترنت؟ | لا، شبكة محلية.
+S مثل أن يتكلم كل من في المصنع لغة واحدة.
+ru
+U ПЛК, приводы, вводы-выводы и устройства безопасности в одной сети; PROFIsafe для безопасности.
+N Ведите список IP и имён.
+N Промышленные коммутаторы.
+N Кабель — отдельно от силовых.
+H Пускать без карты адресов.
+O Передайте топологию.
+T Одна сеть сокращает кабели и поиск неисправностей.
+Q Кто выпускает? | Многие производители.
+Q Нужен интернет? | Нет, сеть локальная.
+S Как если бы весь цех говорил на одном языке.
+@ip67
+tr
+U İlk rakam katı cisim, ikinci rakam su korumasıdır. 6 toza tam kapalılık, 7 geçici daldırma demektir.
+N Konektör sınıfını da isteyin.
+N Yoğuşmayı ayrıca düşünün.
+N Sökülen contayı yenileyin.
+H IP65 ile aynı saymak.
+O Etiket ve belge saklanır.
+T Ortama uygun sınıf arızayı ve değişimi azaltır.
+Q IP54 yeterli mi? | Kuru iç ortamda çoğu cihazda yeterlidir.
+Q Soğuk depoda? | Yoğuşma ayrıca çözülür.
+S Yağmurda ıslanan saatin su geçirmezlik yazısı gibi.
+en
+U The first digit is solids, the second water. 6 is dust tight, 7 temporary immersion.
+N Require the connector rating too.
+N Think about condensation.
+N Replace removed seals.
+H Treating it as equal to IP65.
+O Keep labels and certificates.
+T The right rating cuts failures.
+Q Is IP54 enough? | Usually in dry indoor areas.
+Q Cold store? | Condensation is solved separately.
+S Like the waterproof mark on a watch.
+de
+U Die erste Ziffer steht für Fremdkörper, die zweite für Wasser. 6 staubdicht, 7 zeitweiliges Untertauchen.
+N Auch Stecker-Schutzart fordern.
+N Kondenswasser bedenken.
+N Entnommene Dichtungen ersetzen.
+H Mit IP65 gleichsetzen.
+O Nachweise aufbewahren.
+T Passende Schutzart senkt Ausfälle.
+Q Reicht IP54? | In trockenen Hallen meist.
+Q Im Kühlhaus? | Kondensat gesondert lösen.
+S Wie die Wasserdichtangabe auf der Uhr.
+fr
+U Le premier chiffre concerne les solides, le second l'eau.
+N Exigez aussi l'indice des connecteurs.
+N Pensez à la condensation.
+N Changez les joints démontés.
+H Le confondre avec IP65.
+O Gardez les certificats.
+T Le bon indice réduit les pannes.
+Q IP54 suffit-il ? | Souvent en intérieur sec.
+Q En froid ? | La condensation se traite à part.
+S Comme la mention étanche d'une montre.
+es
+U La primera cifra es sólidos, la segunda agua.
+N Exija también el grado de conectores.
+N Piense en la condensación.
+N Cambie juntas desmontadas.
+H Igualarlo a IP65.
+O Guarde certificados.
+T El grado correcto evita fallos.
+Q ¿Basta IP54? | En interior seco, a menudo.
+Q ¿En frío? | La condensación se resuelve aparte.
+S Como la marca de resistencia al agua de un reloj.
+ar
+U الرقم الأول للأجسام الصلبة والثاني للماء، 6 إحكام ضد الغبار و7 غمر مؤقت.
+N اطلب درجة الموصلات أيضًا.
+N انتبه للتكاثف.
+N بدل الحشيات المنزوعة.
+H عدها مساوية لـ IP65.
+O احفظ الشهادات.
+T الدرجة المناسبة تقلل الأعطال.
+Q هل يكفي IP54؟ | غالبًا في الداخل الجاف.
+Q في المخزن المبرد؟ | يعالج التكاثف منفصلًا.
+S مثل علامة مقاومة الماء على الساعة.
+ru
+U Первая цифра — твёрдые тела, вторая — вода.
+N Требуйте класс и для разъёмов.
+N Учтите конденсат.
+N Меняйте снятые уплотнения.
+H Считать равным IP65.
+O Храните сертификаты.
+T Верный класс снижает отказы.
+Q Хватит IP54? | Часто в сухом помещении.
+Q На холоде? | Конденсат решают отдельно.
+S Как отметка о водозащите на часах.
+@zpa
+tr
+U Her bölgenin kendi sensörü ve tahriki vardır. Önündeki doluyken bölge durur, yük ezilmez.
+N Bölge boyunu yük boyundan uzun tutun.
+N Kısa yükleri ayrıca test edin.
+N Temizliği sensör önünden başlatın.
+H Yansıtıcıyı tozlu bırakıp sinyal kaçırmak.
+O Parametreler kayda alınır.
+T Ezilen koli ve boşa enerji azalır.
+Q Normal biriktirmeden farkı? | Yükler birbirine baskı yapmaz.
+Q 24 V rulo kullanılır mı? | Sık kullanılır.
+S Kırmızı ışıkta araçların tampon tampona değil aralıklı beklemesi gibi.
+en
+U Each zone has its own sensor and drive and stops while the next is full, so loads are not crushed.
+N Make zones longer than the load.
+N Test short loads separately.
+N Start cleaning at the sensors.
+H Leaving a dusty reflector that misses signals.
+O Record the parameters.
+T Fewer crushed cartons and less wasted power.
+Q Difference from plain accumulation? | No back pressure.
+Q 24 V rollers? | Often used.
+S Like cars waiting at a red light with gaps.
+de
+U Jede Zone hat Sensor und Antrieb und hält, solange die nächste belegt ist.
+N Zonen länger als das Gut.
+N Kurze Güter testen.
+N Sensoren zuerst reinigen.
+H Verschmutzte Reflektoren.
+O Parameter dokumentieren.
+T Weniger gequetschte Kartons und Strom.
+Q Unterschied zum Staudruck? | Kein Rückdruck.
+Q 24-V-Rollen? | Häufig.
+S Wie Autos, die an der Ampel mit Abstand warten.
+fr
+U Chaque zone a capteur et entraînement et attend tant que la suivante est pleine.
+N Zones plus longues que la charge.
+N Testez les charges courtes.
+N Nettoyez les capteurs.
+H Réflecteur poussiéreux.
+O Consignez les paramètres.
+T Moins de cartons écrasés et d'énergie.
+Q Différence avec l'accumulation simple ? | Pas de pression arrière.
+Q Rouleaux 24 V ? | Fréquents.
+S Comme des voitures espacées au feu rouge.
+es
+U Cada zona tiene sensor y motor y espera si la siguiente está llena.
+N Zonas más largas que la carga.
+N Pruebe cargas cortas.
+N Limpie primero los sensores.
+H Reflector con polvo.
+O Registre parámetros.
+T Menos cajas aplastadas y energía.
+Q ¿Diferencia con acumulación normal? | No hay presión.
+Q ¿Rodillos de 24 V? | Frecuentes.
+S Como coches separados ante el semáforo.
+ar
+U لكل منطقة حساسها وسوقها وتتوقف ما دامت التالية ممتلئة.
+N اجعل المنطقة أطول من الحمل.
+N اختبر الأحمال القصيرة.
+N ابدأ التنظيف بالحساسات.
+H ترك العاكس مغبرًا.
+O تسجل المعاملات.
+T كراتين مسحوقة وطاقة مهدورة أقل.
+Q ما الفرق عن التجميع العادي؟ | لا ضغط خلفي.
+Q هل تستعمل بكرات 24 فولت؟ | كثيرًا.
+S مثل سيارات تنتظر بمسافات عند الإشارة.
+ru
+U У каждой зоны датчик и привод; она стоит, пока следующая занята.
+N Зона длиннее груза.
+N Короткие грузы проверьте отдельно.
+N Чистку начинайте с датчиков.
+H Пыльный отражатель.
+O Записывайте параметры.
+T Меньше смятых коробок и энергии.
+Q Отличие от обычного накопления? | Нет подпора.
+Q Ролики 24 В? | Часто.
+S Как машины на красный, стоящие с промежутками.
+@lpn
+tr
+U WMS yükü LPN ile izler; içerik, lot ve konum bu numaraya bağlıdır. Numara değişmeden yük yer değiştirir.
+N Etiket yerini standart yapın.
+N Boş kutuya da numara verin.
+N Bozuk etiketi aynı anda yenileyin.
+H Aynı numarayı iki yüke basmak.
+O Hareket geçmişi numaradan izlenir.
+T Tek okuma sayım ve arama süresini kısaltır.
+Q SSCC ile farkı? | SSCC küresel standart, LPN depo içi de olabilir.
+Q İçeriği etikette mi? | Sistemde tutulur.
+S Vestiyerde askıya verilen numara gibi.
+en
+U The WMS tracks the load by LPN; contents, lot and location hang on it, and it moves unchanged.
+N Standardise label position.
+N Number empty totes too.
+N Replace damaged labels at once.
+H Printing one number on two loads.
+O Movement history follows the number.
+T One scan shortens counting and search.
+Q Difference from SSCC? | SSCC is global, LPN may be internal.
+Q Contents on the label? | Held in the system.
+S Like a cloakroom ticket number.
+de
+U Das WMS führt Inhalt, Charge und Platz an der LPN; sie bleibt beim Umlagern.
+N Etikettposition normen.
+N Auch Leerbehälter nummerieren.
+N Beschädigte Etiketten sofort ersetzen.
+H Eine Nummer doppelt drucken.
+O Historie über die Nummer.
+T Ein Scan verkürzt Suche und Inventur.
+Q Unterschied zur SSCC? | SSCC ist global.
+Q Steht der Inhalt drauf? | Im System.
+S Wie die Garderobenmarke.
+fr
+U Le WMS suit la charge par ce numéro, auquel sont liés contenu, lot et emplacement.
+N Position d'étiquette normalisée.
+N Numérotez aussi les bacs vides.
+N Remplacez vite les étiquettes abîmées.
+H Imprimer un numéro deux fois.
+O L'historique suit le numéro.
+T Une lecture raccourcit recherche et inventaire.
+Q Différence avec SSCC ? | Le SSCC est mondial.
+Q Contenu sur l'étiquette ? | Dans le système.
+S Comme le jeton du vestiaire.
+es
+U El SGA sigue la carga por él; contenido, lote y ubicación van ligados.
+N Posición de etiqueta estándar.
+N Numere también cajas vacías.
+N Cambie etiquetas dañadas al momento.
+H Imprimir el mismo número dos veces.
+O El historial sigue al número.
+T Una lectura acorta búsquedas e inventario.
+Q ¿Diferencia con SSCC? | SSCC es global.
+Q ¿El contenido va en la etiqueta? | Está en el sistema.
+S Como la ficha del guardarropa.
+ar
+U يتتبع WMS الحمل به، ويرتبط به المحتوى واللوت والموقع.
+N وحد مكان الملصق.
+N رقم الصناديق الفارغة أيضًا.
+N بدل الملصق التالف فورًا.
+H طباعة الرقم على حملين.
+O يتبع السجل الرقم.
+T قراءة واحدة تقصر البحث والجرد.
+Q ما الفرق عن SSCC؟ | ذاك معيار عالمي.
+Q هل المحتوى على الملصق؟ | في النظام.
+S مثل رقم علاقة المعاطف.
+ru
+U WMS ведёт груз по LPN: к нему привязаны содержимое, партия и место.
+N Единое место этикетки.
+N Нумеруйте и пустые ящики.
+N Повреждённые меняйте сразу.
+H Печатать номер дважды.
+O История идёт по номеру.
+T Один скан ускоряет поиск и инвентаризацию.
+Q Отличие от SSCC? | SSCC глобален.
+Q Состав на этикетке? | В системе.
+S Как номерок в гардеробе.

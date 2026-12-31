@@ -349,5 +349,8 @@
  "abc-xyz": "Clasificación de stock: ABC, Clase por rotación, XYZ, Clase por regularidad, FEFO, Sale primero lo que antes caduca, AX, Rápido y estable: junto a la salida",
  "gtp": "Preparación de pedidos: GTP, La mercancía llega al operario, Pick-to-light, Una luz indica de dónde coger, Put-to-light, Una luz indica dónde poner, Lote, Varios pedidos a la vez",
  "rgv": "Portadores de palés: RGV, Carro de transferencia sobre carril, STV, Vehículo en bucle para varias estaciones, LGV, Vehículo autoguiado por láser, VNA, Carretilla de pasillo muy estrecho",
- "vlm": "Equipos verticales y de clasificación: VLM, Torre vertical que entrega bandejas, VRC, Montacargas entre plantas, Clasificador, Línea que separa bultos por destino, MHE, Nombre general del equipo de manutención"
+ "vlm": "Equipos verticales y de clasificación: VLM, Torre vertical que entrega bandejas, VRC, Montacargas entre plantas, Clasificador, Línea que separa bultos por destino, MHE, Nombre general del equipo de manutención",
+ "vfd": "Potencia y variadores: VFD, Regula la velocidad por frecuencia, AFE, Devuelve la energía de frenado a la red, SAI, Alimenta cargas críticas en un corte, LFP, Batería de litio de larga vida",
+ "estop": "Funciones de seguridad: Paro de emergencia, Corta el movimiento al pulsarlo, LOTO, Bloquea y etiqueta la energía, Watchdog, Detecta un control que no responde, Handshake, Dos máquinas confirman la entrega",
+ "ip": "Electrónica de campo: PROFINET, Ethernet industrial, IP67, Estanco al polvo e inmersión breve, ZPA, Acumulación sin contacto por zonas, LPN, Número de etiqueta de la unidad"
 }

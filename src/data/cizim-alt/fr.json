@@ -349,5 +349,8 @@
  "abc-xyz": "Classement du stock: ABC, Classe selon la rotation, XYZ, Classe selon la régularité, FEFO, La date la plus proche sort d'abord, AX, Rapide et régulier : près de la sortie",
  "gtp": "Préparation de commandes: GTP, La marchandise vient au préparateur, Pick-to-light, Un voyant montre où prendre, Put-to-light, Un voyant montre où déposer, Lot, Plusieurs commandes ensemble",
  "rgv": "Porteurs de palettes: RGV, Chariot de transfert sur rail, STV, Navette en boucle pour plusieurs postes, LGV, Véhicule autoguidé par laser, VNA, Chariot à allées très étroites",
- "vlm": "Équipements verticaux et de tri: VLM, Tour verticale qui présente des plateaux, VRC, Monte-charge entre niveaux, Trieur, Ligne qui sépare les colis par destination, MHE, Nom générique des engins de manutention"
+ "vlm": "Équipements verticaux et de tri: VLM, Tour verticale qui présente des plateaux, VRC, Monte-charge entre niveaux, Trieur, Ligne qui sépare les colis par destination, MHE, Nom générique des engins de manutention",
+ "vfd": "Puissance et variateurs: VFD, Règle la vitesse par la fréquence, AFE, Réinjecte l'énergie de freinage, UPS, Alimente les charges critiques en coupure, LFP, Batterie lithium à longue durée",
+ "estop": "Fonctions de sécurité: Arrêt d'urgence, Coupe le mouvement à la pression, LOTO, Consigne et étiquette l'énergie, Watchdog, Détecte une commande muette, Handshake, Deux machines confirment le transfert",
+ "ip": "Électronique de terrain: PROFINET, Ethernet industriel, IP67, Étanche aux poussières, immersion brève, ZPA, Accumulation sans contact par zones, LPN, Numéro d'étiquette de l'unité"
 }

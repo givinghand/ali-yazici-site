@@ -1,0 +1,96 @@
+@vfd asrs/sistem variable-frequency-drive
+tr|VFD (frekans invertörü)|Motora giden frekansı değiştirerek hızını ve kalkışını ayarlayan sürücüdür.|Motor kablosunu ekranlı ve topraklı çekin.
+en|VFD (variable frequency drive)|A drive that sets motor speed and start by changing the frequency.|Run motor cable screened and earthed.
+de|FU (Frequenzumrichter)|Antrieb, der Drehzahl und Anlauf über die Frequenz stellt.|Motorleitung geschirmt und geerdet verlegen.
+fr|VFD (variateur de fréquence)|Variateur qui règle vitesse et démarrage d'un moteur par la fréquence.|Câble moteur blindé et à la terre.
+es|VFD (variador de frecuencia)|Variador que ajusta velocidad y arranque cambiando la frecuencia.|Cable de motor apantallado y a tierra.
+ar|VFD (مغير التردد)|مغير يضبط سرعة المحرك وإقلاعه بتغيير التردد.|مد كبل المحرك مدرعًا ومؤرضًا.
+ru|ПЧ (преобразователь частоты)|Привод, задающий скорость и пуск двигателя изменением частоты.|Кабель двигателя — экранированный и заземлённый.
+@active-front-end asrs/sistem active-front-end
+tr|AFE (aktif ön uç)|Sürücülerin fren enerjisini şebekeye geri veren ve harmoniği azaltan güç katıdır.|Geri kazanımı ölçüm cihazıyla doğrulayın.
+en|AFE (active front end)|A power stage that returns drive braking energy to the grid and lowers harmonics.|Verify recovery with a meter.
+de|AFE (aktive Einspeisung)|Leistungsteil, der Bremsenergie ins Netz zurückgibt und Oberschwingungen senkt.|Rückspeisung mit Zähler prüfen.
+fr|AFE (étage actif)|Étage de puissance qui réinjecte l'énergie de freinage et réduit les harmoniques.|Vérifiez la récupération au compteur.
+es|AFE (etapa activa)|Etapa de potencia que devuelve la energía de frenado y reduce armónicos.|Verifique la recuperación con contador.
+ar|AFE (المقدمة الفعالة)|مرحلة قدرة تعيد طاقة الكبح إلى الشبكة وتقلل التوافقيات.|تحقق من الاسترجاع بعداد.
+ru|AFE (активный выпрямитель)|Силовой блок, возвращающий энергию торможения в сеть и снижающий гармоники.|Проверяйте возврат счётчиком.
+@ups asrs/sistem uninterruptible-power-supply
+tr|UPS (kesintisiz güç kaynağı)|Elektrik kesilince kritik yükü aküden besleyen cihazdır.|Bakım aküsünü tarihle takip edin.
+en|UPS (uninterruptible power supply)|A unit that feeds critical loads from battery when power fails.|Track battery age by date.
+de|USV (unterbrechungsfreie Stromversorgung)|Gerät, das kritische Lasten bei Netzausfall aus Batterien speist.|Batteriealter mit Datum führen.
+fr|UPS (onduleur)|Appareil qui alimente les charges critiques sur batterie en cas de coupure.|Suivez l'âge des batteries.
+es|SAI (alimentación ininterrumpida)|Equipo que alimenta desde batería las cargas críticas al fallar la red.|Controle la edad de las baterías.
+ar|UPS (مزود الطاقة غير المنقطعة)|جهاز يغذي الأحمال الحرجة من البطارية عند انقطاع الكهرباء.|تابع عمر البطارية بالتاريخ.
+ru|ИБП (источник бесперебойного питания)|Устройство, питающее критичные нагрузки от батарей при отключении.|Следите за возрастом батарей.
+@lfp asrs/sistem lithium-iron-phosphate
+tr|LFP (lityum demir fosfat akü)|Uzun çevrim ömrü ve ısıl kararlılığıyla bilinen lityum akü tipidir.|Şarj cihazını akü tipine göre seçin.
+en|LFP (lithium iron phosphate battery)|A lithium battery type known for long cycle life and thermal stability.|Match the charger to the battery type.
+de|LFP (Lithium-Eisenphosphat-Akku)|Lithiumakku mit langer Zyklenzahl und thermischer Stabilität.|Ladegerät zum Akkutyp wählen.
+fr|LFP (batterie lithium fer phosphate)|Type de batterie lithium à longue durée et bonne stabilité thermique.|Chargeur adapté au type.
+es|LFP (batería de litio ferrofosfato)|Tipo de batería de litio de larga vida y estable al calor.|Cargador acorde al tipo.
+ar|LFP (بطارية ليثيوم فوسفات الحديد)|نوع بطارية ليثيوم طويل العمر وثابت حراريًا.|اختر الشاحن حسب نوع البطارية.
+ru|LFP (литий-железо-фосфатный аккумулятор)|Тип литиевой батареи с большим числом циклов и термостойкостью.|Зарядное — под тип батареи.
+@e-stop asrs/sistem emergency-stop
+tr|E-stop (acil durdurma)|Basıldığında tehlikeli hareketi hemen kesen kırmızı mantar düğmedir.|Sıfırlama makineyi kendiliğinden başlatmamalı.
+en|E-stop (emergency stop)|The red mushroom button that cuts dangerous motion at once.|Resetting must not restart the machine by itself.
+de|Not-Halt|Roter Pilzknopf, der gefährliche Bewegung sofort stoppt.|Entriegeln darf nicht selbst starten.
+fr|Arrêt d'urgence|Bouton coup-de-poing rouge qui coupe aussitôt le mouvement dangereux.|La remise à zéro ne doit pas redémarrer.
+es|Paro de emergencia|Seta roja que corta al instante el movimiento peligroso.|Rearmar no debe arrancar solo.
+ar|إيقاف الطوارئ|زر أحمر يقطع الحركة الخطرة فورًا.|إعادة الضبط لا تشغل الآلة وحدها.
+ru|Аварийный стоп|Красная грибовидная кнопка, мгновенно прерывающая опасное движение.|Сброс не должен сам запускать машину.
+@loto asrs/sistem lockout-tagout
+tr|LOTO (kilitle ve etiketle)|Bakım sırasında enerjinin kilitlenip kimin çalıştığının etiketle gösterildiği yöntemdir.|Anahtarı işi yapan kişi kendi cebinde tutsun.
+en|LOTO (lockout/tagout)|Locking energy off during service and tagging who is working.|Each worker keeps their own key.
+de|LOTO (Sperren und Kennzeichnen)|Energie bei Wartung sperren und die arbeitende Person kennzeichnen.|Jeder behält seinen Schlüssel.
+fr|LOTO (consignation)|Verrouiller l'énergie pendant l'entretien et étiqueter l'intervenant.|Chacun garde sa clé.
+es|LOTO (bloqueo y etiquetado)|Bloquear la energía durante el servicio y etiquetar quién trabaja.|Cada uno guarda su llave.
+ar|LOTO (القفل ووضع العلامة)|قفل الطاقة أثناء الصيانة وتعليم من يعمل.|يحتفظ كل عامل بمفتاحه.
+ru|LOTO (блокировка и маркировка)|Запирание энергии на время обслуживания с биркой работающего.|Ключ каждый держит при себе.
+@watchdog asrs/sistem watchdog-timer
+tr|Watchdog (bekçi zamanlayıcı)|Kontrol sistemi belirli sürede yanıt vermezse güvenli duruma geçiren zamanlayıcıdır.|Zaman aşımında ne olacağını yazın.
+en|Watchdog|A timer that puts the system into a safe state if the control stops responding in time.|Write what happens on timeout.
+de|Watchdog|Zeitüberwachung, die in den sicheren Zustand schaltet, wenn die Steuerung nicht rechtzeitig antwortet.|Reaktion bei Zeitablauf festlegen.
+fr|Watchdog (chien de garde)|Temporisation qui met en sécurité si la commande ne répond pas à temps.|Écrivez l'action au dépassement.
+es|Watchdog (perro guardián)|Temporizador que lleva a estado seguro si el control no responde a tiempo.|Escriba qué ocurre al vencer.
+ar|Watchdog (مؤقت المراقبة)|مؤقت يضع النظام في حالة آمنة إذا لم يستجب التحكم في الوقت.|اكتب ما يحدث عند انتهاء المهلة.
+ru|Watchdog (сторожевой таймер)|Таймер, переводящий систему в безопасное состояние, если управление вовремя не отвечает.|Пропишите действие при тайм-ауте.
+@handshake asrs/sistem handshake
+tr|Handshake (el sıkışma sinyali)|İki makinenin yükü devrederken birbirinden onay aldığı sinyal sırasıdır.|Yarım kalan devri nasıl toparlayacağınızı yazın.
+en|Handshake|The signal sequence in which two machines confirm each other before and after a load transfer.|Write how to recover a half-done transfer.
+de|Handshake|Signalfolge, mit der sich zwei Maschinen vor und nach der Übergabe bestätigen.|Wiederherstellung bei halber Übergabe festlegen.
+fr|Handshake (échange de signaux)|Suite de signaux par laquelle deux machines se confirment un transfert.|Prévoyez la reprise d'un transfert interrompu.
+es|Handshake (protocolo de entrega)|Secuencia de señales con que dos máquinas confirman una transferencia.|Defina cómo recuperar una entrega a medias.
+ar|المصافحة (Handshake)|تسلسل إشارات تؤكد به آلتان تسليم الحمل.|اكتب طريقة استئناف تسليم لم يكتمل.
+ru|Квитирование (handshake)|Последовательность сигналов, которой две машины подтверждают передачу груза.|Опишите восстановление прерванной передачи.
+@profinet asrs/sistem profinet
+tr|PROFINET|Endüstride cihazları Ethernet üzerinden hızlı ve düzenli haberleştiren ağ standardıdır.|Ofis ağıyla aynı anahtarı paylaşmayın.
+en|PROFINET|An industrial Ethernet standard for fast and regular device communication.|Do not share the switch with the office network.
+de|PROFINET|Industrial-Ethernet-Standard für schnelle, zyklische Gerätekommunikation.|Keinen Switch mit dem Büronetz teilen.
+fr|PROFINET|Norme Ethernet industrielle pour des échanges rapides et réguliers.|Pas de switch partagé avec la bureautique.
+es|PROFINET|Norma Ethernet industrial para comunicación rápida y cíclica.|No comparta switch con la red de oficina.
+ar|PROFINET|معيار إيثرنت صناعي لتبادل سريع ومنتظم بين الأجهزة.|لا تشارك المبدل مع شبكة المكتب.
+ru|PROFINET|Промышленный Ethernet для быстрого циклического обмена между устройствами.|Не делите коммутатор с офисной сетью.
+@ip67 asrs/sistem ip67-protection-rating
+tr|IP67 (koruma sınıfı)|Cihazın toza tamamen, suya kısa süreli dalmaya karşı kapalı olduğunu gösteren sınıftır.|Soket takılı değilken sınıf korunmaz.
+en|IP67 (protection rating)|A rating showing a device is dust tight and safe for short immersion.|The rating is lost if a socket is left uncapped.
+de|IP67 (Schutzart)|Klasse: staubdicht und kurzzeitig tauchfest.|Ohne Schutzkappe gilt sie nicht.
+fr|IP67 (indice de protection)|Indice : étanche aux poussières et à une immersion brève.|Sans bouchon sur une prise, il ne vaut plus.
+es|IP67 (grado de protección)|Indica estanqueidad al polvo e inmersión breve.|Sin tapa en una toma deja de valer.
+ar|IP67 (درجة الحماية)|درجة تعني أن الجهاز محكم ضد الغبار ويتحمل غمرًا قصيرًا.|يضيع الإحكام إن تركت المقبس دون غطاء.
+ru|IP67 (степень защиты)|Означает пыленепроницаемость и защиту при кратком погружении.|Без заглушки на разъёме защита не действует.
+@zpa asrs/sistem zero-pressure-accumulation
+tr|ZPA (sıfır basınçlı biriktirme)|Konveyördeki yüklerin birbirine değmeden bölge bölge beklediği düzendir.|Sensör yerleşimini yük boyuna göre yapın.
+en|ZPA (zero pressure accumulation)|A conveyor arrangement where loads wait in zones without touching.|Place sensors to suit load length.
+de|ZPA (staudrucklose Förderung)|Zonenweises Stauen, ohne dass sich Güter berühren.|Sensoren nach Gutlänge setzen.
+fr|ZPA (accumulation sans pression)|Convoyeur où les charges attendent par zones sans se toucher.|Placez les capteurs selon la longueur.
+es|ZPA (acumulación sin presión)|Transportador donde las cargas esperan por zonas sin tocarse.|Ubique sensores según el largo.
+ar|ZPA (التجميع دون ضغط)|ترتيب تنتظر فيه الأحمال على السير في مناطق دون تلامس.|ضع الحساسات حسب طول الحمل.
+ru|ZPA (накопление без давления)|Конвейер, где грузы ждут по зонам, не касаясь друг друга.|Датчики ставьте по длине груза.
+@lpn asrs/sistem license-plate-number
+tr|LPN (taşıma birimi etiketi)|Palet ya da kutuya depoda verilen ve içeriğine bağlanan tekil numaradır.|Etiketi okunmadan yükü sisteme sokmayın.
+en|LPN (license plate number)|A unique number given to a pallet or tote and linked to its contents.|Do not let a load in without a read label.
+de|LPN (Ladeeinheitennummer)|Eindeutige Nummer einer Palette oder Kiste, verknüpft mit dem Inhalt.|Ohne gelesenes Etikett nicht einbuchen.
+fr|LPN (numéro de plaque)|Numéro unique d'une palette ou d'un bac, lié à son contenu.|Pas d'entrée sans étiquette lue.
+es|LPN (matrícula de unidad)|Número único de un palé o caja, ligado a su contenido.|No dé entrada sin leer la etiqueta.
+ar|LPN (رقم لوحة الوحدة)|رقم فريد لطبلية أو صندوق مرتبط بمحتواه.|لا تدخل حملًا دون قراءة ملصقه.
+ru|LPN (номер грузовой единицы)|Уникальный номер паллеты или короба, связанный с содержимым.|Без считанной этикетки не принимайте.

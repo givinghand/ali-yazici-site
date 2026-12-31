@@ -309,3 +309,6 @@ abc-xyz: ABC ; Klasse nach Umschlaghäufigkeit ; XYZ ; Klasse nach Bedarfsstetig
 gtp: GTP ; Ware kommt zum Kommissionierer ; Pick-to-Light ; Licht zeigt das Entnahmefach ; Put-to-Light ; Licht zeigt die Zielkiste ; Batch ; Mehrere Aufträge zusammen ; Weniger Wege, weniger Fehler ; Kommissionierung
 rgv: RGV ; Verschiebewagen auf Schiene ; STV ; Ringfahrzeug für viele Stationen ; LGV ; Lasergeführtes fahrerloses Fahrzeug ; VNA ; Schmalgangstapler ; Nach Durchsatz wählen ; Palettenfahrzeuge
 vlm: VLM ; Vertikallift mit Tablaren ; VRC ; Lastenaufzug zwischen Etagen ; Sorter ; Anlage, die Pakete nach Ziel trennt ; MHE ; Oberbegriff für Fördertechnik ; Jede braucht eigene Sicherheit ; Vertikal- und Sortiertechnik
+vfd: FU ; Stellt die Drehzahl über die Frequenz ; AFE ; Speist Bremsenergie ins Netz zurück ; USV ; Versorgt kritische Lasten bei Ausfall ; LFP ; Langlebiger Lithiumakku ; Erst die Netzqualität messen ; Antrieb und Strom
+estop: Not-Halt ; Stoppt die Bewegung auf Druck ; LOTO ; Energie sperren und kennzeichnen ; Watchdog ; Erkennt eine stumme Steuerung ; Handshake ; Zwei Maschinen bestätigen die Übergabe ; Sicherheitskreise nie brücken ; Sicherheitsfunktionen
+ip: PROFINET ; Industrielles Ethernet ; IP67 ; Staubdicht, kurz tauchfest ; ZPA ; Berührungsloses Stauen in Zonen ; LPN ; Etikettnummer der Ladeeinheit ; Schutzart zum Ort wählen ; Feldelektronik

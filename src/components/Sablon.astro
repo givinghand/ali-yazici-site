@@ -6,7 +6,8 @@ import { ARAMA_SABLON } from '../data/arama';
 import fs from 'node:fs';
 import Detay from './Detay.astro';
 import Bitti from './Bitti.astro';
-import SablonKart from './SablonKart.astro';
+import Kart from './Kart.astro';
+import { sablonKart } from '../lib/acilir';
 import { E } from '../lib/cumle';
 import { yaziBag } from '../lib/yazi';
 import { terimDil } from '../data/terim/dil';
@@ -66,9 +67,9 @@ import { notHtml } from '../lib/saha-not';
   <Bitti slot="bitti" lang={lang} tur="sablon" kod={`C-${301 + SABLONLAR.indexOf(s)}`} ozet={[[sayfa.length, T('sayfa', 'sheets')], [m.f.length, T('formül', 'formulas')], [dk, T('dk okuma', 'min read')]]}
     kopru={[{ h: dosya, tur: T('Örnekli dosya', 'With example'), ad: T('Excel indir', 'Download Excel'), indir: true }, { h: bos, tur: T('Boş dosya', 'Blank file'), ad: T('Excel indir', 'Download Excel'), indir: true }]}
     sira={{ h: yol(sira.file.slice(0, -5)), ad: sablonText(sira, lang)[0] }} />
-  <section class="sk-bolum" slot="son">
+  <section class="related" slot="son">
     <p class="kicker">{T('Diğer şablonlar', 'Other templates')}</p>
-    <div class="sk-liste">{benzer.map((x) => <SablonKart lang={lang} s={x} />)}</div>
+    <div class="kk-liste yazi">{benzer.map((x) => <Kart {...sablonKart(x, lang)} />)}</div>
     <p class="dt-not">{T('Şablonlar serbestçe kullanılır ve paylaşılır; kaynak gösterilmesi rica olunur.', 'Templates are free to use and share; a credit is appreciated.')}</p>
   </section>
 </Detay>

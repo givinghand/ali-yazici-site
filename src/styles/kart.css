@@ -10,7 +10,7 @@ body:not(.paper) main :is(.article.qa, .article.ptoc) { border-inline-start-colo
 
 /* Bağımsız kartlar */
 body:not(.paper) :is(.lt-card, .lx-ih, .lx-feat, .lx-end, .cs-main, .ozx-body, .ikisec) { border-color: var(--card-line); box-shadow: var(--card-sh) }
-body:not(.paper) :is(.kk, .sk, .tpl > li) { background-color: var(--card); border-color: var(--card-line); box-shadow: var(--card-sh) }
+body:not(.paper) :is(.kk) { background-color: var(--card); border-color: var(--card-line); box-shadow: var(--card-sh) }
 body:not(.paper) .kk.secili { border-color: var(--acc); box-shadow: 0 0 0 2px var(--acc), var(--card-sh) }
 
 /* Izgaradaki yazı kartları (Gündem, Hakkımda) */
@@ -26,13 +26,13 @@ body:not(.paper) main :is(.dt-lnk a, .dt-kart li, .dt-tw, .tbx, .iki a, .tl-kpis
 body:not(.paper) main :is(.dt-lnk a, .dt-kart li, .iki a) { background-color: var(--card) }
 
 @media (hover: hover) {
-  body:not(.paper) main :is(.kk, .sk, .dt-lnk a, .lt-card, .lx-feat, .lx-end, .iki a):hover { border-color: var(--acc); box-shadow: var(--card-sh-h) }
+  body:not(.paper) main :is(.kk, .dt-lnk a, .lt-card, .lx-feat, .lx-end, .iki a):hover { border-color: var(--acc); box-shadow: var(--card-sh-h) }
 }
 
 /* Kaydırılan şeritler gölgeyi kesmesin: iç boşluk açılır, dış boşlukla geri alınır */
 .dt-s.dt-yazi { padding: 2px 16px 40px; margin: -2px -16px -40px }
 
-@media print { main :is(.article.prose, .dt-m, .article.qa, .article.ptoc, .dt-s > *, .tinfo, section.calc, section.ym-tab, form.inputs, .kk, .sk, .dt-lnk a, .dt-kart li, .dt-tw, .tbx) { box-shadow: none !important } }
+@media print { main :is(.article.prose, .dt-m, .article.qa, .article.ptoc, .dt-s > *, .tinfo, section.calc, section.ym-tab, form.inputs, .kk, .dt-lnk a, .dt-kart li, .dt-tw, .tbx) { box-shadow: none !important } }
 
 /* Yayın sayfaları: siyah-beyaz akademik dil kalır; zemin hafif gri, kâğıt ve kutular yükseltilmiş kart */
 @media screen {

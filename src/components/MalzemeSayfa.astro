@@ -1,39 +1,38 @@
 ---
 import Anlati from './Anlati.astro';
 import { anlati } from '../lib/anlati';
-// Yapı malzemeleri: grup verilmezse grupların dizini, verilirse grubun genel özellikleri, tablosu ve malzemeleri
+// Yapı malzemesi grubu: genel özellikleri, tablosu ve malzemeleri. Grupların listesi SozlukKonu.astro içindedir
 import Detay from './Detay.astro';
 import Bitti from './Bitti.astro';
 import Kart from './Kart.astro';
 import { MALZEME, terimYeri } from '../data/sozluk-konu';
 import { malzemeDil } from '../data/malzeme';
 import { MALZEME_YOL, altTerimler, grupYol, terimKart, terimler, terimYol, yerAd } from '../lib/acilir';
-import { cizimKisa, cizimYol } from '../lib/cizim';
+import { cizimYol } from '../lib/cizim';
 import { PUBLIC_SITE } from '../data/site';
 import { tt, href, locale, type Lang } from '../i18n';
-interface Props { lang: Lang; grup?: string }
+interface Props { lang: Lang; grup: string }
 const { lang, grup } = Astro.props;
 const T = tt(lang), M = malzemeDil(lang), kok = href('/sozluk', lang), hub = href(`/sozluk/${MALZEME_YOL}`, lang);
 const ana = T('Yapı malzemeleri', 'Building materials');
-const a = MALZEME.alt.find((x) => x.id === grup), m = a && M[a.id];
+const a = MALZEME.alt.find((x) => x.id === grup)!, m = M[a.id];
 const kisa = (x: string) => terimler(lang).get(x)!.ad.replace(/ \([^)]*\)$/, '');
-const i = a ? MALZEME.alt.indexOf(a) : -1, once = MALZEME.alt[i - 1], sonra = a && MALZEME.alt[i + 1];
-const h1 = m ? m[0] : T('Yapı malzemeleri ve genel özellikleri', 'Building materials and their general properties');
-const lede = m ? m[1] : T('Betonarmeden ince işlere yapı malzemeleri, kullanıldıkları işe göre 8 grupta. Her grupta genel özellikleri, karşılaştırma tablosunu ve seçerken bakılacakları bulursunuz.', 'Building materials from reinforced concrete to finishes, in 8 groups by the job they do. Each group gives general properties, a comparison table and what to check when choosing.');
-const liste = a ? altTerimler(a, lang).map((t) => ({ ad: t.ad, h: terimYol(t.id, lang) })) : MALZEME.alt.map((x) => ({ ad: yerAd(x, lang), h: grupYol(x.id, lang) }));
+const i = MALZEME.alt.indexOf(a), once = MALZEME.alt[i - 1], sonra = MALZEME.alt[i + 1];
+const h1 = m[0], lede = m[1];
+const liste = altTerimler(a, lang).map((t) => ({ ad: t.ad, h: terimYol(t.id, lang) }));
 const ld = [{ '@type': 'ItemList', name: h1, numberOfItems: liste.length, inLanguage: locale(lang), itemListElement: liste.map((x, n) => ({ '@type': 'ListItem', position: n + 1, name: x.ad, url: `${PUBLIC_SITE}${x.h}/` })) }];
 // Grubun terimlerinin geçtiği öbür konular
-const kom = a ? [...new Set(m![3].map(([id]) => id).filter((id) => terimYeri(id).alt !== a))] : [];
-const yan = a ? [
+const kom = [...new Set(m[3].map(([id]) => id).filter((id) => terimYeri(id).alt !== a))];
+const yan = [
   { ad: T('Öbür malzeme grupları', 'Other material groups'), link: MALZEME.alt.filter((x) => x !== a).map((x) => [yerAd(x, lang), grupYol(x.id, lang)]) },
   { ad: T('Birlikte okunanlar', 'Related terms'), link: kom.map((id) => [kisa(id), terimYol(id, lang)]) },
-] as { ad: string; link: [string, string][] }[] : [];
+] as { ad: string; link: [string, string][] }[];
 ---
 <Detay lang={lang} title={h1} description={lede} h1={h1} lede={lede}
-  crumbs={a ? [[T('Sözlük', 'Glossary'), kok], [ana, hub], [yerAd(a, lang)]] : [[T('Sözlük', 'Glossary'), kok], [ana]]}
-  meta={[[T('Proje', 'Sheet'), `M-${101 + i}`], [T('Tür', 'Type'), ana], [a ? T('Terim', 'Terms') : T('Bölüm', 'Sections'), String(liste.length)]]}
-  faq={m?.[5]} ld={ld} yan={yan} image={`${cizimYol(a ? a.t[0] : 'agrega', lang)}.png`}>
-  {a && m ? <>
+  crumbs={[[T('Sözlük', 'Glossary'), kok], [ana, hub], [yerAd(a, lang)]]}
+  meta={[[T('Proje', 'Sheet'), `M-${101 + i}`], [T('Tür', 'Type'), ana], [T('Terim', 'Terms'), String(liste.length)]]}
+  faq={m[5]} ld={ld} yan={yan} image={`${cizimYol(a.t[0], lang)}.png`}>
+  <>
     <h2>{T('Genel özellikler', 'General properties')}</h2>
     {m[2].map((p) => <p>{p}</p>)}
     <Anlati lang={lang} metin={anlati(lang, 'sayfa', a.id)} />
@@ -45,10 +44,10 @@ const yan = a ? [
     <h2>{T('Seçim ve teslim kontrolü', 'Choosing and checking on delivery')}</h2>
     <ol>{m[4].map((x) => <li>{x}</li>)}</ol>
     <p class="dt-not">{T('Buradaki değerler ön bilgi içindir. Siparişte ürünün teknik föyü ve proje şartnamesi esas alınır.', 'The figures here are for guidance. When ordering, follow the product data sheet and the project specification.')}</p>
-  </> : <div class="kk-liste">{MALZEME.alt.map((x) => <Kart h={grupYol(x.id, lang)} img={`${cizimYol(M[x.id][3][0][0], lang)}.svg`} alt={cizimKisa(M[x.id][3][0][0], lang)} w={800} hh={500} ad={yerAd(x, lang)} soz={M[x.id][1]} />)}</div>}
-  {a && <nav class="dt-nav" slot="son" aria-label={ana}>
+  </>
+  <nav class="dt-nav" slot="son" aria-label={ana}>
     {once ? <a class="link" href={grupYol(once.id, lang)} rel="prev">← {yerAd(once, lang)}</a> : <a class="link" href={hub}>← {ana}</a>}
     {sonra ? <a class="link" href={grupYol(sonra.id, lang)} rel="next">{yerAd(sonra, lang)} →</a> : <a class="link" href={hub}>{ana} →</a>}
-  </nav>}
-  {a && m && <Bitti slot="bitti" lang={lang} tur="terim" siraAd={T('Sıradaki grup', 'Next group')} ozet={[[liste.length, T('terim', 'terms')], [m[5]?.length || 0, T('soru', 'questions')]]} sira={sonra ? { h: grupYol(sonra.id, lang), ad: yerAd(sonra, lang) } : { h: hub, ad: ana }} />}
+  </nav>
+  <Bitti slot="bitti" lang={lang} tur="terim" siraAd={T('Sıradaki grup', 'Next group')} ozet={[[liste.length, T('terim', 'terms')], [m[5]?.length || 0, T('soru', 'questions')]]} sira={sonra ? { h: grupYol(sonra.id, lang), ad: yerAd(sonra, lang) } : { h: hub, ad: ana }} />
 </Detay>

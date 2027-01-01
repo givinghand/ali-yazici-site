@@ -4709,7 +4709,10 @@
   "Standard": "Norm",
   "What it covers": "Geltungsbereich",
   "What it means on site": "Was das auf der Baustelle heißt",
-  "Zoning and contracts": "Baurecht und Verträge"
+  "Zoning and contracts": "Baurecht und Verträge",
+  "Read the term": "Begriff lesen",
+  "{0}: construction terms": "{0}: Baubegriffe",
+  "Construction terms under “{0}”: meaning, drawing, example and a tip from site.": "Baubegriffe zum Thema „{0}“: Bedeutung, Zeichnung, Beispiel und ein Tipp von der Baustelle."
  },
  "cv": {
   "title": [

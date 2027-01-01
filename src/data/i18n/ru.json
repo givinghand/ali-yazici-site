@@ -4710,7 +4710,10 @@
   "Standard": "Стандарт",
   "What it covers": "Что охватывает",
   "What it means on site": "Что это значит на стройке",
-  "Zoning and contracts": "Градостроительство и договоры"
+  "Zoning and contracts": "Градостроительство и договоры",
+  "Read the term": "Читать термин",
+  "{0}: construction terms": "{0}: строительные термины",
+  "Construction terms under “{0}”: meaning, drawing, example and a tip from site.": "Строительные термины раздела «{0}»: значение, чертёж, пример и совет с площадки."
  },
  "cv": {
   "title": [

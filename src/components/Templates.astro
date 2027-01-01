@@ -1,52 +1,23 @@
 ---
+// Excel şablonları: yazı kategorileriyle aynı düzende (KatSayfa.astro). İndirme düğmeleri her şablonun kendi sayfasındadır.
 import { E } from '../lib/cumle';
-import Base from '../layouts/Base.astro';
-import PageStage from './PageStage.astro';
-import Crumbs from './Crumbs.astro';
+import KatSayfa from './KatSayfa.astro';
+import { katKart, sablonKonu, sablonSayfa } from '../lib/kat';
 import { SABLONLAR, sablonDosya, sablonText } from '../data/sablonlar';
-import fs from 'node:fs';
-import SAYFALAR from '../data/sablon-sayfalar.json';
-import GORSEL from '../data/sablon-gorsel.json';
 import { PUBLIC_SITE, PERSON_ID } from '../data/site';
-import { tt, href, locale, type Lang } from '../i18n';
+import { tt, href, type Lang } from '../i18n';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
-const T = tt(lang), met = (s: (typeof SABLONLAR)[number]) => sablonText(s, lang);
-const page = PUBLIC_SITE + (href('/sablonlar/', lang));
-const sayfaYolu = (f: string) => { const a = f.replace('.xlsx', ''); return href(`/sablonlar/${a}`, lang); };
-const sayfaSay = (f: string) => (SAYFALAR as Record<string, unknown[]>)[f.replace('.xlsx', '')].length;
-const G = GORSEL as unknown as Record<string, Record<'tr' | 'en', { sayfalar: [string, number, number][]; yakin: [number, number, number] }>>;
-const kb = (f: string) => `${Math.max(1, Math.round(fs.statSync(`public${f}`).size / 1024))} KB`;
-const postUrl = (s: string) => (href(`/yazilar/${s}`, lang));
-const title = T(`${SABLONLAR.length} Ücretsiz İnşaat Excel Şablonu – Hakediş ve Şantiye`, E`${SABLONLAR.length} Free Construction Excel Templates – Payments and Site`);
-const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': page, url: page, name: title, inLanguage: locale(lang), author: { '@id': PERSON_ID },
-  mainEntity: { '@type': 'ItemList', itemListElement: SABLONLAR.map((s, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'DigitalDocument', name: met(s)[0], description: met(s)[1], mainEntityOfPage: PUBLIC_SITE + sayfaYolu(s.file) + '/', encodingFormat: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', url: PUBLIC_SITE + sablonDosya(s, lang).ornek, inLanguage: lang === 'tr' ? 'tr' : 'en', isAccessibleForFree: true, author: { '@id': PERSON_ID } } })) } };
+const T = tt(lang), k = sablonKonu(lang), ad = T('Excel şablonları', 'Excel templates');
+const yol = (s: (typeof SABLONLAR)[number]) => href(`/sablonlar/${s.file.slice(0, -5)}`, lang);
+const sayfa = new Map(SABLONLAR.map((s) => [yol(s), sablonSayfa(s)]));
+const oge = SABLONLAR.map((s, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'DigitalDocument', name: sablonText(s, lang)[0], description: sablonText(s, lang)[1], mainEntityOfPage: PUBLIC_SITE + yol(s) + '/', encodingFormat: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', url: PUBLIC_SITE + sablonDosya(s, lang).ornek, inLanguage: lang === 'tr' ? 'tr' : 'en', isAccessibleForFree: true, author: { '@id': PERSON_ID } } }));
 ---
-<Base lang={lang} title={title} description={T('Hakediş, günlük rapor, metraj ve proje takibi için 11 Excel şablonu. Yeşil defterden kesintilere kadar sayfaları birbirine bağlı, örnekli ve boş sürümüyle.', '11 Excel templates for payments, daily reports, take-off and project tracking. Linked sheets, with a filled example and a blank version of each.')} darkTop>
-  <PageStage lang={lang} variant="tools" meta={[[T('Proje', 'Sheet'), 'C-300'], [T('Tür', 'Type'), 'Excel'], [T('Şablon', 'Templates'), String(SABLONLAR.length)], [T('Dil', 'Language'), T('Türkçe', 'English')]]}>
-  <header class="phead wrap">
-    <Crumbs lang={lang} items={[[T('Şablonlar', 'Templates')]]} />
-    <h1>{T(`Şantiye ve teknik ofis için ${SABLONLAR.length} Excel dosyası`, 'Excel templates for site records and cost control')}</h1>
-    <p class="lede">{T('Her dosyada birbirine bağlı sayfalar var: veriyi bir kez girersiniz, özet ve formlar kendiliğinden dolar. Excel indir düğmesi örnekli dosyayı verir; kendi işinize boş dosyayla başlayın. İngilizce sürümleri sitenin İngilizce sayfasındadır.', 'The sheets in each file are linked: enter data once and the summaries and forms fill themselves. Download Excel gives you the filled example; start your own job with the blank file. The files on this page are in English.')}</p>
-  </header>
-  </PageStage>
-  <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
-    <ol class="tpl">
-      {SABLONLAR.map((s) => { const d = sablonDosya(s, lang), g = G[s.file.replace('.xlsx', '')][lang === 'tr' ? 'tr' : 'en'], [n] = g.yakin, [ad, gw, gh] = g.sayfalar[n - 1]; return (
-        <li>
-          <h2><a href={sayfaYolu(s.file)}>{met(s)[0]}</a></h2>
-          <p>{met(s)[1]}</p>
-          <a class="tpl-on" href={`${d.gorsel}-${n}.webp`} data-buyut data-w={gw} data-h={gh} data-ad={`${met(s)[0]}: ${ad}`} aria-haspopup="dialog" aria-label={T(`${s.tr[0]}: ${ad} sayfasının önizlemesini büyüt`, E`Enlarge the preview of ${met(s)[0]}: ${ad} sheet`)}><img src={`${d.gorsel}-${n}.webp`} width={gw} height={gh} loading="lazy" decoding="async" alt={`${met(s)[0]}: ${ad}`} /><span class="byt-et">{T('Büyüt', 'Enlarge')}</span></a>
-          <p class="tpl-ind">
-            <a class="btn red" href={d.ornek} download aria-label={T(`${s.tr[0]}: örnekli Excel dosyasını indir, ${kb(d.ornek)}`, E`Download ${met(s)[0]}: Excel file with example, ${kb(d.ornek)}`)}>{T('Excel indir', 'Download Excel')} ↓ <small>{kb(d.ornek)}</small></a>
-            <a class="btn" href={d.bos} download aria-label={T(`${s.tr[0]}: boş Excel dosyasını indir, ${kb(d.bos)}`, E`Download ${met(s)[0]}: blank Excel file, ${kb(d.bos)}`)}>{T('Boş dosya', 'Blank file')} ↓ <small>{kb(d.bos)}</small></a>
-          </p>
-          <p class="tpl-bag"><a class="link" href={sayfaYolu(s.file)}>{T(`Ayrıntılar ve ${sayfaSay(s.file)} sayfanın listesi`, E`Details and the list of ${sayfaSay(s.file)} sheets`)}</a>{s.post && <a class="link" href={postUrl(s.post)}>{T('İlgili yazı', 'Related post')}</a>}</p>
-        </li>
-      ); })}
-    </ol>
-    <p class="gd-end"><a class="more" href={href('/yazilar', lang)}>{T('Yazılar: metraj, hakediş, iş programı ve maliyet', 'Posts on take-off, payments, scheduling and cost')}</a></p>
-  </section>
-  <p class="fine wrap">{T('Şablonları serbestçe kullanabilir ve paylaşabilirsiniz. Turuncu hücrelere siz yazarsınız, diğerleri hesaplanır. Tutar ve tarihler temsilîdir.', 'You may use and share the templates freely. Orange cells are yours to fill in; the rest are calculated. Amounts and dates are illustrative.')}</p>
-  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
-</Base>
+<KatSayfa lang={lang} yol={href('/sablonlar', lang)} title={T(`${SABLONLAR.length} Ücretsiz İnşaat Excel Şablonu – Hakediş ve Şantiye`, E`${SABLONLAR.length} Free Construction Excel Templates – Payments and Site`)}
+  description={T('Hakediş, günlük rapor, metraj ve proje takibi için 11 Excel şablonu. Yeşil defterden kesintilere kadar sayfaları birbirine bağlı, örnekli ve boş sürümüyle.', '11 Excel templates for payments, daily reports, take-off and project tracking. Linked sheets, with a filled example and a blank version of each.')}
+  ad={ad} soz={k.soz!} secili="sablon" oge={oge}
+  crumbs={[[T('Yazılar', 'Posts'), href('/yazilar', lang)], [T('Şablonlar', 'Templates')]]}
+  meta={[[T('Proje', 'Sheet'), 'C-300'], [T('Tür', 'Type'), 'Excel'], [T('Şablon', 'Templates'), String(SABLONLAR.length)], [T('Dil', 'Language'), T('Türkçe', 'English')]]}
+  bolumler={k.alt.map((a) => ({ id: a.id, ad: a.ad, kart: a.kart.map((x) => ({ ...katKart(x), belge: true, kat: 'Excel', ek: [`${sayfa.get(x.h)} ${T('sayfa', 'sheets')}`], git: T('Şablonu incele', 'View template') })) }))}>
+  <p class="fine">{T('Şablonları serbestçe kullanabilir ve paylaşabilirsiniz. Turuncu hücrelere siz yazarsınız, diğerleri hesaplanır. Tutar ve tarihler temsilîdir.', 'You may use and share the templates freely. Orange cells are yours to fill in; the rest are calculated. Amounts and dates are illustrative.')}</p>
+</KatSayfa>

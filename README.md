@@ -8,6 +8,8 @@ Astro ile üretilen, Türkçe ve İngilizce birebir eş içerikli statik site: t
 |---|---|
 | Blog yazısı eklemek | `src/content/yazilar/_SABLON.md` dosyasını kopyalayın, adını değiştirin, `draft: false` yapın. öbür dillerdekiler aynı dosya adıyla `src/content/yazilar/<dil>/` içine. Kategorisi `src/data/kategoriler.ts` → `YERLER` listesine yazılır |
 | Yazı kategorisi ya da alt konu eklemek | `src/data/kategoriler.ts`; yeni ana konunun İngilizce adresi `src/data/adresler.ts` → `KONU_EN`, öbür dillerdeki adı `src/data/i18n/<dil>.json` |
+| Kategori sayfasının düzeni | `src/components/KatSayfa.astro` (kart: `KatKart.astro`). Yazı konuları, Gündem, Şablonlar, Mevzuat ve sözlük konuları aynı düzeni kullanır; yeni kategori sayfası da bununla kurulur |
+| Sözlük konusu eklemek | `src/data/sozluk-konu.ts`; İngilizce adresi `src/data/adresler.ts` → `SOZLUK_EN` |
 | Sözlük terimi eklemek | Metin `src/data/genel/<bölüm>.ts` ve 6 dil klasörü; konusu `src/data/sozluk-konu.ts` (yazılmazsa derleme durur); çizimi `scripts/sozluk/`; İngilizce adresi `src/data/adresler.ts` → `TERIM_EN` |
 | Yapı malzemesi grubunun metni | `src/data/malzeme/<dil>.ts`; gruplar `sozluk-konu.ts` → `malzeme`, adresleri `adresler.ts` → `GRUP_EN` |
 | Sayfa çevirisi / dil eşleşmesi | `src/i18n.ts` (TR ↔ EN adres eşlemesi); bileşenlerde metinler `T('Türkçe', 'English')` biçiminde yan yanadır |

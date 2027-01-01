@@ -1,0 +1,6 @@
+---
+import SozlukKonu from '../../../../components/SozlukKonu.astro';
+import { SOZLUK_EN } from '../../../../data/adresler';
+export const getStaticPaths = () => Object.entries(SOZLUK_EN).map(([id, konu]) => ({ params: { konu }, props: { id } }));
+---
+<SozlukKonu lang="en" id={Astro.props.id} />

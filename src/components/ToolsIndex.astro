@@ -1,15 +1,15 @@
 ---
 import { E } from '../lib/cumle';
 import Base from '../layouts/Base.astro';
-import Icon from './Icon.astro';
-import PostCover from './PostCover.astro';
+import KatKart from './KatKart.astro';
+import Crumbs from './Crumbs.astro';
 import PageStage from './PageStage.astro';
 import { tools, toolStatus, toolText } from '../data/tools';
 import { tt, href, type Lang } from '../i18n';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
 const T = tt(lang);
-// Kart başlığının üstündeki satır: aracın istediği belirleyici girdi
+// Aracın istediği belirleyici girdi (kartların altındaki tablo)
 const GIRDI: Record<string, [string, string]> = {
   'asrs-anahtar-teslim': ['Çelik tonajı, palet ve koridor sayısı', 'Steel tonnage, pallets and aisles'],
   'fiyat-farki': ['Hakediş tutarı, 2 ay ve katsayılar', 'Payment amount, 2 months and weights'],
@@ -25,13 +25,23 @@ const ARA: Record<string, { f: string }> = { 'nakit-akisi': { f: 'nakit-akisi-s-
 <Base lang={lang} title={T('İnşaat hesap araçları: fiyat farkı, yapı maliyeti, ASRS', 'Construction calculators: escalation, building cost, ASRS')} description={T('Otomatik depo, fiyat farkı, kaba yapı, yapı denetimi ve yapı yaklaşık maliyeti için 5 araç. Örnek girdileri ve sonuçları karşılaştırın.', '5 calculators for automated warehouses, price escalation, structural frames, inspection fees and building unit costs. Compare inputs and results.')} darkTop>
   <PageStage lang={lang} variant="tools" meta={[[T('Proje', 'Sheet'), 'C-200'], [T('Araç', 'Tools'), T(`${acik} araç kullanıma açık · ${tools.length - acik} araç hazırlanıyor`, E`${acik} available · ${tools.length - acik} in preparation`)], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap">
-    <p class="kicker">{T('İnşaat maliyeti hesaplama araçları', 'Construction cost calculators')}</p>
+    <Crumbs lang={lang} items={[[T('Araçlar', 'Tools')]]} />
     <h1>{T('Hangi hesabı yapmak istiyorsunuz?', 'Choose a calculator by the decision you need to make')}</h1>
     <p class="lede">{T('5 aracı şimdi kullanabilirsiniz. Teklif karşılaştırması ve nakit akışı için şimdilik Excel dosyalarını indirin. Her hesabın altında kullanılan miktarları, fiyatları ve varsayımları inceleyin.', 'Choose a calculator to see the inputs, assumptions and cost breakdown. 5 are available now; for bid comparison and cash flow, download the Excel files for the time being.')}</p>
     <p class="fresh" data-fresh data-lang={lang}><span class="dot"></span><span data-f-txt>{T('Kur ve endeksler alınıyor…', 'Loading exchange rate and indices…')}</span></p>
   </header>
   </PageStage>
-  <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
+  <section class="wrap ks-sayfa" id="posts">
+    <div class="grid3">
+      {acikAraclar.map((x, i) => <KatKart lang={lang} i={i} h={href(`/araclar/${x.slug}`, lang)} cizim={`arac-${x.slug}`} kat={toolStatus(x.status, lang)} ek={x.is ? [T(x.is.tr[1], x.is.en[1]).split(' · ')[0]] : []} ad={toolText(x, lang).name} soz={toolText(x, lang).text} git={T('Aracı aç', 'Open tool')} />)}
+    </div>
+    <details class="ara-dizin">
+      <summary>{T('Ne zaman kullanılır?', 'When to use it')}</summary>
+      <div class="ara-grup"><div class="dt-tw"><table>
+        <thead><tr><th scope="col">{T('Araç', 'Tool')}</th><th scope="col">{T('Ne zaman kullanılır?', 'When to use it')}</th><th scope="col">{T('Gereken girdi', 'Needs')}</th><th scope="col">{T('Örnek çıktı', 'Sample output')}</th></tr></thead>
+        <tbody>{acikAraclar.filter((x) => x.is).map((x) => <tr><th scope="row">{toolText(x, lang).name}</th><td>{T(x.is!.tr[0], x.is!.en[0])}</td><td>{GIRDI[x.slug] && T(...GIRDI[x.slug])}</td><td>{T(x.is!.tr[2], x.is!.en[2])}</td></tr>)}</tbody>
+      </table></div></div>
+    </details>
     <div class="ikisec" role="group" aria-labelledby="ikisec-b">
       <h2 id="ikisec-b">{T('Yapı maliyetinde hangisi gerekiyor?', 'Which building cost do you need?')}</h2>
       <div class="iki">
@@ -39,19 +49,6 @@ const ARA: Record<string, { f: string }> = { 'nakit-akisi': { f: 'nakit-akisi-s-
         <a href={href('/araclar/kaba-yapi-maliyet', lang)}><b>{T('Beton, donatı ve kalıp bütçesi', 'Concrete, rebar and formwork budget')}</b><span>{T('İmalat oranlarını girersiniz', 'You enter the quantity ratios')}</span></a>
       </div>
       <p><a class="link" href={href('/yazilar/kaba-insaat-yapi-yaklasik-maliyet-farki', lang)}>{T('2 hesabın farkını örnekle görün', 'See the difference with an example')}</a></p>
-    </div>
-    <div class="grid3">
-      {acikAraclar.map((x, i) => (
-        <a class:list={['tool rv', x.status]} style={`--rd:${(i % 3) * 0.06}s`} href={href(`/araclar/${x.slug}`, lang)}>
-          <PostCover slug={`arac-${x.slug}`} />
-          <span class:list={['st', x.status]}>{toolStatus(x.status, lang)}</span>
-          {GIRDI[x.slug] && <p class="t-gir"><span>{T('Gereken girdi', 'Needs')}</span> {T(...GIRDI[x.slug])}</p>}
-          <h3>{toolText(x, lang).name}</h3>
-          <p>{toolText(x, lang).text}</p>
-          {x.is && <dl class="t-is"><div><dt>{T('Ne zaman kullanılır?', 'When to use it')}</dt><dd>{T(x.is.tr[0], x.is.en[0])}</dd></div><div><dt>{T('Süre', 'Time')}</dt><dd>{T(x.is.tr[1], x.is.en[1])}</dd></div><div><dt>{T('Örnek çıktı', 'Sample output')}</dt><dd>{T(x.is.tr[2], x.is.en[2])}</dd></div></dl>}
-          <div class="tags">{toolText(x, lang).tags.map((g) => <span>#{g}</span>)}</div>
-        </a>
-      ))}
     </div>
     <div class="hazir">
       <h2>{T('Hazırlanan 2 araç', '2 tools in preparation')}</h2>
@@ -64,7 +61,7 @@ const ARA: Record<string, { f: string }> = { 'nakit-akisi': { f: 'nakit-akisi-s-
 </Base>
 
 <style>
-  .ikisec { margin-bottom: 40px; padding: 22px 24px; border: 1px solid var(--rule); border-radius: var(--kose); background: var(--paper-2) }
+  .ikisec { margin-block: 40px; padding: 22px 24px; border: 1px solid var(--rule); border-radius: var(--kose); background: var(--paper-2) }
   .ikisec h2, .hazir h2 { font-size: clamp(20px, 2.2vw, 26px); margin: 0 0 14px }
   .iki { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px }
   .iki a { display: grid; align-content: space-between; gap: 8px; padding: 16px; border: 1.5px solid var(--acc-ink); border-radius: var(--kose); background: var(--paper); text-decoration: none; transition: background .15s }
@@ -73,8 +70,6 @@ const ARA: Record<string, { f: string }> = { 'nakit-akisi': { f: 'nakit-akisi-s-
   .iki a:focus-visible { outline: 3px solid var(--acc-ink); outline-offset: 3px }
   @media (hover: hover) { .iki a:hover { background: color-mix(in srgb, var(--acc) 12%, var(--paper)) } }
   .ikisec > p { margin: 12px 0 0; font-size: 15px }
-  .t-gir { margin: 14px 0 -4px; font-size: 14px !important; line-height: 1.4; color: var(--ink) !important; font-weight: 600 }
-  .t-gir span { display: block; font-weight: 500; color: var(--ink-2) }
   .hazir { margin: 44px 0 8px; padding-top: 20px; border-top: 1px dashed var(--rule) }
   .hazir ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 32px }
   .hazir li { display: grid; gap: 4px; justify-items: start; font-size: 15px; line-height: 1.5; color: var(--ink-2) } .hazir b { color: var(--ink); font-size: 16px }

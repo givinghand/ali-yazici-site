@@ -1,0 +1,46 @@
+---
+// Bütün kategori sayfalarının ortak düzeni: üst sahne, ana başlık düğmeleri, bölüm bağlantıları ve kart ızgarası.
+// Proje/Şantiye Yönetimi, Gündem, Şablonlar, Mevzuat ve sözlük konuları bunu kullanır; yeni kategori sayfası da buradan kurulur.
+import Base from '../layouts/Base.astro';
+import PageStage from './PageStage.astro';
+import Crumbs from './Crumbs.astro';
+import KonuSec from './KonuSec.astro';
+import KatKart, { type Props as Kart } from './KatKart.astro';
+import { hece } from '../lib/hece';
+import { sozlukDugme, yaziDugme } from '../lib/kat';
+import { PUBLIC_SITE, PERSON_ID } from '../data/site';
+import { tt, locale, type Lang } from '../i18n';
+type Bolum = { id: string; ad: string; h?: [string, string]; kart: Omit<Kart, 'lang' | 'i'>[] };
+interface Props { lang: Lang; yol: string; title: string; description: string; ad: string; soz: string; crumbs: [string, string?][]; meta: [string, string][]; secili: string; bolumler: Bolum[]; dizi?: 'yazi' | 'sozluk'; oge?: object[]; ld?: object[] }
+// oge: ItemList kayıtları karttan değil sayfadan gelsin istenirse (ör. indirilebilir dosya bilgisi)
+const { lang, yol, title, description, ad, soz, crumbs, meta, secili, bolumler, dizi = 'yazi', oge, ld = [] } = Astro.props;
+const T = tt(lang), url = PUBLIC_SITE + yol + '/';
+const kartlar = [...new Map(bolumler.flatMap((b) => b.kart).map((k) => [k.h, k])).values()];
+const graph = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'CollectionPage', '@id': url + '#sayfa', url, name: ad, description: soz, inLanguage: locale(lang), isPartOf: { '@id': PUBLIC_SITE + '/#website' }, author: { '@id': PERSON_ID },
+    mainEntity: { '@type': 'ItemList', numberOfItems: kartlar.length, itemListElement: oge || kartlar.map((k, i) => ({ '@type': 'ListItem', position: i + 1, url: PUBLIC_SITE + k.h + '/', name: k.ad })) } },
+  ...ld,
+] };
+---
+<Base lang={lang} title={title} description={description} darkTop>
+  <PageStage lang={lang} variant="posts" meta={meta}>
+  <header class="phead wrap">
+    <Crumbs lang={lang} items={crumbs} />
+    <h1 style="font-size:clamp(34px,5.4vw,72px)">{hece(ad, lang)}</h1>
+    <p class="lede">{soz}</p>
+  </header>
+  </PageStage>
+  <section class="wrap ks-sayfa" id="posts">
+    <KonuSec ad={dizi === 'yazi' ? T('Konu', 'Topic') : T('Bölüm', 'Section')} liste={dizi === 'yazi' ? await yaziDugme(lang) : sozlukDugme(lang)} secili={secili} />
+    {bolumler.length > 1 && <nav class="gl-nav" aria-label={T('Bölümler', 'Sections')}>{bolumler.map((b) => <a href={`#${b.id}`}>{b.ad} <small>{b.kart.length}</small></a>)}</nav>}
+    {bolumler.map((b) => (
+      <section class="ks-b" aria-labelledby={b.id}>
+        <h2 id={b.id} class:list={[bolumler.length === 1 && 'sr']}>{b.ad}</h2>
+        {b.h && <p class="ks-bag"><a class="link" href={b.h[0]}>{b.h[1]}</a></p>}
+        <div class="grid3">{b.kart.map((k, i) => <KatKart lang={lang} i={i} {...k} />)}</div>
+      </section>
+    ))}
+    <slot />
+  </section>
+  <script type="application/ld+json" set:html={JSON.stringify(graph)} />
+</Base>

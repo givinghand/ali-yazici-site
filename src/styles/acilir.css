@@ -61,6 +61,10 @@
 .kk-liste.yazi { grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); margin: 14px 0 0 }
 .gl-dizin ol { columns: 250px auto; column-gap: 32px }
 .gl-dizin li { break-inside: avoid }
+/* Şablon kartında dosyanın ilk sayfasının üst kısmı görünür */
+.post .pcf.belge, .kk-g img[src*="/sablonlar/"] { aspect-ratio: 40 / 26; object-fit: cover; object-position: left top; background: #fff }
+.post .pcf.belge { border: 1px solid var(--rule) }
+.kk-g img[src*="/sablonlar/"] { width: 100% }
 .post .pcf { display: block; width: 100%; height: auto; border-radius: var(--kose); margin: 0 0 4px; transition: transform .6s var(--ease) }
 @media (hover: hover) { .post:hover .pcf { transform: scale(1.03) } }
 @media (max-width: 760px) {

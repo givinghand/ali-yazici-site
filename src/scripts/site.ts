@@ -209,7 +209,14 @@ function filters() {
     const r = a.getBoundingClientRect(), k = d.getBoundingClientRect();
     d.scrollLeft += r.left + r.width / 2 - k.left - k.width / 2;
   });
+  listeAc();
 }
+// Adresteki çapa kapalı bir listeyi gösteriyorsa (ör. /mevzuat#standartlar) liste açılır ve başına gidilir
+function listeAc() {
+  const d = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (d && d.matches('details.ara-dizin') && !(d as HTMLDetailsElement).open) { (d as HTMLDetailsElement).open = true; d.scrollIntoView(); }
+}
+addEventListener('hashchange', listeAc);
 
 // Özet metni baştan nettir, yalnız yanındaki çizgi kaydırmayı izler; zaman çizgisi kaydırdıkça dolar
 function scrollStory() {

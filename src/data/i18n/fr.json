@@ -4709,7 +4709,10 @@
   "Standard": "Norme",
   "What it covers": "Ce qu’il couvre",
   "What it means on site": "Ce que cela change sur chantier",
-  "Zoning and contracts": "Urbanisme et contrats"
+  "Zoning and contracts": "Urbanisme et contrats",
+  "Read the term": "Lire le terme",
+  "{0}: construction terms": "{0} : termes du bâtiment",
+  "Construction terms under “{0}”: meaning, drawing, example and a tip from site.": "Termes du bâtiment de la rubrique « {0} » : sens, dessin, exemple et astuce de chantier."
  },
  "cv": {
   "title": [

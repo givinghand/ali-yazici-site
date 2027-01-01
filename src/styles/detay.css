@@ -76,20 +76,4 @@ body.oku :is(.prose, .dt-m) > .not { max-width: none }
 .dt-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin-top: 24px; font: 500 13.5px var(--mono) }
 .dt-alt { margin-top: 56px; display: grid; gap: 40px; min-width: 0 }
 @media (max-width: 960px) { .dt-s.dt-yazi.kal { display: grid; max-height: none; overflow: visible } }
-.sk-liste { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin: 16px 0 14px }
-.sk { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--rule); border-radius: var(--kose); overflow: hidden; background: var(--paper-2); color: var(--ink); text-decoration: none; transition: border-color .3s, transform .45s var(--ease), box-shadow .45s var(--ease) }
-.sk-g { position: relative; display: block; aspect-ratio: 16 / 10; background: radial-gradient(120% 90% at 0 0, #1b5566, #0e2c4a 62%) }
-.sk-g img { position: absolute; inset: 0; margin: auto; width: auto; height: auto; max-width: calc(100% - 28px); max-height: calc(100% - 28px); border-radius: var(--kose); background: #fff; box-shadow: 0 18px 44px rgb(0 0 0 / .42); transition: transform .7s var(--ease) }
-.sk-g b { position: absolute; top: 12px; inset-inline-end: 12px; padding: 5px 9px; border-radius: var(--kose); background: #0e2c4a; color: #fff; border: 1px solid rgb(255 255 255 / .24); font: 700 11px var(--mono); letter-spacing: .1em }
-.sk-m { display: flex; flex-direction: column; flex: 1; gap: 8px; padding: 18px 20px 20px }
-.sk-m small { font: 500 13px var(--mono); color: var(--acc-ink) }
-.sk-m strong { font: 700 20px/1.25 var(--display); text-wrap: balance }
-.sk-m > span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; font-size: 15px; line-height: 1.5; color: var(--ink-2) }
-.sk-m em { margin-top: auto; padding-top: 8px; font: 600 14px var(--body); color: var(--acc-ink) }
-.sk-m em i { display: inline-block; font-style: normal; transition: transform .35s var(--ease) }
-[dir=rtl] .sk-m em i { transform: scaleX(-1) }
-.sk:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px }
-@media (hover: hover) { .sk:hover { border-color: var(--acc); transform: translateY(-4px); box-shadow: 0 22px 44px rgb(14 44 74 / .16) } .sk:hover img { transform: scale(1.04) } [dir=ltr] .sk:hover em i { transform: translateX(5px) } }
-@media (max-width: 700px) { .sk-liste { grid-template-columns: 1fr } }
-@media (prefers-reduced-motion: reduce) { .sk, .sk img, .sk em i { transition: none } }
 .kk-g img[src*="/sablonlar/"] { background: #fff }

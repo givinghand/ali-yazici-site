@@ -413,6 +413,11 @@ main details.how > summary:hover { color: var(--acc-ink); padding-left: 6px }
 .ks-sayfa .gl-nav { margin: 18px 0 8px }
 .ks-b { margin: 40px 0 0 }
 .ks-b > h2, .ks-kaynak h2 { margin: 0 0 18px; padding-bottom: 10px; border-bottom: 1.5px solid var(--ink); font-size: clamp(22px, 3vw, 30px); scroll-margin-top: 90px }
+.ks-bag { margin: -6px 0 18px; max-width: 80ch; line-height: 1.6 }
+.ks-b > .ara-dizin { margin: 0 0 12px }
+.ks-sayfa > .ara-dizin, .ks-sayfa > .fine { margin-top: 32px }
+.ks-sayfa > .fine { padding-bottom: 0 }
+.ks-b > .fine { padding-bottom: 0 }
 .ks-kaynak { margin: 56px 0 0 }
 .ks-kaynak ul { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 0; padding: 0; list-style: none }
 .ks-kaynak a { display: inline-block; padding: 8px 0 }
@@ -428,6 +433,7 @@ main details.how > summary:hover { color: var(--acc-ink); padding-left: 6px }
 .ara-durum button[hidden] { display: none }
 .ara-durum button:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px }
 .ara-dizin { margin: 0 0 26px; border: 1px solid var(--rule); border-radius: var(--kose); background: var(--paper) }
+.ara-dizin[id] { scroll-margin-top: 100px }
 .ara-dizin summary { display: flex; align-items: center; min-height: 48px; padding: 0 16px; cursor: pointer; font-weight: 600 }
 .ara-dizin ol { list-style: none; margin: 0; padding: 0 16px 10px }
 .ara-dizin li { border-top: 1px solid var(--rule) }
@@ -436,6 +442,12 @@ main details.how > summary:hover { color: var(--acc-ink); padding-left: 6px }
 .ara-dizin a:hover { color: var(--acc-ink) }
 .ara-dizin a:focus-visible, .ara-dizin summary:focus-visible { outline: 3px solid var(--acc); outline-offset: -2px }
 .ara-dizin small { font-size: 13.5px; color: var(--ink-2) }
+.ara-dizin summary small { margin-inline-start: 10px; font: 500 13px/1 var(--mono) }
+.ara-grup { padding: 6px 16px 16px }
+.ara-grup ol { padding: 0 }
+.ara-grup h3 { margin: 18px 0 8px; font-size: 18px; scroll-margin-top: 110px }
+.ara-grup > p { margin: 0 0 10px; font-size: 14.5px; line-height: 1.5; color: var(--ink-2) }
+.ara-grup ul { margin: 0 0 18px; padding-inline-start: 20px; display: grid; gap: 8px; line-height: 1.6 }
 mark { padding: 0 .1em; border-radius: var(--kose); background: light-dark(#ffe08a, #6b4e00); color: light-dark(#101418, #fff) }
 .gl-nav a { color: var(--acc-ink); text-decoration: none; border-bottom: 1px solid transparent }
 .gl-nav a:hover { border-color: currentColor }
@@ -450,20 +462,7 @@ mark { padding: 0 .1em; border-radius: var(--kose); background: light-dark(#ffe0
 .tinfo h2 { font-size: clamp(22px, 3vw, 30px); margin: 40px 0 12px }
 .tinfo h2:first-child { margin-top: 0 }
 .tinfo ol { padding-left: 22px; display: grid; gap: 8px; line-height: 1.6 }
-.tpl { list-style: none; max-width: 920px; margin: 0 auto; padding: 0; display: grid; gap: 18px }
-.tpl > li { min-width: 0; padding: clamp(18px, 2.6vw, 28px); border: 1px solid var(--rule); border-radius: var(--kose); background: light-dark(#fcfcf9, #10171e) }
-.tpl h2 { font-size: clamp(20px, 2.4vw, 25px); margin: 0 0 6px }
-.tpl h2 a { color: inherit; text-decoration: none }
-.tpl h2 a:hover { color: var(--acc-ink) }
-.tpl p { margin: 0; line-height: 1.55; color: var(--ink-2) }
 /* Önizleme sütun başlıklarını ve örnek satırları okunur boyda gösterir; sağa taşan sütunlar büyütünce görünür */
-.tpl-on { position: relative; display: block; margin: 14px 0; border: 1px solid color-mix(in srgb, var(--ink) 25%, transparent); border-radius: var(--kose); overflow: hidden; background: #fff; cursor: zoom-in }
-.tpl-on img { display: block; width: 100%; height: auto; border-radius: inherit }
-.tpl .tpl-ind { display: flex; flex-wrap: wrap; gap: 10px }
-.tpl-ind .btn small { font: 500 13px/1 var(--mono); margin-left: 6px; opacity: .92 }
-.tpl .tpl-bag { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 12px; font-size: 15px }
-.tpl-bag a { display: inline-flex; align-items: center; min-height: 36px }
-@media (max-width: 420px) { .tpl-ind .btn { flex: 1 1 100%; justify-content: center } }
 
 /* ── Bölüm geçişleri: yazı, proje dosyası, sözlük ──────────
    Yazı ve proje başlıkları "02 / 08" numarası ve cetvel çizgisiyle açılır; sözlükte
@@ -525,10 +524,6 @@ a[data-en]::after { content: 'EN'; display: inline-block; margin-inline-start: .
 [dir=rtl] .cs-main .cs-rel a[data-en]::after { inset: 14px auto auto 14px }
 .psearch-none p { margin: 0 0 8px }
 .psearch-none ul { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: 0; list-style: none }
-.t-is { display: grid; gap: 8px; margin: 4px 0 14px; font-size: 14px; line-height: 1.45 }
-.t-is div { display: grid; grid-template-columns: 92px 1fr; gap: 10px }
-.t-is dt { font: 500 12px/1.7 var(--mono); color: var(--ink-2) }
-.t-is dd { margin: 0; overflow-wrap: anywhere }
 
 /* Proje sayfası: örnek iş */
 .cs-ex { margin: 48px 0 40px; padding: clamp(18px, 3vw, 30px); border: 1px solid var(--rule); border-radius: var(--kose); background: var(--paper-2) }

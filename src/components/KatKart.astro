@@ -1,0 +1,15 @@
+---
+// Kategori kartı: yazılar, şablonlar, mevzuat, sözlük ve araçlar aynı kartı kullanır (KatSayfa.astro)
+import PostCover from './PostCover.astro';
+import type { Lang } from '../i18n';
+export interface Props { lang: Lang; i: number; h: string; ad: string; soz: string; git: string; kat?: string; ek?: string[]; img?: string; set?: string; w?: number; hh?: number; alt?: string; belge?: boolean; cizim?: string }
+const { i, h, ad, soz, git, kat, ek = [], img, set, w, hh, alt = '', belge, cizim } = Astro.props;
+---
+<a class="post rv" style={`--rd:${(i % 3) * 0.08}s`} href={h} aria-label={[ad, [kat, ...ek].filter(Boolean).join(', ')].filter(Boolean).join('. ')}>
+  {cizim ? <PostCover slug={cizim} /> : <img class:list={['pcf', belge && 'belge']} src={img} srcset={set} sizes={set && '(max-width: 620px) 100vw, (max-width: 960px) 50vw, 420px'} width={w} height={hh} alt={alt} loading="lazy" decoding="async" />}
+  {(kat || ek.length > 0) && <span class="meta">{kat && <b>{kat}</b>}{ek.map((x) => <span>{x}</span>)}</span>}
+  <h3>{ad}</h3>
+  <p>{soz}</p>
+  <span class="more">{git}</span>
+  <span class="pn" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+</a>

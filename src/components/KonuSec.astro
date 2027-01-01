@@ -1,22 +1,12 @@
 ---
-// Kategori sayfasındaki ana başlık düğmeleri; her düğme kendi kategori sayfasına gider
-import { tt, href, type Lang } from '../i18n';
-import type { dizin } from '../lib/konu';
-import { gundemListe } from '../lib/yazi';
-type D = ReturnType<typeof dizin>;
-interface Props { lang: Lang; konular: D; toplam: number; secili?: string }
-const { lang, konular, toplam, secili = '' } = Astro.props;
-const T = tt(lang), hepsi = href('/yazilar', lang);
-const haber = (await gundemListe(lang)).length;
-const cur = (v: string) => (v === secili ? 'true' : undefined);
+// Kategori sayfasındaki ana başlık düğmeleri; her düğme kendi kategori sayfasına gider (lib/kat.ts)
+import type { Dugme } from '../lib/kat';
+interface Props { ad: string; liste: Dugme[]; secili: string }
+const { ad, liste, secili } = Astro.props;
 ---
 <div class="ks">
-  <nav class="ks-s" aria-label={T('Konu', 'Topic')}>
-    <b>{T('Konu', 'Topic')}</b>
-    <div>
-      <a href={hepsi} aria-current={cur('')}>{T('Tümü', 'All')} <small>{toplam}</small></a>
-      {haber > 0 && <a href={href('/gundem', lang)} aria-current={cur('gundem')}>{T('Gündem', 'News')} <small>{haber}</small></a>}
-      {konular.map((x) => <a href={x.h} aria-current={cur(x.k.id)}>{x.ad} <small>{x.n}</small></a>)}
-    </div>
+  <nav class="ks-s" aria-label={ad}>
+    <b>{ad}</b>
+    <div>{liste.map((x) => <a href={x.h} aria-current={x.id === secili ? 'true' : undefined}>{x.ad} <small>{x.n}</small></a>)}</div>
   </nav>
 </div>

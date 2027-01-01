@@ -4710,7 +4710,10 @@
   "Standard": "معيار",
   "What it covers": "ماذا يشمل",
   "What it means on site": "ماذا يعني في الموقع",
-  "Zoning and contracts": "التنظيم والعقود"
+  "Zoning and contracts": "التنظيم والعقود",
+  "Read the term": "اقرأ المصطلح",
+  "{0}: construction terms": "{0}: مصطلحات البناء",
+  "Construction terms under “{0}”: meaning, drawing, example and a tip from site.": "مصطلحات البناء في قسم «{0}»: المعنى والرسم ومثال ونصيحة من الموقع."
  },
  "cv": {
   "title": [

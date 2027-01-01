@@ -1,37 +1,16 @@
 ---
-// Gündem: "gündem" etiketli yazılar, yeniden eskiye
-import Base from '../layouts/Base.astro';
-import PageStage from './PageStage.astro';
-import Crumbs from './Crumbs.astro';
-import PostCard from './PostCard.astro';
-import KonuSec from './KonuSec.astro';
-import { gundemListe, yaziListe, adi } from '../lib/yazi';
-import { KONULAR } from '../data/kategoriler';
-import { dizin } from '../lib/konu';
-import { PUBLIC_SITE, PERSON_ID } from '../data/site';
-import { tt, href, locale, type Lang } from '../i18n';
+// Gündem: "gündem" etiketli yazılar, yeniden eskiye (düzen: KatSayfa.astro)
+import KatSayfa from './KatSayfa.astro';
+import { yaziKart } from '../lib/yazi-kart';
+import { gundemListe } from '../lib/yazi';
+import { tt, href, type Lang } from '../i18n';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
 const T = tt(lang);
-const posts = await gundemListe(lang), hepsi = await yaziListe(lang);
+const posts = await gundemListe(lang);
 const ad = T('Gündem', 'News');
 const soz = T('İnşaatı ilgilendiren duyurular, resmî veriler ve sahadaki gelişmeler; rakamları kaynağıyla ve kıyaslamalı.', 'Announcements, official data and site developments that matter to construction, with sources and comparisons.');
-const url = PUBLIC_SITE + href('/gundem', lang) + '/';
-const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': url + '#sayfa', url, name: ad, description: soz, inLanguage: locale(lang), isPartOf: { '@id': PUBLIC_SITE + '/#website' }, author: { '@id': PERSON_ID },
-  mainEntity: { '@type': 'ItemList', numberOfItems: posts.length, itemListElement: posts.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: PUBLIC_SITE + href(`/yazilar/${adi(p.id)}`, lang) + '/', name: p.data.title })) } };
 ---
-<Base lang={lang} title={T('İnşaat gündemi: güncel veriler ve duyurular', 'Construction news: latest data and announcements')} description={soz} darkTop>
-  <PageStage lang={lang} variant="posts" meta={[[T('Proje', 'Sheet'), 'B-190'], [T('Tür', 'Type'), 'Blog'], [T('Yazı', 'Posts'), String(posts.length)]]}>
-  <header class="phead wrap">
-    <Crumbs lang={lang} items={[[T('Yazılar', 'Posts'), href('/yazilar', lang)], [ad]]} />
-    <h1>{ad}</h1>
-    <p class="lede">{soz}</p>
-  </header>
-  </PageStage>
-  <section class="wrap ks-sayfa" id="posts">
-    <KonuSec lang={lang} konular={dizin(KONULAR, hepsi, lang)} toplam={hepsi.length} secili="gundem" />
-    <h2 class="sr">{T('Yazılar', 'Posts')}</h2>
-    <div class="grid3">{posts.map((p, i) => <PostCard lang={lang} post={p} i={i} />)}</div>
-  </section>
-  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
-</Base>
+<KatSayfa lang={lang} yol={href('/gundem', lang)} title={T('İnşaat gündemi: güncel veriler ve duyurular', 'Construction news: latest data and announcements')} description={soz} ad={ad} soz={soz} secili="gundem"
+  crumbs={[[T('Yazılar', 'Posts'), href('/yazilar', lang)], [ad]]} meta={[[T('Proje', 'Sheet'), 'B-190'], [T('Tür', 'Type'), 'Blog'], [T('Yazı', 'Posts'), String(posts.length)]]}
+  bolumler={[{ id: 'yazilar', ad: T('Yazılar', 'Posts'), kart: posts.map((p) => yaziKart(p, lang)) }]} />

@@ -1,0 +1,19 @@
+---
+// Sözlük konusu sayfası: konunun terimleri alt konulara göre, yazı kategorileriyle aynı düzende (KatSayfa.astro)
+import KatSayfa from './KatSayfa.astro';
+import { SOZLUK } from '../data/sozluk-konu';
+import { altTerimler, grupYol, sozlukKonuYol, terimKart, yerAd } from '../lib/acilir';
+import { katKart, terimSay } from '../lib/kat';
+import { E } from '../lib/cumle';
+import { tt, href, type Lang } from '../i18n';
+interface Props { lang: Lang; id: string }
+const { lang, id } = Astro.props;
+const T = tt(lang), k = SOZLUK.find((x) => x.id === id)!, mal = id === 'malzeme';
+const ad = mal ? T('Yapı malzemeleri', 'Building materials') : yerAd(k, lang);
+const soz = mal ? T('Betonarmeden ince işlere yapı malzemeleri, kullanıldıkları işe göre 8 grupta. Her grupta genel özellikleri, karşılaştırma tablosunu ve seçerken bakılacakları bulursunuz.', 'Building materials from reinforced concrete to finishes, in 8 groups by the job they do. Each group gives general properties, a comparison table and what to check when choosing.')
+  : T(`${ad} başlığındaki inşaat terimleri: anlamı, çizimi, örneği ve şantiyede işinize yarayacak püf noktası.`, E`Construction terms under “${ad}”: meaning, drawing, example and a tip from site.`);
+---
+<KatSayfa lang={lang} dizi="sozluk" yol={sozlukKonuYol(k, lang)} title={mal ? T('Yapı malzemeleri ve genel özellikleri', 'Building materials and their general properties') : T(`${ad}: inşaat terimleri`, E`${ad}: construction terms`)} description={soz} ad={ad} soz={soz} secili={id}
+  crumbs={[[T('Sözlük', 'Glossary'), href('/sozluk', lang)], [ad]]}
+  meta={[[T('Proje', 'Sheet'), `D-${100 + (SOZLUK.indexOf(k) + 1) * 10}`], [T('Tür', 'Type'), T('Sözlük', 'Glossary')], [T('Terim', 'Terms'), String(terimSay(k))], [T('Bölüm', 'Sections'), String(k.alt.length)]]}
+  bolumler={k.alt.map((a) => ({ id: a.id, ad: yerAd(a, lang), h: mal ? [grupYol(a.id, lang), T('Genel özellikler', 'General properties')] : undefined, kart: altTerimler(a, lang).map((t) => ({ ...katKart(terimKart(t.id, lang)), kat: yerAd(a, lang), git: T('Terimi oku', 'Read the term') })) }))} />

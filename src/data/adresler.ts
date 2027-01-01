@@ -62,3 +62,8 @@ export const ESKI_EN: Record<string, string> = {
 export const GRUP_EN: Record<string, string> = {
   'betonarme-malzemeleri': 'reinforced-concrete-materials', 'harc-ve-dolgu': 'mortars-screeds-grouts', 'celik-ve-baglanti': 'steel-and-fixings', 'duvar-malzemeleri': 'wall-materials', 'siva-ve-boya': 'plaster-and-paint', 'yalitim-malzemeleri': 'insulation-materials', 'kaplama-malzemeleri': 'floor-and-wall-finishes', 'cati-ve-cephe': 'roof-and-facade-materials',
 };
+// Sözlük konuları (sozluk-konu.ts; malzeme dışında): /sozluk/konu/<ad> ↔ /en/glossary/topic/<slug>
+export const SOZLUK_EN: Record<string, string> = {
+  betonarme: 'reinforced-concrete', celik: 'steel', asrs: 'automated-warehouses', zemin: 'ground-and-foundations', tasiyici: 'structure-and-earthquake', mimari: 'architecture',
+  tesisat: 'building-services', santiye: 'construction-site', 'teknik-ofis': 'project-controls', imar: 'zoning-and-title',
+};

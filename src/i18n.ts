@@ -4,7 +4,7 @@
 //   cv: cv.json'daki İngilizce alanın yolu → [İngilizce metnin özeti, çeviri]; İngilizce metin değişirse
 //       özet tutmaz ve o alan çeviri güncellenene kadar İngilizce gösterilir (derlemede uyarı verilir).
 import { enSlug, trSlug } from './data/enslugs';
-import { TERIM_EN, SABLON_EN, MALIYET_EN, KONU_EN, GRUP_EN } from './data/adresler';
+import { TERIM_EN, SABLON_EN, MALIYET_EN, KONU_EN, GRUP_EN, SOZLUK_EN } from './data/adresler';
 import { cevir, duz, sayiBicim, type Cumle } from './lib/cumle';
 import de from './data/i18n/de.json';
 import fr from './data/i18n/fr.json';
@@ -132,7 +132,7 @@ const PAIRS: [string, string][] = [
 ];
 const PREFIX: [string, string][] = [['/projeler/', '/en/projects/'], ['/yazilar/', '/en/posts/'], ['/yayinlar/', '/en/publications/'], ['/insaat-maliyet-endeksi/', '/en/construction-cost-index/']];
 // Terim, şablon, maliyet ve yazı kategorisi sayfaları: Türkçe adres ↔ İngilizce adres (src/data/adresler.ts)
-const SLUGS: [string, string, Record<string, string>][] = [['/sozluk/yapi-malzemeleri/', '/en/glossary/building-materials/', GRUP_EN], ['/sozluk/', '/en/glossary/', TERIM_EN], ['/sablonlar/', '/en/templates/', SABLON_EN], ['/yapi-maliyeti/', '/en/building-cost/', MALIYET_EN], ['/yazilar/konu/', '/en/posts/topic/', KONU_EN]];
+const SLUGS: [string, string, Record<string, string>][] = [['/sozluk/yapi-malzemeleri/', '/en/glossary/building-materials/', GRUP_EN], ['/sozluk/konu/', '/en/glossary/topic/', SOZLUK_EN], ['/sozluk/', '/en/glossary/', TERIM_EN], ['/sablonlar/', '/en/templates/', SABLON_EN], ['/yapi-maliyeti/', '/en/building-cost/', MALIYET_EN], ['/yazilar/konu/', '/en/posts/topic/', KONU_EN]];
 const ters = (o: Record<string, string>, v: string) => Object.keys(o).find((k) => o[k] === v);
 
 // Verilen yolun öbür dildeki (TR↔EN) karşılığı (bulunamazsa o dilin ana sayfası)
